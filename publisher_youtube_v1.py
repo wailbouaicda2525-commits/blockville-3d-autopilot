@@ -331,6 +331,12 @@ def upload_video_to_youtube(
         except Exception as ce:
             print(f"[YOUTUBE TEASER COMMENT] Non-fatal skip ({ce})", flush=True)
 
+    try:
+        from yt_multilang_seo import apply_multilang_localizations
+        apply_multilang_localizations(yt, video_id, title=title, description=description)
+    except Exception as _ml_exc:
+        print(f'[YT MULTILANG] skipped safely: {_ml_exc}', flush=True)
+
     return {
         "video_id": video_id,
         "url": yt_url,
