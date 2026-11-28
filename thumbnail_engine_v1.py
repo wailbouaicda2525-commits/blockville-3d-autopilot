@@ -197,12 +197,12 @@ def _apply_season_fx(canvas: Image.Image, style: str, primary: tuple, secondary:
         fx = fx.filter(ImageFilter.GaussianBlur(radius=3))
 
     elif style == "cyber_neon":
-        # Cyberpunk horizontal neon scanlines + glowing HUD corner brackets inside safe frame!
+        # Cyberpunk horizontal neon scanlines + glowing HUD corner brackets inside UNIVERSAL safe frame (y=74..622)!
         for y in range(0, H, 8):
             dr.line([(0, y), (W, y)], fill=(*primary, 14))
-        x0, x1 = (446, 834) if is_short else (22, W - 22)
-        y0, y1 = (16, 626) if is_short else (16, H - 16)
-        L = 34 if is_short else 54
+        x0, x1 = (448, 832) if is_short else (22, W - 22)
+        y0, y1 = (74, 624) if is_short else (16, H - 16)
+        L = 32 if is_short else 54
         # Corner HUD brackets
         for (px, py, dx, dy, col) in [
             (x0, y0, L, L, primary), (x1, y0, -L, L, secondary),
@@ -212,39 +212,40 @@ def _apply_season_fx(canvas: Image.Image, style: str, primary: tuple, secondary:
             dr.line([(px, py), (px, py + dy)], fill=(*col, 235), width=5)
 
     elif style == "gold_challenge":
-        # High-stakes MrBeast glowing amber radial aura + sleek top-edge gold accent strip
+        # High-stakes MrBeast glowing amber radial aura + sleek top-edge gold accent strip (at y=68 for Shorts!)
         for r in range(340, 40, -35):
             a = int(16 * (1.0 - r / 360.0))
             dr.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(*primary, a))
-        # Top gold caution accent ticks across safe top edge
         bx0, bx1 = (424, 856) if is_short else (0, W)
-        dr.rectangle([bx0, 0, bx1, 10], fill=(*primary, 240))
+        ty = 68 if is_short else 0
+        dr.rectangle([bx0, ty, bx1, ty + 10], fill=(*primary, 240))
         for sx in range(bx0, bx1, 36):
-            dr.polygon([(sx, 0), (sx + 16, 0), (sx + 8, 10), (sx - 8, 10)], fill=(18, 12, 6, 230))
+            dr.polygon([(sx, ty), (sx + 16, ty), (sx + 8, ty + 10), (sx - 8, ty + 10)], fill=(18, 12, 6, 230))
 
     elif style == "mystic_dossier":
-        # Dark royal crimson/purple aura + thin glowing top/bottom hairline accent frame
+        # Dark royal crimson/purple aura + thin glowing top/bottom hairline accent frame (inside y=74..624!)
         for r in range(360, 50, -40):
             a = int(18 * (1.0 - r / 380.0))
             dr.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(*secondary, a))
-        bx0, bx1 = (446, 834) if is_short else (18, W - 18)
-        dr.line([(bx0, 12), (bx1, 12)], fill=(*primary, 230), width=4)
+        bx0, bx1 = (448, 832) if is_short else (18, W - 18)
+        dr.line([(bx0, 74 if is_short else 12), (bx1, 74 if is_short else 12)], fill=(*primary, 230), width=4)
         dr.line([(bx0, 624 if is_short else H - 14), (bx1, 624 if is_short else H - 14)], fill=(*primary, 180), width=3)
 
     elif style == "emerald_heist":
-        # Tactical blueprint micro-grid + laser corner crosshairs
+        # Tactical blueprint micro-grid + top emerald bar inside safe y=72!
         step = 36
         for x in range(0, W, step):
             dr.line([(x, 0), (x, H)], fill=(*primary, 14))
         for y in range(0, H, step):
             dr.line([(0, y), (W, y)], fill=(*primary, 14))
-        bx0, bx1 = (446, 834) if is_short else (20, W - 20)
-        dr.rectangle([bx0, 12, bx1, 18], fill=(*primary, 220))
+        bx0, bx1 = (448, 832) if is_short else (20, W - 20)
+        ty = 72 if is_short else 12
+        dr.rectangle([bx0, ty, bx1, ty + 6], fill=(*primary, 220))
 
     else:  # arctic_cinema
-        # Crisp blockbuster top & bottom subtle frosted rim glow
         bx0, bx1 = (424, 856) if is_short else (0, W)
-        dr.rectangle([bx0, 0, bx1, 8], fill=(*secondary, 235))
+        ty = 68 if is_short else 0
+        dr.rectangle([bx0, ty, bx1, ty + 8], fill=(*secondary, 235))
         for r in range(340, 50, -40):
             a = int(15 * (1.0 - r / 360.0))
             dr.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(*secondary, a))
@@ -345,24 +346,36 @@ def generate_blockville_miniature(
 
     if aspect == "9:16":
         # =====================================================================
-        # RECALCULATED YOUTUBE SHORTS DUAL-SAFE 1280x720 FULL-BLEED MINIATURE
-        #   - 100% Full-bleed seamless artwork (ZERO dark cut bars on 3:5 / 2:3 / 16:9!)
-        #   - Safe Text/Badge Box: x=472..808 (width <= 336px), y=26..614
-        #   - Uncovered Hero Portrait: y=74..420 (ZERO forehead stamps!)
+        # RECALCULATED YOUTUBE SHORTS UNIVERSAL DUAL-SAFE 1280x720 MINIATURE
+        # Verified directly against BOTH Android Mobile (3:5 = 432x720) AND
+        # YouTube Desktop /shorts tab (x=436..844, y=65..720 — trims top 65px!):
+        #   - 100% Full-bleed seamless artwork (ZERO dark cut bars!)
+        #   - UNIVERSAL SAFE BOX: x=478..802 (width <= 324px), y=86..610
+        #       * Top Season Pill: y=86..120 (21px BELOW Desktop y=65 top crop!)
+        #       * Uncovered Hero Portrait: y=126..428
+        #       * Giant 2-Line Headline + Episode Tag: y=444..608 (ABOVE 'vues'!)
         # =====================================================================
         canvas = _build_seamless_fullbleed_1280x720(raw, tint_rgb=tint, shift_right=False)
-        _apply_season_fx(canvas, style, primary, secondary, cx=W // 2, cy=285, is_short=True)
+        # Shift vertical portrait slightly downward by 34px when square/vertical so hat clears y=86..120 pill!
+        if raw.size[0] / float(max(1, raw.size[1])) < 1.45:
+            shifted = Image.new("RGBA", (W, H), (*tint, 255))
+            top_strip = canvas.crop((0, 0, W, 60)).resize((W, 94), Image.LANCZOS)
+            shifted.paste(top_strip, (0, 0))
+            shifted.paste(canvas.crop((0, 0, W, H - 34)), (0, 34))
+            canvas = shifted
+
+        _apply_season_fx(canvas, style, primary, secondary, cx=W // 2, cy=305, is_short=True)
 
         # Smooth top, bottom, and gentle far-outer-wing cinema vignette (ZERO hard edges!)
         grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         gdr = ImageDraw.Draw(grad)
-        for y in range(0, 125):
-            a = int(165 * (1.0 - y / 125.0) ** 1.45)
+        for y in range(0, 165):
+            a = int(170 * (1.0 - y / 165.0) ** 1.35)
             gdr.line([(0, y), (W, y)], fill=(*tint, a))
-        for y in range(365, H):
-            a = int(245 * ((y - 365) / float(H - 365)) ** 1.25)
+        for y in range(375, H):
+            a = int(245 * ((y - 375) / float(H - 375)) ** 1.25)
             gdr.line([(0, y), (W, y)], fill=(6, 9, 18, a))
-        # Subtle smooth cinematic vignette on outer desktop wings ONLY (x < 390 and x > 890 — OUTSIDE 2:3 & 3:5!)
+        # Subtle smooth cinematic vignette on outer desktop wings ONLY (x < 390 and x > 890)
         for x in range(0, 380):
             a = int(125 * (1.0 - x / 380.0) ** 1.8)
             gdr.line([(x, 0), (x, H)], fill=(6, 9, 18, a))
@@ -370,63 +383,59 @@ def generate_blockville_miniature(
         canvas.alpha_composite(grad)
 
         dr = ImageDraw.Draw(canvas)
-        SAFE_MAX_W = 336  # x=472..808 -> 35px padding inside 9:16 (405px), 48px inside 3:5 (432px)!
+        SAFE_MAX_W = 324  # x=478..802 -> 42px padding inside 9:16/Desktop (408px), 54px inside 3:5 (432px)!
 
-        # 1) CLEAN TOP SEASON PILL (y=26..64, max_w=256px -> x=512..768, 100% CLEAR of top-right ⋮ icon!)
+        # 1) CLEAN TOP SEASON PILL (y=86..120 — 21px BELOW YouTube Desktop y=65 crop AND clear of ⋮ icon!)
         top_pill_txt = brand_short
-        f_pill = _fit_font(dr, top_pill_txt, 22, 16, 224)
+        f_pill = _fit_font(dr, top_pill_txt, 21, 15, 224)
         pw = min(256, int(dr.textlength(top_pill_txt, font=f_pill)) + 34)
         px0, px1 = W // 2 - pw // 2, W // 2 + pw // 2
         if style in ("cyber_neon", "mystic_dossier", "emerald_heist"):
-            dr.rounded_rectangle([px0, 26, px1, 62], radius=8, fill=(10, 14, 24, 235), outline=(*primary, 255), width=3)
-            dr.text((W // 2, 44), top_pill_txt, font=f_pill, fill=(*primary, 255), anchor="mm")
+            dr.rounded_rectangle([px0, 86, px1, 120], radius=8, fill=(10, 14, 24, 235), outline=(*primary, 255), width=3)
+            dr.text((W // 2, 103), top_pill_txt, font=f_pill, fill=(*primary, 255), anchor="mm")
         else:
-            dr.rounded_rectangle([px0, 26, px1, 62], radius=12, fill=(*primary, 255), outline=(10, 14, 24, 255), width=4)
-            dr.text((W // 2, 44), top_pill_txt, font=f_pill, fill=(*pill_text_rgb, 255), anchor="mm")
+            dr.rounded_rectangle([px0, 86, px1, 120], radius=12, fill=(*primary, 255), outline=(10, 14, 24, 255), width=4)
+            dr.text((W // 2, 103), top_pill_txt, font=f_pill, fill=(*pill_text_rgb, 255), anchor="mm")
 
-        # 2) GIANT 2-LINE SEASON-STYLED SHOCK HEADLINE (y=432..565, strictly inside x=472..808!)
-        f1 = _fit_font(dr, top_line, 62, 34, SAFE_MAX_W)
-        f2 = _fit_font(dr, pop_line, 66, 36, SAFE_MAX_W)
+        # 2) GIANT 2-LINE SEASON-STYLED SHOCK HEADLINE (y=438..564, strictly inside x=478..802!)
+        f1 = _fit_font(dr, top_line, 60, 34, SAFE_MAX_W)
+        f2 = _fit_font(dr, pop_line, 64, 36, SAFE_MAX_W)
         glow = (*primary, 130) if style in ("cyber_neon", "mystic_dossier", "emerald_heist") else None
 
         if style == "gold_challenge":
-            # High-impact MrBeast solid ribbon bar behind Line 2!
-            _draw_3d_text(canvas, (W // 2, 456), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
+            _draw_3d_text(canvas, (W // 2, 460), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
             tw2 = int(dr.textlength(pop_line, font=f2))
-            bw2 = min(SAFE_MAX_W + 14, tw2 + 36)
+            bw2 = min(SAFE_MAX_W + 14, tw2 + 34)
             dr = ImageDraw.Draw(canvas)
-            dr.rounded_rectangle([W // 2 - bw2 // 2, 496, W // 2 + bw2 // 2, 566], radius=10, fill=(*secondary, 255), outline=(*primary, 255), width=4)
+            dr.rounded_rectangle([W // 2 - bw2 // 2, 498, W // 2 + bw2 // 2, 564], radius=10, fill=(*secondary, 255), outline=(*primary, 255), width=4)
             dr.text((W // 2, 531), pop_line, font=f2, fill=(255, 255, 255, 255), anchor="mm")
         elif style == "mystic_dossier":
-            # Dramatic dark-cinema bar + rose-gold glow underline
-            _draw_3d_text(canvas, (W // 2, 456), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
-            _draw_3d_text(canvas, (W // 2, 528), pop_line, f2, (*primary, 255), stroke_w=8, extrude_px=5, glow_rgba=(*primary, 120))
+            _draw_3d_text(canvas, (W // 2, 460), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
+            _draw_3d_text(canvas, (W // 2, 530), pop_line, f2, (*primary, 255), stroke_w=8, extrude_px=5, glow_rgba=(*primary, 120))
             dr = ImageDraw.Draw(canvas)
-            dr.line([(W // 2 - 125, 566), (W // 2 + 125, 566)], fill=(*primary, 235), width=4)
+            dr.line([(W // 2 - 120, 566), (W // 2 + 120, 566)], fill=(*primary, 235), width=4)
         elif style == "cyber_neon":
-            # Neon HUD accent bar + crisp glowing cyan typography
-            _draw_3d_text(canvas, (W // 2, 456), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=4, glow_rgba=(*secondary, 100))
-            _draw_3d_text(canvas, (W // 2, 528), pop_line, f2, (*primary, 255), stroke_w=8, extrude_px=5, glow_rgba=(*primary, 140))
+            _draw_3d_text(canvas, (W // 2, 460), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=4, glow_rgba=(*secondary, 100))
+            _draw_3d_text(canvas, (W // 2, 530), pop_line, f2, (*primary, 255), stroke_w=8, extrude_px=5, glow_rgba=(*primary, 140))
         else:
-            # Pixar Comic / Emerald Heist / Arctic Cinema punchy 2-tone 3D extrusion
-            _draw_3d_text(canvas, (W // 2, 456), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
-            _draw_3d_text(canvas, (W // 2, 530), pop_line, f2, (*primary, 255), stroke_w=9, extrude_px=6, glow_rgba=glow)
+            _draw_3d_text(canvas, (W // 2, 460), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
+            _draw_3d_text(canvas, (W // 2, 532), pop_line, f2, (*primary, 255), stroke_w=9, extrude_px=6, glow_rgba=glow)
 
-        # 3) SLEEK BOTTOM EPISODE / FINALE SUB-TAG (y=576..612 — strictly ABOVE YouTube 'XX vues' at y=635+!)
+        # 3) SLEEK BOTTOM EPISODE / FINALE SUB-TAG (y=576..608 — strictly ABOVE YouTube 'XX vues'!)
         dr = ImageDraw.Draw(canvas)
         sub_txt = stamp_txt
-        f_sub = _fit_font(dr, sub_txt, 21, 15, 250)
-        sw = min(280, int(dr.textlength(sub_txt, font=f_sub)) + 34)
+        f_sub = _fit_font(dr, sub_txt, 20, 15, 240)
+        sw = min(270, int(dr.textlength(sub_txt, font=f_sub)) + 34)
         sx0, sx1 = W // 2 - sw // 2, W // 2 + sw // 2
         if style == "gold_challenge":
-            dr.rounded_rectangle([sx0, 578, sx1, 610], radius=8, fill=(*primary, 255), outline=(10, 14, 24, 255), width=3)
-            dr.text((W // 2, 594), sub_txt, font=f_sub, fill=(10, 14, 24, 255), anchor="mm")
+            dr.rounded_rectangle([sx0, 576, sx1, 608], radius=8, fill=(*primary, 255), outline=(10, 14, 24, 255), width=3)
+            dr.text((W // 2, 592), sub_txt, font=f_sub, fill=(10, 14, 24, 255), anchor="mm")
         else:
-            dr.rounded_rectangle([sx0, 578, sx1, 610], radius=8, fill=(*secondary, 245), outline=(255, 255, 255, 220), width=2)
-            dr.text((W // 2, 594), sub_txt, font=f_sub, fill=(255, 255, 255, 255), anchor="mm")
+            dr.rounded_rectangle([sx0, 576, sx1, 608], radius=8, fill=(*secondary, 245), outline=(255, 255, 255, 220), width=2)
+            dr.text((W // 2, 592), sub_txt, font=f_sub, fill=(255, 255, 255, 255), anchor="mm")
 
         canvas.convert("RGB").save(out_jpg, quality=94, optimize=True)
-        print(f"[MINIATURE 9:16-V2 | {style}] {out_jpg.name} | '{top_line}' / '{pop_line}' ({out_jpg.stat().st_size/1024:.1f} KB)", flush=True)
+        print(f"[MINIATURE 9:16-V2.1 | {style}] {out_jpg.name} | '{top_line}' / '{pop_line}' ({out_jpg.stat().st_size/1024:.1f} KB)", flush=True)
         return out_jpg
 
     else:

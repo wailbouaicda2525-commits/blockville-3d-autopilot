@@ -21,6 +21,7 @@ from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode
 from thumbnail_engine_v1 import generate_blockville_miniature
 from publisher_youtube_v1 import generate_us_peak_publish_slots, upload_video_to_youtube
+from publisher_facebook_v1 import upload_fb_reel, upload_fb_long_video
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -87,6 +88,11 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             mp4_path=mp4_path, thumb_jpg_path=mini_path, episode=ep, timeline=timeline,
             is_short=True, privacy=args.privacy, publish_at_utc=pub_at,
         )
+        fb_reel_id = ""
+        try:
+            fb_reel_id = upload_fb_reel(mp4_path=mp4_path, episode=ep, thumb_path=mini_path) or ""
+        except Exception as fe:
+            print(f"[FB REEL] Non-fatal cross-post warning: {fe}", flush=True)
         advance_season_progress(hist, mode="short", season_num=season["season_num"], ep_num=slot["ep_num"])
         if res.get("playlist_id"):
             hist.setdefault("season_playlists", {})[f"s{season['season_num']}_short"] = res["playlist_id"]
@@ -98,6 +104,7 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             "episode_id": ep_id,
             "title": res["title"],
             "video_id": res["video_id"],
+            "fb_reel_id": fb_reel_id,
             "url": res["url"],
             "playlist_id": res.get("playlist_id", ""),
             "thumbnail_set": res["thumbnail_set"],
@@ -150,6 +157,11 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
         mp4_path=mp4_path, thumb_jpg_path=mini_path, episode=ep, timeline=timeline,
         is_short=False, privacy=args.privacy, publish_at_utc=None,
     )
+    fb_vid_id = ""
+    try:
+        fb_vid_id = upload_fb_long_video(mp4_path=mp4_path, episode=ep, thumb_path=mini_path) or ""
+    except Exception as fe:
+        print(f"[FB LONG VIDEO] Non-fatal cross-post warning: {fe}", flush=True)
     advance_season_progress(hist, mode="longform", season_num=season["season_num"], ep_num=slot["ep_num"])
     if res.get("playlist_id"):
         hist.setdefault("season_playlists", {})[f"s{season['season_num']}_longform"] = res["playlist_id"]
@@ -161,6 +173,7 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
         "episode_id": ep_id,
         "title": res["title"],
         "video_id": res["video_id"],
+        "fb_video_id": fb_vid_id,
         "url": res["url"],
         "playlist_id": res.get("playlist_id", ""),
         "thumbnail_set": res["thumbnail_set"],

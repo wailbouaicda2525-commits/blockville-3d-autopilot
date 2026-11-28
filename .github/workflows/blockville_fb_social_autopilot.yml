@@ -1,0 +1,62 @@
+name: WATCH BLOCK VILLE — Facebook Daily Engagement Autopilot (Comic Carousel & Viral Polls)
+
+on:
+  # Triggered daily via cron-job.org once FB_PAGE_ID & FB_PAGE_ACCESS_TOKEN secrets are configured:
+  #   - mode='carousel' : 4-Slide 1080x1350 Season-Branded 3D Comic Dilemma Carousel
+  #   - mode='text'     : High-engagement Facebook Discussion / 'Would You Survive?' Poll
+  #   - mode='welcome'  : Official Launch Welcome Post + Season Showcase Carousel
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Facebook engagement post type'
+        required: true
+        default: 'carousel'
+        type: choice
+        options:
+          - 'carousel'
+          - 'text'
+          - 'welcome'
+      dry_run:
+        description: 'Dry run only (generate slides/text without posting to Facebook)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blockville-fb-social-${{ github.event.inputs.mode || 'carousel' }}
+  cancel-in-progress: false
+
+jobs:
+  publish-fb-engagement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -q pillow requests
+
+      - name: Generate & Publish Watch Block Ville Facebook Engagement Post
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          ARGS="--mode ${{ github.event.inputs.mode || 'carousel' }}"
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python3 fb_social_autopilot_v1.py $ARGS
