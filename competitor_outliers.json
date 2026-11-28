@@ -1,0 +1,51 @@
+{
+  "brand_key": "watch_block_ville",
+  "updated_utc": "2026-11-28T22:39:52Z",
+  "outliers": [
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "0CSCZbTyZp8",
+      "title": "Learning Spanish 😎 Orig: @MeloLingo  (Animation Meme) Anim: Thatry_Guy #shorts",
+      "views": 5255113,
+      "median": 462834,
+      "multiplier": 11.35
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "FeR3a1CXpPY",
+      "title": "If Youre Homeless… 🤔 (Animation Meme) Anim: Don_Wakamole #shorts",
+      "views": 4868874,
+      "median": 462834,
+      "multiplier": 10.52
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "mdRzyiweZY0",
+      "title": "Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts",
+      "views": 3396193,
+      "median": 462834,
+      "multiplier": 7.34
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "Q1A8JXIMEMs",
+      "title": "Moms Be Like 😩 (Animation Meme) Anim: RedFlowerCrown #shorts",
+      "views": 3141250,
+      "median": 462834,
+      "multiplier": 6.79
+    },
+    {
+      "channel": "The Land Of Boggs",
+      "video_id": "vKKifNxhLVA",
+      "title": "Splitting The Tab",
+      "views": 3018047,
+      "median": 1004602,
+      "multiplier": 3.0
+    }
+  ],
+  "top_outlier_patterns": [
+    "(11.35x) Learning Spanish 😎 Orig: @MeloLingo  (Animation Meme) Anim: Thatry_Guy #shorts",
+    "(10.52x) If Youre Homeless… 🤔 (Animation Meme) Anim: Don_Wakamole #shorts",
+    "(7.34x) Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts"
+  ]
+}
