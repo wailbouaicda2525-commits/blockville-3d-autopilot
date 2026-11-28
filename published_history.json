@@ -3,7 +3,7 @@
     "short_season": 1,
     "short_ep_index": 3,
     "movie_season": 1,
-    "movie_ep_index": 2
+    "movie_ep_index": 3
   },
   "playlists": {
     "s1_shorts": "PLJNK62xzYtVQ",
@@ -15,7 +15,8 @@
     "ep02_gravity_tax"
   ],
   "used_longform": [
-    "ep01_credit_score"
+    "ep01_credit_score",
+    "ep02_gravity_tax"
   ],
   "episodes": [
     {
@@ -59,6 +60,21 @@
       "thumbnail_set": true,
       "duration": 80.95833333333333,
       "created_utc": "2026-11-28T14:22:06Z"
+    },
+    {
+      "mode": "longform",
+      "season_num": 1,
+      "ep_num": 2,
+      "episode_id": "ep02_gravity_tax",
+      "title": "S1 EP02: Blockville Chaos: Gravity HOA Gone Wild!",
+      "video_id": "Gry39PpRhzA",
+      "fb_video_id": "1149655574131642",
+      "url": "https://www.youtube.com/watch?v=Gry39PpRhzA",
+      "playlist_id": "PLOvpSIHmD-78",
+      "thumbnail_set": true,
+      "duration": 751.625,
+      "chapters": 6,
+      "created_utc": "2026-11-28T19:01:02Z"
     }
   ],
   "custom_seasons": {},
