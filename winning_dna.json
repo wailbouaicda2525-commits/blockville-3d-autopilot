@@ -1,0 +1,39 @@
+{
+  "channel": "Watch block ville",
+  "brand_key": "watch_block_ville",
+  "updated_utc": "2026-11-28T22:42:31Z",
+  "videos_analyzed": 3,
+  "top_winner": {
+    "id": "JtxFrZSDv3o",
+    "title": "In Blockville, Your Credit Score Floats Over Your Head... #Shorts",
+    "views": 1247,
+    "views_per_day": 2048.9
+  },
+  "top_winner_summary": "الفيديو #1 \"In Blockville, Your Credit Score Floats Over Your Head...\" نجح بفضل الفكرة البصرية الجاذبة والهوك القوي في أول ثوانٍ.",
+  "winning_hooks": [
+    "What if your credit score floated above you?",
+    "Watch this before your score drops!",
+    "You won’t believe how gravity taxes your money!"
+  ],
+  "winning_title_patterns": [
+    "How [Topic] Can Change Your [Benefit] in 60 Seconds",
+    "[Number] Secrets to [Outcome]",
+    "Watch This [Adjective] [Noun] Now"
+  ],
+  "winning_topics": [
+    "Credit score visual metaphors",
+    "Gravity tax humor",
+    "Blockville character challenges",
+    "Short-form financial myths"
+  ],
+  "avoid_patterns": [
+    "Long intros without hook",
+    "Clickbait unrelated titles"
+  ],
+  "next_week_angles": [
+    "S2 EP01: Credit Score Meteor Shower – Visualizing Debt Drop in 30 Seconds",
+    "S2 EP02: Gravity Tax Refund – Earn Money from Falling Objects",
+    "S2 EP03: Blockville Bank Heist – 30‑Second Strategy to Save"
+  ],
+  "prompt_injection": "Focus on vivid visual metaphors and a clear hook within the first three seconds. Keep titles concise, include numbers or questions, and align the story with financial concepts."
+}
