@@ -554,7 +554,7 @@ def main():
     ap = argparse.ArgumentParser(description="Watch Block Ville — Facebook-Only Hype, Teaser & Engagement Autopilot")
     ap.add_argument(
         "--mode",
-        choices=["teaser_short", "teaser_movie", "carousel", "text", "welcome"],
+        choices=["teaser_short", "teaser_movie", "versus_ab", "before_after_whatif", "before_after", "what_if", "text", "carousel", "welcome"],
         default="teaser_short",
     )
     ap.add_argument("--dry-run", action="store_true")
@@ -562,6 +562,11 @@ def main():
 
     if not args.dry_run and not fb_is_configured():
         print("[FB SOCIAL] FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN not configured yet — exiting cleanly.", flush=True)
+        return
+
+    if args.mode in ("versus_ab", "before_after", "what_if", "before_after_whatif"):
+        from fb_viral_single_cards import run_viral_single_card
+        run_viral_single_card("watch_block_ville", args.mode, out_dir="/tmp", dry_run=args.dry_run)
         return
 
     if args.mode == "teaser_short":
