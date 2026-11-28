@@ -3,7 +3,7 @@
     "short_season": 1,
     "short_ep_index": 2,
     "movie_season": 1,
-    "movie_ep_index": 1
+    "movie_ep_index": 2
   },
   "playlists": {
     "s1_shorts": "PLJNK62xzYtVQ",
@@ -13,7 +13,9 @@
     "ep01_credit_score",
     "bv_credit_score_001"
   ],
-  "used_longform": [],
+  "used_longform": [
+    "ep01_credit_score"
+  ],
   "episodes": [
     {
       "mode": "short",
@@ -27,6 +29,25 @@
       "thumbnail_set": true,
       "duration": 85.21,
       "created_utc": "2026-11-28T08:05:00Z"
+    },
+    {
+      "mode": "longform",
+      "season_num": 1,
+      "ep_num": 1,
+      "episode_id": "ep01_credit_score",
+      "title": "S1 EP01: Blockville Chaos: Credit Score Lockdown!",
+      "video_id": "2PPLK9AmNm8",
+      "fb_video_id": "2180357979537548",
+      "url": "https://www.youtube.com/watch?v=2PPLK9AmNm8",
+      "playlist_id": "PLOvpSIHmD-78",
+      "thumbnail_set": true,
+      "duration": 655.4583333333334,
+      "chapters": 6,
+      "created_utc": "2026-11-28T13:50:30Z"
     }
-  ]
+  ],
+  "custom_seasons": {},
+  "season_playlists": {
+    "s1_longform": "PLOvpSIHmD-78"
+  }
 }
