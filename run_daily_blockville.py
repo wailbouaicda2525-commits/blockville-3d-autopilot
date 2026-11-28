@@ -13,7 +13,11 @@ import os
 import urllib.request
 from pathlib import Path
 
-from story_director_v1 import generate_next_episode, _load_history, _save_history
+from story_director_v1 import generate_next_episode, _load_history
+
+
+def _save_history(path: str, hist: dict) -> None:
+    Path(path).write_text(json.dumps(hist, indent=2), encoding='utf-8')
 from longform_director_v1 import generate_longform_movie
 from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode
