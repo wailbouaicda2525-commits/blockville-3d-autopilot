@@ -538,25 +538,35 @@ def _validate_and_clean_episode(ep, fallback_id):
     }
 
 
+def _extract_json_obj(raw_text):
+    txt = re.sub(r"<think>[\s\S]*?</think>", "", str(raw_text or ""), flags=re.I).strip()
+    txt = re.sub(r"^```json\s*|\s*```$", "", txt).strip()
+    m = re.search(r"\{[\s\S]*\}", txt)
+    if not m:
+        raise ValueError("No JSON object found in Groq response")
+    return json.loads(m.group(0))
+
+
 def _call_groq_story(premise_key, premise_line):
     api_key = os.environ.get("GROQ_API_KEY", "").strip()
     if not api_key:
         return None
-    prompt = f"""You are the head comedy writer for BLOCKVILLE, a viral US TikTok 3D cartoon series (64–70 seconds per episode, ~195–220 spoken words total).
+    prompt = f"""You are the head viral comedy writer for BLOCKVILLE, a high-retention US 3D animated YouTube Shorts series (65–80 seconds per episode, ~195–220 spoken words total).
 
 Write ONE hilarious, punchy, 100% original American episode built around this exact premise:
 "{premise_line}"
 
-STRICT RULES:
-- Total spoken text across ALL beats MUST be 195–225 words so the video runs 64–70 seconds (TikTok Creator Rewards >60s!).
+STRICT VIRAL HOOK + MINIATURE + RETENTION RULES:
+- BEAT 1 (0-3s SCROLL-STOPPER HOOK & MINIATURE): The VERY FIRST 8 words must explode straight into the shocking law/price/punishment (NEVER say "Welcome" or "In Blockville today"!). Beat 1 MUST include a massive visual `badge` starting at `"start_rel": 0.0, "end_rel": 3.5` (2-4 ALL-CAPS premise-specific shock words tailored to THIS episode — NEVER generic filler!) so the 1.8s YouTube Shorts miniature stops thumbs instantly!
+- Total spoken text across ALL beats MUST be 195–225 words so the video runs 65–80 seconds.
 - Return EXACTLY 11 or 12 beats as pure JSON (NO markdown fences).
 - Story arc:
-  * Beat 1–2: Hook & show the absurd Blockville law in action.
+  * Beat 1–2: Explosive 0-3s hook & show the absurd Blockville law in action.
   * Beat 3–5: Hero MILO suffers hilariously from the law (conflict with Karen, Mayor Sterling, or Officer Brick).
-  * Beat 6: sky_pow dramatic turning point!
-  * Beat 7–8: Professor Gizmo (in gizmo_lab) or Grandma Bess reveals a crazy clever loophole!
+  * Beat 6: sky_pow dramatic mid-video retention twist!
+  * Beat 7–8: Professor Gizmo (in gizmo_lab) or Grandma Bess reveals a genius loophole!
   * Beat 9–10: Explosive climax in bank_vault / courtroom / mega_mart / downtown_square — villain gets instant karma in town_jail!
-  * Beat 11–12: Victory celebration + comment-war question ("Team X or Team Y? Comment below!").
+  * Beat 11–12: Victory celebration + comment-war question ("Team Milo or Team Mayor? Comment below!").
 - Use ONLY these exact enum values:
   * location: suburb_street | high_school | mega_mart | courtroom | town_jail | gizmo_lab | bank_vault | downtown_square | sky_pow
   * chars id & speaker: milo | chad | mayor | officer | grandma | karen | gizmo | ceo
@@ -569,53 +579,61 @@ STRICT RULES:
 Return strict JSON object:
 {{
   "episode_id": "bv_{premise_key}",
-  "title": "short punchy title",
-  "hook": "first sentence hook",
+  "title": "short high-CTR title <= 58 chars",
+  "hook": "explosive first sentence hook",
   "bgm_style": "pizzicato",
   "debate_question": "comment war question",
-  "hashtags": ["#blockville", "#3danimation", "#storytime", "#comedy", "#fyp", "#usa"],
+  "hashtags": ["#blockville", "#3danimation", "#storytime", "#comedy", "#shorts"],
   "beats": [
     {{
       "location": "suburb_street",
-      "camera": "medium",
+      "camera": "closeup",
       "speaker": "milo",
       "text": "16-22 punchy spoken words here.",
-      "chars": [{{"id": "milo", "slot": "center", "anim": "walk", "expr": "happy", "float_tag": "OPTIONAL"}}],
-      "vfx": "none",
-      "badge": {{"text": "SHORT POP!", "color": "#FFE01B", "style": "shout", "start_rel": 1.2, "end_rel": 4.0}},
-      "sfx": [["whoosh", 0.0], ["ding", 1.5]]
+      "chars": [{{"id": "milo", "slot": "center", "anim": "panic_flail", "expr": "shocked", "float_tag": "OPTIONAL"}}],
+      "vfx": "red_alert",
+      "badge": {{"text": "SHORT POP!", "color": "#FFE01B", "style": "shout", "start_rel": 0.0, "end_rel": 3.5}},
+      "sfx": [["vine_boom", 0.0], ["ding", 1.5]]
     }}
   ]
 }}"""
 
-    body = json.dumps({
-        "model": "llama-3.3-70b-versatile",
-        "temperature": 0.85,
-        "max_tokens": 3000,
-        "response_format": {"type": "json_object"},
-        "messages": [
-            {"role": "system", "content": "You output ONLY valid JSON for 3D animated US comedy episodes."},
-            {"role": "user", "content": prompt},
-        ],
-    }).encode("utf-8")
-    req = urllib.request.Request(
-        "https://api.groq.com/openai/v1/chat/completions",
-        data=body,
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-            "User-Agent": "BlockvilleDirector/1.0",
-        },
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=35) as r:
-            resp = json.loads(r.read().decode("utf-8"))
-            txt = resp["choices"][0]["message"]["content"]
-            raw = json.loads(txt)
-            return _validate_and_clean_episode(raw, f"bv_{premise_key}")
-    except Exception as e:
-        print(f"[DIRECTOR] Groq fallback ({e})", flush=True)
-        return None
+    for model in ("qwen/qwen3.8-27b", "openai/gpt-oss-120b"):
+        payload = {
+            "model": model,
+            "temperature": 0.82,
+            "max_tokens": 3600,
+            "messages": [
+                {"role": "system", "content": "You output ONLY valid JSON for 3D animated US comedy episodes."},
+                {"role": "user", "content": prompt},
+            ],
+        }
+        if "gpt-oss" in model:
+            payload["reasoning_effort"] = "low"
+        else:
+            payload["response_format"] = {"type": "json_object"}
+        req = urllib.request.Request(
+            "https://api.groq.com/openai/v1/chat/completions",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+                "User-Agent": "BlockvilleDirector/2.0",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=45) as r:
+                resp = json.loads(r.read().decode("utf-8"))
+                txt = resp["choices"][0]["message"].get("content", "")
+                raw = _extract_json_obj(txt)
+                ep = _validate_and_clean_episode(raw, f"bv_{premise_key}")
+                if ep:
+                    print(f"[DIRECTOR] Groq {model} generated {ep['episode_id']} ({len(ep['beats'])} beats)!", flush=True)
+                    return ep
+                print(f"[DIRECTOR] Groq {model} output too short/invalid, trying backup...", flush=True)
+        except Exception as e:
+            print(f"[DIRECTOR] Groq {model} skipped ({e})", flush=True)
+    return None
 
 
 def _call_gemini_story(premise_key, premise_line):
