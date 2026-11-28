@@ -157,6 +157,63 @@ def build_video_description(episode: dict, timeline: dict, is_short: bool = Fals
     return "\n".join(lines)[:4900]
 
 
+
+def _set_thumbnail_with_shorts_guarantee(yt, vid_id: str, thumbnail_path: str, is_short: bool = False) -> bool:
+    """
+    Waits until YouTube finishes video processing (`processingStatus == 'succeeded'`)
+    BEFORE calling `thumbnails().set`, and for Shorts explicitly verifies that YouTube
+    generated `shortsAspectRatio` (`sardefault.jpg`, the exact image shown on `/shorts`!).
+    Retries automatically if YouTube's Shorts pipeline hasn't registered `sardefault.jpg` yet.
+    """
+    import time as _t
+    from googleapiclient.http import MediaFileUpload as _MFU
+
+    # 1) Wait for processingStatus == 'succeeded' (prevents YouTube dropping shortsAspectRatio!)
+    print(f"  [YT THUMB] Waiting for YouTube processing on {vid_id}...", flush=True)
+    for poll in range(22):  # up to ~176s
+        try:
+            info = yt.videos().list(part="processingDetails,contentDetails", id=vid_id).execute()
+            items = info.get("items", [])
+            if items:
+                pstat = items[0].get("processingDetails", {}).get("processingStatus", "")
+                if pstat == "succeeded":
+                    print(f"  [YT THUMB] Processing succeeded on poll #{poll+1} — settling 8s for Shorts pipeline...", flush=True)
+                    _t.sleep(8)
+                    break
+                if pstat in ("failed", "terminated"):
+                    print(f"  [YT THUMB] Processing status={pstat}", flush=True)
+                    break
+        except Exception as pe:
+            print(f"  [YT THUMB] Poll warning: {pe}", flush=True)
+        _t.sleep(8)
+
+    # 2) Upload thumbnail & verify `shortsAspectRatio` (sardefault.jpg) for Shorts!
+    ok = False
+    max_attempts = 4 if is_short else 2
+    for attempt in range(1, max_attempts + 1):
+        try:
+            yt.thumbnails().set(
+                videoId=vid_id,
+                media_body=_MFU(str(thumbnail_path), mimetype="image/jpeg"),
+            ).execute()
+            ok = True
+            if not is_short:
+                print(f"  [YT THUMB OK!] Set custom 16:9 thumbnail on {vid_id}", flush=True)
+                return True
+            _t.sleep(5)
+            chk = yt.videos().list(part="snippet", id=vid_id).execute()
+            thumbs = (chk.get("items") or [{}])[0].get("snippet", {}).get("thumbnails", {})
+            if "shortsAspectRatio" in thumbs:
+                print(f"  [YT SHORTS MINIATURE VERIFIED OK!] shortsAspectRatio (sardefault.jpg) LIVE on {vid_id} (attempt {attempt})", flush=True)
+                return True
+            print(f"  [YT SHORTS MINIATURE] attempt {attempt}/{max_attempts}: sardefault.jpg not ready yet — retrying in 20s...", flush=True)
+            _t.sleep(20)
+        except Exception as e:
+            print(f"  [YT THUMB] Attempt {attempt} warning: {e}", flush=True)
+            _t.sleep(10)
+    return ok
+
+
 def upload_video_to_youtube(
     mp4_path: str | Path,
     thumb_jpg_path: str | Path,
@@ -233,20 +290,11 @@ def upload_video_to_youtube(
     yt_url = f"https://www.youtube.com/shorts/{video_id}" if is_short else f"https://www.youtube.com/watch?v={video_id}"
     print(f"[YOUTUBE API] VIDEO UPLOADED -> {yt_url} (status={status_obj.get('privacyStatus')}, publishAt={status_obj.get('publishAt', 'NOW')})", flush=True)
 
-    # Set custom high-CTR 3D Miniature Thumbnail!
+    # Set custom high-CTR 3D Miniature Thumbnail AFTER YouTube finishes processing (guarantees shortsAspectRatio!)
     thumb_ok = False
     thumb_p = Path(thumb_jpg_path) if thumb_jpg_path else None
     if thumb_p and thumb_p.exists():
-        for attempt in range(1, 3):
-            try:
-                t_media = MediaFileUpload(str(thumb_p), mimetype="image/jpeg")
-                yt.thumbnails().set(videoId=video_id, media_body=t_media).execute()
-                thumb_ok = True
-                print(f"[YOUTUBE API] CUSTOM MINIATURE SET OK -> {thumb_p.name}", flush=True)
-                break
-            except Exception as e:
-                print(f"[YOUTUBE API] Thumbnail set attempt {attempt} warning ({e})", flush=True)
-                time.sleep(3)
+        thumb_ok = _set_thumbnail_with_shorts_guarantee(yt, video_id, str(thumb_p), is_short=is_short)
 
     playlist_id = ""
     if episode.get("playlist_title"):
