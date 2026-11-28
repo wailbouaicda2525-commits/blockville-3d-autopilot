@@ -263,11 +263,6 @@ def upload_video_to_youtube(
     else:
         status_obj["privacyStatus"] = privacy
 
-    try:
-        from empire_brain_core import enhance_description_with_funnel
-        description = enhance_description_with_funnel(yt, description, is_short=is_short, brand_key="watch_block_ville")
-    except Exception as _fn_exc:
-        print(f"[YT FUNNEL] skipped safely: {_fn_exc}", flush=True)
     body = {
         "snippet": {
             "title": title,
