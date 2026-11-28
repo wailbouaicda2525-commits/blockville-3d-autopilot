@@ -504,3 +504,23 @@ def generate_blockville_miniature(
         canvas.convert("RGB").save(out_jpg, quality=94, optimize=True)
         print(f"[MINIATURE 16:9-V2 | {style}] {out_jpg.name} | '{top_line}' / '{pop_line}' ({out_jpg.stat().st_size/1024:.1f} KB)", flush=True)
         return out_jpg
+
+
+def extract_vertical_reel_cover_9x16(mini_1280x720: str | Path, out_9x16_jpg: str | Path) -> Path:
+    """
+    Extracts the exact 9:16 vertical core (405x720 centered at x=437..842) from our
+    V2.1 Dual-Safe 1280x720 Shorts Miniature and renders a crisp native 1080x1920
+    (9:16) poster for:
+      1) Frame-0 baking into the Short .mp4 (forces YouTube /shorts tab to display the miniature!)
+      2) Native vertical 9:16 Facebook Reels custom cover upload!
+    """
+    im = Image.open(mini_1280x720).convert("RGB")
+    w, h = im.size
+    crop_w = int(round(h * 9.0 / 16.0))  # 405 px for h=720
+    x0 = max(0, (w - crop_w) // 2)
+    vert = im.crop((x0, 0, x0 + crop_w, h)).resize((1080, 1920), Image.LANCZOS)
+    out_p = Path(out_9x16_jpg)
+    out_p.parent.mkdir(parents=True, exist_ok=True)
+    vert.save(out_p, quality=94, optimize=True)
+    print(f"[MINIATURE 9:16 VERTICAL] {out_p.name} (1080x1920, {out_p.stat().st_size/1024:.1f} KB)", flush=True)
+    return out_p

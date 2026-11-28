@@ -38,7 +38,7 @@ def _build_next_episode_teaser(hist: dict, mode: str, cur_season_num: int, cur_e
         return ""
 from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode
-from thumbnail_engine_v1 import generate_blockville_miniature
+from thumbnail_engine_v1 import generate_blockville_miniature, extract_vertical_reel_cover_9x16
 from publisher_youtube_v1 import generate_us_peak_publish_slots, upload_video_to_youtube
 from publisher_facebook_v1 import upload_fb_reel, upload_fb_long_video
 
@@ -64,6 +64,51 @@ def send_telegram(msg: str) -> None:
         urllib.request.urlopen(req, timeout=15)
     except Exception as e:
         print(f"[TELEGRAM] Skip: {e}", flush=True)
+
+
+
+
+def _prepend_frame0_miniature(mp4_path: Path, cover_9x16_jpg: Path, fps: int = 24, hold_sec: float = 0.35) -> Path:
+    """
+    Prepends a crisp 0.35s 1080x1920 Frame-0 Miniature Poster onto the Short MP4 so
+    YouTube /shorts tab (which ignores thumbnails.set and grabs Frame 0!) AND Facebook
+    Reels BOTH automatically show the explosive V2.1 Miniature!
+    """
+    import subprocess
+    tmp_intro = mp4_path.with_name(mp4_path.stem + "_f0_intro.mp4")
+    tmp_out = mp4_path.with_name(mp4_path.stem + "_f0_merged.mp4")
+    try:
+        subprocess.run([
+            "ffmpeg", "-y", "-loglevel", "error",
+            "-loop", "1", "-t", str(hold_sec), "-i", str(cover_9x16_jpg),
+            "-f", "lavfi", "-t", str(hold_sec), "-i", "anullsrc=r=44100:cl=stereo",
+            "-vf", f"scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps={fps},format=yuv420p,setsar=1",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-ar", "44100", "-ac", "2", "-b:a", "128k",
+            "-shortest", str(tmp_intro),
+        ], check=True)
+        subprocess.run([
+            "ffmpeg", "-y", "-loglevel", "error",
+            "-i", str(tmp_intro), "-i", str(mp4_path),
+            "-filter_complex",
+            "[0:v]setsar=1[v0];[1:v]scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1[v1];"
+            "[0:a]aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo[a0];"
+            "[1:a]aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo[a1];"
+            "[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
+            "-map", "[v]", "-map", "[a]",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-ar", "44100", "-ac", "2", "-b:a", "160k",
+            "-movflags", "+faststart", str(tmp_out),
+        ], check=True)
+        tmp_out.replace(mp4_path)
+        print(f"[FRAME-0 BAKED OK] {mp4_path.name} (+{hold_sec}s V2.1 1080x1920 Miniature Poster)", flush=True)
+    except Exception as exc:
+        print(f"[FRAME-0] Non-fatal warning (keeping original MP4): {exc}", flush=True)
+    finally:
+        for t in (tmp_intro, tmp_out):
+            if t.exists():
+                t.unlink(missing_ok=True)
+    return mp4_path
 
 
 def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
@@ -97,6 +142,9 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             workers=args.workers, chunk_frames=args.chunk_frames, clean_shot_out=clean_shot,
         )
         generate_blockville_miniature(clean_shot, ep, mini_path, aspect="9:16")
+        mini_9x16_path = ep_dir / f"{ep_id}_miniature_1080x1920_reel.jpg"
+        extract_vertical_reel_cover_9x16(mini_path, mini_9x16_path)
+        _prepend_frame0_miniature(mp4_path, mini_9x16_path, fps=args.fps, hold_sec=0.35)
 
         pub_at = None if (args.share_now or i == 0) else slots[i]
         if args.dry_run:
@@ -110,7 +158,7 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
         )
         fb_reel_id = ""
         try:
-            fb_reel_id = upload_fb_reel(mp4_path=mp4_path, episode=ep, thumb_path=mini_path) or ""
+            fb_reel_id = upload_fb_reel(mp4_path=mp4_path, episode=ep, thumb_path=mini_9x16_path) or ""
         except Exception as fe:
             print(f"[FB REEL] Non-fatal cross-post warning: {fe}", flush=True)
         advance_season_progress(hist, mode="short", season_num=season["season_num"], ep_num=slot["ep_num"])
