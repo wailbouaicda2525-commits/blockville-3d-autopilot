@@ -229,7 +229,7 @@ Return ONLY valid JSON:
             "max_tokens": 5200,
             "messages": [
                 {"role": "system", "content": "You output ONLY valid JSON for 3D animated US YouTube comedy movies."},
-                {"role": "user", "content": prompt},
+                {"role": "user", "content": prompt + _empire_v30_boost()},
             ],
         }
         if "gpt-oss" in model:
@@ -436,3 +436,11 @@ def generate_longform_movie(history_path: str, saga_id_override: str = "") -> di
         "hashtags": ["#blockville", "#3danimation", "#animatedstory", "#comedy", "#funny"],
         "beats": all_beats,
     }
+
+
+def _empire_v30_boost() -> str:
+    try:
+        from empire_brain_core import get_brain_prompt_boost
+        return get_brain_prompt_boost()
+    except Exception:
+        return ""
