@@ -79,4 +79,5 @@ jobs:
 
       - name: Save published_history.json (atomic smart-merge)
         if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
-        run: python3 safe_push_history.py "chore(blockville): log published Daily 12-15m 3D Movie [skip ci]"
+        run: |
+          python3 safe_push_history.py "chore(blockville): log published Daily 12-15m 3D Movie [skip ci]"

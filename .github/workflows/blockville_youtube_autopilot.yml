@@ -124,4 +124,5 @@ jobs:
 
       - name: Save published_history.json (atomic smart-merge)
         if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
-        run: python3 safe_push_history.py "chore(blockville): log published YouTube Short [skip ci]"
+        run: |
+          python3 safe_push_history.py "chore(blockville): log published YouTube Short [skip ci]"

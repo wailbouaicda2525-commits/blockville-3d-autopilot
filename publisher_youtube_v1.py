@@ -138,6 +138,13 @@ def build_video_description(episode: dict, timeline: dict, is_short: bool = Fals
     s_num = episode.get("season_num", 1)
     ep_num = episode.get("ep_num", 1)
     s_title = str(episode.get("season_title") or "Blockville: Crazy Laws").strip()
+    next_teaser = str(episode.get("next_ep_teaser") or "").strip()
+    if next_teaser:
+        lines.extend([
+            "🚨 COMING NEXT — NEXT EPISODE SNEAK PEEK (NO SPOILERS):",
+            next_teaser,
+            "",
+        ])
     lines.extend([
         f"🎬 SEASON {s_num}: {s_title} (Episode {ep_num}/28) — Original 3D Animated Anthology on Watch Block Ville!",
         "🔔 Subscribe for brand-new 3D animated Shorts & Full 12–15 Min 3D Movies EVERY SINGLE DAY — plus a brand-new Season, world & cast every 28 episodes!",
@@ -250,6 +257,31 @@ def upload_video_to_youtube(
             season_title=episode.get("season_title", ""),
             is_short=is_short,
         )
+
+    # Auto-post Next-Episode Suspense Teaser as Top Comment on YouTube (official commentThreads.insert, non-fatal!)
+    next_teaser = str(episode.get("next_ep_teaser") or "").strip()
+    if next_teaser and status_obj.get("privacyStatus") == "public":
+        try:
+            yt.commentThreads().insert(
+                part="snippet",
+                body={
+                    "snippet": {
+                        "videoId": video_id,
+                        "topLevelComment": {
+                            "snippet": {
+                                "textOriginal": (
+                                    f"🚨 COMING UP NEXT — SNEAK PEEK (NO SPOILERS):\n"
+                                    f"{next_teaser}\n\n"
+                                    f"👇 Drop your wildest guess BEFORE the next episode drops! 🔔 Subscribe so you don't miss it!"
+                                )
+                            }
+                        },
+                    }
+                },
+            ).execute()
+            print(f"[YOUTUBE TEASER COMMENT OK] Posted next-episode teaser on {video_id}", flush=True)
+        except Exception as ce:
+            print(f"[YOUTUBE TEASER COMMENT] Non-fatal skip ({ce})", flush=True)
 
     return {
         "video_id": video_id,

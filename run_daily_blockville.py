@@ -16,7 +16,26 @@ from pathlib import Path
 
 from story_director_v1 import generate_season_short, _load_history
 from longform_director_v1 import generate_season_movie
-from seasons_engine_v1 import get_next_season_episode, advance_season_progress
+from seasons_engine_v1 import get_next_season_episode, advance_season_progress, get_season_spec
+import copy, re as _re
+
+
+def _build_next_episode_teaser(hist: dict, mode: str, cur_season_num: int, cur_ep_num: int) -> str:
+    """Builds a spoiler-free 1-line cliffhanger teaser for the VERY NEXT upcoming episode (YouTube + FB sync!)."""
+    try:
+        nxt_s = cur_season_num + 1 if cur_ep_num >= 28 else cur_season_num
+        nxt_e = 1 if cur_ep_num >= 28 else (cur_ep_num + 1)
+        spec = get_season_spec(nxt_s, copy.deepcopy(hist))
+        row = spec["episodes"][min(len(spec["episodes"]) - 1, nxt_e - 1)]
+        setup = _re.split(r"\s+[—\-]\s+|\s+until\s+", row[1], maxsplit=1, flags=_re.I)[0].strip().rstrip(".")
+        kind = "Full 12-15m Movie" if mode == "longform" else "Episode"
+        if nxt_e == 1 and nxt_s > cur_season_num:
+            return f"BRAND-NEW SEASON {nxt_s} PREMIERE ({spec['title']} — {kind} #01): {setup}... What happens next?!"
+        if nxt_e == 28:
+            return f"GRAND SEASON {nxt_s} FINALE ({kind} #28): {setup}... Everything is on the line!"
+        return f"Season {nxt_s} {kind} #{nxt_e:02d}: {setup}... Wait until you see the twist!"
+    except Exception:
+        return ""
 from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode
 from thumbnail_engine_v1 import generate_blockville_miniature
@@ -59,6 +78,7 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             flush=True,
         )
         ep = generate_season_short(season, slot)
+        ep["next_ep_teaser"] = _build_next_episode_teaser(hist, "short", season["season_num"], slot["ep_num"])
         ep_id = ep["episode_id"]
         ts = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d_%H%M%S")
         ep_dir = out_dir / f"short_s{season['season_num']}e{slot['ep_num']:02d}_{ts}"
@@ -130,6 +150,7 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
         flush=True,
     )
     ep = generate_season_movie(season, slot)
+    ep["next_ep_teaser"] = _build_next_episode_teaser(hist, "longform", season["season_num"], slot["ep_num"])
     ep_id = ep["episode_id"]
     ts = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d_%H%M%S")
     ep_dir = out_dir / f"movie_s{season['season_num']}e{slot['ep_num']:02d}_{ts}"
