@@ -1,7 +1,7 @@
 {
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 2,
+    "short_ep_index": 3,
     "movie_season": 1,
     "movie_ep_index": 2
   },
@@ -11,7 +11,8 @@
   },
   "used_ids": [
     "ep01_credit_score",
-    "bv_credit_score_001"
+    "bv_credit_score_001",
+    "ep02_gravity_tax"
   ],
   "used_longform": [
     "ep01_credit_score"
@@ -44,10 +45,25 @@
       "duration": 655.4583333333334,
       "chapters": 6,
       "created_utc": "2026-11-28T13:50:30Z"
+    },
+    {
+      "mode": "short",
+      "season_num": 1,
+      "ep_num": 2,
+      "episode_id": "ep02_gravity_tax",
+      "title": "S1 EP02: Gravity Tax Makes Milo\u2019s House Fly to Space! #Shorts",
+      "video_id": "_T7aAYaeYSg",
+      "fb_reel_id": "2243387490391335",
+      "url": "https://www.youtube.com/shorts/_T7aAYaeYSg",
+      "playlist_id": "PLJNK62xzYtVQ",
+      "thumbnail_set": true,
+      "duration": 80.95833333333333,
+      "created_utc": "2026-11-28T14:22:06Z"
     }
   ],
   "custom_seasons": {},
   "season_playlists": {
-    "s1_longform": "PLOvpSIHmD-78"
+    "s1_longform": "PLOvpSIHmD-78",
+    "s1_short": "PLJNK62xzYtVQ"
   }
 }
