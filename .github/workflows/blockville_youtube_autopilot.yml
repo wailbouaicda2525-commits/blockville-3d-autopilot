@@ -1,14 +1,20 @@
-name: BLOCKVILLE 3D — Daily YouTube Shorts Autopilot (via Buffer Free)
+name: BLOCKVILLE 3D — YouTube Shorts Auto-Scale Autopilot (1->2->3/Day via Buffer Free)
 
 on:
+  # Triggered daily at 14:17 UTC (15:17 Algeria) via cron-job.org #8962968 with count='auto'
+  # AUTOMATIC 30-DAY GROWTH RAMP FOR WATCH BLOCK VILLE (anchor: 2026-11-28):
+  #   - Days 0-6   (Nov 28 - Dec 04): 1 episode/day  (random US Peak 14:45-16:00 UTC)
+  #   - Days 7-20  (Dec 05 - Dec 18): 2 episodes/day (random 3h-5h US Peak spacing)
+  #   - Day  21+   (Dec 19+):         3 episodes/day FULL CRUISE (90 episodes/month!)
   workflow_dispatch:
     inputs:
       count:
-        description: 'Number of 3D YouTube Shorts episodes to publish (default 1)'
+        description: "Publish mode: 'auto' (1->2->3/day Auto-Scale) or manual '1'..'3'"
         required: false
-        default: '1'
+        default: 'auto'
         type: choice
         options:
+          - 'auto'
           - '1'
           - '2'
           - '3'
@@ -43,8 +49,43 @@ concurrency:
 jobs:
   publish-blockville-youtube:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
     steps:
+      - name: Evaluate BLOCKVILLE 30-Day Auto-Scale Schedule
+        id: scale
+        shell: python3 {0}
+        env:
+          REQ_COUNT: ${{ github.event.inputs.count || 'auto' }}
+        run: |
+          import os, datetime
+          req = (os.environ.get("REQ_COUNT") or "auto").strip().lower()
+          today = datetime.datetime.now(datetime.timezone.utc).date()
+          anchor = datetime.date(2026, 11, 28)
+          day_num = max(0, (today - anchor).days)
+
+          if req != "auto" and req.isdigit():
+              cnt = max(1, min(3, int(req)))
+              phase = f"MANUAL OVERRIDE (count={cnt})"
+          else:
+              if day_num <= 6:
+                  cnt = 1
+                  phase = f"Phase 1 Safe Launch (Day {day_num}/6 — Nov 28-Dec 4: 1 ep/day)"
+              elif day_num <= 20:
+                  cnt = 2
+                  phase = f"Phase 2 Momentum Ramp (Day {day_num}/20 — Dec 5-Dec 18: 2 eps/day)"
+              else:
+                  cnt = 3
+                  phase = f"Phase 3 Full Cruise (Day {day_num} — Dec 19+: 3 eps/day)"
+
+          print(f"[BLOCKVILLE AUTO-SCALE] Date={today} | {phase} -> count={cnt}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"count={cnt}\n")
+              out.write(f"phase={phase}\n")
+          gh_sum = os.environ.get("GITHUB_STEP_SUMMARY")
+          if gh_sum:
+              with open(gh_sum, "a") as sf:
+                  sf.write(f"### 🎬 BLOCKVILLE 3D Auto-Scale Gate\n- **Date (UTC):** `{today}`\n- **Stage:** `{phase}`\n- **Episodes today:** `{cnt}`\n")
+
       - name: Checkout repository
         uses: actions/checkout@v4
 
@@ -71,7 +112,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          ARGS="--count ${{ github.event.inputs.count || '1' }} --workers 2 --fps 24"
+          ARGS="--count ${{ steps.scale.outputs.count }} --workers 2 --fps 24"
           if [ "${{ github.event.inputs.share_now || 'false' }}" = "true" ]; then
             ARGS="$ARGS --share-now"
           fi
