@@ -1,0 +1,97 @@
+name: BLOCKVILLE 3D — Daily YouTube Shorts Autopilot (via Buffer Free)
+
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'Number of 3D YouTube Shorts episodes to publish (default 1)'
+        required: false
+        default: '1'
+        type: choice
+        options:
+          - '1'
+          - '2'
+          - '3'
+      share_now:
+        description: 'Publish Episode #1 LIVE immediately instead of scheduling'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+      dry_run:
+        description: 'Dry run only (render without publishing to Buffer)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+      episode_id:
+        description: 'Optional vault episode_id override'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blockville-youtube-autopilot
+  cancel-in-progress: false
+
+jobs:
+  publish-blockville-youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install FFmpeg, Python dependencies & Chromium for 3D WebGL Render
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --upgrade pip
+          pip install -q -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Render & Publish BLOCKVILLE 3D Episode(s) to YouTube Shorts via Buffer Free
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_BLOCKVILLE_YT_CHANNEL_ID: ${{ secrets.BUFFER_BLOCKVILLE_YT_CHANNEL_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS="--count ${{ github.event.inputs.count || '1' }} --workers 2 --fps 24"
+          if [ "${{ github.event.inputs.share_now || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --share-now"
+          fi
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ -n "${{ github.event.inputs.episode_id }}" ]; then
+            ARGS="$ARGS --episode-id ${{ github.event.inputs.episode_id }}"
+          fi
+          python3 run_daily_blockville.py $ARGS
+
+      - name: Save published_history.json (conflict-safe)
+        if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
+        run: |
+          git config user.name "Blockville Autopilot"
+          git config user.email "autopilot@blockville.local"
+          git add published_history.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(blockville): log published YouTube Short episode [skip ci]"
+            for i in 1 2 3 4; do
+              git pull --rebase origin main && git push && break || sleep 4
+            done
+          fi

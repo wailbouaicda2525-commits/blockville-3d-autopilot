@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face {
+    font-family: 'MontBlack';
+    src: url('fonts/Montserrat-Black.ttf') format('truetype');
+    font-weight: 900;
+  }
+  @font-face {
+    font-family: 'MontBold';
+    src: url('fonts/Montserrat-Bold.ttf') format('truetype');
+    font-weight: 700;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 540px; height: 960px; overflow: hidden; background: #2e86de; }
+  #stage { position: relative; width: 540px; height: 960px; }
+  #glcanvas, #hudcanvas { position: absolute; top: 0; left: 0; width: 540px; height: 960px; display: block; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="glcanvas" width="540" height="960"></canvas>
+  <canvas id="hudcanvas" width="540" height="960"></canvas>
+</div>
+<script src="vendor/three.min.js"></script>
+<script>
+(() => {
+  const W = 1080, H = 1920;
+  const RW = 540, RH = 960;
+  const glCanvas = document.getElementById('glcanvas');
+  const hudCanvas = document.getElementById('hudcanvas');
+  const ctx = hudCanvas.getContext('2d');
+  ctx.setTransform(0.5, 0, 0, 0.5, 0, 0);
+
+  // --- THREE.JS TURBO SUNLIT TOY-VOXEL RENDERER ---
+  const renderer = new THREE.WebGLRenderer({
+    canvas: glCanvas,
+    antialias: false,
+    preserveDrawingBuffer: false,
+    powerPreference: 'high-performance',
+  });
+  renderer.setSize(RW, RH, false);
+  renderer.setPixelRatio(1);
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.NoToneMapping;
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x38BDF8);
+  scene.fog = new THREE.Fog(0x7DD3FC, 62, 160);
+
+  const camera = new THREE.PerspectiveCamera(52, W / H, 0.1, 300);
+
+  // Lighting rig
+  const hemi = new THREE.HemisphereLight(0xDFF4FF, 0x84CC16, 0.72);
+  scene.add(hemi);
+  const ambient = new THREE.AmbientLight(0xFFFFFF, 0.46);
+  scene.add(ambient);
+
+  const sun = new THREE.DirectionalLight(0xFFF6E0, 1.42);
+  sun.position.set(16, 28, 18);
+  sun.castShadow = true;
+  sun.shadow.mapSize.width = 1024;
+  sun.shadow.mapSize.height = 1024;
+  sun.shadow.camera.near = 2;
+  sun.shadow.camera.far = 90;
+  const sd = 22;
+  sun.shadow.camera.left = -sd; sun.shadow.camera.right = sd;
+  sun.shadow.camera.top = sd;   sun.shadow.camera.bottom = -sd;
+  sun.shadow.bias = -0.0025;
+  sun.shadow.normalBias = 0.055;
+  scene.add(sun);
+  scene.add(sun.target);
+
+  function mat(color) { return new THREE.MeshLambertMaterial({ color }); }
+  function box(w, h, d, material, cast = true, recv = true) {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), material);
+    m.castShadow = cast;
+    m.receiveShadow = recv;
+    return m;
+  }
+
+  // --- 100% ORIGINAL BLOCKVILLE 2D EXPRESSIVE FACE GENERATOR ---
+  const faceCache = {};
+  function makeFaceTexture(charId, expr, mouthOpen) {
+    const qMouth = mouthOpen > 0.42 ? 2 : (mouthOpen > 0.16 ? 1 : 0);
+    const key = `${charId}_${expr}_${qMouth}`;
+    if (faceCache[key]) return faceCache[key];
+
+    const c = document.createElement('canvas');
+    c.width = 512; c.height = 512;
+    const g = c.getContext('2d');
+
+    const skins = {
+      milo:    '#F6CFA6',
+      chad:    '#E9B888',
+      mayor:   '#F4CBB0',
+      officer: '#8E582C',
+      grandma: '#F3C8A8',
+      karen:   '#F7D1B4',
+      gizmo:   '#F2CCB0',
+      ceo:     '#D69E72',
+    };
+    g.fillStyle = skins[charId] || '#F6CFA6';
+    g.fillRect(0, 0, 512, 512);
+
+    // Subtle cheek blush
+    g.fillStyle = 'rgba(255, 110, 125, 0.16)';
+    g.beginPath(); g.arc(118, 320, 34, 0, Math.PI * 2); g.fill();
+    g.beginPath(); g.arc(394, 320, 34, 0, Math.PI * 2); g.fill();
+
+    // MILO'S ICONIC CHEEK BAND-AID (100% signature original character trait!)
+    if (charId === 'milo') {
+      g.save();
+      g.translate(388, 328);
+      g.rotate(-0.22);
+      g.fillStyle = '#FDE6C4';
+      g.strokeStyle = '#C28A5B';
+      g.lineWidth = 5;
+      g.beginPath(); g.roundRect(-42, -18, 84, 36, 14); g.fill(); g.stroke();
+      g.fillStyle = '#F3D2A2';
+      g.fillRect(-16, -15, 32, 30);
+      g.restore();
+    }
+
+    const drawBigCuteEye = (cx, cy, rx = 30, ry = 38) => {
+      // Slightly stylized rounded cartoon eye with bright blue/teal lower iris glint!
+      g.fillStyle = '#14171F';
+      g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2); g.fill();
+      g.fillStyle = '#38BDF8';
+      g.beginPath(); g.arc(cx, cy + 16, 13, 0, Math.PI * 2); g.fill();
+      g.fillStyle = '#FFFFFF';
+      g.beginPath(); g.arc(cx - 10, cy - 12, 11, 0, Math.PI * 2); g.fill();
+      g.beginPath(); g.arc(cx + 9, cy + 8, 5, 0, Math.PI * 2); g.fill();
+    };
+
+    // EYES
+    if (expr === 'cool_shades' || (charId === 'grandma' && expr !== 'shocked')) {
+      const tint = charId === 'grandma' ? '#9333EA' : '#0F172A';
+      const lens = charId === 'grandma' ? '#C084FC' : '#1E293B';
+      g.fillStyle = tint;
+      g.beginPath(); g.roundRect(82, 184, 158, 96, 18); g.fill();
+      g.beginPath(); g.roundRect(272, 184, 158, 96, 18); g.fill();
+      g.fillRect(236, 212, 40, 20);
+      g.fillRect(36, 214, 52, 18);
+      g.fillRect(424, 214, 52, 18);
+      g.fillStyle = lens;
+      g.beginPath(); g.roundRect(94, 196, 134, 72, 12); g.fill();
+      g.beginPath(); g.roundRect(284, 196, 134, 72, 12); g.fill();
+      g.fillStyle = 'rgba(255,255,255,0.34)';
+      g.beginPath(); g.moveTo(112, 196); g.lineTo(148, 196); g.lineTo(116, 268); g.lineTo(94, 268); g.fill();
+      g.beginPath(); g.moveTo(302, 196); g.lineTo(338, 196); g.lineTo(306, 268); g.lineTo(284, 268); g.fill();
+    } else if (charId === 'gizmo') {
+      // Professor Gizmo's glowing NEON-GREEN science goggles!
+      g.strokeStyle = '#334155'; g.lineWidth = 18;
+      g.beginPath(); g.moveTo(30, 236); g.lineTo(482, 236); g.stroke();
+      for (const cx of [168, 344]) {
+        g.fillStyle = '#052E16';
+        g.strokeStyle = '#94A3B8'; g.lineWidth = 14;
+        g.beginPath(); g.arc(cx, 236, 68, 0, Math.PI * 2); g.fill(); g.stroke();
+        g.fillStyle = '#22C55E';
+        g.beginPath(); g.arc(cx, 236, 52, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#DCFCE7';
+        g.beginPath(); g.arc(cx - 16, 218, 16, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#052E16';
+        g.beginPath(); g.arc(cx + 6, 240, 14, 0, Math.PI * 2); g.fill();
+      }
+    } else if (expr === 'sad_closed') {
+      g.strokeStyle = '#18181B'; g.lineWidth = 11; g.lineCap = 'round';
+      g.beginPath(); g.arc(168, 246, 36, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
+      g.beginPath(); g.arc(344, 246, 36, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
+      g.beginPath(); g.moveTo(116, 194); g.lineTo(192, 174); g.stroke();
+      g.beginPath(); g.moveTo(396, 194); g.lineTo(320, 174); g.stroke();
+      // Cute cartoon blue teardrop
+      g.fillStyle = '#38BDF8';
+      g.beginPath(); g.arc(134, 294, 14, 0, Math.PI * 2); g.fill();
+    } else if (expr === 'shocked' || expr === 'angry') {
+      for (const cx of [168, 344]) {
+        g.fillStyle = '#FFFFFF'; g.strokeStyle = '#18181B'; g.lineWidth = 9;
+        g.beginPath(); g.arc(cx, 238, 46, 0, Math.PI * 2); g.fill(); g.stroke();
+        g.fillStyle = '#18181B';
+        g.beginPath(); g.arc(cx, 242, expr === 'shocked' ? 14 : 19, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#FFFFFF';
+        g.beginPath(); g.arc(cx - 5, 236, 6, 0, Math.PI * 2); g.fill();
+      }
+      g.strokeStyle = '#1E1B18'; g.lineWidth = 14; g.lineCap = 'round';
+      if (expr === 'angry') {
+        g.beginPath(); g.moveTo(112, 162); g.lineTo(222, 198); g.stroke();
+        g.beginPath(); g.moveTo(400, 162); g.lineTo(290, 198); g.stroke();
+        // Red comic anger cross on temple
+        g.strokeStyle = '#E11D48'; g.lineWidth = 10;
+        g.beginPath(); g.moveTo(242, 98); g.quadraticCurveTo(256, 114, 240, 128); g.stroke();
+        g.beginPath(); g.moveTo(270, 98); g.quadraticCurveTo(256, 114, 272, 128); g.stroke();
+      } else {
+        g.beginPath(); g.moveTo(118, 170); g.lineTo(212, 148); g.stroke();
+        g.beginPath(); g.moveTo(394, 170); g.lineTo(300, 148); g.stroke();
+      }
+    } else if (expr === 'happy_wink') {
+      g.strokeStyle = '#18181B'; g.lineWidth = 12; g.lineCap = 'round';
+      g.beginPath(); g.arc(168, 250, 34, 1.15 * Math.PI, 1.85 * Math.PI); g.stroke();
+      g.beginPath(); g.arc(344, 250, 34, 1.15 * Math.PI, 1.85 * Math.PI); g.stroke();
+    } else {
+      drawBigCuteEye(168, 238, 30, 38);
+      drawBigCuteEye(344, 238, 30, 38);
+      g.strokeStyle = '#1E1B18'; g.lineWidth = 11; g.lineCap = 'round';
+      if (expr === 'stern') {
+        g.beginPath(); g.moveTo(126, 176); g.lineTo(214, 192); g.stroke();
+        g.beginPath(); g.moveTo(386, 176); g.lineTo(298, 192); g.stroke();
+      } else if (expr === 'smirk') {
+        g.beginPath(); g.moveTo(128, 184); g.lineTo(210, 176); g.stroke();
+        g.beginPath(); g.moveTo(302, 180); g.quadraticCurveTo(344, 152, 388, 174); g.stroke();
+      } else {
+        g.beginPath(); g.moveTo(132, 176); g.quadraticCurveTo(168, 160, 206, 176); g.stroke();
+        g.beginPath(); g.moveTo(306, 176); g.quadraticCurveTo(344, 160, 380, 176); g.stroke();
+      }
+    }
+
+    // CEO silver rectangular glasses
+    if (charId === 'ceo' && expr !== 'cool_shades') {
+      g.strokeStyle = '#CBD5E1'; g.lineWidth = 9;
+      g.strokeRect(102, 196, 132, 82);
+      g.strokeRect(278, 196, 132, 82);
+      g.beginPath(); g.moveTo(234, 234); g.lineTo(278, 234); g.stroke();
+    }
+
+    // MOUTH (driven live by lip-sync!)
+    g.strokeStyle = '#18181B'; g.lineWidth = 10; g.lineCap = 'round';
+    if (expr === 'sad_closed') {
+      g.beginPath(); g.arc(256, 378, 28, 1.15 * Math.PI, 1.85 * Math.PI); g.stroke();
+    } else if (expr === 'stern' && qMouth === 0) {
+      g.beginPath(); g.moveTo(220, 356); g.lineTo(292, 356); g.stroke();
+    } else if (expr === 'angry' || expr === 'shocked' || qMouth === 2) {
+      const mw = expr === 'shocked' ? 38 : 50;
+      const mh = expr === 'shocked' ? 46 : 42;
+      g.fillStyle = '#4A151B';
+      g.beginPath(); g.ellipse(256, 354, mw, mh, 0, 0, Math.PI * 2); g.fill(); g.stroke();
+      g.fillStyle = '#FB7185';
+      g.beginPath(); g.ellipse(256, 376, mw * 0.68, mh * 0.40, 0, 0, Math.PI * 2); g.fill();
+      if (expr !== 'shocked') {
+        g.fillStyle = '#FFFFFF';
+        g.fillRect(256 - mw * 0.66, 316, mw * 1.32, 14);
+      }
+    } else if (qMouth === 1) {
+      g.fillStyle = '#4A151B';
+      g.beginPath(); g.ellipse(256, 352, 32, 22, 0, 0, Math.PI * 2); g.fill(); g.stroke();
+      g.fillStyle = '#FB7185';
+      g.beginPath(); g.ellipse(256, 362, 18, 9, 0, 0, Math.PI * 2); g.fill();
+    } else if (expr === 'smirk') {
+      g.beginPath(); g.moveTo(212, 352); g.quadraticCurveTo(268, 366, 304, 332); g.stroke();
+    } else {
+      g.beginPath(); g.arc(256, 328, 38, 0.16 * Math.PI, 0.84 * Math.PI); g.stroke();
+    }
+
+    // MAYOR STERLING'S WHITE HANDLEBAR MUSTACHE!
+    if (charId === 'mayor') {
+      g.fillStyle = '#F8FAFC'; g.strokeStyle = '#94A3B8'; g.lineWidth = 4;
+      g.beginPath();
+      g.moveTo(256, 310);
+      g.quadraticCurveTo(210, 294, 152, 328);
+      g.quadraticCurveTo(205, 344, 256, 324);
+      g.quadraticCurveTo(307, 344, 360, 328);
+      g.quadraticCurveTo(302, 294, 256, 310);
+      g.fill(); g.stroke();
+    }
+
+    const tex = new THREE.CanvasTexture(c);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    faceCache[key] = tex;
+    return tex;
+  }
+
+  // --- 100% ORIGINAL BLOCKVILLE CHARACTER FACTORY ---
+  function createCharacter(cfg) {
+    const root = new THREE.Group();
+    const skinMat = mat(cfg.skin);
+    const shirtMat = mat(cfg.shirt);
+    const sleeveMat = mat(cfg.sleeve || cfg.shirt);
+    const pantsMat = mat(cfg.pants);
+    const shoeMat = mat(cfg.shoes || 0xF8FAFC);
+    const hairMat = mat(cfg.hair || 0x27272A);
+
+    const body = new THREE.Group();
+    root.add(body);
+
+    function makeLeg(x) {
+      const piv = new THREE.Group();
+      piv.position.set(x, 0.98, 0);
+      const leg = box(0.42, 0.78, 0.44, pantsMat); leg.position.y = -0.39; piv.add(leg);
+      const shoe = box(0.44, 0.24, 0.62, shoeMat); shoe.position.set(0, -0.86, 0.08); piv.add(shoe);
+      if (cfg.shoeStripe) {
+        const ss = box(0.45, 0.08, 0.63, mat(cfg.shoeStripe), false, false);
+        ss.position.set(0, -0.86, 0.08);
+        piv.add(ss);
+      }
+      body.add(piv);
+      return piv;
+    }
+    const legL = makeLeg(-0.26);
+    const legR = makeLeg(0.26);
+
+    const torso = box(1.04, 1.16, 0.62, shirtMat);
+    torso.position.y = 1.56;
+    body.add(torso);
+
+    // Character outfit signature accents
+    if (cfg.varsityB) {
+      // MILO's American red/white varsity letterman jacket trim + crisp white center strip!
+      const vMid = box(0.20, 1.17, 0.64, mat(0xFFFFFF), false, false); vMid.position.y = 1.56; body.add(vMid);
+      const vHem = box(1.06, 0.14, 0.64, mat(0xFFFFFF), false, false); vHem.position.y = 1.04; body.add(vHem);
+      const vPatch = box(0.24, 0.28, 0.04, mat(0xFFE01B), false, false); vPatch.position.set(-0.28, 1.72, 0.32); body.add(vPatch);
+    }
+    if (cfg.tieColor) {
+      const vShirt = box(0.32, 0.72, 0.64, mat(0xF8FAFC), false, false); vShirt.position.set(0, 1.74, 0.01); body.add(vShirt);
+      const tie = box(0.14, 0.66, 0.66, mat(cfg.tieColor), false, false); tie.position.set(0, 1.66, 0.02); body.add(tie);
+    }
+    if (cfg.badgeGold) {
+      const bdg = box(0.20, 0.22, 0.05, mat(0xFACC15), false, false); bdg.position.set(0.26, 1.78, 0.32); body.add(bdg);
+      const belt = box(1.06, 0.16, 0.64, mat(0x18181B), false, false); belt.position.y = 1.08; body.add(belt);
+    }
+    if (cfg.labCoat) {
+      const inner = box(0.36, 1.12, 0.64, mat(0x0EA5E9), false, false); inner.position.set(0, 1.56, 0.01); body.add(inner);
+      const pocket = box(0.24, 0.22, 0.04, mat(0x22C55E), false, false); pocket.position.set(-0.28, 1.66, 0.32); body.add(pocket);
+    }
+    if (cfg.pearls) {
+      for (let i = -2; i <= 2; i++) {
+        const prl = new THREE.Mesh(new THREE.SphereGeometry(0.075, 8, 8), mat(0xFFFFFF));
+        prl.position.set(i * 0.15, 2.04 - Math.abs(i) * 0.03, 0.33);
+        body.add(prl);
+      }
+    }
+    if (cfg.stripe) {
+      const st = box(1.06, 0.24, 0.64, mat(cfg.stripe), false, false); st.position.y = 1.54; body.add(st);
+    }
+
+    function makeArm(x) {
+      const piv = new THREE.Group();
+      piv.position.set(x, 2.04, 0);
+      const upper = box(0.36, 0.58, 0.36, sleeveMat); upper.position.y = -0.27; piv.add(upper);
+      const hand = box(0.34, 0.42, 0.34, skinMat); hand.position.y = -0.74; piv.add(hand);
+      body.add(piv);
+      return piv;
+    }
+    const armL = makeArm(-0.73);
+    const armR = makeArm(0.73);
+
+    const headPiv = new THREE.Group();
+    headPiv.position.set(0, 2.16, 0);
+    body.add(headPiv);
+
+    const faceMat = new THREE.MeshLambertMaterial({
+      map: makeFaceTexture(cfg.id, 'happy', 0),
+    });
+    const headMesh = new THREE.Mesh(
+      new THREE.BoxGeometry(1.16, 1.12, 1.08),
+      [skinMat, skinMat, skinMat, skinMat, faceMat, skinMat]
+    );
+    headMesh.position.y = 0.56;
+    headMesh.castShadow = true; headMesh.receiveShadow = true;
+    headPiv.add(headMesh);
+
+    // Distinct 3D Headgear / Hair per Character!
+    if (cfg.headGear === 'backward_cap') {
+      // MILO's signature backward TEAL baseball cap + dark messy front hair!
+      const capM = mat(0x06B6D4);
+      const crown = box(1.24, 0.36, 1.18, capM); crown.position.set(0, 1.18, -0.02); headPiv.add(crown);
+      const brimBack = box(1.12, 0.10, 0.52, mat(0x0891B2)); brimBack.position.set(0, 1.02, -0.74); headPiv.add(brimBack);
+      const frontHair = box(1.12, 0.20, 0.22, hairMat); frontHair.position.set(0, 1.02, 0.54); headPiv.add(frontHair);
+      const tuft = box(0.34, 0.18, 0.20, hairMat); tuft.position.set(-0.24, 0.96, 0.58); headPiv.add(tuft);
+    } else if (cfg.headGear === 'top_hat') {
+      const hatM = mat(0x18181B);
+      const brim = box(1.58, 0.12, 1.52, hatM); brim.position.set(0, 1.14, 0); headPiv.add(brim);
+      const cyl = box(1.02, 0.92, 1.02, hatM); cyl.position.set(0, 1.62, 0); headPiv.add(cyl);
+      const goldBand = box(1.06, 0.16, 1.06, mat(0xFACC15)); goldBand.position.set(0, 1.28, 0); headPiv.add(goldBand);
+    } else if (cfg.headGear === 'cop_cap') {
+      const copM = mat(0x1E3A8A);
+      const top = box(1.28, 0.38, 1.22, copM); top.position.set(0, 1.22, 0); headPiv.add(top);
+      const visor = box(1.22, 0.10, 0.44, mat(0x0F172A)); visor.position.set(0, 1.04, 0.72); headPiv.add(visor);
+      const star = box(0.24, 0.22, 0.08, mat(0xFACC15)); star.position.set(0, 1.22, 0.62); headPiv.add(star);
+    } else if (cfg.headGear === 'spiky_prof') {
+      const wM = mat(0xF8FAFC);
+      for (const [sx, sy, sz, rx, rz] of [
+        [-0.55, 1.25, 0, 0, 0.45], [0.55, 1.25, 0, 0, -0.45], [0, 1.38, -0.1, -0.2, 0],
+        [-0.3, 1.36, 0.18, 0.2, 0.2], [0.3, 1.36, 0.18, 0.2, -0.2], [0, 0.78, -0.58, 0, 0]
+      ]) {
+        const sp = box(0.38, 0.48, 0.38, wM); sp.position.set(sx, sy, sz); sp.rotation.set(rx, 0, rz); headPiv.add(sp);
+      }
+    } else if (cfg.headGear === 'blonde_bob') {
+      const bM = mat(0xFDE047);
+      const top = box(1.26, 0.28, 1.18, bM); top.position.set(0, 1.14, 0); headPiv.add(top);
+      const bk = box(1.28, 1.18, 0.28, bM); bk.position.set(0, 0.56, -0.52); headPiv.add(bk);
+      const sL = box(0.22, 1.08, 0.74, bM); sL.position.set(-0.56, 0.62, -0.10); headPiv.add(sL);
+      const sR = box(0.22, 1.08, 0.74, bM); sR.position.set(0.56, 0.62, -0.10); headPiv.add(sR);
+    } else if (cfg.headGear === 'grandma_bun') {
+      const gM = mat(0xE2E8F0);
+      const top = box(1.24, 0.28, 1.18, gM); top.position.set(0, 1.14, 0); headPiv.add(top);
+      const bk = box(1.24, 0.88, 0.26, gM); bk.position.set(0, 0.68, -0.50); headPiv.add(bk);
+      const bun = new THREE.Mesh(new THREE.SphereGeometry(0.34, 12, 10), gM); bun.position.set(0, 1.18, -0.68); headPiv.add(bun);
+    } else if (cfg.headGear === 'jock_spiky') {
+      const jM = mat(0xF59E0B);
+      const top = box(1.22, 0.26, 1.16, jM); top.position.set(0, 1.14, 0); headPiv.add(top);
+      const sp1 = box(0.32, 0.34, 0.30, jM); sp1.position.set(-0.24, 1.34, 0.22); sp1.rotation.z = 0.2; headPiv.add(sp1);
+      const sp2 = box(0.32, 0.38, 0.30, jM); sp2.position.set(0.18, 1.38, 0.26); sp2.rotation.z = -0.2; headPiv.add(sp2);
+    } else {
+      const top = box(1.22, 0.24, 1.16, hairMat); top.position.set(0, 1.14, 0); headPiv.add(top);
+      const bk = box(1.22, 0.82, 0.22, hairMat); bk.position.set(0, 0.70, -0.50); headPiv.add(bk);
+    }
+
+    // Optional rage steam cubes
+    const steam = new THREE.Group();
+    for (let i = 0; i < 2; i++) {
+      const sp = box(0.24, 0.24, 0.24, mat(0xFFFFFF), false, false);
+      sp.position.set(i === 0 ? -0.95 : 0.95, 0.72, 0.15);
+      steam.add(sp);
+    }
+    steam.visible = false;
+    headPiv.add(steam);
+
+    return {
+      id: cfg.id, root, body, headPiv, armL, armR, legL, legR, steam,
+      setFace(expr, mouth) {
+        const nextTex = makeFaceTexture(cfg.id, expr, mouth);
+        if (faceMat.map !== nextTex) faceMat.map = nextTex;
+      },
+      resetPose() {
+        body.position.set(0, 0, 0); body.rotation.set(0, 0, 0);
+        headPiv.rotation.set(0, 0, 0); headPiv.scale.set(1, 1, 1);
+        armL.rotation.set(0, 0, 0); armR.rotation.set(0, 0, 0);
+        legL.rotation.set(0, 0, 0); legR.rotation.set(0, 0, 0);
+        steam.visible = false;
+      }
+    };
+  }
+
+  // --- REUSABLE SCENERY HELPERS ---
+  function makeTree(x, z, scale = 1.0) {
+    const g = new THREE.Group();
+    const tr = box(0.75, 3.2, 0.75, mat(0x7C4A22)); tr.position.y = 1.6; g.add(tr);
+    const l1 = new THREE.Mesh(new THREE.SphereGeometry(1.75, 14, 10), mat(0x22C55E)); l1.position.y = 3.8; l1.castShadow = true;
+    const l2 = new THREE.Mesh(new THREE.SphereGeometry(1.25, 12, 10), mat(0x4ADE80)); l2.position.set(1.0, 3.4, 0.4); l2.castShadow = true;
+    g.add(l1, l2); g.position.set(x, 0, z); g.scale.setScalar(scale);
+    return g;
+  }
+  function makeHouse(x, z, wc, rc, dc, rotY = 0) {
+    const g = new THREE.Group();
+    const w = 5.4, h = 4.2, dep = 4.8;
+    const walls = box(w, h, dep, mat(wc)); walls.position.y = h / 2; g.add(walls);
+    const roof = new THREE.Mesh(new THREE.ConeGeometry(4.3, 2.2, 4), mat(rc));
+    roof.rotation.y = Math.PI / 4; roof.scale.set(1.02, 1.0, 0.92); roof.position.y = h + 1.05; roof.castShadow = true; g.add(roof);
+    const door = box(1.1, 2.2, 0.18, mat(dc), false, true); door.position.set(1.1, 1.12, dep / 2 + 0.05);
+    const win = box(1.35, 1.35, 0.18, mat(0x7DD3FC), false, true); win.position.set(-1.1, 2.3, dep / 2 + 0.05);
+    g.add(door, win); g.position.set(x, 0, z); g.rotation.y = rotY;
+    return g;
+  }
+  function makeCloud(x, y, z, s = 1.0) {
+    const g = new THREE.Group();
+    const cm = mat(0xF8FAFC);
+    for (const [cx, cy, cz, r] of [[0,0,0,1.6],[1.4,-0.2,0.2,1.2],[-1.3,-0.2,-0.1,1.15],[0.5,0.5,-0.2,1.1]]) {
+      const sp = new THREE.Mesh(new THREE.SphereGeometry(r, 10, 8), cm); sp.position.set(cx, cy, cz); g.add(sp);
+    }
+    g.position.set(x, y, z); g.scale.setScalar(s);
+    return g;
+  }
+  function makePicketFence(x1, z1, x2, z2) {
+    const g = new THREE.Group();
+    const fm = mat(0xF8FAFC);
+    const len = Math.hypot(x2 - x1, z2 - z1);
+    const n = Math.floor(len / 0.65);
+    for (let i = 0; i <= n; i++) {
+      const p = box(0.14, 1.12, 0.24, fm); p.position.set(0, 0.56, i * (len / n)); g.add(p);
+    }
+    const r = box(0.10, 0.12, len, fm); r.position.set(0, 0.84, len / 2); g.add(r);
+    g.position.set(x1, 0, z1); g.rotation.y = Math.atan2(x2 - x1, z2 - z1);
+    return g;
+  }
+
+  // =========================================================================
+  // 8 FULL 3D AMERICAN LOCATIONS + SKY_POW (EACH IN ITS OWN WORLD ZONE!)
+  // =========================================================================
+  const ZONES = {};
+  const ZONE_CENTERS = {
+    suburb_street:   [0, 0],
+    high_school:     [100, 0],
+    mega_mart:       [200, 0],
+    courtroom:       [300, 0],
+    town_jail:       [400, 0],
+    gizmo_lab:       [500, 0],
+    bank_vault:      [600, 0],
+    downtown_square: [700, 0],
+    sky_pow:         [0, 60],
+  };
+
+  // --- ZONE 1: SUBURB STREET (0, 0) ---
+  const zSub = new THREE.Group(); scene.add(zSub); ZONES.suburb_street = zSub;
+  const g1 = box(70, 0.4, 80, mat(0x4ADE80), false, true); g1.position.y = -0.2; zSub.add(g1);
+  const r1 = box(7.6, 0.08, 80, mat(0xCBD5E1), false, true); r1.position.y = 0.01; zSub.add(r1);
+  for (let z = -28; z <= 20; z += 4.2) { const d1 = box(0.2, 0.09, 1.8, mat(0xFACC15), false, true); d1.position.set(0, 0.02, z); zSub.add(d1); }
+  zSub.add(makeHouse(-9.5, -18, 0x38BDF8, 0xF43F5E, 0xFFFFFF, Math.PI/2));
+  zSub.add(makeHouse(-9.5,  -6, 0xFDE047, 0x334155, 0xEF4444, Math.PI/2));
+  zSub.add(makeHouse(-9.5,   6, 0xFB7185, 0x0EA5E9, 0xFACC15, Math.PI/2));
+  zSub.add(makeHouse( 9.5, -16, 0xA7F3D0, 0xF97316, 0x2563EB, -Math.PI/2));
+  zSub.add(makeHouse( 9.5,  -4, 0xFDBA74, 0x6366F1, 0xDC2626, -Math.PI/2));
+  zSub.add(makePicketFence(-4.3, -24, -4.3, 18));
+  zSub.add(makePicketFence( 4.3, -24,  4.3, 18));
+  zSub.add(makeTree(-5.8, -12, 1.25), makeTree(5.8, -10, 1.3), makeTree(-5.8, 2, 1.15), makeTree(5.8, 4, 1.2));
+  // American red fire hydrant + blue pickup truck!
+  const hyd = box(0.45, 0.95, 0.45, mat(0xEF4444)); hyd.position.set(3.5, 0.48, -3.5); zSub.add(hyd);
+  const truck = new THREE.Group();
+  const tb = box(2.2, 0.85, 4.2, mat(0x2563EB)); tb.position.y = 0.75;
+  const tc = box(2.0, 0.85, 1.8, mat(0x3B82F6)); tc.position.set(0, 1.55, 0.6);
+  truck.add(tb, tc); truck.position.set(-2.3, 0.04, -10.5); zSub.add(truck);
+  for (const [cx, cy, cz, cs] of [[-6,13,-18,1.3],[5,15,-24,1.6],[0,14,-30,1.5]]) zSub.add(makeCloud(cx,cy,cz,cs));
+
+  // --- ZONE 2: AMERICAN HIGH SCHOOL HALLWAY (100, 0) ---
+  const zSch = new THREE.Group(); zSch.position.set(100, 0, 0); scene.add(zSch); ZONES.high_school = zSch;
+  const schFl = box(14, 0.4, 34, mat(0xE2E8F0), false, true); schFl.position.y = -0.2; zSch.add(schFl);
+  const schL = box(0.4, 7, 34, mat(0xFEF3C7), false, true); schL.position.set(-5.8, 3.5, 0);
+  const schR = box(0.4, 7, 34, mat(0xFEF3C7), false, true); schR.position.set( 5.8, 3.5, 0);
+  const schBk = box(14, 7, 0.4, mat(0xFDE68A), false, true); schBk.position.set(0, 3.5, -14);
+  zSch.add(schL, schR, schBk);
+  // Rows of classic Royal Blue High School Lockers!
+  for (let z = -11; z <= 4; z += 1.65) {
+    for (const sx of [-4.9, 4.9]) {
+      const lk = box(1.1, 3.8, 1.45, mat(0x2563EB)); lk.position.set(sx, 1.9, z); zSch.add(lk);
+      const vent = box(1.14, 0.25, 0.8, mat(0x1E3A8A), false, false); vent.position.set(sx, 3.2, z); zSch.add(vent);
+    }
+  }
+  const exitSign = box(2.2, 0.75, 0.25, mat(0xEF4444), false, false); exitSign.position.set(0, 5.4, -12.5); zSch.add(exitSign);
+
+  // --- ZONE 3: AMERICAN MEGA-MART AISLE (200, 0) ---
+  const zMart = new THREE.Group(); zMart.position.set(200, 0, 0); scene.add(zMart); ZONES.mega_mart = zMart;
+  const mFl = box(18, 0.4, 34, mat(0xF8FAFC), false, true); mFl.position.y = -0.2; zMart.add(mFl);
+  const mBk = box(18, 8, 0.4, mat(0x0284C7), false, true); mBk.position.set(0, 4, -13); zMart.add(mBk);
+  const saleBanner = box(6.5, 1.4, 0.25, mat(0xFACC15), false, false); saleBanner.position.set(0, 5.4, -12.4); zMart.add(saleBanner);
+  const prodColors = [0xEF4444, 0xF59E0B, 0x22C55E, 0x3B82F6, 0xEC4899, 0xA855F7];
+  for (const sx of [-4.8, 4.8]) {
+    const rack = box(1.8, 4.8, 22, mat(0xCBD5E1)); rack.position.set(sx, 2.4, -3); zMart.add(rack);
+    for (let i = 0; i < 16; i++) {
+      const pr = box(1.92, 0.72, 1.0, mat(prodColors[i % prodColors.length]));
+      pr.position.set(sx, 1.0 + (i % 3) * 1.35, -10 + Math.floor(i / 3) * 2.8);
+      zMart.add(pr);
+    }
+  }
+
+  // --- ZONE 4: AMERICAN JUDGE COURTROOM (300, 0) ---
+  const zCrt = new THREE.Group(); zCrt.position.set(300, 0, 0); scene.add(zCrt); ZONES.courtroom = zCrt;
+  const cFl = box(18, 0.4, 24, mat(0x78350F), false, true); cFl.position.y = -0.2; zCrt.add(cFl);
+  const cCarpet = box(4.4, 0.08, 22, mat(0xB91C1C), false, true); cCarpet.position.y = 0.02; zCrt.add(cCarpet);
+  const cBk = box(18, 9, 0.4, mat(0x92400E), false, true); cBk.position.set(0, 4.5, -8); zCrt.add(cBk);
+  const jBench = box(6.4, 2.1, 2.2, mat(0x451A03)); jBench.position.set(0, 1.05, -3.5); zCrt.add(jBench);
+  const jTop = box(6.8, 0.28, 2.5, mat(0xD97706)); jTop.position.set(0, 2.15, -3.5); zCrt.add(jTop);
+  const seal = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.1, 0.16, 18), mat(0xFACC15));
+  seal.rotation.x = Math.PI / 2; seal.position.set(0, 5.2, -7.6); zCrt.add(seal);
+
+  // --- ZONE 5: COUNTY JAIL CELL (400, 0) ---
+  const zJail = new THREE.Group(); zJail.position.set(400, 0, 0); scene.add(zJail); ZONES.town_jail = zJail;
+  const jFl = box(16, 0.4, 18, mat(0x64748B), false, true); jFl.position.y = -0.2; zJail.add(jFl);
+  const jBk = box(16, 8, 0.4, mat(0x475569), false, true); jBk.position.set(0, 4, -5.5); zJail.add(jBk);
+  const jBench2 = box(3.4, 0.75, 1.3, mat(0x94A3B8)); jBench2.position.set(-2.6, 0.38, -4.0); zJail.add(jBench2);
+  // Iconic steel prison bars right across front!
+  for (let bx = -3.6; bx <= 3.6; bx += 0.9) {
+    const bar = box(0.14, 6.5, 0.14, mat(0x1E293B)); bar.position.set(bx, 3.25, 1.65); zJail.add(bar);
+  }
+  const topBar = box(8.0, 0.26, 0.26, mat(0x0F172A)); topBar.position.set(0, 5.2, 1.65); zJail.add(topBar);
+
+  // --- ZONE 6: PROFESSOR GIZMO'S NEON GARAGE LAB (500, 0) ---
+  const zLab = new THREE.Group(); zLab.position.set(500, 0, 0); scene.add(zLab); ZONES.gizmo_lab = zLab;
+  const lFl = box(18, 0.4, 18, mat(0xCBD5E1), false, true); lFl.position.y = -0.2; zLab.add(lFl);
+  const lBk = box(18, 8, 0.4, mat(0x1E3A8A), false, true); lBk.position.set(0, 4, -5.5); zLab.add(lBk);
+  const screenFrm = box(5.8, 3.2, 0.25, mat(0x475569)); screenFrm.position.set(0, 3.8, -5.1); zLab.add(screenFrm);
+  const screenGlow = box(5.2, 2.7, 0.28, mat(0x22D3EE), false, false); screenGlow.position.set(0, 3.8, -5.05); zLab.add(screenGlow);
+  for (const gx of [-4.2, 4.2]) {
+    const tube = new THREE.Mesh(new THREE.CylinderGeometry(0.65, 0.65, 4.2, 12), mat(0x4ADE80));
+    tube.position.set(gx, 2.2, -4.0); zLab.add(tube);
+    const cap1 = box(1.6, 0.35, 1.6, mat(0x94A3B8)); cap1.position.set(gx, 4.35, -4.0); zLab.add(cap1);
+    const cap2 = box(1.6, 0.35, 1.6, mat(0x94A3B8)); cap2.position.set(gx, 0.2, -4.0); zLab.add(cap2);
+  }
+
+  // --- ZONE 7: CENTRAL BANK GOLD VAULT (600, 0) ---
+  const zVault = new THREE.Group(); zVault.position.set(600, 0, 0); scene.add(zVault); ZONES.bank_vault = zVault;
+  const vFl = box(20, 0.4, 22, mat(0xCBD5E1), false, true); vFl.position.y = -0.2; zVault.add(vFl);
+  const vBk = box(20, 9, 0.4, mat(0x64748B), false, true); vBk.position.set(0, 4.5, -6.5); zVault.add(vBk);
+  // Giant Circular Steel Vault Door!
+  const vDoor = new THREE.Mesh(new THREE.CylinderGeometry(3.2, 3.2, 0.5, 22), mat(0xCBD5E1));
+  vDoor.rotation.x = Math.PI / 2; vDoor.position.set(0, 3.3, -6.0); zVault.add(vDoor);
+  const vWheel = new THREE.Mesh(new THREE.TorusGeometry(1.1, 0.16, 8, 18), mat(0xFACC15));
+  vWheel.position.set(0, 3.3, -5.65); zVault.add(vWheel);
+  // Gold Bullion Pyramids on both sides!
+  for (const gx of [-4.2, 4.2]) {
+    for (let r = 0; r < 3; r++) {
+      for (let c = 0; c < 3 - r; c++) {
+        const bar = box(1.1, 0.48, 0.6, mat(0xFACC15));
+        bar.position.set(gx + (c - (2 - r) * 0.5) * 1.2, 0.25 + r * 0.48, -3.5);
+        zVault.add(bar);
+      }
+    }
+  }
+
+  // --- ZONE 8: SUNNY DOWNTOWN SQUARE (700, 0) ---
+  const zSq = new THREE.Group(); zSq.position.set(700, 0, 0); scene.add(zSq); ZONES.downtown_square = zSq;
+  const sqGrass = box(80, 0.4, 80, mat(0x4ADE80), false, true); sqGrass.position.y = -0.25; zSq.add(sqGrass);
+  const sqFloor = box(24, 0.12, 30, mat(0xE2E8F0), false, true); sqFloor.position.set(0, 0, -4); zSq.add(sqFloor);
+  const fBase = box(4.8, 0.65, 4.8, mat(0xCBD5E1)); fBase.position.set(0, 0.32, -9.0);
+  const fWat = box(4.0, 0.45, 4.0, mat(0x38BDF8)); fWat.position.set(0, 0.46, -9.0);
+  zSq.add(fBase, fWat);
+  // Colorful Downtown Billboard Towers!
+  const towL = box(5.5, 11, 5.5, mat(0x38BDF8)); towL.position.set(-10.5, 5.5, -14);
+  const billL = box(4.6, 2.8, 0.3, mat(0xFFE01B), false, false); billL.position.set(-10.5, 7.2, -11.1);
+  const towR = box(5.5, 12, 5.5, mat(0xF472B6)); towR.position.set(10.5, 6.0, -14);
+  const billR = box(4.6, 2.8, 0.3, mat(0x22C55E), false, false); billR.position.set(10.5, 7.6, -11.1);
+  zSq.add(towL, billL, towR, billR, makeTree(-8, -2, 1.25), makeTree(8, -2, 1.25));
+  for (const [cx, cy, cz, cs] of [[-6,15,-22,1.6],[6,16,-26,1.7]]) zSq.add(makeCloud(cx,cy,cz,cs));
+
+  // --- ZONE 9: SKY COMIC POW TRANSITION (0, 60) ---
+  const zSky = new THREE.Group(); zSky.position.set(0, 60, 0); scene.add(zSky); ZONES.sky_pow = zSky;
+  for (const [cx, cy, cz, cs] of [[-2.6,-0.8,-5,1.5],[2.6,1.5,-7,1.7],[0,-2.8,-4,1.3],[-3.0,2.8,-8,1.4]]) zSky.add(makeCloud(cx,cy,cz,cs));
+  const powStar = new THREE.Group();
+  powStar.add(new THREE.Mesh(new THREE.OctahedronGeometry(1.15, 0), mat(0xFDE047)));
+  for (let i = 0; i < 10; i++) {
+    const a = (i / 10) * Math.PI * 2;
+    const sp = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.45, 4), mat(i % 2 === 0 ? 0xFACC15 : 0xFFFFFF));
+    sp.position.set(Math.cos(a) * 1.15, Math.sin(a) * 1.15, 0);
+    sp.rotation.z = a - Math.PI / 2;
+    powStar.add(sp);
+  }
+  zSky.add(powStar);
+
+  // Reusable falling Cash & Gold Bars Pool!
+  const rainItems = [];
+  for (let i = 0; i < 28; i++) {
+    const g = new THREE.Group();
+    const m = box(0.58, 0.08, 0.30, mat(0x22C55E));
+    const b = box(0.14, 0.09, 0.31, mat(0xBBF7D0), false, false);
+    g.add(m, b);
+    g.visible = false;
+    scene.add(g);
+    rainItems.push({ mesh: g, mainMat: m.material, bandMat: b.material, ox: ((i * 37) % 100) / 100 - 0.5, oz: ((i * 53) % 100) / 100 - 0.5 });
+  }
+
+  // Reusable cardboard box prop
+  const cardBox = new THREE.Group();
+  const cbM = mat(0x9A6B3B);
+  cardBox.add(box(1.8, 0.14, 1.6, cbM));
+  const cbl = box(0.14, 1.2, 1.6, cbM); cbl.position.set(-0.85, 0.6, 0);
+  const cbr = box(0.14, 1.2, 1.6, cbM); cbr.position.set(0.85, 0.6, 0);
+  const cbf = box(1.8, 0.7, 0.14, cbM); cbf.position.set(0, 0.35, 0.75);
+  cardBox.add(cbl, cbr, cbf); cardBox.visible = false; scene.add(cardBox);
+
+  // =========================================================================
+  // 8 100% ORIGINAL BLOCKVILLE CAST MEMBERS!
+  // =========================================================================
+  const CAST = {
+    milo:    createCharacter({ id: 'milo',    skin: 0xF6CFA6, shirt: 0xE11D48, sleeve: 0xFFFFFF, pants: 0x1E293B, shoes: 0xFFFFFF, shoeStripe: 0xE11D48, hair: 0x271911, headGear: 'backward_cap', varsityB: true }),
+    chad:    createCharacter({ id: 'chad',    skin: 0xE9B888, shirt: 0x2563EB, sleeve: 0x2563EB, stripe: 0xFACC15, pants: 0x1E3A8A, headGear: 'jock_spiky' }),
+    mayor:   createCharacter({ id: 'mayor',   skin: 0xF4CBB0, shirt: 0x1E293B, sleeve: 0x1E293B, pants: 0x0F172A, shoes: 0x18181B, tieColor: 0xFACC15, headGear: 'top_hat' }),
+    officer: createCharacter({ id: 'officer', skin: 0x8E582C, shirt: 0x1D4ED8, sleeve: 0x1D4ED8, pants: 0x1E293B, shoes: 0x18181B, badgeGold: true, headGear: 'cop_cap' }),
+    grandma: createCharacter({ id: 'grandma', skin: 0xF3C8A8, shirt: 0xA855F7, sleeve: 0xA855F7, pants: 0x581C87, pearls: true, headGear: 'grandma_bun' }),
+    karen:   createCharacter({ id: 'karen',   skin: 0xF7D1B4, shirt: 0x14B8A6, sleeve: 0x14B8A6, pants: 0x0F766E, headGear: 'blonde_bob' }),
+    gizmo:   createCharacter({ id: 'gizmo',   skin: 0xF2CCB0, shirt: 0xF8FAFC, sleeve: 0xF8FAFC, pants: 0x334155, labCoat: true, headGear: 'spiky_prof' }),
+    ceo:     createCharacter({ id: 'ceo',     skin: 0xD69E72, shirt: 0x334155, sleeve: 0x334155, pants: 0x0F172A, hair: 0x18181B }),
+  };
+  for (const k in CAST) scene.add(CAST[k].root);
+
+  function applyAnim(ch, anim, lt, idx) {
+    if (anim === 'walk') {
+      const ph = lt * 7.5 + idx;
+      ch.legL.rotation.x = Math.sin(ph) * 0.6; ch.legR.rotation.x = -Math.sin(ph) * 0.6;
+      ch.armL.rotation.x = -Math.sin(ph) * 0.55; ch.armR.rotation.x = Math.sin(ph) * 0.55;
+      ch.body.position.y = Math.abs(Math.sin(ph)) * 0.14;
+    } else if (anim === 'run') {
+      const ph = lt * 13.0 + idx;
+      ch.legL.rotation.x = Math.sin(ph) * 0.95; ch.legR.rotation.x = -Math.sin(ph) * 0.95;
+      ch.armL.rotation.x = -Math.sin(ph) * 0.95; ch.armR.rotation.x = Math.sin(ph) * 0.95;
+      ch.body.rotation.x = 0.22; ch.body.position.y = Math.abs(Math.sin(ph)) * 0.24;
+    } else if (anim === 'jump_cheer' || anim === 'victory_dance') {
+      ch.body.position.y = Math.abs(Math.sin(lt * 8.5 + idx)) * 0.34;
+      ch.armL.rotation.z = 2.45 + Math.sin(lt * 11 + idx) * 0.32;
+      ch.armR.rotation.z = -2.45 - Math.sin(lt * 11 + idx) * 0.32;
+      if (anim === 'victory_dance') ch.root.rotation.y += Math.sin(lt * 4.0) * 0.28;
+    } else if (anim === 'panic_flail') {
+      ch.body.position.y = Math.abs(Math.sin(lt * 14 + idx)) * 0.22;
+      ch.armL.rotation.x = -2.3 + Math.sin(lt * 19) * 0.42;
+      ch.armR.rotation.x = -2.3 - Math.sin(lt * 19) * 0.42;
+      ch.body.position.x = Math.sin(lt * 32) * 0.06;
+    } else if (anim === 'angry_shake') {
+      ch.steam.visible = true;
+      ch.body.position.x = Math.sin(lt * 42) * 0.08;
+      ch.armL.rotation.z = 0.42 + Math.sin(lt * 22) * 0.18;
+      ch.armR.rotation.z = -0.42 - Math.sin(lt * 22) * 0.18;
+    } else if (anim === 'sad_facepalm') {
+      ch.headPiv.rotation.x = 0.14;
+      ch.armL.rotation.x = -2.35; ch.armL.rotation.z = -0.32;
+    } else if (anim === 'sit_box') {
+      ch.legL.rotation.x = -1.45; ch.legR.rotation.x = -1.45; ch.body.position.y = -0.58;
+    } else if (anim === 'point_smirk') {
+      ch.armR.rotation.x = -1.35 + Math.sin(lt * 5.0) * 0.22;
+      ch.armL.rotation.z = 0.28;
+    } else if (anim === 'throw_cash') {
+      ch.armL.rotation.x = -1.5 + Math.sin(lt * 10) * 0.45;
+      ch.armR.rotation.x = -1.5 - Math.sin(lt * 10) * 0.45;
+      ch.body.position.y = Math.abs(Math.sin(lt * 7)) * 0.18;
+    } else if (anim === 'court_slam') {
+      ch.armR.rotation.x = -1.7 + Math.abs(Math.sin(lt * 7.5)) * 1.45;
+    } else {
+      ch.body.position.y = Math.sin(lt * 3.0 + idx) * 0.04;
+    }
+  }
+
+  function easeOutBack(x) { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); }
+
+  let TIMELINE = null;
+  window.loadTimeline = (tl) => { TIMELINE = tl; };
+
+  function drawOverlay(t, beat, activeFloatTags) {
+    ctx.clearRect(0, 0, W, H);
+
+    // Subtle red emergency alert vignette when vfx == red_alert
+    if (beat && beat.vfx === 'red_alert') {
+      const pulse = 0.14 + 0.12 * Math.abs(Math.sin(t * 9.0));
+      const gr = ctx.createRadialGradient(W/2, H/2, 340, W/2, H/2, 1080);
+      gr.addColorStop(0, 'rgba(255,0,40,0)');
+      gr.addColorStop(1, `rgba(255,20,55,${pulse.toFixed(3)})`);
+      ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+    }
+
+    // 1) 3D-Projected Floating Holographic Over-Head Tags (cleanly hovering above hats/hair!)
+    for (const ft of activeFloatTags) {
+      const isNeg = ft.text.startsWith('-') || ft.text === '000' || ft.text.startsWith('0 ') || ft.text.startsWith('1 ');
+      ctx.save();
+      ctx.translate(Math.max(150, Math.min(W - 150, ft.sx)), Math.max(365, ft.sy));
+      const fsize = ft.text.length > 8 ? 36 : 42;
+      ctx.font = `900 ${fsize}px MontBlack, sans-serif`;
+      const tw = ctx.measureText(ft.text).width;
+      const pw = Math.max(126, tw + 44);
+      ctx.fillStyle = isNeg ? '#EF4444' : '#10B981';
+      ctx.strokeStyle = '#0F172A';
+      ctx.lineWidth = 7;
+      ctx.beginPath(); ctx.roundRect(-pw/2, -34, pw, 68, 22); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#FFFFFF';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(ft.text, 0, 2);
+      ctx.restore();
+    }
+
+    // 2) Top Comic Callout Badge (safely above all heads!)
+    if (beat && beat.badge) {
+      const bd = beat.badge;
+      if (t >= bd.start && t <= bd.end) {
+        const age = t - bd.start;
+        const pop = age < 0.20 ? easeOutBack(age / 0.20) : 1.0;
+        const wobble = Math.sin(t * 9.0) * 0.03;
+        ctx.save();
+        if (bd.style === 'pill') {
+          ctx.translate(W / 2, 235); ctx.scale(pop, pop);
+          ctx.font = '900 66px MontBlack, sans-serif';
+          const tw = ctx.measureText(bd.text).width;
+          const pw = Math.min(920, Math.max(420, tw + 110));
+          ctx.fillStyle = bd.color; ctx.strokeStyle = '#0F172A'; ctx.lineWidth = 10;
+          ctx.beginPath(); ctx.roundRect(-pw/2, -58, pw, 116, 34); ctx.fill(); ctx.stroke();
+          ctx.fillStyle = '#0F172A'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.fillText(bd.text, 0, 4);
+        } else {
+          ctx.translate(W / 2, 265); ctx.rotate(-0.05 + wobble); ctx.scale(pop, pop);
+          const fsize = bd.text.length > 13 ? 78 : 104;
+          ctx.font = `900 ${fsize}px MontBlack, sans-serif`;
+          ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+          ctx.lineWidth = 22; ctx.strokeStyle = '#0B0F19';
+          ctx.strokeText(bd.text, 0, 6);
+          ctx.fillStyle = bd.color;
+          ctx.fillText(bd.text, 0, 0);
+        }
+        ctx.restore();
+      }
+    }
+
+    // 3) Bold Word-Synced TikTok Pop Captions (+0ms exact alignment!)
+    if (TIMELINE && TIMELINE.words) {
+      let active = null;
+      for (let i = 0; i < TIMELINE.words.length; i++) {
+        const w = TIMELINE.words[i];
+        if (t >= w.start - 0.02 && t <= w.end + 0.08) { active = w; break; }
+      }
+      if (active) {
+        const age = Math.max(0, t - active.start);
+        const sc = age < 0.08 ? (0.82 + 0.24 * easeOutBack(age / 0.08)) : 1.0;
+        const raw = active.word.trim();
+        const up = raw.toUpperCase().replace(/[^A-Z0-9$]/g, '');
+        const isHot = ['BLOCKVILLE', 'MILLION', 'BILLION', 'BILLIONAIRE', 'NEGATIVE', 'BANNED', 'JAIL',
+                       'MILO', 'MAYOR', 'KAREN', 'GIZMO', 'KARMA', 'GLITCH', 'CAMERAS', 'LIE', 'LIES',
+                       'FREE', 'CASH', 'GOLD', 'VAULT', 'EXPOSED', 'WORD', 'WORDS', 'TEAM', 'COMMENT',
+                       'INFINITE', 'SCORE', 'BOOM', 'CRUSH', 'STUCK', 'OVERFLOW'].includes(up);
+        ctx.save();
+        ctx.translate(W / 2, 1425); ctx.scale(sc, sc);
+        ctx.font = '900 102px MontBlack, sans-serif';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+        ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 8;
+        ctx.lineWidth = 26; ctx.strokeStyle = '#0B0F19';
+        ctx.strokeText(raw, 0, 0);
+        ctx.shadowColor = 'transparent';
+        ctx.fillStyle = isHot ? '#FFE01B' : '#FFFFFF';
+        ctx.fillText(raw, 0, 0);
+        ctx.restore();
+      }
+    }
+  }
+
+  // =========================================================================
+  // UNIVERSAL JSON-DRIVEN 3D FRAME CHOREOGRAPHER!
+  // =========================================================================
+  window.renderAtTime = (t) => {
+    const lipIdx = TIMELINE ? Math.min(TIMELINE.lip_env.length - 1, Math.max(0, Math.round(t * TIMELINE.fps))) : 0;
+    const lip = (TIMELINE && TIMELINE.lip_env && TIMELINE.lip_env[lipIdx]) || 0;
+
+    let beat = TIMELINE ? TIMELINE.beats[TIMELINE.beats.length - 1] : null;
+    if (TIMELINE) {
+      for (const b of TIMELINE.beats) {
+        if (t >= b.start && t < b.end) { beat = b; break; }
+      }
+    }
+    const loc = beat ? beat.location : 'suburb_street';
+    const camMode = beat ? beat.camera : 'medium';
+    const lt = beat ? Math.max(0, t - beat.start) : t;
+    const bd = beat ? Math.max(0.1, beat.end - beat.start) : 4.0;
+    const u = Math.min(1, lt / bd);
+
+    // Active-zone visibility culling (3x faster CPU rendering!)
+    for (const k in ZONES) ZONES[k].visible = (k === loc);
+    for (const k in CAST) { CAST[k].root.visible = false; CAST[k].resetPose(); }
+    for (const r of rainItems) r.mesh.visible = false;
+    cardBox.visible = false;
+
+    const [zx, zy] = ZONE_CENTERS[loc] || [0, 0];
+    // Background tone & indoor lighting boost per location
+    if (loc === 'gizmo_lab') { scene.background.setHex(0x1E3A8A); scene.fog.color.setHex(0x1D4ED8); ambient.intensity = 0.68; }
+    else if (loc === 'town_jail') { scene.background.setHex(0x475569); scene.fog.color.setHex(0x64748B); ambient.intensity = 0.68; }
+    else if (loc === 'bank_vault') { scene.background.setHex(0x475569); scene.fog.color.setHex(0x64748B); ambient.intensity = 0.72; }
+    else if (loc === 'courtroom') { scene.background.setHex(0x92400E); scene.fog.color.setHex(0xB45309); ambient.intensity = 0.64; }
+    else { scene.background.setHex(0x38BDF8); scene.fog.color.setHex(0x7DD3FC); ambient.intensity = 0.48; }
+
+    sun.position.set(zx + 15, zy + 28, 16);
+    sun.target.position.set(zx, zy, 0);
+    sun.target.updateMatrixWorld();
+
+    // Place & animate characters from JSON beat (auto-tighten slots for 3-character group shots!)
+    const activeChars = (beat && beat.chars) || [];
+    const nChars = activeChars.length;
+    const xSpan = nChars >= 3 ? 1.44 : 1.38;
+    const slotCoords = {
+      center: [0, 0.04, 0.25, 0],
+      left:   [-xSpan, 0.04, -0.25, 0.30],
+      right:  [ xSpan, 0.04, -0.25, -0.30],
+    };
+    const floatTargets = [];
+
+    for (let i = 0; i < activeChars.length; i++) {
+      const cd = activeChars[i];
+      const ch = CAST[cd.id];
+      if (!ch) continue;
+      ch.root.visible = true;
+      const [sx, sy, sz, ry] = slotCoords[cd.slot] || slotCoords.center;
+      const zOff = (loc === 'town_jail' && cd.slot !== 'right') ? -1.4 : (loc === 'town_jail' ? 2.6 : sz);
+      const yOff = (loc === 'courtroom' && cd.id === 'mayor') ? 1.15 : sy;
+      ch.root.position.set(zx + sx, zy + yOff, zOff);
+      ch.root.rotation.y = ry;
+
+      if (loc === 'sky_pow') {
+        ch.root.position.set(zx + Math.sin(lt * 5.5) * 0.45, zy - 1.35 + Math.cos(lt * 5.0) * 0.25, 1.5);
+        ch.body.rotation.z = Math.sin(lt * 7.5) * 0.42;
+        ch.armL.rotation.z = 2.4 + Math.sin(lt * 16) * 0.35;
+        ch.armR.rotation.z = -2.4 - Math.sin(lt * 16) * 0.35;
+        ch.legL.rotation.x = Math.sin(lt * 16) * 0.65;
+        ch.legR.rotation.x = -Math.sin(lt * 16) * 0.65;
+        powStar.position.set(0, 0.35, -0.4);
+        powStar.rotation.z = lt * 4.5;
+        powStar.scale.setScalar(0.95 + Math.sin(Math.min(1, u * 1.6) * Math.PI) * 0.65);
+      } else {
+        applyAnim(ch, cd.anim || 'idle', lt, i);
+      }
+
+      if (cd.anim === 'sit_box') {
+        cardBox.visible = true;
+        cardBox.position.set(ch.root.position.x, zy + 0.04, ch.root.position.z);
+      }
+      if (cd.head_scale) {
+        const scH = 1.0 + (cd.head_scale - 1.0) * Math.min(1.0, u * 1.45);
+        ch.headPiv.scale.set(scH, scH, scH);
+      }
+      const isSpeaking = (beat && beat.speaker === cd.id);
+      ch.setFace(cd.expr || 'happy', isSpeaking ? lip : 0);
+
+      if (cd.float_tag) {
+        floatTargets.push({ ch, text: cd.float_tag });
+      }
+    }
+
+    // VFX Rain (Cash or Gold Bars!)
+    const vfx = beat ? beat.vfx : 'none';
+    if (vfx === 'cash_rain' || vfx === 'gold_rain') {
+      const isGold = (vfx === 'gold_rain');
+      for (let i = 0; i < rainItems.length; i++) {
+        const r = rainItems[i];
+        r.mesh.visible = true;
+        r.mainMat.color.setHex(isGold ? 0xFACC15 : 0x22C55E);
+        r.bandMat.color.setHex(isGold ? 0xFEF08A : 0xBBF7D0);
+        const ft = (lt * 1.15 + i * 0.17) % 2.4;
+        r.mesh.position.set(zx + r.ox * 5.8, zy + 6.4 - ft * 2.7, r.oz * 3.2);
+        r.mesh.rotation.set(ft * 3.5 + i, ft * 2.5, Math.sin(ft * 4 + i) * 0.7);
+      }
+    }
+
+    // Camera choreography per mode (auto-frames 2 & 3 character group shots cleanly!)
+    const shake = (vfx === 'red_alert' || vfx === 'comic_pow') ? Math.sin(lt * 34) * 0.06 : 0;
+    const grpPull = nChars >= 3 ? 2.15 : (nChars === 2 ? 0.95 : 0.0);
+    if (loc === 'sky_pow') {
+      camera.position.set(zx, zy + 0.35, 9.2 - u * 1.0);
+      camera.lookAt(zx, zy + 0.1, 0);
+    } else if (camMode === 'closeup' && nChars === 1) {
+      camera.position.set(zx + shake + 0.15, zy + 2.55, 6.2 - u * 0.45);
+      camera.lookAt(zx, zy + 2.15, 0.2);
+    } else if (camMode === 'wide') {
+      camera.position.set(zx - 1.1 + u * 2.2, zy + 3.5 - u * 0.4, 10.6 + grpPull * 0.5 - u * 1.0);
+      camera.lookAt(zx, zy + 1.9, -0.4);
+    } else if (camMode === 'two_shot' || nChars >= 2) {
+      camera.position.set(zx + shake, zy + 2.85, 8.2 + grpPull - u * 0.55);
+      camera.lookAt(zx, zy + 2.0, 0.0);
+    } else if (camMode === 'low_hero') {
+      camera.position.set(zx + Math.sin(lt * 1.4) * 0.35, zy + 2.2, 7.6 + grpPull - u * 0.65);
+      camera.lookAt(zx, zy + 2.2, 0.2);
+    } else {
+      camera.position.set(zx + 0.7 - u * 0.5 + shake, zy + 2.7, 7.4 + grpPull - u * 0.65);
+      camera.lookAt(zx, zy + 2.05, 0.1);
+    }
+    camera.updateMatrixWorld();
+
+    // Project 3D head-top positions -> 2D screen coords (cleanly hovering above hats & hair!)
+    const projectedTags = [];
+    for (const ft of floatTargets) {
+      const pos = new THREE.Vector3(
+        ft.ch.root.position.x,
+        ft.ch.root.position.y + 4.18,
+        ft.ch.root.position.z
+      );
+      pos.project(camera);
+      projectedTags.push({
+        sx: (pos.x * 0.5 + 0.5) * W,
+        sy: (-pos.y * 0.5 + 0.5) * H,
+        text: ft.text,
+      });
+    }
+
+    renderer.render(scene, camera);
+    drawOverlay(t, beat, projectedTags);
+  };
+
+  window.__READY__ = true;
+})();
+</script>
+</body>
+</html>
