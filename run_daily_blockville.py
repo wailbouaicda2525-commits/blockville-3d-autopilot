@@ -1,171 +1,214 @@
 #!/usr/bin/env python3
 """
 BLOCKVILLE 3D AUTOPILOT — run_daily_blockville.py
-Master end-to-end YouTube Shorts daily orchestrator via Buffer Free (Zero Google OAuth!):
-  1) Picks/generates N brand-new original 62–72s BLOCKVILLE 3D episodes (zero repeats via published_history.json)
-  2) Synthesizes 8-character neural voice acting + procedural SFX + BGM + lip-sync envelope
-  3) Renders 1080x1920 3D animated MP4 + 9:16 cover JPG via headless Chromium Three.js
-  4) Uploads MP4 to GitHub Releases CDN & publishes PUBLIC YouTube Short to Watch block ville via Buffer Free
-  5) Sends Telegram status report
+100% Autonomous Direct YouTube Data API v3 Factory for `Watch block ville`:
+  - `--mode short`    : 9:16 3D Shorts (65-85s) + Custom 9:16-Safe Miniature (`x=464..816`)
+  - `--mode longform` : 16:9 1920x1080 Full HD 3D Movies (12-15m, 5 Chapters) + Custom 16:9 Pixar Miniature
+ZERO Buffer dependency! Frees Buffer Slot #3 completely!
 """
 import argparse
 import datetime as dt
 import json
 import os
-import sys
+import urllib.request
 from pathlib import Path
 
+from story_director_v1 import generate_next_episode, _load_history, _save_history
+from longform_director_v1 import generate_longform_movie
 from audio_engine_v1 import build_episode_audio
-from publisher_buffer_v1 import (
-    DEFAULT_BLOCKVILLE_YT_CHANNEL_ID,
-    generate_human_random_us_slots,
-    schedule_youtube_short_via_buffer,
-    send_telegram_report,
-    upload_to_github_release_cdn,
-)
 from renderer_v1 import render_episode
-from story_director_v1 import build_tiktok_caption, generate_next_episode
+from thumbnail_engine_v1 import generate_blockville_miniature
+from publisher_youtube_v1 import (
+    generate_us_peak_publish_slots,
+    upload_video_to_youtube,
+)
 
 BASE_DIR = Path(__file__).resolve().parent
-HISTORY_PATH = BASE_DIR / "published_history.json"
-BUILD_DIR = BASE_DIR / "build"
 
 
-def load_history() -> dict:
-    if HISTORY_PATH.exists():
-        try:
-            data = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
-            if isinstance(data, dict):
-                data.setdefault("used_ids", [])
-                data.setdefault("used_premises", [])
-                data.setdefault("episodes", [])
-                return data
-        except Exception:
-            pass
-    return {"used_ids": [], "used_premises": [], "episodes": []}
+def send_telegram(msg: str) -> None:
+    tok = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    cid = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not (tok and cid):
+        return
+    try:
+        body = json.dumps({"chat_id": cid, "text": msg, "parse_mode": "HTML"}).encode("utf-8")
+        req = urllib.request.Request(
+            f"https://api.telegram.org/bot{tok}/sendMessage",
+            data=body,
+            headers={"Content-Type": "application/json"},
+        )
+        urllib.request.urlopen(req, timeout=15)
+    except Exception as e:
+        print(f"[TELEGRAM] Skip: {e}", flush=True)
 
 
-def save_history(hist: dict) -> None:
-    HISTORY_PATH.write_text(json.dumps(hist, indent=2, ensure_ascii=False), encoding="utf-8")
-
-
-def build_youtube_short_description(ep: dict) -> str:
-    hook = str(ep.get("hook") or ep.get("title") or "").strip()
-    q = str(ep.get("debate_question") or "What would YOU do in Blockville? Comment below!").strip()
-    raw_tags = ep.get("hashtags") or ["#blockville", "#3danimation", "#shorts", "#storytime"]
-    tags = []
-    for t in ["#Shorts", "#Blockville", "#3DAnimation", "#MoneyRules", "#AnimatedStory"] + list(raw_tags):
-        if t.lower() not in {x.lower() for x in tags}:
-            tags.append(t)
-    return (
-        f"{hook}\n\n"
-        f"{q}\n\n"
-        f"Subscribe to BLOCKVILLE for daily 3D animated stories about money, society, and weird rules!\n\n"
-        f"{' '.join(tags[:8])}"
-    )
-
-
-def main():
-    ap = argparse.ArgumentParser(description="BLOCKVILLE 3D YouTube Shorts Autopilot (via Buffer Free)")
-    ap.add_argument("--count", type=int, default=1, help="Episodes to produce & publish (default: 1)")
-    ap.add_argument("--dry-run", action="store_true", help="Render locally without posting to Buffer")
-    ap.add_argument("--share-now", action="store_true", help="Publish Episode #1 LIVE immediately on YouTube")
-    ap.add_argument("--workers", type=int, default=2, help="Parallel headless Chromium workers")
-    ap.add_argument("--fps", type=int, default=24, help="Target FPS (24 = crisp cartoon + 25%% faster)")
-    ap.add_argument("--episode-id", type=str, default="", help="Override specific vault episode ID")
-    ap.add_argument("--force-vault", action="store_true", help="Force selection from handcrafted master vault")
-    args = ap.parse_args()
-
-    BUILD_DIR.mkdir(parents=True, exist_ok=True)
-    history = load_history()
-    if not HISTORY_PATH.exists():
-        save_history(history)
-
-    buffer_key = os.environ.get("BUFFER_API_KEY", "").strip()
-    channel_id = (
-        os.environ.get("BUFFER_BLOCKVILLE_YT_CHANNEL_ID", "").strip()
-        or os.environ.get("BUFFER_BLOCKVILLE_CHANNEL_ID", "").strip()
-        or DEFAULT_BLOCKVILLE_YT_CHANNEL_ID
-    )
-
-    if not args.dry_run and not buffer_key:
-        print("[ERROR] Missing BUFFER_API_KEY (use --dry-run to test locally)")
-        sys.exit(1)
-
-    slots = generate_human_random_us_slots(args.count)
-    summary_lines = [f"<b>🎬 BLOCKVILLE 3D YOUTUBE SHORTS — {args.count} Episode(s)</b>"]
+def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
+    slots = generate_us_peak_publish_slots(args.count)
+    summary = [f"<b>🎬 BLOCKVILLE 3D SHORTS (YouTube API v3) — {args.count} Episode(s)</b>"]
 
     for i in range(args.count):
-        print(f"\n{'='*64}\n[RUN] EPISODE {i+1}/{args.count}\n{'='*64}", flush=True)
+        print(f"\n{'='*64}\n[SHORT {i+1}/{args.count}] GENERATING...\n{'='*64}", flush=True)
         ep = generate_next_episode(
-            str(HISTORY_PATH),
-            episode_id_override=args.episode_id if i == 0 else "",
+            str(hist_path),
+            episode_id_override=(args.episode_id if i == 0 else ""),
             force_vault=args.force_vault,
         )
         ep_id = ep["episode_id"]
-        ep_dir = BUILD_DIR / ep_id
+        ts = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d_%H%M%S")
+        ep_dir = out_dir / f"short_{ts}_{ep_id}"
         ep_dir.mkdir(parents=True, exist_ok=True)
-        (ep_dir / "episode.json").write_text(json.dumps(ep, indent=2, ensure_ascii=False), encoding="utf-8")
 
-        tl_path, m4a_path, _tl = build_episode_audio(ep, str(ep_dir), fps=args.fps)
+        tl_path, m4a_path, timeline = build_episode_audio(
+            ep, str(ep_dir), fps=args.fps, aspect="9:16", min_dur=62.5
+        )
+        mp4_path = ep_dir / f"{ep_id}_short_{ts}.mp4"
+        cover_path = ep_dir / f"{ep_id}_rawcover.jpg"
+        clean_shot = ep_dir / f"{ep_id}_cleanshot.jpg"
+        mini_path = ep_dir / f"{ep_id}_miniature_9x16safe.jpg"
 
-        mp4_path = ep_dir / f"{ep_id}.mp4"
-        cover_path = ep_dir / f"{ep_id}_cover.jpg"
-        info = render_episode(Path(tl_path), Path(m4a_path), mp4_path, cover_path, workers=args.workers)
+        info = render_episode(
+            Path(tl_path),
+            Path(m4a_path),
+            mp4_path,
+            cover_path,
+            workers=args.workers,
+            chunk_frames=args.chunk_frames,
+            clean_shot_out=clean_shot,
+        )
+        generate_blockville_miniature(clean_shot, ep, mini_path, aspect="9:16")
 
-        yt_title = str(ep.get("title") or "BLOCKVILLE 3D Story").strip()
-        yt_desc = build_youtube_short_description(ep)
-        due_at = slots[i]
-        is_now = bool(args.share_now and i == 0)
+        pub_at = None if (args.share_now or i == 0) else slots[i]
+        if args.dry_run:
+            print(f"[DRY-RUN SHORT] {mp4_path.name} ({info['duration']:.1f}s) | Mini: {mini_path.name}", flush=True)
+            summary.append(f"• [DRY-RUN] {ep['title']} ({info['duration']:.1f}s)")
+            continue
 
-        post_id = "DRY_RUN"
-        if not args.dry_run:
-            video_url, _cover_url = upload_to_github_release_cdn(mp4_path, cover_path, ep_id)
-            res = schedule_youtube_short_via_buffer(
-                video_url=video_url,
-                title=yt_title,
-                description=yt_desc,
-                due_at=due_at,
-                channel_id=channel_id,
-                api_key=buffer_key,
-                share_now=is_now,
-                thumbnail_offset_ms=1800,
-            )
-            post_id = res.get("id", "scheduled")
-            when_lbl = "LIVE NOW!" if is_now else f"dueAt={due_at.strftime('%Y-%m-%d %H:%M UTC')}"
-            print(f"[BUFFER YT] Published/Scheduled YouTube Short -> id={post_id} | {when_lbl}", flush=True)
-        else:
-            print(f"[DRY-RUN] Skipping Buffer upload. Local MP4 ready: {mp4_path}", flush=True)
-
-        rec = {
-            "episode_id": ep_id,
-            "title": yt_title,
-            "premise_key": ep.get("premise_key", ep_id),
-            "duration": info["duration"],
-            "size_mb": info["size_mb"],
-            "platform": "youtube_shorts_buffer",
-            "scheduled_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if is_now else due_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "buffer_post_id": post_id,
-            "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        }
-        if not args.dry_run:
-            if ep_id not in history["used_ids"]:
-                history["used_ids"].append(ep_id)
-            pk = rec["premise_key"]
-            if pk and pk not in history["used_premises"]:
-                history["used_premises"].append(pk)
-            history["episodes"].append(rec)
-            save_history(history)
-
-        summary_lines.append(
-            f"✅ <b>{yt_title}</b> ({info['duration']:.1f}s)\n"
-            f"   📺 Watch block ville | 🆔 <code>{post_id}</code>"
+        res = upload_video_to_youtube(
+            mp4_path=mp4_path,
+            thumb_jpg_path=mini_path,
+            episode=ep,
+            timeline=timeline,
+            is_short=True,
+            privacy=args.privacy,
+            publish_at_utc=pub_at,
         )
 
-    report = "\n".join(summary_lines)
-    print("\n" + report, flush=True)
-    if not args.dry_run:
-        send_telegram_report(report)
+        hist = _load_history(str(hist_path))
+        hist.setdefault("used_ids", []).append(ep_id)
+        if ep.get("premise_key"):
+            hist.setdefault("used_premises", []).append(ep["premise_key"])
+        hist.setdefault("episodes", []).append({
+            "mode": "short",
+            "episode_id": ep_id,
+            "title": res["title"],
+            "video_id": res["video_id"],
+            "url": res["url"],
+            "thumbnail_set": res["thumbnail_set"],
+            "duration": info["duration"],
+            "publish_at": res["publish_at"],
+            "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        })
+        _save_history(str(hist_path), hist)
+        summary.append(
+            f"✅ <b>{res['title']}</b> ({info['duration']:.0f}s)\n"
+            f"   🔗 {res['url']} | 🎨 Mini={res['thumbnail_set']} | 🕒 {res['publish_at']}"
+        )
+
+    msg = "\n".join(summary)
+    print(f"\n{msg}\n", flush=True)
+    send_telegram(msg)
+
+
+def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
+    print(f"\n{'='*64}\n[LONG-FORM 12-15m MOVIE] GENERATING...\n{'='*64}", flush=True)
+    ep = generate_longform_movie(str(hist_path), saga_id_override=args.episode_id)
+    ep_id = ep["episode_id"]
+    ts = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d_%H%M%S")
+    ep_dir = out_dir / f"movie_{ts}_{ep_id}"
+    ep_dir.mkdir(parents=True, exist_ok=True)
+
+    tl_path, m4a_path, timeline = build_episode_audio(
+        ep, str(ep_dir), fps=args.fps, aspect="16:9", min_dur=0.0
+    )
+    mp4_path = ep_dir / f"{ep_id}_16x9_{ts}.mp4"
+    cover_path = ep_dir / f"{ep_id}_rawcover.jpg"
+    clean_shot = ep_dir / f"{ep_id}_cleanshot_16x9.jpg"
+    mini_path = ep_dir / f"{ep_id}_miniature_16x9.jpg"
+
+    info = render_episode(
+        Path(tl_path),
+        Path(m4a_path),
+        mp4_path,
+        cover_path,
+        workers=args.workers,
+        chunk_frames=args.chunk_frames,
+        clean_shot_out=clean_shot,
+    )
+    generate_blockville_miniature(clean_shot, ep, mini_path, aspect="16:9")
+
+    if args.dry_run:
+        print(f"[DRY-RUN MOVIE] {mp4_path.name} ({info['duration']/60:.2f} min) | Mini: {mini_path.name}", flush=True)
+        return
+
+    res = upload_video_to_youtube(
+        mp4_path=mp4_path,
+        thumb_jpg_path=mini_path,
+        episode=ep,
+        timeline=timeline,
+        is_short=False,
+        privacy=args.privacy,
+        publish_at_utc=None,
+    )
+
+    hist = _load_history(str(hist_path))
+    hist.setdefault("used_longform", []).append(ep_id)
+    hist.setdefault("episodes", []).append({
+        "mode": "longform",
+        "episode_id": ep_id,
+        "title": res["title"],
+        "video_id": res["video_id"],
+        "url": res["url"],
+        "thumbnail_set": res["thumbnail_set"],
+        "duration": info["duration"],
+        "chapters": len(timeline.get("chapters") or []),
+        "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    })
+    _save_history(str(hist_path), hist)
+
+    msg = (
+        f"🎬🔥 <b>BLOCKVILLE 3D FULL MOVIE LIVE!</b>\n"
+        f"✅ <b>{res['title']}</b> ({info['duration']/60:.1f} min | 1920x1080 Full HD)\n"
+        f"🔗 {res['url']}\n"
+        f"🎨 Custom 16:9 Pixar Miniature: {res['thumbnail_set']}"
+    )
+    print(f"\n{msg}\n", flush=True)
+    send_telegram(msg)
+
+
+def main():
+    ap = argparse.ArgumentParser(description="BLOCKVILLE 3D Direct YouTube API v3 Autopilot")
+    ap.add_argument("--mode", choices=["short", "longform"], default="short")
+    ap.add_argument("--count", type=int, default=1, help="Short episodes per run (default 1)")
+    ap.add_argument("--workers", type=int, default=2, help="Parallel WebGL Chromium render workers")
+    ap.add_argument("--chunk-frames", type=int, default=120, help="Frames per Chromium worker batch")
+    ap.add_argument("--fps", type=int, default=24, help="Target FPS (24 = Pixar cinema standard)")
+    ap.add_argument("--privacy", choices=["public", "unlisted", "private"], default="public")
+    ap.add_argument("--episode-id", default="", help="Optional specific episode/saga ID")
+    ap.add_argument("--force-vault", action="store_true")
+    ap.add_argument("--share-now", action="store_true", help="Publish all episodes immediately")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--out-dir", default="/tmp/blockville_out")
+    args = ap.parse_args()
+
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    hist_path = BASE_DIR / "published_history.json"
+
+    if args.mode == "longform":
+        run_longform_movie(args, hist_path, out_dir)
+    else:
+        run_short_batch(args, hist_path, out_dir)
 
 
 if __name__ == "__main__":

@@ -14,9 +14,9 @@
     font-weight: 700;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { width: 540px; height: 960px; overflow: hidden; background: #2e86de; }
-  #stage { position: relative; width: 540px; height: 960px; }
-  #glcanvas, #hudcanvas { position: absolute; top: 0; left: 0; width: 540px; height: 960px; display: block; }
+  html, body { width: 100vw; height: 100vh; overflow: hidden; background: #2e86de; }
+  #stage { position: relative; width: 100%; height: 100%; }
+  #glcanvas, #hudcanvas { position: absolute; top: 0; left: 0; display: block; }
 </style>
 </head>
 <body>
@@ -27,10 +27,20 @@
 <script src="vendor/three.min.js"></script>
 <script>
 (() => {
-  const W = 1080, H = 1920;
-  const RW = 540, RH = 960;
+  const URLP = new URLSearchParams(window.location.search);
+  const IS_WIDE = URLP.get('mode') === 'landscape' || URLP.get('aspect') === '16:9';
+  const W = IS_WIDE ? 1920 : 1080;
+  const H = IS_WIDE ? 1080 : 1920;
+  const RW = IS_WIDE ? 960 : 540;
+  const RH = IS_WIDE ? 540 : 960;
   const glCanvas = document.getElementById('glcanvas');
   const hudCanvas = document.getElementById('hudcanvas');
+  glCanvas.width = RW; glCanvas.height = RH;
+  hudCanvas.width = RW; hudCanvas.height = RH;
+  glCanvas.style.width = RW + 'px'; glCanvas.style.height = RH + 'px';
+  hudCanvas.style.width = RW + 'px'; hudCanvas.style.height = RH + 'px';
+  const stageEl = document.getElementById('stage');
+  stageEl.style.width = RW + 'px'; stageEl.style.height = RH + 'px';
   const ctx = hudCanvas.getContext('2d');
   ctx.setTransform(0.5, 0, 0, 0.5, 0, 0);
 
@@ -52,7 +62,7 @@
   scene.background = new THREE.Color(0x38BDF8);
   scene.fog = new THREE.Fog(0x7DD3FC, 62, 160);
 
-  const camera = new THREE.PerspectiveCamera(52, W / H, 0.1, 300);
+  const camera = new THREE.PerspectiveCamera(IS_WIDE ? 40 : 52, W / H, 0.1, 300);
 
   // Lighting rig
   const hemi = new THREE.HemisphereLight(0xDFF4FF, 0x84CC16, 0.72);
@@ -713,31 +723,59 @@
   let TIMELINE = null;
   window.loadTimeline = (tl) => { TIMELINE = tl; };
 
-  function drawOverlay(t, beat, activeFloatTags) {
+  function drawOverlay(t, beat, activeFloatTags, hideHud) {
     ctx.clearRect(0, 0, W, H);
+    if (hideHud) return;
 
     // Subtle red emergency alert vignette when vfx == red_alert
     if (beat && beat.vfx === 'red_alert') {
       const pulse = 0.14 + 0.12 * Math.abs(Math.sin(t * 9.0));
-      const gr = ctx.createRadialGradient(W/2, H/2, 340, W/2, H/2, 1080);
+      const gr = ctx.createRadialGradient(W/2, H/2, IS_WIDE ? 380 : 340, W/2, H/2, IS_WIDE ? 1150 : 1080);
       gr.addColorStop(0, 'rgba(255,0,40,0)');
       gr.addColorStop(1, `rgba(255,20,55,${pulse.toFixed(3)})`);
       ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+    }
+
+    // 0) 16:9 LONG-FORM CHAPTER TITLE BANNER (first 3.6s of any chapter beat!)
+    if (IS_WIDE && beat && beat.chapter_title) {
+      const age = t - beat.start;
+      if (age >= 0 && age <= 3.8) {
+        const alpha = age < 0.35 ? (age / 0.35) : (age > 3.2 ? Math.max(0, (3.8 - age) / 0.6) : 1.0);
+        const slide = age < 0.35 ? (1.0 - easeOutBack(age / 0.35)) * -60 : 0;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, Math.min(1, alpha));
+        ctx.translate(64 + slide, 54);
+        ctx.font = '900 32px MontBlack, sans-serif';
+        const ctxt = String(beat.chapter_title).toUpperCase();
+        const tw = ctx.measureText(ctxt).width;
+        const pw = Math.min(1100, tw + 74);
+        ctx.fillStyle = 'rgba(11, 15, 25, 0.88)';
+        ctx.strokeStyle = '#FFE01B';
+        ctx.lineWidth = 5;
+        ctx.beginPath(); ctx.roundRect(0, 0, pw, 68, 16); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = '#FFE01B';
+        ctx.beginPath(); ctx.roundRect(14, 14, 14, 40, 6); ctx.fill();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+        ctx.fillText(ctxt, 42, 36);
+        ctx.restore();
+      }
     }
 
     // 1) 3D-Projected Floating Holographic Over-Head Tags (cleanly hovering above hats/hair!)
     for (const ft of activeFloatTags) {
       const isNeg = ft.text.startsWith('-') || ft.text === '000' || ft.text.startsWith('0 ') || ft.text.startsWith('1 ');
       ctx.save();
-      ctx.translate(Math.max(150, Math.min(W - 150, ft.sx)), Math.max(365, ft.sy));
-      const fsize = ft.text.length > 8 ? 36 : 42;
+      const minY = IS_WIDE ? 145 : 365;
+      ctx.translate(Math.max(150, Math.min(W - 150, ft.sx)), Math.max(minY, Math.min(H - 220, ft.sy)));
+      const fsize = IS_WIDE ? (ft.text.length > 8 ? 30 : 34) : (ft.text.length > 8 ? 36 : 42);
       ctx.font = `900 ${fsize}px MontBlack, sans-serif`;
       const tw = ctx.measureText(ft.text).width;
-      const pw = Math.max(126, tw + 44);
+      const pw = Math.max(114, tw + 40);
       ctx.fillStyle = isNeg ? '#EF4444' : '#10B981';
       ctx.strokeStyle = '#0F172A';
-      ctx.lineWidth = 7;
-      ctx.beginPath(); ctx.roundRect(-pw/2, -34, pw, 68, 22); ctx.fill(); ctx.stroke();
+      ctx.lineWidth = 6;
+      ctx.beginPath(); ctx.roundRect(-pw/2, -30, pw, 60, 20); ctx.fill(); ctx.stroke();
       ctx.fillStyle = '#FFFFFF';
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.fillText(ft.text, 0, 2);
@@ -753,21 +791,22 @@
         const wobble = Math.sin(t * 9.0) * 0.03;
         ctx.save();
         if (bd.style === 'pill') {
-          ctx.translate(W / 2, 235); ctx.scale(pop, pop);
-          ctx.font = '900 66px MontBlack, sans-serif';
+          ctx.translate(W / 2, IS_WIDE ? 105 : 235); ctx.scale(pop, pop);
+          ctx.font = IS_WIDE ? '900 50px MontBlack, sans-serif' : '900 66px MontBlack, sans-serif';
           const tw = ctx.measureText(bd.text).width;
-          const pw = Math.min(920, Math.max(420, tw + 110));
-          ctx.fillStyle = bd.color; ctx.strokeStyle = '#0F172A'; ctx.lineWidth = 10;
-          ctx.beginPath(); ctx.roundRect(-pw/2, -58, pw, 116, 34); ctx.fill(); ctx.stroke();
+          const pw = Math.min(IS_WIDE ? 1100 : 920, Math.max(360, tw + 96));
+          const ph = IS_WIDE ? 86 : 116;
+          ctx.fillStyle = bd.color; ctx.strokeStyle = '#0F172A'; ctx.lineWidth = 9;
+          ctx.beginPath(); ctx.roundRect(-pw/2, -ph/2, pw, ph, 28); ctx.fill(); ctx.stroke();
           ctx.fillStyle = '#0F172A'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-          ctx.fillText(bd.text, 0, 4);
+          ctx.fillText(bd.text, 0, 3);
         } else {
-          ctx.translate(W / 2, 265); ctx.rotate(-0.05 + wobble); ctx.scale(pop, pop);
-          const fsize = bd.text.length > 13 ? 78 : 104;
+          ctx.translate(W / 2, IS_WIDE ? 128 : 265); ctx.rotate(-0.045 + wobble); ctx.scale(pop, pop);
+          const fsize = IS_WIDE ? (bd.text.length > 13 ? 62 : 78) : (bd.text.length > 13 ? 78 : 104);
           ctx.font = `900 ${fsize}px MontBlack, sans-serif`;
           ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-          ctx.lineWidth = 22; ctx.strokeStyle = '#0B0F19';
-          ctx.strokeText(bd.text, 0, 6);
+          ctx.lineWidth = IS_WIDE ? 18 : 22; ctx.strokeStyle = '#0B0F19';
+          ctx.strokeText(bd.text, 0, 5);
           ctx.fillStyle = bd.color;
           ctx.fillText(bd.text, 0, 0);
         }
@@ -775,33 +814,69 @@
       }
     }
 
-    // 3) Bold Word-Synced TikTok Pop Captions (+0ms exact alignment!)
-    if (TIMELINE && TIMELINE.words) {
-      let active = null;
+    // 3) Captions: 16:9 Cinema 4-Word Karaoke Bar OR 9:16 Bold Pop Word
+    const HOT_SET = new Set(['BLOCKVILLE', 'MILLION', 'BILLION', 'BILLIONAIRE', 'NEGATIVE', 'BANNED', 'JAIL',
+      'MILO', 'MAYOR', 'KAREN', 'GIZMO', 'KARMA', 'GLITCH', 'CAMERAS', 'LIE', 'LIES', 'TAX', 'FINE',
+      'FREE', 'CASH', 'GOLD', 'VAULT', 'EXPOSED', 'WORD', 'WORDS', 'TEAM', 'COMMENT', 'ARRESTED',
+      'INFINITE', 'SCORE', 'BOOM', 'CRUSH', 'STUCK', 'OVERFLOW', 'BANKRUPT', 'ILLEGAL', 'LAW']);
+
+    if (TIMELINE && TIMELINE.words && TIMELINE.words.length > 0) {
+      let activeIdx = -1;
       for (let i = 0; i < TIMELINE.words.length; i++) {
         const w = TIMELINE.words[i];
-        if (t >= w.start - 0.02 && t <= w.end + 0.08) { active = w; break; }
+        if (t >= w.start - 0.02 && t <= w.end + 0.08) { activeIdx = i; break; }
       }
-      if (active) {
-        const age = Math.max(0, t - active.start);
-        const sc = age < 0.08 ? (0.82 + 0.24 * easeOutBack(age / 0.08)) : 1.0;
-        const raw = active.word.trim();
-        const up = raw.toUpperCase().replace(/[^A-Z0-9$]/g, '');
-        const isHot = ['BLOCKVILLE', 'MILLION', 'BILLION', 'BILLIONAIRE', 'NEGATIVE', 'BANNED', 'JAIL',
-                       'MILO', 'MAYOR', 'KAREN', 'GIZMO', 'KARMA', 'GLITCH', 'CAMERAS', 'LIE', 'LIES',
-                       'FREE', 'CASH', 'GOLD', 'VAULT', 'EXPOSED', 'WORD', 'WORDS', 'TEAM', 'COMMENT',
-                       'INFINITE', 'SCORE', 'BOOM', 'CRUSH', 'STUCK', 'OVERFLOW'].includes(up);
-        ctx.save();
-        ctx.translate(W / 2, 1425); ctx.scale(sc, sc);
-        ctx.font = '900 102px MontBlack, sans-serif';
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-        ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 8;
-        ctx.lineWidth = 26; ctx.strokeStyle = '#0B0F19';
-        ctx.strokeText(raw, 0, 0);
-        ctx.shadowColor = 'transparent';
-        ctx.fillStyle = isHot ? '#FFE01B' : '#FFFFFF';
-        ctx.fillText(raw, 0, 0);
-        ctx.restore();
+      if (activeIdx >= 0) {
+        if (IS_WIDE) {
+          // 16:9 Cinema 4-word chunked subtitle with active word yellow pop!
+          const chunkIdx = Math.floor(activeIdx / 4);
+          const sIdx = chunkIdx * 4;
+          const eIdx = Math.min(TIMELINE.words.length, sIdx + 4);
+          const chunkWords = TIMELINE.words.slice(sIdx, eIdx);
+          ctx.save();
+          ctx.font = '900 62px MontBlack, sans-serif';
+          ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+          const sp = 22;
+          const widths = chunkWords.map(cw => ctx.measureText(cw.word.trim()).width);
+          const totalW = widths.reduce((a, b) => a + b, 0) + sp * Math.max(0, chunkWords.length - 1);
+          // Subtle frosted cinema pill behind 16:9 subtitle for effortless TV/Desktop readability
+          const pillW = totalW + 76;
+          ctx.fillStyle = 'rgba(11, 15, 25, 0.62)';
+          ctx.beginPath(); ctx.roundRect(W/2 - pillW/2, 916, pillW, 92, 22); ctx.fill();
+          let curX = W / 2 - totalW / 2;
+          for (let j = 0; j < chunkWords.length; j++) {
+            const cw = chunkWords[j];
+            const raw = cw.word.trim();
+            const isCur = (sIdx + j === activeIdx);
+            const up = raw.toUpperCase().replace(/[^A-Z0-9$]/g, '');
+            const col = isCur ? '#FFE01B' : (HOT_SET.has(up) ? '#38BDF8' : '#FFFFFF');
+            ctx.lineWidth = 14; ctx.strokeStyle = '#0B0F19';
+            ctx.strokeText(raw, curX, 962);
+            ctx.fillStyle = col;
+            ctx.fillText(raw, curX, 962);
+            curX += widths[j] + sp;
+          }
+          ctx.restore();
+        } else {
+          // 9:16 Vertical Bold Word-Synced Pop Caption!
+          const active = TIMELINE.words[activeIdx];
+          const age = Math.max(0, t - active.start);
+          const sc = age < 0.08 ? (0.82 + 0.24 * easeOutBack(age / 0.08)) : 1.0;
+          const raw = active.word.trim();
+          const up = raw.toUpperCase().replace(/[^A-Z0-9$]/g, '');
+          const isHot = HOT_SET.has(up);
+          ctx.save();
+          ctx.translate(W / 2, 1425); ctx.scale(sc, sc);
+          ctx.font = '900 102px MontBlack, sans-serif';
+          ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+          ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 8;
+          ctx.lineWidth = 26; ctx.strokeStyle = '#0B0F19';
+          ctx.strokeText(raw, 0, 0);
+          ctx.shadowColor = 'transparent';
+          ctx.fillStyle = isHot ? '#FFE01B' : '#FFFFFF';
+          ctx.fillText(raw, 0, 0);
+          ctx.restore();
+        }
       }
     }
   }
@@ -809,7 +884,7 @@
   // =========================================================================
   // UNIVERSAL JSON-DRIVEN 3D FRAME CHOREOGRAPHER!
   // =========================================================================
-  window.renderAtTime = (t) => {
+  window.renderAtTime = (t, hideHud=false) => {
     const lipIdx = TIMELINE ? Math.min(TIMELINE.lip_env.length - 1, Math.max(0, Math.round(t * TIMELINE.fps))) : 0;
     const lip = (TIMELINE && TIMELINE.lip_env && TIMELINE.lip_env[lipIdx]) || 0;
 
@@ -951,7 +1026,7 @@
     }
 
     renderer.render(scene, camera);
-    drawOverlay(t, beat, projectedTags);
+    drawOverlay(t, beat, projectedTags, hideHud);
   };
 
   window.__READY__ = true;

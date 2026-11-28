@@ -1,11 +1,11 @@
-name: BLOCKVILLE 3D — YouTube Shorts Auto-Scale Autopilot (1->2->3/Day via Buffer Free)
+name: BLOCKVILLE 3D — YouTube Shorts Auto-Scale Autopilot (1->2->3/Day Direct YouTube API v3)
 
 on:
   # Triggered daily at 14:17 UTC (15:17 Algeria) via cron-job.org #8962968 with count='auto'
   # AUTOMATIC 30-DAY GROWTH RAMP FOR WATCH BLOCK VILLE (anchor: 2026-11-28):
-  #   - Days 0-6   (Nov 28 - Dec 04): 1 episode/day  (random US Peak 14:45-16:00 UTC)
-  #   - Days 7-20  (Dec 05 - Dec 18): 2 episodes/day (random 3h-5h US Peak spacing)
-  #   - Day  21+   (Dec 19+):         3 episodes/day FULL CRUISE (90 episodes/month!)
+  #   - Days 0-6   (Nov 28 - Dec 04): 1 Short/day  (Direct YouTube API + Custom 9:16-Safe Miniature!)
+  #   - Days 7-20  (Dec 05 - Dec 18): 2 Shorts/day (Ep #1 LIVE + Ep #2 scheduled US Peak via publishAt)
+  #   - Day  21+   (Dec 19+):         3 Shorts/day FULL CRUISE (90 Shorts/month!)
   workflow_dispatch:
     inputs:
       count:
@@ -19,7 +19,7 @@ on:
           - '2'
           - '3'
       share_now:
-        description: 'Publish Episode #1 LIVE immediately instead of scheduling'
+        description: 'Publish all episodes LIVE immediately instead of spacing via publishAt'
         required: false
         default: 'false'
         type: choice
@@ -27,7 +27,7 @@ on:
           - 'false'
           - 'true'
       dry_run:
-        description: 'Dry run only (render without publishing to Buffer)'
+        description: 'Dry run only (render without uploading to YouTube)'
         required: false
         default: 'false'
         type: choice
@@ -35,7 +35,7 @@ on:
           - 'false'
           - 'true'
       episode_id:
-        description: 'Optional vault episode_id override'
+        description: 'Optional episode_id override'
         required: false
         default: ''
 
@@ -43,11 +43,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: blockville-youtube-autopilot
+  group: blockville-youtube-shorts
   cancel-in-progress: false
 
 jobs:
-  publish-blockville-youtube:
+  publish-blockville-shorts:
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
@@ -69,22 +69,18 @@ jobs:
           else:
               if day_num <= 6:
                   cnt = 1
-                  phase = f"Phase 1 Safe Launch (Day {day_num}/6 — Nov 28-Dec 4: 1 ep/day)"
+                  phase = f"Phase 1 Safe Launch (Day {day_num}/6 — Nov 28-Dec 4: 1 Short/day)"
               elif day_num <= 20:
                   cnt = 2
-                  phase = f"Phase 2 Momentum Ramp (Day {day_num}/20 — Dec 5-Dec 18: 2 eps/day)"
+                  phase = f"Phase 2 Momentum Ramp (Day {day_num}/20 — Dec 5-Dec 18: 2 Shorts/day)"
               else:
                   cnt = 3
-                  phase = f"Phase 3 Full Cruise (Day {day_num} — Dec 19+: 3 eps/day)"
+                  phase = f"Phase 3 Full Cruise (Day {day_num} — Dec 19+: 3 Shorts/day)"
 
-          print(f"[BLOCKVILLE AUTO-SCALE] Date={today} | {phase} -> count={cnt}")
+          print(f"[BLOCKVILLE SHORTS AUTO-SCALE] Date={today} | {phase} -> count={cnt}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write(f"count={cnt}\n")
               out.write(f"phase={phase}\n")
-          gh_sum = os.environ.get("GITHUB_STEP_SUMMARY")
-          if gh_sum:
-              with open(gh_sum, "a") as sf:
-                  sf.write(f"### 🎬 BLOCKVILLE 3D Auto-Scale Gate\n- **Date (UTC):** `{today}`\n- **Stage:** `{phase}`\n- **Episodes today:** `{cnt}`\n")
 
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -102,17 +98,17 @@ jobs:
           pip install -q -r requirements.txt
           playwright install chromium --with-deps
 
-      - name: Render & Publish BLOCKVILLE 3D Episode(s) to YouTube Shorts via Buffer Free
+      - name: Render & Upload BLOCKVILLE 3D Short(s) + Custom 9:16-Safe Miniature via YouTube API v3
         env:
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          BUFFER_BLOCKVILLE_YT_CHANNEL_ID: ${{ secrets.BUFFER_BLOCKVILLE_YT_CHANNEL_ID }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          ARGS="--count ${{ steps.scale.outputs.count }} --workers 2 --fps 24"
+          ARGS="--mode short --count ${{ steps.scale.outputs.count }} --workers 3 --fps 24"
           if [ "${{ github.event.inputs.share_now || 'false' }}" = "true" ]; then
             ARGS="$ARGS --share-now"
           fi
@@ -131,7 +127,7 @@ jobs:
           git config user.email "autopilot@blockville.local"
           git add published_history.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore(blockville): log published YouTube Short episode [skip ci]"
+            git commit -m "chore(blockville): log published YouTube Short [skip ci]"
             for i in 1 2 3 4; do
               git pull --rebase origin main && git push && break || sleep 4
             done

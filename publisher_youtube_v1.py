@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""
+BLOCKVILLE 3D AUTOPILOT — publisher_youtube_v1.py
+100% Direct YouTube Data API v3 Publisher for `Watch block ville` (ZERO Buffer needed!):
+  - Uploads BOTH:
+      * 9:16 YouTube Shorts (65-85s) + Custom 9:16-Safe 3D Miniature (`thumbnails().set`)
+      * 16:9 Full HD Long-Form Movies (12-15m) + Custom 16:9 Pixar Poster Miniature + Auto YouTube Chapters
+  - Supports immediate `public` publishing OR scheduled US Peak `publishAt` timestamps!
+  - Bulletproof title sanitizer (zero mid-word cuts) + graceful thumbnail 429 retry handling.
+"""
+import datetime as dt
+import os
+import re
+import secrets
+import time
+from pathlib import Path
+from typing import List, Optional
+
+from google.oauth2.credentials import Credentials
+from google.auth.transport.requests import Request
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+
+def _clean_yt_title(raw: str, max_len: int = 86, is_short: bool = False) -> str:
+    s = re.sub(r"\s+", " ", str(raw or "")).strip(" ,.;:-–—")
+    s = re.sub(r"\s*#shorts\b", "", s, flags=re.I).strip(" ,.;:-–—")
+    cap = (max_len - 8) if is_short else max_len
+    if len(s) > cap:
+        cut = s[: cap + 1].rsplit(" ", 1)[0].strip(" ,.;:-–—")
+        s = cut if len(cut) >= 18 else s[:cap].strip(" ,.;:-–—")
+    if s.count("(") > s.count(")"):
+        s = s.rsplit("(", 1)[0].strip(" ,.;:-–—")
+    return f"{s} #Shorts" if is_short else s
+
+
+def _fmt_ts(sec: float) -> str:
+    s = max(0, int(round(sec)))
+    m, r = divmod(s, 60)
+    h, m = divmod(m, 60)
+    return f"{h}:{m:02d}:{r:02d}" if h else f"{m:02d}:{r:02d}"
+
+
+def generate_us_peak_publish_slots(count: int, min_gap_minutes: int = 195) -> List[dt.datetime]:
+    """
+    Generates `count` unpredictable US Peak UTC publish timestamps (spaced 3.2h-5h apart)
+    for direct YouTube API `publishAt` scheduling — zero robotic clock patterns!
+    """
+    now = dt.datetime.now(dt.timezone.utc)
+    if count <= 1:
+        return [now]
+    earliest = now + dt.timedelta(minutes=18 + secrets.randbelow(32))
+    slots: List[dt.datetime] = []
+    for i in range(count):
+        if i == 0:
+            cand = earliest
+        else:
+            cand = slots[-1] + dt.timedelta(
+                minutes=min_gap_minutes + secrets.randbelow(85),
+                seconds=secrets.randbelow(55),
+            )
+        slots.append(cand)
+    return slots
+
+
+def build_youtube_client():
+    cid = os.environ.get("YOUTUBE_CLIENT_ID", "").strip()
+    csec = os.environ.get("YOUTUBE_CLIENT_SECRET", "").strip()
+    rtok = os.environ.get("YOUTUBE_REFRESH_TOKEN", "").strip()
+    if not (cid and csec and rtok):
+        raise RuntimeError("Missing YOUTUBE_CLIENT_ID / YOUTUBE_CLIENT_SECRET / YOUTUBE_REFRESH_TOKEN secrets!")
+
+    creds = Credentials(
+        token=None,
+        refresh_token=rtok,
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=cid,
+        client_secret=csec,
+        scopes=["https://www.googleapis.com/auth/youtube"],
+    )
+    creds.refresh(Request())
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def build_video_description(episode: dict, timeline: dict, is_short: bool = False) -> str:
+    hook = str(episode.get("hook") or episode.get("title") or "").strip()
+    debate = str(episode.get("debate_question") or "Team Milo or Team Mayor? Comment below!").strip()
+    chapters = timeline.get("chapters") or []
+
+    lines = [hook, "", f"👇 {debate}", ""]
+    if (not is_short) and chapters:
+        lines.append("⏱️ CHAPTERS:")
+        for ch in chapters:
+            lines.append(f"{_fmt_ts(ch['start'])} — {ch['title']}")
+        lines.append("")
+
+    lines.extend([
+        "Welcome to BLOCKVILLE 3D — original 3D animated stories about crazy town laws, sneaky loopholes, and instant karma!",
+        "🔔 Subscribe to Watch Block Ville for new 3D animated Shorts every day and full 3D movies every 2 days!",
+        "",
+    ])
+    tags = "#Blockville #3DAnimation #AnimatedStory #Comedy"
+    if is_short:
+        tags += " #Shorts #YouTubeShorts"
+    lines.append(tags)
+    return "\n".join(lines)[:4900]
+
+
+def upload_video_to_youtube(
+    mp4_path: str | Path,
+    thumb_jpg_path: str | Path,
+    episode: dict,
+    timeline: dict,
+    is_short: bool = False,
+    privacy: str = "public",
+    publish_at_utc: Optional[dt.datetime] = None,
+) -> dict:
+    """
+    Uploads an MP4 directly to `Watch block ville` via YouTube Data API v3,
+    then sets the custom Pixar/MrBeast 3D Miniature via `thumbnails().set`.
+    """
+    yt = build_youtube_client()
+    title = _clean_yt_title(episode.get("title", "In Blockville..."), max_len=88, is_short=is_short)
+    description = build_video_description(episode, timeline, is_short=is_short)
+
+    base_tags = [
+        "blockville",
+        "watch block ville",
+        "3d animation",
+        "3d animated story",
+        "funny animation",
+        "animated comedy",
+        "what if",
+        "storytime",
+        "cartoon",
+    ]
+    if is_short:
+        base_tags.extend(["shorts", "youtube shorts", "3d shorts"])
+    else:
+        base_tags.extend(["3d animated movie", "full animated story", "animated short film"])
+
+    status_obj = {
+        "selfDeclaredMadeForKids": False,
+        "embeddable": True,
+        "publicStatsViewable": True,
+    }
+    if publish_at_utc is not None and privacy == "public":
+        # YouTube scheduled public release requires privacyStatus='private' + publishAt RFC3339!
+        now_utc = dt.datetime.now(dt.timezone.utc)
+        if (publish_at_utc - now_utc).total_seconds() > 300:
+            status_obj["privacyStatus"] = "private"
+            status_obj["publishAt"] = publish_at_utc.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        else:
+            status_obj["privacyStatus"] = "public"
+    else:
+        status_obj["privacyStatus"] = privacy
+
+    body = {
+        "snippet": {
+            "title": title,
+            "description": description,
+            "tags": base_tags[:18],
+            "categoryId": "24",  # Entertainment (highest reach & RPM for 3D animated comedy storytelling!)
+            "defaultLanguage": "en",
+            "defaultAudioLanguage": "en-US",
+        },
+        "status": status_obj,
+    }
+
+    mp4_path = Path(mp4_path)
+    print(f"[YOUTUBE API] Uploading {mp4_path.name} ({mp4_path.stat().st_size/1e6:.2f} MB) -> '{title}'...", flush=True)
+    media = MediaFileUpload(str(mp4_path), mimetype="video/mp4", resumable=True, chunksize=8 * 1024 * 1024)
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+
+    resp = None
+    while resp is None:
+        status_prog, resp = req.next_chunk()
+        if status_prog:
+            print(f"  [UPLOAD] {int(status_prog.progress() * 100)}%", flush=True)
+
+    video_id = resp["id"]
+    yt_url = f"https://www.youtube.com/shorts/{video_id}" if is_short else f"https://www.youtube.com/watch?v={video_id}"
+    print(f"[YOUTUBE API] VIDEO UPLOADED -> {yt_url} (status={status_obj.get('privacyStatus')}, publishAt={status_obj.get('publishAt', 'NOW')})", flush=True)
+
+    # Set custom high-CTR 3D Miniature Thumbnail!
+    thumb_ok = False
+    thumb_p = Path(thumb_jpg_path) if thumb_jpg_path else None
+    if thumb_p and thumb_p.exists():
+        for attempt in range(1, 3):
+            try:
+                t_media = MediaFileUpload(str(thumb_p), mimetype="image/jpeg")
+                yt.thumbnails().set(videoId=video_id, media_body=t_media).execute()
+                thumb_ok = True
+                print(f"[YOUTUBE API] CUSTOM MINIATURE SET OK -> {thumb_p.name}", flush=True)
+                break
+            except Exception as e:
+                print(f"[YOUTUBE API] Thumbnail set attempt {attempt} warning ({e})", flush=True)
+                time.sleep(3)
+
+    return {
+        "video_id": video_id,
+        "url": yt_url,
+        "title": title,
+        "thumbnail_set": thumb_ok,
+        "publish_at": status_obj.get("publishAt", "LIVE_NOW"),
+    }

@@ -1,0 +1,89 @@
+name: BLOCKVILLE 3D — 12-15m Full HD Long-Form Movie Autopilot (Every 2 Days Direct YouTube API v3)
+
+on:
+  # Triggered every 2 days (Even days at 18:23 UTC = 19:23 Algeria / 1:23 PM EST US Peak) via cron-job.org
+  # Renders a 12-to-15 minute 16:9 1920x1080 5-Chapter 3D Animated Blockville Movie + Custom 16:9 Pixar Miniature
+  # and publishes directly to Watch block ville via YouTube Data API v3 with full YouTube Chapters!
+  workflow_dispatch:
+    inputs:
+      privacy:
+        description: 'YouTube privacy status'
+        required: false
+        default: 'public'
+        type: choice
+        options:
+          - 'public'
+          - 'unlisted'
+          - 'private'
+      episode_id:
+        description: 'Optional saga_id override (leave blank for auto-next)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Dry run only (render without uploading)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blockville-youtube-longform
+  cancel-in-progress: false
+
+jobs:
+  publish-blockville-longform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install FFmpeg, Python dependencies & Chromium for 3D WebGL Render
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --upgrade pip
+          pip install -q -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Render & Upload 12-15m 1920x1080 3D Movie + Custom 16:9 Pixar Miniature via YouTube API v3
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS="--mode longform --workers 4 --chunk-frames 180 --fps 24 --privacy ${{ github.event.inputs.privacy || 'public' }}"
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ -n "${{ github.event.inputs.episode_id }}" ]; then
+            ARGS="$ARGS --episode-id ${{ github.event.inputs.episode_id }}"
+          fi
+          python3 run_daily_blockville.py $ARGS
+
+      - name: Save published_history.json (conflict-safe)
+        if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
+        run: |
+          git config user.name "Blockville Autopilot"
+          git config user.email "autopilot@blockville.local"
+          git add published_history.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(blockville): log published 12-15m Long-Form 3D Movie [skip ci]"
+            for i in 1 2 3 4; do
+              git pull --rebase origin main && git push && break || sleep 4
+            done
+          fi

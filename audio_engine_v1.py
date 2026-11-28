@@ -182,17 +182,21 @@ def make_bgm(total_dur, style="pizzicato"):
     return bgm
 
 
-async def _synthesize_all(episode, out_dir, rate_override=None):
-    tasks = [_synth_beat(i, b, out_dir, rate_override) for i, b in enumerate(episode["beats"])]
+async def _synthesize_all(episode, out_dir, rate_override=None, concurrency=6):
+    sem = asyncio.Semaphore(max(1, int(concurrency)))
+    async def _guarded(i, b):
+        async with sem:
+            return await _synth_beat(i, b, out_dir, rate_override)
+    tasks = [_guarded(i, b) for i, b in enumerate(episode["beats"])]
     res = await asyncio.gather(*tasks)
     res.sort(key=lambda x: x[0])
     return res
 
 
-def build_episode_audio(episode, out_dir, fps=24):
-    """Synthesizes multi-voice episode + SFX + BGM and guarantees >61.5s Creator Rewards length."""
+def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5):
+    """Synthesizes multi-voice episode + SFX + BGM for Shorts (>62s) OR 12-15m 16:9 Long-Form Sagas."""
     os.makedirs(out_dir, exist_ok=True)
-    synth_res = asyncio.run(_synthesize_all(episode, out_dir))
+    synth_res = asyncio.run(_synthesize_all(episode, out_dir, concurrency=6))
 
     # Measure raw duration; if under 61.5s, gracefully add cinematic beat breaths so Creator Rewards (>60s) ALWAYS qualifies!
     decoded = []
@@ -207,8 +211,8 @@ def build_episode_audio(episode, out_dir, fps=24):
     base_gaps = sum(float(b.get("gap_after", 0.13)) for b in episode["beats"]) + 0.65
     est_total = raw_voice_sum + base_gaps
     extra_gap_per_beat = 0.0
-    if est_total < 62.5:
-        extra_gap_per_beat = min(0.55, (63.2 - est_total) / max(1, n_beats))
+    if min_dur and est_total < float(min_dur):
+        extra_gap_per_beat = min(0.55, (float(min_dur) + 0.7 - est_total) / max(1, n_beats))
         print(f"[AUDIO] Padding +{extra_gap_per_beat:.2f}s cinematic breath/beat -> guarantees >62.5s Creator Rewards!", flush=True)
 
     voice_chunks = []
@@ -247,13 +251,14 @@ def build_episode_audio(episode, out_dir, fps=24):
             "chars": b.get("chars", []),
             "vfx": b.get("vfx", "none"),
             "badge": badge,
+            "chapter_title": b.get("chapter_title", ""),
             "start": round(start_t, 4),
             "end": round(end_t + gap, 4),
             "voice_end": round(end_t, 4),
         })
         cur_t = end_t + gap
 
-    total_dur = max(62.0, round(cur_t + 0.35, 3))
+    total_dur = max(float(min_dur or 0.0), round(cur_t + 0.35, 3))
     total_frames = int(math.ceil(total_dur * fps))
     total_dur = total_frames / float(fps)
 
@@ -299,12 +304,23 @@ def build_episode_audio(episode, out_dir, fps=24):
         m4a_path,
     ], check=True)
 
+    # Extract exact YouTube chapter timestamps whenever beats declare chapter_title
+    chapters = []
+    for tb in timeline_beats:
+        ct = str(tb.get("chapter_title") or "").strip()
+        if ct and (not chapters or chapters[-1]["title"] != ct):
+            chapters.append({"title": ct, "start": round(float(tb["start"]), 2)})
+    if chapters and chapters[0]["start"] > 0.5:
+        chapters.insert(0, {"title": "Cold Open — Total Chaos", "start": 0.0})
+
     timeline = {
         "episode_id": episode["episode_id"],
         "title": episode["title"],
+        "aspect": aspect,
         "fps": fps,
         "total_frames": total_frames,
         "total_dur": total_dur,
+        "chapters": chapters,
         "beats": timeline_beats,
         "words": all_words,
         "lip_env": lip_env,
