@@ -30,6 +30,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: blockville-youtube-longform
@@ -81,3 +82,38 @@ jobs:
         if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
         run: |
           python3 safe_push_history.py "chore(blockville): log published Daily 12-15m 3D Movie [skip ci]"
+
+      - name: Auto-Trigger Full Season Complete Movie ONLY when EP 28/28 finishes!
+        if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO_SLUG: ${{ github.repository }}
+        run: |
+          python3 - << 'PY'
+          import json, os, urllib.request
+          from pathlib import Path
+          p = Path("published_history.json")
+          if not p.exists():
+              raise SystemExit(0)
+          hist = json.loads(p.read_text(encoding="utf-8"))
+          longs = [e for e in (hist.get("episodes") or []) if e.get("mode") == "longform"]
+          if not longs:
+              raise SystemExit(0)
+          last = longs[-1]
+          s_num = int(last.get("season_num") or 0)
+          ep_num = int(last.get("ep_num") or 0)
+          done_map = hist.get("season_complete_movies") or {}
+          if ep_num == 28 and s_num > 0 and f"s{s_num}_complete_movie" not in done_map:
+              print(f"[FINALE TRIGGER] Season {s_num} EP 28/28 just finished! Dispatching Full Season {s_num} Complete Movie...")
+              url = f"https://api.github.com/repos/{os.environ['REPO_SLUG']}/actions/workflows/blockville_season_complete_movie.yml/dispatches"
+              body = json.dumps({"ref": "main", "inputs": {"season_num": str(s_num), "privacy": "public", "mode": "live"}}).encode("utf-8")
+              req = urllib.request.Request(url, data=body, method="POST", headers={
+                  "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                  "Accept": "application/vnd.github+json",
+                  "Content-Type": "application/json",
+              })
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  print(f"[FINALE DISPATCHED OK] HTTP {resp.status} for Season {s_num} Complete Movie!")
+          else:
+              print(f"[FINALE CHECK] Latest longform is S{s_num} EP{ep_num:02d}/28 — Complete Movie triggers ONLY after EP 28/28.")
+          PY

@@ -1,0 +1,82 @@
+name: WATCH BLOCK VILLE — Full Season Complete Movie (Auto-Triggered at EP 28 Finale)
+
+on:
+  workflow_dispatch:
+    inputs:
+      season_num:
+        description: 'Completed Season number (e.g. 1, 2, 3...)'
+        required: true
+        default: '1'
+      privacy:
+        description: 'YouTube privacy status'
+        required: false
+        default: 'public'
+        type: choice
+        options:
+          - 'public'
+          - 'unlisted'
+          - 'private'
+      mode:
+        description: 'Execution mode (live = full 50-min 4-part movie; check_only = fast smoke verification)'
+        required: false
+        default: 'live'
+        type: choice
+        options:
+          - 'live'
+          - 'dry_run'
+          - 'check_only'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blockville-season-complete-movie
+  cancel-in-progress: false
+
+jobs:
+  season-complete-movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install FFmpeg, Python dependencies & Chromium
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --upgrade pip
+          pip install -q -r requirements.txt
+          if [ "${{ github.event.inputs.mode || 'live' }}" != "check_only" ]; then
+            playwright install chromium --with-deps
+          fi
+
+      - name: Render & Publish Full Season Complete Movie (~50m Full HD + 8 Languages + FB Watch)
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS="--season ${{ github.event.inputs.season_num || '1' }} --workers 4 --chunk-frames 180 --fps 24 --privacy ${{ github.event.inputs.privacy || 'public' }}"
+          if [ "${{ github.event.inputs.mode || 'live' }}" = "check_only" ]; then
+            ARGS="$ARGS --check-only"
+          elif [ "${{ github.event.inputs.mode || 'live' }}" = "dry_run" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python3 season_complete_movie.py $ARGS
+
+      - name: Save published_history.json (atomic smart-merge)
+        if: ${{ (github.event.inputs.mode || 'live') == 'live' }}
+        run: |
+          python3 safe_push_history.py "chore(blockville): log published Full Season Complete Movie [skip ci]"
