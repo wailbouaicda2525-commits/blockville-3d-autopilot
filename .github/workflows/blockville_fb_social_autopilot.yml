@@ -15,11 +15,14 @@ on:
         default: 'teaser_short'
         type: choice
         options:
-          - 'teaser_short'
-          - 'teaser_movie'
-          - 'carousel'
-          - 'text'
-          - 'welcome'
+          - teaser_short
+          - teaser_movie
+          - versus_ab
+          - before_after_whatif
+          - before_after
+          - what_if
+          - text
+          - welcome
       dry_run:
         description: 'Dry run only (generate visuals/text without posting to Facebook)'
         required: false
