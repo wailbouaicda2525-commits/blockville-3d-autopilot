@@ -317,6 +317,8 @@ def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5):
         "episode_id": episode["episode_id"],
         "title": episode["title"],
         "aspect": aspect,
+        "world_theme": episode.get("world_theme"),
+        "cast_palette": episode.get("cast_palette"),
         "fps": fps,
         "total_frames": total_frames,
         "total_dur": total_dur,

@@ -82,6 +82,47 @@ def build_youtube_client():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
+
+def ensure_and_add_to_playlist(yt, video_id: str, playlist_title: str, season_title: str = "", is_short: bool = False) -> str:
+    """Automatically finds or creates the Season's official YouTube Playlist and appends `video_id`!"""
+    if not playlist_title:
+        return ""
+    try:
+        pl_id = ""
+        resp = yt.playlists().list(part="snippet", mine=True, maxResults=50).execute()
+        for it in resp.get("items", []):
+            if it["snippet"]["title"].strip().lower() == playlist_title.strip().lower():
+                pl_id = it["id"]
+                break
+        if not pl_id:
+            kind = "3D Shorts (28 fast-paced episodes)" if is_short else "Full 12-15m 3D Movies (28 extended episodes)"
+            desc = f"Official playlist for {season_title or playlist_title} — {kind}. Watch every episode in order from EP 01 to the EP 28 Grand Season Finale!"
+            created = yt.playlists().insert(
+                part="snippet,status",
+                body={
+                    "snippet": {"title": playlist_title[:140], "description": desc, "defaultLanguage": "en"},
+                    "status": {"privacyStatus": "public"},
+                },
+            ).execute()
+            pl_id = created["id"]
+            print(f"[YOUTUBE PLAYLIST] CREATED NEW SEASON PLAYLIST: '{playlist_title}' -> {pl_id}", flush=True)
+
+        yt.playlistItems().insert(
+            part="snippet",
+            body={
+                "snippet": {
+                    "playlistId": pl_id,
+                    "resourceId": {"kind": "youtube#video", "videoId": video_id},
+                }
+            },
+        ).execute()
+        print(f"[YOUTUBE PLAYLIST] ADDED {video_id} -> '{playlist_title}' ({pl_id})", flush=True)
+        return pl_id
+    except Exception as e:
+        print(f"[YOUTUBE PLAYLIST] Non-fatal warning ({e})", flush=True)
+        return ""
+
+
 def build_video_description(episode: dict, timeline: dict, is_short: bool = False) -> str:
     hook = str(episode.get("hook") or episode.get("title") or "").strip()
     debate = str(episode.get("debate_question") or "Team Milo or Team Mayor? Comment below!").strip()
@@ -197,10 +238,21 @@ def upload_video_to_youtube(
                 print(f"[YOUTUBE API] Thumbnail set attempt {attempt} warning ({e})", flush=True)
                 time.sleep(3)
 
+    playlist_id = ""
+    if episode.get("playlist_title"):
+        playlist_id = ensure_and_add_to_playlist(
+            yt,
+            video_id=video_id,
+            playlist_title=episode["playlist_title"],
+            season_title=episode.get("season_title", ""),
+            is_short=is_short,
+        )
+
     return {
         "video_id": video_id,
         "url": yt_url,
         "title": title,
         "thumbnail_set": thumb_ok,
+        "playlist_id": playlist_id,
         "publish_at": status_obj.get("publishAt", "LIVE_NOW"),
     }

@@ -429,7 +429,7 @@
     headPiv.add(steam);
 
     return {
-      id: cfg.id, root, body, headPiv, armL, armR, legL, legR, steam,
+      id: cfg.id, root, body, headPiv, armL, armR, legL, legR, steam, mats: { skin: skinMat, shirt: shirtMat, sleeve: sleeveMat, pants: pantsMat, hair: hairMat },
       setFace(expr, mouth) {
         const nextTex = makeFaceTexture(cfg.id, expr, mouth);
         if (faceMat.map !== nextTex) faceMat.map = nextTex;
@@ -721,7 +721,27 @@
   function easeOutBack(x) { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); }
 
   let TIMELINE = null;
-  window.loadTimeline = (tl) => { TIMELINE = tl; };
+  let WORLD_SKY = 0x38BDF8;
+  let WORLD_FOG = 0x7DD3FC;
+  window.loadTimeline = (tl) => {
+    TIMELINE = tl;
+    const wt = (tl && tl.world_theme) || {};
+    WORLD_SKY = wt.sky_hex ? parseInt(wt.sky_hex, 16) : 0x38BDF8;
+    WORLD_FOG = wt.fog_hex ? parseInt(wt.fog_hex, 16) : 0x7DD3FC;
+    const pal = (tl && tl.cast_palette) || null;
+    if (pal) {
+      for (const cid in pal) {
+        const ch = CAST[cid];
+        const cfg = pal[cid];
+        if (!ch || !ch.mats || !cfg) continue;
+        if (cfg.shirt && ch.mats.shirt) ch.mats.shirt.color.setHex(parseInt(cfg.shirt, 16));
+        if (cfg.sleeve && ch.mats.sleeve) ch.mats.sleeve.color.setHex(parseInt(cfg.sleeve, 16));
+        if (cfg.pants && ch.mats.pants) ch.mats.pants.color.setHex(parseInt(cfg.pants, 16));
+        if (cfg.hair && ch.mats.hair) ch.mats.hair.color.setHex(parseInt(cfg.hair, 16));
+        if (cfg.skin && ch.mats.skin) ch.mats.skin.color.setHex(parseInt(cfg.skin, 16));
+      }
+    }
+  };
 
   function drawOverlay(t, beat, activeFloatTags, hideHud) {
     ctx.clearRect(0, 0, W, H);
@@ -912,7 +932,7 @@
     else if (loc === 'town_jail') { scene.background.setHex(0x475569); scene.fog.color.setHex(0x64748B); ambient.intensity = 0.68; }
     else if (loc === 'bank_vault') { scene.background.setHex(0x475569); scene.fog.color.setHex(0x64748B); ambient.intensity = 0.72; }
     else if (loc === 'courtroom') { scene.background.setHex(0x92400E); scene.fog.color.setHex(0xB45309); ambient.intensity = 0.64; }
-    else { scene.background.setHex(0x38BDF8); scene.fog.color.setHex(0x7DD3FC); ambient.intensity = 0.48; }
+    else { scene.background.setHex(WORLD_SKY); scene.fog.color.setHex(WORLD_FOG); ambient.intensity = 0.54; }
 
     sun.position.set(zx + 15, zy + 28, 16);
     sun.target.position.set(zx, zy, 0);

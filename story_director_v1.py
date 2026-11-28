@@ -697,6 +697,51 @@ def build_tiktok_caption(ep):
     return f"{hook}\n\n{q}\n\n{tags}"
 
 
+
+
+def generate_season_short(season: dict, slot: dict) -> dict:
+    """
+    Generates a fast-paced 65-85s 3D YouTube Short paired to Season N • EP k (1..28),
+    acting as the explosive viral highlight/summary of that Season's episode using the
+    Season's brand-new cast names, genre, world theme & outfit palette!
+    """
+    s_num = season["season_num"]
+    ep_num = slot["ep_num"]
+    cast_desc = "; ".join(f"{k}={v}" for k, v in (season.get("cast_names") or {}).items())
+    finale_note = " THIS IS THE GRAND SEASON FINALE (EPISODE 28) — deliver the ultimate climax wrapping up this season and teasing that a brand-new Season with new characters starts next!" if slot.get("is_finale") else ""
+    rich_premise = (
+        f"[SEASON {s_num}: {season['title']} | EPISODE {ep_num}/28 | GENRE: {season['genre']}] "
+        f"SPEAK THESE SEASON {s_num} CHARACTER NAMES IN DIALOGUE (keep JSON char ids as milo/mayor/karen/officer/grandma/gizmo/chad/ceo): {cast_desc}. "
+        f"STORY: {slot['premise']}.{finale_note}"
+    )
+
+    ep = None
+    if os.environ.get("GROQ_API_KEY"):
+        ep = _call_groq_story(slot["ep_slug"], rich_premise)
+    if not ep and os.environ.get("GEMINI_API_KEY"):
+        ep = _call_gemini_story(slot["ep_slug"], rich_premise)
+    if not ep:
+        ep = dict(HANDCRAFTED_VAULT[(ep_num - 1) % len(HANDCRAFTED_VAULT)])
+
+    ep["episode_id"] = slot["ep_slug"]
+    ep["season_num"] = s_num
+    ep["ep_num"] = ep_num
+    ep["season_title"] = season["title"]
+    ep["brand_pill"] = season["brand_pill"]
+    ep["world_theme"] = season.get("world_theme")
+    ep["cast_palette"] = season.get("cast_palette")
+    ep["playlist_title"] = slot["playlist_title"]
+    ep["thumb_top"] = slot["thumb_top"]
+    ep["thumb_bottom"] = slot["thumb_bottom"]
+    ep["thumb_stamp"] = slot["thumb_stamp"]
+    ep["thumb_sub"] = (season.get("world_theme") or {}).get("thumb_sub", f"SEASON {s_num} • EP {ep_num:02d}")
+    base_t = str(ep.get("title") or slot["premise"][:54]).strip()
+    if f"EP{ep_num}" not in base_t.upper() and f"EP {ep_num}" not in base_t.upper():
+        prefix = f"S{s_num} EP{ep_num:02d} FINALE: " if slot.get("is_finale") else f"S{s_num} EP{ep_num:02d}: "
+        ep["title"] = (prefix + base_t)[:78]
+    return ep
+
+
 if __name__ == "__main__":
     ep = generate_next_episode("/tmp/test_hist.json", force_vault=True)
     words = sum(len(b["text"].split()) for b in ep["beats"])

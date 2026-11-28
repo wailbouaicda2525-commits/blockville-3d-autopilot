@@ -166,6 +166,11 @@ def generate_blockville_miniature(
     raw = Image.open(clean_shot_path).convert("RGB")
     raw = _enhance_pixar_plate(raw)
     top_line, pop_line, stamp_txt = _split_miniature_hook(episode)
+    wt = episode.get("world_theme") or {}
+    accent_rgb = tuple(wt.get("accent_rgb") or [255, 224, 27])
+    stamp_rgb = tuple(wt.get("stamp_rgb") or [239, 35, 50])
+    brand_short = _clean_words(episode.get("brand_pill") or "BLOCKVILLE 3D")[:16]
+    brand_movie = _clean_words((episode.get("brand_pill") or "BLOCKVILLE") + " • FULL MOVIE")[:28]
 
     if aspect == "9:16":
         # =====================================================================
@@ -213,14 +218,14 @@ def generate_blockville_miniature(
 
         # Top yellow BLOCKVILLE brand pill (centered inside safe zone!)
         f_brand = _font(FONT_BLACK, 26)
-        b_txt = "BLOCKVILLE 3D"
+        b_txt = brand_short
         bw = int(dr.textlength(b_txt, font=f_brand)) + 38
         bx0 = W // 2 - bw // 2
-        dr.rounded_rectangle([bx0, 32, bx0 + bw, 74], radius=14, fill=(255, 224, 27, 255), outline=(11, 15, 25, 255), width=4)
+        dr.rounded_rectangle([bx0, 32, bx0 + bw, 74], radius=14, fill=(*accent_rgb, 255), outline=(11, 15, 25, 255), width=4)
         dr.text((W // 2, 53), b_txt, font=f_brand, fill=(11, 15, 25, 255), anchor="mm")
 
         # Tilted Crimson Shock Stamp tucked neatly inside upper-center safe zone
-        st_im = _draw_tilted_stamp(stamp_txt, bg_rgba=(239, 35, 50, 255), angle=-6.0, font_size=22)
+        st_im = _draw_tilted_stamp(stamp_txt, bg_rgba=(*stamp_rgb, 255), angle=-6.0, font_size=22)
         if st_im.width > SAFE_MAX_W - 10:
             sc = (SAFE_MAX_W - 10) / float(st_im.width)
             st_im = st_im.resize((int(st_im.width * sc), int(st_im.height * sc)), Image.LANCZOS)
@@ -239,7 +244,7 @@ def generate_blockville_miniature(
         while fsz2 > 36 and dr.textlength(pop_line, font=f2) > SAFE_MAX_W:
             fsz2 -= 3
             f2 = _font(FONT_BLACK, fsz2)
-        _draw_3d_comic_text(canvas, (W // 2, 558), pop_line, f2, (255, 224, 27, 255), stroke_w=10, extrude_px=7)
+        _draw_3d_comic_text(canvas, (W // 2, 558), pop_line, f2, (*accent_rgb, 255), stroke_w=10, extrude_px=7)
 
         # Clean outer gold border accent on safe frame edge (subtle visual snap)
         canvas.convert("RGB").save(out_jpg, quality=93, optimize=True)
@@ -280,13 +285,13 @@ def generate_blockville_miniature(
 
         # Top-Left vibrant yellow BLOCKVILLE 3D Series Pill
         f_brand = _font(FONT_BLACK, 34)
-        b_txt = "BLOCKVILLE  •  FULL MOVIE"
+        b_txt = brand_movie
         bw = int(dr.textlength(b_txt, font=f_brand)) + 52
-        dr.rounded_rectangle([46, 38, 46 + bw, 94], radius=18, fill=(255, 224, 27, 255), outline=(11, 15, 25, 255), width=5)
+        dr.rounded_rectangle([46, 38, 46 + bw, 94], radius=18, fill=(*accent_rgb, 255), outline=(11, 15, 25, 255), width=5)
         dr.text((46 + bw // 2, 66), b_txt, font=f_brand, fill=(11, 15, 25, 255), anchor="mm")
 
         # Top-Right Tilted Crimson Shock Stamp (far away from bottom-right YT duration badge!)
-        st_im = _draw_tilted_stamp(stamp_txt, bg_rgba=(239, 35, 50, 255), angle=6.5, font_size=36)
+        st_im = _draw_tilted_stamp(stamp_txt, bg_rgba=(*stamp_rgb, 255), angle=6.5, font_size=36)
         canvas.alpha_composite(st_im, (W - st_im.width - 34, 28))
 
         # MASSIVE 2-Tone Left-Aligned Comic Headline (max_w = 720px, clears character on right!)
@@ -303,17 +308,17 @@ def generate_blockville_miniature(
         while fsz2 > 64 and dr.textlength(pop_line, font=f2) > MAX_W:
             fsz2 -= 4
             f2 = _font(FONT_BLACK, fsz2)
-        _draw_3d_comic_text(canvas, (52, 412), pop_line, f2, (255, 224, 27, 255), stroke_w=16, extrude_px=10, anchor="lm")
+        _draw_3d_comic_text(canvas, (52, 412), pop_line, f2, (*accent_rgb, 255), stroke_w=16, extrude_px=10, anchor="lm")
 
         # Punchy Bottom-Left Red Teaser Ribbon (leaves bottom-right 100% open for YouTube timestamp!)
-        teaser = _clean_words(episode.get("thumb_sub") or "1 TOWN. 1 CRAZY LAW.")[:32]
+        teaser = _clean_words(episode.get("thumb_sub") or wt.get("thumb_sub") or "1 TOWN. 1 CRAZY LAW.")[:32]
         f_sub = _font(FONT_BLACK, 32)
         sw = min(690, int(dr.textlength(teaser, font=f_sub)) + 52)
         dr.rounded_rectangle([50, 565, 50 + sw, 628], radius=14, fill=(239, 35, 50, 255), outline=(11, 15, 25, 255), width=5)
         dr.text((50 + sw // 2, 597), teaser, font=f_sub, fill=(255, 255, 255, 255), anchor="mm")
 
         # Subtle bright yellow frame rim for feed contrast pop
-        dr.rectangle([6, 6, W - 7, H - 7], outline=(255, 224, 27, 210), width=6)
+        dr.rectangle([6, 6, W - 7, H - 7], outline=(*accent_rgb, 215), width=6)
 
         canvas.convert("RGB").save(out_jpg, quality=93, optimize=True)
         print(f"[MINIATURE 16:9 MOVIE] {out_jpg.name} | '{top_line}' / '{pop_line}' ({out_jpg.stat().st_size/1024:.1f} KB)", flush=True)

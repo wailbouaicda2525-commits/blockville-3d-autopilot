@@ -1,21 +1,32 @@
 {
+  "season_progress": {
+    "short_season": 1,
+    "short_ep_index": 2,
+    "movie_season": 1,
+    "movie_ep_index": 1
+  },
+  "playlists": {
+    "s1_shorts": "PLJNK62xzYtVQ",
+    "s1_movies": "PLOvpSIHmD-78"
+  },
   "used_ids": [
+    "ep01_credit_score",
     "bv_credit_score_001"
   ],
-  "used_premises": [
-    "bv_credit_score_001"
-  ],
+  "used_longform": [],
   "episodes": [
     {
-      "episode_id": "bv_credit_score_001",
-      "title": "In Blockville, Your Credit Score Floats Over Your Head...",
-      "premise_key": "bv_credit_score_001",
-      "duration": 85.20833333333333,
-      "size_mb": 45.61,
-      "platform": "youtube_shorts_buffer",
-      "scheduled_utc": "2026-11-28T08:05:26Z",
-      "buffer_post_id": "6b0a8b44fe7140cdac9e6e22",
-      "created_utc": "2026-11-28T08:05:26Z"
+      "mode": "short",
+      "season_num": 1,
+      "ep_num": 1,
+      "episode_id": "ep01_credit_score",
+      "title": "In Blockville, Your Credit Score Floats Over Your Head! #Shorts",
+      "video_id": "JtxFrZSDv3o",
+      "url": "https://www.youtube.com/watch?v=JtxFrZSDv3o",
+      "playlist_id": "PLJNK62xzYtVQ",
+      "thumbnail_set": true,
+      "duration": 85.21,
+      "created_utc": "2026-11-28T08:05:00Z"
     }
   ]
 }

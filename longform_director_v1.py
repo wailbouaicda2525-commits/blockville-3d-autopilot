@@ -302,6 +302,73 @@ def _fallback_chapter(premise: str, ch_num: int, ch_title: str) -> list:
     return beats
 
 
+def generate_season_movie(season: dict, slot: dict) -> dict:
+    """
+    Generates the Full 12-15m (6-Chapter) 3D Extended Movie for Season N • EP k (1..28),
+    complete with Season N's brand-new cast names, genre, 3D world palette, outfits & EP 28 Finale!
+    """
+    s_num = season["season_num"]
+    ep_num = slot["ep_num"]
+    cast_desc = "; ".join(f"{k}={v}" for k, v in (season.get("cast_names") or {}).items())
+    finale_note = f" GRAND SEASON FINALE (EPISODE 28 OF 28): Deliver the ultimate climax wrapping up Season {s_num} and teasing a brand-new Season {s_num + 1} with totally new characters!" if slot.get("is_finale") else ""
+    premise = (
+        f"[SEASON {s_num}: {season['title']} | FULL MOVIE EPISODE {ep_num}/28 | GENRE: {season['genre']}] "
+        f"IMPORTANT — SPEAK THESE SEASON {s_num} CHARACTER NAMES IN DIALOGUE (keep JSON char ids milo/mayor/karen/officer/grandma/gizmo/chad/ceo): {cast_desc}. "
+        f"STORY: {slot['premise']}.{finale_note}"
+    )
+
+    api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    all_beats = []
+    movie_title = f"S{s_num} EP{ep_num:02d}: {season['title']} — Full 3D Movie"
+    thumb_top = slot["thumb_top"]
+    thumb_bottom = slot["thumb_bottom"]
+    thumb_stamp = slot["thumb_stamp"]
+    thumb_sub = (season.get("world_theme") or {}).get("thumb_sub", f"SEASON {s_num} • EP {ep_num:02d}")
+    debate_q = "Who was right in this episode? Comment below!"
+    prev_summary = ""
+
+    print(f"\n[MOVIE-DIR] Generating 6-Chapter 12-15m 3D Movie: S{s_num} EP{ep_num:02d} ({slot['ep_slug']})", flush=True)
+    for ch_num, ch_title, ch_goal, pref_locs in CHAPTER_BLUEPRINTS:
+        ch_obj = _groq_chapter(api_key, premise, ch_num, ch_title, ch_goal, pref_locs, prev_summary) if api_key else None
+        if ch_obj:
+            all_beats.extend(ch_obj["clean_beats"])
+            prev_summary = (prev_summary + " " + str(ch_obj.get("chapter_recap") or "")).strip()[-650:]
+            if ch_num == 1 and ch_obj.get("movie_title"):
+                raw_mt = str(ch_obj["movie_title"]).strip()
+                prefix = f"S{s_num} EP{ep_num:02d} FINALE: " if slot.get("is_finale") else f"S{s_num} EP{ep_num:02d}: "
+                movie_title = (raw_mt if f"S{s_num}" in raw_mt.upper() else (prefix + raw_mt))[:84]
+            if ch_num == 6 and ch_obj.get("debate_question"):
+                debate_q = str(ch_obj["debate_question"]).strip()
+            time.sleep(4.5)
+        else:
+            all_beats.extend(_fallback_chapter(premise, ch_num, ch_title))
+
+    total_words = sum(len(b["text"].split()) for b in all_beats)
+    print(f"[MOVIE-DIR] COMPLETE '{movie_title}' | beats={len(all_beats)} | words={total_words} (~{total_words/152:.1f} min)", flush=True)
+    return {
+        "episode_id": slot["ep_slug"],
+        "is_longform": True,
+        "season_num": s_num,
+        "ep_num": ep_num,
+        "season_title": season["title"],
+        "brand_pill": season["brand_pill"],
+        "world_theme": season.get("world_theme"),
+        "cast_palette": season.get("cast_palette"),
+        "playlist_title": slot["playlist_title"],
+        "title": movie_title,
+        "hook": all_beats[0]["text"] if all_beats else slot["premise"],
+        "premise": slot["premise"],
+        "bgm_style": random.choice(["pizzicato", "upbeat", "sneak"]),
+        "thumb_top": thumb_top,
+        "thumb_bottom": thumb_bottom,
+        "thumb_stamp": thumb_stamp,
+        "thumb_sub": thumb_sub,
+        "debate_question": debate_q,
+        "hashtags": ["#blockville", "#3danimation", "#animatedmovie", f"#season{s_num}", "#comedy"],
+        "beats": all_beats,
+    }
+
+
 def generate_longform_movie(history_path: str, saga_id_override: str = "") -> dict:
     """Builds a complete 12-to-15 minute 5-Chapter 3D Blockville Movie episode JSON."""
     hist = _load_history(history_path)

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-BLOCKVILLE 3D AUTOPILOT — run_daily_blockville.py
-100% Autonomous Direct YouTube Data API v3 Factory for `Watch block ville`:
-  - `--mode short`    : 9:16 3D Shorts (65-85s) + Custom 9:16-Safe Miniature (`x=464..816`)
-  - `--mode longform` : 16:9 1920x1080 Full HD 3D Movies (12-15m, 5 Chapters) + Custom 16:9 Pixar Miniature
-ZERO Buffer dependency! Frees Buffer Slot #3 completely!
+BLOCKVILLE 3D ANTHOLOGY AUTOPILOT — run_daily_blockville.py
+100% Autonomous Multi-Season Direct YouTube Data API v3 Factory for `Watch block ville`:
+  - Every Season = 28 Paired Shorts (65-85s summary) + 28 Paired Full Movies (12-15m, 1/day!)
+  - Auto-creates & populates Official Season Playlists on YouTube!
+  - At EP 28 FINALE -> AUTOMATICALLY evolves to Season N+1 with brand-new story universe,
+    brand-new 8 characters, brand-new 3D outfit colors, new sky/world theme & new Playlists!
 """
 import argparse
 import datetime as dt
@@ -13,21 +14,19 @@ import os
 import urllib.request
 from pathlib import Path
 
-from story_director_v1 import generate_next_episode, _load_history
-
-
-def _save_history(path: str, hist: dict) -> None:
-    Path(path).write_text(json.dumps(hist, indent=2), encoding='utf-8')
-from longform_director_v1 import generate_longform_movie
+from story_director_v1 import generate_season_short, _load_history
+from longform_director_v1 import generate_season_movie
+from seasons_engine_v1 import get_next_season_episode, advance_season_progress
 from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode
 from thumbnail_engine_v1 import generate_blockville_miniature
-from publisher_youtube_v1 import (
-    generate_us_peak_publish_slots,
-    upload_video_to_youtube,
-)
+from publisher_youtube_v1 import generate_us_peak_publish_slots, upload_video_to_youtube
 
 BASE_DIR = Path(__file__).resolve().parent
+
+
+def _save_history(path: str, hist: dict) -> None:
+    Path(path).write_text(json.dumps(hist, indent=2), encoding="utf-8")
 
 
 def send_telegram(msg: str) -> None:
@@ -49,18 +48,19 @@ def send_telegram(msg: str) -> None:
 
 def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
     slots = generate_us_peak_publish_slots(args.count)
-    summary = [f"<b>🎬 BLOCKVILLE 3D SHORTS (YouTube API v3) — {args.count} Episode(s)</b>"]
+    summary = [f"<b>🎬 BLOCKVILLE 3D SHORTS (Multi-Season Anthology) — {args.count} Episode(s)</b>"]
 
     for i in range(args.count):
-        print(f"\n{'='*64}\n[SHORT {i+1}/{args.count}] GENERATING...\n{'='*64}", flush=True)
-        ep = generate_next_episode(
-            str(hist_path),
-            episode_id_override=(args.episode_id if i == 0 else ""),
-            force_vault=args.force_vault,
+        hist = _load_history(str(hist_path))
+        season, slot = get_next_season_episode(hist, mode="short")
+        print(
+            f"\n{'='*64}\n[SHORT {i+1}/{args.count}] SEASON {season['season_num']} ({season['title']}) — EP {slot['ep_num']:02d}/28\n{'='*64}",
+            flush=True,
         )
+        ep = generate_season_short(season, slot)
         ep_id = ep["episode_id"]
         ts = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d_%H%M%S")
-        ep_dir = out_dir / f"short_{ts}_{ep_id}"
+        ep_dir = out_dir / f"short_s{season['season_num']}e{slot['ep_num']:02d}_{ts}"
         ep_dir.mkdir(parents=True, exist_ok=True)
 
         tl_path, m4a_path, timeline = build_episode_audio(
@@ -72,51 +72,40 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
         mini_path = ep_dir / f"{ep_id}_miniature_9x16safe.jpg"
 
         info = render_episode(
-            Path(tl_path),
-            Path(m4a_path),
-            mp4_path,
-            cover_path,
-            workers=args.workers,
-            chunk_frames=args.chunk_frames,
-            clean_shot_out=clean_shot,
+            Path(tl_path), Path(m4a_path), mp4_path, cover_path,
+            workers=args.workers, chunk_frames=args.chunk_frames, clean_shot_out=clean_shot,
         )
         generate_blockville_miniature(clean_shot, ep, mini_path, aspect="9:16")
 
         pub_at = None if (args.share_now or i == 0) else slots[i]
         if args.dry_run:
-            print(f"[DRY-RUN SHORT] {mp4_path.name} ({info['duration']:.1f}s) | Mini: {mini_path.name}", flush=True)
-            summary.append(f"• [DRY-RUN] {ep['title']} ({info['duration']:.1f}s)")
+            print(f"[DRY-RUN SHORT] S{season['season_num']} EP{slot['ep_num']:02d} | {mp4_path.name} ({info['duration']:.1f}s) | Playlist='{slot['playlist_title']}'", flush=True)
+            summary.append(f"• [DRY-RUN] S{season['season_num']} EP{slot['ep_num']:02d}: {ep['title']}")
             continue
 
         res = upload_video_to_youtube(
-            mp4_path=mp4_path,
-            thumb_jpg_path=mini_path,
-            episode=ep,
-            timeline=timeline,
-            is_short=True,
-            privacy=args.privacy,
-            publish_at_utc=pub_at,
+            mp4_path=mp4_path, thumb_jpg_path=mini_path, episode=ep, timeline=timeline,
+            is_short=True, privacy=args.privacy, publish_at_utc=pub_at,
         )
-
-        hist = _load_history(str(hist_path))
+        advance_season_progress(hist, mode="short", season_num=season["season_num"], ep_num=slot["ep_num"])
         hist.setdefault("used_ids", []).append(ep_id)
-        if ep.get("premise_key"):
-            hist.setdefault("used_premises", []).append(ep["premise_key"])
         hist.setdefault("episodes", []).append({
             "mode": "short",
+            "season_num": season["season_num"],
+            "ep_num": slot["ep_num"],
             "episode_id": ep_id,
             "title": res["title"],
             "video_id": res["video_id"],
             "url": res["url"],
+            "playlist_id": res.get("playlist_id", ""),
             "thumbnail_set": res["thumbnail_set"],
             "duration": info["duration"],
-            "publish_at": res["publish_at"],
             "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         })
         _save_history(str(hist_path), hist)
         summary.append(
-            f"✅ <b>{res['title']}</b> ({info['duration']:.0f}s)\n"
-            f"   🔗 {res['url']} | 🎨 Mini={res['thumbnail_set']} | 🕒 {res['publish_at']}"
+            f"✅ <b>S{season['season_num']} EP{slot['ep_num']:02d}</b> — {res['title']} ({info['duration']:.0f}s)\n"
+            f"   🔗 {res['url']} | 🎨 Mini={res['thumbnail_set']} | 📂 PL={res.get('playlist_id', '')}"
         )
 
     msg = "\n".join(summary)
@@ -125,11 +114,16 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
 
 
 def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
-    print(f"\n{'='*64}\n[LONG-FORM 12-15m MOVIE] GENERATING...\n{'='*64}", flush=True)
-    ep = generate_longform_movie(str(hist_path), saga_id_override=args.episode_id)
+    hist = _load_history(str(hist_path))
+    season, slot = get_next_season_episode(hist, mode="longform")
+    print(
+        f"\n{'='*64}\n[DAILY 12-15m MOVIE] SEASON {season['season_num']} ({season['title']}) — EP {slot['ep_num']:02d}/28\n{'='*64}",
+        flush=True,
+    )
+    ep = generate_season_movie(season, slot)
     ep_id = ep["episode_id"]
     ts = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d_%H%M%S")
-    ep_dir = out_dir / f"movie_{ts}_{ep_id}"
+    ep_dir = out_dir / f"movie_s{season['season_num']}e{slot['ep_num']:02d}_{ts}"
     ep_dir.mkdir(parents=True, exist_ok=True)
 
     tl_path, m4a_path, timeline = build_episode_audio(
@@ -141,38 +135,30 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
     mini_path = ep_dir / f"{ep_id}_miniature_16x9.jpg"
 
     info = render_episode(
-        Path(tl_path),
-        Path(m4a_path),
-        mp4_path,
-        cover_path,
-        workers=args.workers,
-        chunk_frames=args.chunk_frames,
-        clean_shot_out=clean_shot,
+        Path(tl_path), Path(m4a_path), mp4_path, cover_path,
+        workers=args.workers, chunk_frames=args.chunk_frames, clean_shot_out=clean_shot,
     )
     generate_blockville_miniature(clean_shot, ep, mini_path, aspect="16:9")
 
     if args.dry_run:
-        print(f"[DRY-RUN MOVIE] {mp4_path.name} ({info['duration']/60:.2f} min) | Mini: {mini_path.name}", flush=True)
+        print(f"[DRY-RUN MOVIE] S{season['season_num']} EP{slot['ep_num']:02d} | {mp4_path.name} ({info['duration']/60:.2f}m) | Playlist='{slot['playlist_title']}'", flush=True)
         return
 
     res = upload_video_to_youtube(
-        mp4_path=mp4_path,
-        thumb_jpg_path=mini_path,
-        episode=ep,
-        timeline=timeline,
-        is_short=False,
-        privacy=args.privacy,
-        publish_at_utc=None,
+        mp4_path=mp4_path, thumb_jpg_path=mini_path, episode=ep, timeline=timeline,
+        is_short=False, privacy=args.privacy, publish_at_utc=None,
     )
-
-    hist = _load_history(str(hist_path))
+    advance_season_progress(hist, mode="longform", season_num=season["season_num"], ep_num=slot["ep_num"])
     hist.setdefault("used_longform", []).append(ep_id)
     hist.setdefault("episodes", []).append({
         "mode": "longform",
+        "season_num": season["season_num"],
+        "ep_num": slot["ep_num"],
         "episode_id": ep_id,
         "title": res["title"],
         "video_id": res["video_id"],
         "url": res["url"],
+        "playlist_id": res.get("playlist_id", ""),
         "thumbnail_set": res["thumbnail_set"],
         "duration": info["duration"],
         "chapters": len(timeline.get("chapters") or []),
@@ -181,26 +167,25 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
     _save_history(str(hist_path), hist)
 
     msg = (
-        f"🎬🔥 <b>BLOCKVILLE 3D FULL MOVIE LIVE!</b>\n"
+        f"🎬🔥 <b>SEASON {season['season_num']} EP {slot['ep_num']:02d}/28 — FULL 3D MOVIE LIVE!</b>\n"
         f"✅ <b>{res['title']}</b> ({info['duration']/60:.1f} min | 1920x1080 Full HD)\n"
-        f"🔗 {res['url']}\n"
-        f"🎨 Custom 16:9 Pixar Miniature: {res['thumbnail_set']}"
+        f"🔗 {res['url']} | 🎨 Mini={res['thumbnail_set']} | 📂 PL={res.get('playlist_id', '')}"
     )
     print(f"\n{msg}\n", flush=True)
     send_telegram(msg)
 
 
 def main():
-    ap = argparse.ArgumentParser(description="BLOCKVILLE 3D Direct YouTube API v3 Autopilot")
+    ap = argparse.ArgumentParser(description="BLOCKVILLE 3D Multi-Season YouTube API v3 Autopilot")
     ap.add_argument("--mode", choices=["short", "longform"], default="short")
-    ap.add_argument("--count", type=int, default=1, help="Short episodes per run (default 1)")
-    ap.add_argument("--workers", type=int, default=2, help="Parallel WebGL Chromium render workers")
-    ap.add_argument("--chunk-frames", type=int, default=120, help="Frames per Chromium worker batch")
-    ap.add_argument("--fps", type=int, default=24, help="Target FPS (24 = Pixar cinema standard)")
+    ap.add_argument("--count", type=int, default=1)
+    ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--chunk-frames", type=int, default=120)
+    ap.add_argument("--fps", type=int, default=24)
     ap.add_argument("--privacy", choices=["public", "unlisted", "private"], default="public")
-    ap.add_argument("--episode-id", default="", help="Optional specific episode/saga ID")
+    ap.add_argument("--episode-id", default="")
     ap.add_argument("--force-vault", action="store_true")
-    ap.add_argument("--share-now", action="store_true", help="Publish all episodes immediately")
+    ap.add_argument("--share-now", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--out-dir", default="/tmp/blockville_out")
     args = ap.parse_args()
