@@ -247,6 +247,26 @@ def publish_fb_carousel(image_paths: List[str | Path], caption: str) -> Optional
     return post_id
 
 
+def publish_fb_photo_post(image_path: str | Path, caption: str) -> Optional[str]:
+    """Publishes a single high-impact 1080x1350 Photo Poster directly to the Facebook Page feed."""
+    pid, tok = _fb_creds()
+    if not (pid and tok):
+        print("[FB PHOTO] Skipped (FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN secrets not set yet)", flush=True)
+        return None
+
+    with open(image_path, "rb") as fh:
+        r = requests.post(
+            f"{GRAPH_URL}/{pid}/photos",
+            data={"caption": caption[:4500], "published": "true", "access_token": tok},
+            files={"source": (Path(image_path).name, fh, "image/jpeg")},
+            timeout=90,
+        )
+    d = _check_resp(r, "PHOTO_POST")
+    post_id = d.get("post_id") or d.get("id", "")
+    print(f"[FB PHOTO POST LIVE!] post_id={post_id}", flush=True)
+    return post_id
+
+
 def publish_fb_text_post(message: str) -> Optional[str]:
     """Publishes a high-engagement native Facebook Discussion / Debate Text Post."""
     pid, tok = _fb_creds()

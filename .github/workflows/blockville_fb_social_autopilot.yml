@@ -1,23 +1,27 @@
-name: WATCH BLOCK VILLE — Facebook Daily Engagement Autopilot (Comic Carousel & Viral Polls)
+name: WATCH BLOCK VILLE — Facebook-Only Teasers, Carousels & Viral Polls
 
 on:
-  # Triggered daily via cron-job.org once FB_PAGE_ID & FB_PAGE_ACCESS_TOKEN secrets are configured:
-  #   - mode='carousel' : 4-Slide 1080x1350 Season-Branded 3D Comic Dilemma Carousel
-  #   - mode='text'     : High-engagement Facebook Discussion / 'Would You Survive?' Poll
-  #   - mode='welcome'  : Official Launch Welcome Post + Season Showcase Carousel
+  # Triggered daily via cron-job.org (FACEBOOK ONLY — zero YouTube impact!):
+  #   - mode='teaser_short' : Countdown Suspense Poster ~2.5h BEFORE daily Short Reel (S1 EP02..∞)
+  #   - mode='teaser_movie' : Cinema Premiere Teaser Poster ~2h BEFORE tonight's 12-15m Full Movie
+  #   - mode='carousel'     : 4-Slide 1080x1350 Season-Branded 3D Comic Dilemma Carousel
+  #   - mode='text'         : Nightly Viral Debate Poll + Tomorrow's Episode Sneak Peek
+  #   - mode='welcome'      : Official Launch Welcome Post + Season Showcase Carousel
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Facebook engagement post type'
+        description: 'Facebook engagement or episode teaser post type'
         required: true
-        default: 'carousel'
+        default: 'teaser_short'
         type: choice
         options:
+          - 'teaser_short'
+          - 'teaser_movie'
           - 'carousel'
           - 'text'
           - 'welcome'
       dry_run:
-        description: 'Dry run only (generate slides/text without posting to Facebook)'
+        description: 'Dry run only (generate visuals/text without posting to Facebook)'
         required: false
         default: 'false'
         type: choice
@@ -29,7 +33,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: blockville-fb-social-${{ github.event.inputs.mode || 'carousel' }}
+  group: blockville-fb-social-${{ github.event.inputs.mode || 'teaser_short' }}
   cancel-in-progress: false
 
 jobs:
@@ -49,13 +53,13 @@ jobs:
       - name: Install dependencies
         run: pip install -q pillow requests
 
-      - name: Generate & Publish Watch Block Ville Facebook Engagement Post
+      - name: Generate & Publish Watch Block Ville Facebook Teaser / Post
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: |
-          ARGS="--mode ${{ github.event.inputs.mode || 'carousel' }}"
+          ARGS="--mode ${{ github.event.inputs.mode || 'teaser_short' }}"
           if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
             ARGS="$ARGS --dry-run"
           fi
