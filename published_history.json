@@ -1,5 +1,21 @@
 {
-  "used_ids": [],
-  "used_premises": [],
-  "episodes": []
+  "used_ids": [
+    "bv_credit_score_001"
+  ],
+  "used_premises": [
+    "bv_credit_score_001"
+  ],
+  "episodes": [
+    {
+      "episode_id": "bv_credit_score_001",
+      "title": "In Blockville, Your Credit Score Floats Over Your Head...",
+      "premise_key": "bv_credit_score_001",
+      "duration": 85.20833333333333,
+      "size_mb": 45.61,
+      "platform": "youtube_shorts_buffer",
+      "scheduled_utc": "2026-11-28T08:05:26Z",
+      "buffer_post_id": "6b0a8b44fe7140cdac9e6e22",
+      "created_utc": "2026-11-28T08:05:26Z"
+    }
+  ]
 }
