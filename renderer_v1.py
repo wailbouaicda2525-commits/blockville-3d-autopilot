@@ -50,6 +50,8 @@ def start_local_server(root_dir: Path):
 
 
 def _dims_for_aspect(aspect: str) -> tuple[int, int, int, int, str]:
+    if str(aspect) == "thumb_hd":
+        return 1280, 720, 1280, 720, "?mode=thumb_hd"
     if str(aspect) == "16:9":
         return 960, 540, 1920, 1080, "?mode=landscape"
     return 540, 960, 1080, 1920, ""
@@ -163,14 +165,15 @@ def _render_chunk(args):
 
 def capture_clean_thumbnail_shot(timeline_path: Path, out_jpg: Path, port: int = None) -> Path:
     """
-    Captures a 100% CLEAN, ZERO-SUBTITLE, ZERO-HUD 3D scene frame from the peak dramatic beat
-    of the episode so thumbnail_engine_v1.py can compose a razor-sharp Pixar/MrBeast miniature!
+    Captures a NATIVE FULL-BLEED 1280x720 ZERO-SUBTITLE, ZERO-HUD 3D scene frame from the peak dramatic beat
+    of the episode (even for 9:16 Shorts!) so thumbnail_engine_v1.py NEVER has vertical seams or blurred sidebars!
     """
     from playwright.sync_api import sync_playwright
 
     timeline = json.loads(timeline_path.read_text(encoding="utf-8"))
+    thumb_tl = dict(timeline)
+    thumb_tl["aspect"] = "thumb_hd"
     beats = timeline.get("beats") or []
-    # Pick highest-drama beat (prefer closeup/dramatic_zoom/red_alert/cash_rain/sky_pow in early beats!)
     pick_beat = beats[0] if beats else {"start": 0.5, "voice_end": 3.0}
     for b in beats[:6]:
         if b.get("camera") in ("closeup", "dramatic_zoom") or b.get("vfx") in ("red_alert", "cash_rain", "gold_rain", "comic_pow"):
@@ -183,7 +186,7 @@ def capture_clean_thumbnail_shot(timeline_path: Path, out_jpg: Path, port: int =
         own_server, port = start_local_server(BASE_DIR)
     try:
         with sync_playwright() as p:
-            browser, page = launch_browser_page(p, port, timeline)
+            browser, page = launch_browser_page(p, port, thumb_tl)
             try:
                 b64 = page.evaluate("([t, q]) => window.__captureAtTime(t, q, true)", [shot_t, 0.96])
                 out_jpg.parent.mkdir(parents=True, exist_ok=True)
@@ -193,7 +196,7 @@ def capture_clean_thumbnail_shot(timeline_path: Path, out_jpg: Path, port: int =
     finally:
         if own_server is not None:
             own_server.shutdown()
-    print(f"[THUMB-SHOT] Clean 3D frame captured @ t={shot_t:.2f}s -> {out_jpg.name}", flush=True)
+    print(f"[THUMB-SHOT 1280x720] Native full-bleed 3D frame @ t={shot_t:.2f}s -> {out_jpg.name}", flush=True)
     return out_jpg
 
 

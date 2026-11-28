@@ -28,11 +28,12 @@
 <script>
 (() => {
   const URLP = new URLSearchParams(window.location.search);
-  const IS_WIDE = URLP.get('mode') === 'landscape' || URLP.get('aspect') === '16:9';
+  const IS_THUMB_HD = URLP.get('mode') === 'thumb_hd';
+  const IS_WIDE = IS_THUMB_HD || URLP.get('mode') === 'landscape' || URLP.get('aspect') === '16:9';
   const W = IS_WIDE ? 1920 : 1080;
   const H = IS_WIDE ? 1080 : 1920;
-  const RW = IS_WIDE ? 960 : 540;
-  const RH = IS_WIDE ? 540 : 960;
+  const RW = IS_THUMB_HD ? 1280 : (IS_WIDE ? 960 : 540);
+  const RH = IS_THUMB_HD ? 720 : (IS_WIDE ? 540 : 960);
   const glCanvas = document.getElementById('glcanvas');
   const hudCanvas = document.getElementById('hudcanvas');
   glCanvas.width = RW; glCanvas.height = RH;
@@ -42,12 +43,12 @@
   const stageEl = document.getElementById('stage');
   stageEl.style.width = RW + 'px'; stageEl.style.height = RH + 'px';
   const ctx = hudCanvas.getContext('2d');
-  ctx.setTransform(0.5, 0, 0, 0.5, 0, 0);
+  ctx.setTransform(RW / W, 0, 0, RH / H, 0, 0);
 
   // --- THREE.JS TURBO SUNLIT TOY-VOXEL RENDERER ---
   const renderer = new THREE.WebGLRenderer({
     canvas: glCanvas,
-    antialias: false,
+    antialias: IS_THUMB_HD,
     preserveDrawingBuffer: false,
     powerPreference: 'high-performance',
   });

@@ -728,6 +728,7 @@ def generate_season_short(season: dict, slot: dict) -> dict:
     ep["ep_num"] = ep_num
     ep["season_title"] = season["title"]
     ep["brand_pill"] = season["brand_pill"]
+    ep["miniature_style"] = season.get("miniature_style", slot.get("miniature_style", "pixar_comic"))
     ep["world_theme"] = season.get("world_theme")
     ep["cast_palette"] = season.get("cast_palette")
     ep["playlist_title"] = slot["playlist_title"]

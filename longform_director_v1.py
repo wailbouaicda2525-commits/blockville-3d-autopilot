@@ -352,6 +352,7 @@ def generate_season_movie(season: dict, slot: dict) -> dict:
         "ep_num": ep_num,
         "season_title": season["title"],
         "brand_pill": season["brand_pill"],
+        "miniature_style": season.get("miniature_style", slot.get("miniature_style", "pixar_comic")),
         "world_theme": season.get("world_theme"),
         "cast_palette": season.get("cast_palette"),
         "playlist_title": slot["playlist_title"],

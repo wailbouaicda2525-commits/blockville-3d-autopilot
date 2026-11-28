@@ -88,6 +88,8 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             is_short=True, privacy=args.privacy, publish_at_utc=pub_at,
         )
         advance_season_progress(hist, mode="short", season_num=season["season_num"], ep_num=slot["ep_num"])
+        if res.get("playlist_id"):
+            hist.setdefault("season_playlists", {})[f"s{season['season_num']}_short"] = res["playlist_id"]
         hist.setdefault("used_ids", []).append(ep_id)
         hist.setdefault("episodes", []).append({
             "mode": "short",
@@ -149,6 +151,8 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
         is_short=False, privacy=args.privacy, publish_at_utc=None,
     )
     advance_season_progress(hist, mode="longform", season_num=season["season_num"], ep_num=slot["ep_num"])
+    if res.get("playlist_id"):
+        hist.setdefault("season_playlists", {})[f"s{season['season_num']}_longform"] = res["playlist_id"]
     hist.setdefault("used_longform", []).append(ep_id)
     hist.setdefault("episodes", []).append({
         "mode": "longform",

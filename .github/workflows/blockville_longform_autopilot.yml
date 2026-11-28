@@ -1,9 +1,9 @@
-name: BLOCKVILLE 3D — 12-15m Full HD Long-Form Movie Autopilot (Every 2 Days Direct YouTube API v3)
+name: BLOCKVILLE 3D — Daily 12-15m Full HD Long-Form Movie Autopilot (Direct YouTube API v3)
 
 on:
-  # Triggered every 2 days (Even days at 18:23 UTC = 19:23 Algeria / 1:23 PM EST US Peak) via cron-job.org
-  # Renders a 12-to-15 minute 16:9 1920x1080 5-Chapter 3D Animated Blockville Movie + Custom 16:9 Pixar Miniature
-  # and publishes directly to Watch block ville via YouTube Data API v3 with full YouTube Chapters!
+  # Triggered DAILY at 18:23 UTC (19:23 Algeria / 1:23 PM EST US Peak) via cron-job.org #8963890
+  # Renders a 12-to-15 minute 16:9 1920x1080 6-Chapter 3D Animated Movie + Season-Branded 16:9 Miniature
+  # and publishes directly to Watch block ville via YouTube Data API v3 + auto Season Playlist!
   workflow_dispatch:
     inputs:
       privacy:
@@ -75,15 +75,6 @@ jobs:
           fi
           python3 run_daily_blockville.py $ARGS
 
-      - name: Save published_history.json (conflict-safe)
+      - name: Save published_history.json (atomic smart-merge)
         if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
-        run: |
-          git config user.name "Blockville Autopilot"
-          git config user.email "autopilot@blockville.local"
-          git add published_history.json
-          if ! git diff --staged --quiet; then
-            git commit -m "chore(blockville): log published 12-15m Long-Form 3D Movie [skip ci]"
-            for i in 1 2 3 4; do
-              git pull --rebase origin main && git push && break || sleep 4
-            done
-          fi
+        run: python3 safe_push_history.py "chore(blockville): log published Daily 12-15m 3D Movie [skip ci]"

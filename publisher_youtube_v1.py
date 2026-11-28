@@ -135,12 +135,15 @@ def build_video_description(episode: dict, timeline: dict, is_short: bool = Fals
             lines.append(f"{_fmt_ts(ch['start'])} — {ch['title']}")
         lines.append("")
 
+    s_num = episode.get("season_num", 1)
+    ep_num = episode.get("ep_num", 1)
+    s_title = str(episode.get("season_title") or "Blockville: Crazy Laws").strip()
     lines.extend([
-        "Welcome to BLOCKVILLE 3D — original 3D animated stories about crazy town laws, sneaky loopholes, and instant karma!",
-        "🔔 Subscribe to Watch Block Ville for new 3D animated Shorts every day and full 3D movies every 2 days!",
+        f"🎬 SEASON {s_num}: {s_title} (Episode {ep_num}/28) — Original 3D Animated Anthology on Watch Block Ville!",
+        "🔔 Subscribe for brand-new 3D animated Shorts & Full 12–15 Min 3D Movies EVERY SINGLE DAY — plus a brand-new Season, world & cast every 28 episodes!",
         "",
     ])
-    tags = "#Blockville #3DAnimation #AnimatedStory #Comedy"
+    tags = f"#WatchBlockVille #Season{s_num} #3DAnimation #AnimatedStory #Comedy"
     if is_short:
         tags += " #Shorts #YouTubeShorts"
     lines.append(tags)
