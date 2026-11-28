@@ -1,39 +1,39 @@
 {
   "channel": "Watch block ville",
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-11-28T22:42:31Z",
+  "updated_utc": "2026-11-28T22:57:56Z",
   "videos_analyzed": 3,
   "top_winner": {
     "id": "JtxFrZSDv3o",
     "title": "In Blockville, Your Credit Score Floats Over Your Head... #Shorts",
     "views": 1247,
-    "views_per_day": 2048.9
+    "views_per_day": 2013.5
   },
-  "top_winner_summary": "الفيديو #1 \"In Blockville, Your Credit Score Floats Over Your Head...\" نجح بفضل الفكرة البصرية الجاذبة والهوك القوي في أول ثوانٍ.",
   "winning_hooks": [
-    "What if your credit score floated above you?",
-    "Watch this before your score drops!",
-    "You won’t believe how gravity taxes your money!"
+    "Start with a surprising visual hook",
+    "Pose a bold, curiosity‑driven question",
+    "Use a quirky metaphor that ties to Blockville lore"
   ],
   "winning_title_patterns": [
-    "How [Topic] Can Change Your [Benefit] in 60 Seconds",
-    "[Number] Secrets to [Outcome]",
-    "Watch This [Adjective] [Noun] Now"
+    "[Action] in Blockville: [Unexpected Result]",
+    "S1 EP##: [Exciting Event] #Shorts",
+    "Shorts: [Verb] Makes [Noun] [Outcome]"
   ],
   "winning_topics": [
-    "Credit score visual metaphors",
-    "Gravity tax humor",
-    "Blockville character challenges",
-    "Short-form financial myths"
+    "Credit score visual gimmicks",
+    "Gravity tax physics comedy",
+    "Blockville chaos scenarios",
+    "Milo’s space adventures"
   ],
   "avoid_patterns": [
-    "Long intros without hook",
-    "Clickbait unrelated titles"
+    "Generic clickbait without a clear Blockville tie",
+    "Overly long titles that hide the core hook"
   ],
   "next_week_angles": [
-    "S2 EP01: Credit Score Meteor Shower – Visualizing Debt Drop in 30 Seconds",
-    "S2 EP02: Gravity Tax Refund – Earn Money from Falling Objects",
-    "S2 EP03: Blockville Bank Heist – 30‑Second Strategy to Save"
+    "Short: A time‑loop tax glitch forces residents to relive the same day",
+    "Short: Blockville’s Wi‑Fi goes rogue and starts directing traffic",
+    "Long: A comedic deep‑dive on how credit scores shape everyday life in Blockville"
   ],
-  "prompt_injection": "Focus on vivid visual metaphors and a clear hook within the first three seconds. Keep titles concise, include numbers or questions, and align the story with financial concepts."
+  "prompt_injection": "Focus on punchy visual hooks, keep titles under 60 characters, and prioritize high‑energy short formats.",
+  "top_winner_summary": "الفيديو الفائز هو \"In Blockville, Your Credit Score Floats Over Your Head... #Shorts\" لأنه يجذب المشاهدين بصريًا ويقدم فكرة فريدة وممتعة."
 }
