@@ -217,6 +217,12 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
         workers=args.workers, chunk_frames=args.chunk_frames, clean_shot_out=clean_shot,
     )
     generate_blockville_miniature(clean_shot, ep, mini_path, aspect="16:9")
+    try:
+        from PIL import Image as _PILImg
+        if mini_path.exists():
+            _PILImg.open(mini_path).convert("RGB").save(mini_path, "JPEG", quality=93, optimize=True, progressive=True, dpi=(500, 500))
+    except Exception:
+        pass
 
     if args.dry_run:
         print(f"[DRY-RUN MOVIE] S{season['season_num']} EP{slot['ep_num']:02d} | {mp4_path.name} ({info['duration']/60:.2f}m) | Playlist='{slot['playlist_title']}'", flush=True)
@@ -251,6 +257,16 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
         "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     })
     _save_history(str(hist_path), hist)
+    try:
+        from v30_apex_engine import on_longform_published
+        _segs = [(float(c.get("start_sec", 0)), float(c.get("end_sec", c.get("start_sec", 0) + 30)), str(c.get("title", ""))) for c in (timeline.get("chapters") or [])]
+        on_longform_published(
+            brand="watch_block_ville", video_id=res["video_id"], mp4_path=str(mp4_path), thumb_path=str(mini_path),
+            title=res["title"], summary=str(ep.get("premise", ep.get("logline", ""))), total_dur_sec=float(info["duration"]),
+            timed_segments=_segs, privacy=args.privacy, upload_wave1_teaser=True,
+        )
+    except Exception as _v30e:
+        print(f"[V30 APEX HOOK WARN] {_v30e}", flush=True)
 
     msg = (
         f"🎬🔥 <b>SEASON {season['season_num']} EP {slot['ep_num']:02d}/28 — FULL 3D MOVIE LIVE!</b>\n"

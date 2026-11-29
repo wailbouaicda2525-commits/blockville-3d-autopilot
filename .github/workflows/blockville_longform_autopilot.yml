@@ -117,3 +117,15 @@ jobs:
           else:
               print(f"[FINALE CHECK] Latest longform is S{s_num} EP{ep_num:02d}/28 — Complete Movie triggers ONLY after EP 28/28.")
           PY
+
+      - name: Commit V30+ Apex State (A/B/C Thumbs & Teaser Queue)
+        if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
+        run: |
+          git config user.name "V30 Apex Studio Bot"
+          git config user.email "v30@blockville.local"
+          [ -d state ] && git add state/ || true
+          if ! git diff --staged --quiet; then
+            git commit -m "👑 V30+ Apex Long-Form state sync [skip ci]"
+            git pull --rebase --autostash origin main || true
+            git push
+          fi
