@@ -10,6 +10,7 @@ BLOCKVILLE 3D AUTOPILOT — publisher_youtube_v1.py
 """
 import datetime as dt
 import os
+import random
 import re
 import secrets
 import time
@@ -66,7 +67,7 @@ def generate_us_peak_publish_slots(count: int, start_hour_et: int = 11, start_mi
         base_date = now_et.date() + dt.timedelta(days=day_offset)
         base_et = dt.datetime(base_date.year, base_date.month, base_date.day, start_hour_et, start_minute_et, 0, tzinfo=us_tz)
         for k in range(3):
-            cand_utc = (base_et + dt.timedelta(hours=gap_hours * k)).astimezone(dt.timezone.utc)
+            cand_utc = (base_et + dt.timedelta(hours=gap_hours * k, minutes=random.randint(0, 7), seconds=random.randint(5, 54))).astimezone(dt.timezone.utc)
             if cand_utc >= min_future:
                 slots.append(cand_utc)
                 if len(slots) >= max(1, count):
