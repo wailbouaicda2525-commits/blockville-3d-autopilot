@@ -440,6 +440,19 @@ def generate_blockville_miniature(
 
     else:
         # =====================================================================
+        # V40 IDEA-1 TOP-BAR SHOCK REVEAL 16:9 (0% Action Covered, 500 DPI!)
+        # =====================================================================
+        try:
+            from thumbnail_v40_idea1 import render_idea1_thumbnail
+            render_idea1_thumbnail(
+                clean_shot_path, top_line, pop_line, out_jpg,
+                left_color=(255, 232, 42), box_bg=(224, 24, 24), scrim_alpha=0.54, color_boost=1.22,
+            )
+            print(f'[MINIATURE 16:9 V40-IDEA1] {out_jpg.name} | {top_line} [{pop_line}] (500 DPI)', flush=True)
+            return out_jpg
+        except Exception as _wbv_exc:
+            print(f'[MINIATURE 16:9 V40 WARN] {_wbv_exc}', flush=True)
+        # =====================================================================
         # RECALCULATED YOUTUBE LONG-FORM 16:9 FULL MOVIE POSTER (1280x720)
         #   - Hero framed on Right, Massive Season-Styled Typography on Left (x=48..690)
         #   - Bottom-Right (x=1040..1280, y=625..720) 100% CLEAR for YT Duration Badge!
