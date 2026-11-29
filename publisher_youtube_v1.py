@@ -41,26 +41,37 @@ def _fmt_ts(sec: float) -> str:
     return f"{h}:{m:02d}:{r:02d}" if h else f"{m:02d}:{r:02d}"
 
 
-def generate_us_peak_publish_slots(count: int, min_gap_minutes: int = 195) -> List[dt.datetime]:
+def generate_us_peak_publish_slots(count: int, start_hour_et: int = 11, start_minute_et: int = 30, gap_hours: int = 4) -> List[dt.datetime]:
     """
-    Generates `count` unpredictable US Peak UTC publish timestamps (spaced 3.2h-5h apart)
-    for direct YouTube API `publishAt` scheduling — zero robotic clock patterns!
+    Generates `count` exact US Eastern (America/New_York) publish timestamps spaced `gap_hours` (4h) apart,
+    starting at 11:30 AM US Eastern:
+      - Slot 1: 11:30 AM ET (16:30 UTC / 17:30 DZ in winter EST)
+      - Slot 2: 03:30 PM ET (20:30 UTC / 21:30 DZ in winter EST)
+      - Slot 3: 07:30 PM ET (00:30 UTC+1d / 01:30 DZ in winter EST)
+    Automatically handles EST/EDT and guarantees every returned slot is at least 15 minutes in the future.
     """
-    now = dt.datetime.now(dt.timezone.utc)
-    if count <= 1:
-        return [now]
-    earliest = now + dt.timedelta(minutes=18 + secrets.randbelow(32))
+    try:
+        from zoneinfo import ZoneInfo
+        us_tz = ZoneInfo("America/New_York")
+    except Exception:
+        us_tz = dt.timezone(dt.timedelta(hours=-5))
+
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    now_et = now_utc.astimezone(us_tz)
+    min_future = now_utc + dt.timedelta(minutes=15)
+
+    # Build candidate 4-hour slots starting at 11:30 AM ET today and rolling smoothly to tomorrow if needed
     slots: List[dt.datetime] = []
-    for i in range(count):
-        if i == 0:
-            cand = earliest
-        else:
-            cand = slots[-1] + dt.timedelta(
-                minutes=min_gap_minutes + secrets.randbelow(85),
-                seconds=secrets.randbelow(55),
-            )
-        slots.append(cand)
-    return slots
+    for day_offset in (0, 1, 2):
+        base_date = now_et.date() + dt.timedelta(days=day_offset)
+        base_et = dt.datetime(base_date.year, base_date.month, base_date.day, start_hour_et, start_minute_et, 0, tzinfo=us_tz)
+        for k in range(3):
+            cand_utc = (base_et + dt.timedelta(hours=gap_hours * k)).astimezone(dt.timezone.utc)
+            if cand_utc >= min_future:
+                slots.append(cand_utc)
+                if len(slots) >= max(1, count):
+                    return slots
+    return slots[: max(1, count)]
 
 
 def build_youtube_client():

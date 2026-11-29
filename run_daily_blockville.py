@@ -146,7 +146,7 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
         extract_vertical_reel_cover_9x16(mini_path, mini_9x16_path)
         _prepend_frame0_miniature(mp4_path, mini_9x16_path, fps=args.fps, hold_sec=0.35)
 
-        pub_at = None if (args.share_now or i == 0) else slots[i]
+        pub_at = None if args.share_now else (slots[i] if slots[i] > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5) else None)
         if args.dry_run:
             print(f"[DRY-RUN SHORT] S{season['season_num']} EP{slot['ep_num']:02d} | {mp4_path.name} ({info['duration']:.1f}s) | Playlist='{slot['playlist_title']}'", flush=True)
             summary.append(f"• [DRY-RUN] S{season['season_num']} EP{slot['ep_num']:02d}: {ep['title']}")
