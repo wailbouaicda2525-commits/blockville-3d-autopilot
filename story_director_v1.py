@@ -743,16 +743,16 @@ def generate_season_short(season: dict, slot: dict) -> dict:
     return ep
 
 
-if __name__ == "__main__":
-    ep = generate_next_episode("/tmp/test_hist.json", force_vault=True)
-    words = sum(len(b["text"].split()) for b in ep["beats"])
-    print(f"TEST EPISODE: {ep['episode_id']} | beats={len(ep['beats'])} | words={words}")
-    print(build_tiktok_caption(ep))
-
-
 def _empire_v30_boost() -> str:
     try:
         from empire_brain_core import get_brain_prompt_boost
         return get_brain_prompt_boost()
     except Exception:
         return ""
+
+
+if __name__ == "__main__":
+    ep = generate_next_episode("/tmp/test_hist.json", force_vault=True)
+    words = sum(len(b["text"].split()) for b in ep["beats"])
+    print(f"TEST EPISODE: {ep['episode_id']} | beats={len(ep['beats'])} | words={words}")
+    print(build_tiktok_caption(ep))
