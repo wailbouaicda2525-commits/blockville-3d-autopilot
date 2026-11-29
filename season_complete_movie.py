@@ -11,7 +11,7 @@ spanning the ENTIRE Season N saga (Episodes 1-28) + an exclusive Grand Finale Ep
   - Auto-merges all 24 clickable YouTube chapters across the full ~50-minute runtime
   - Custom Cinema-Gold "SEASON N COMPLETE MOVIE" 1280x720 Miniature
   - Auto-localized in 8 global languages (via publisher_youtube_v1 -> yt_multilang_seo)
-  - Cross-posted to Facebook Watch + added to Season N Playlist + Telegram alert
+  - Added to Season N Playlist + Telegram alert; Facebook remains Reels-only
 """
 
 from __future__ import annotations
@@ -35,7 +35,6 @@ from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode, find_ffmpeg
 from thumbnail_engine_v1 import generate_blockville_miniature
 from publisher_youtube_v1 import upload_video_to_youtube
-from publisher_facebook_v1 import upload_fb_long_video
 
 
 def _load_history(path: Path) -> dict:
@@ -321,10 +320,7 @@ def run_season_complete_movie(
     )
 
     fb_vid_id = ""
-    try:
-        fb_vid_id = upload_fb_long_video(mp4_path=final_mp4, episode=master_ep, thumb_path=mini_path) or ""
-    except Exception as fe:
-        print(f"[FB COMPLETE MOVIE] Non-fatal cross-post warning: {fe}", flush=True)
+    print("[FACEBOOK REELS-ONLY] Full-season movie cross-post is disabled by owner policy.", flush=True)
 
     hist.setdefault("season_complete_movies", {})[key] = {
         "season_num": season_num,
@@ -342,7 +338,7 @@ def run_season_complete_movie(
     msg = (
         f"🏆🎬🔥 <b>SEASON {season_num} COMPLETE MOVIE IS LIVE!</b>\n"
         f"✅ <b>{res['title']}</b> ({total_min:.0f} min · Full HD 1080p · {len(merged_chapters)} Chapters)\n"
-        f"🌍 Auto-localized in 8 Languages + Cross-posted to Facebook Watch!\n"
+        f"🌍 Auto-localized in 8 Languages • Facebook remains Reels-only!\n"
         f"🔗 {res['url']}"
     )
     print(f"\n{msg}\n", flush=True)

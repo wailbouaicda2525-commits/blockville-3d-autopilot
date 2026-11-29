@@ -1,0 +1,150 @@
+name: WATCH BLOCK VILLE — Facebook Reels ONLY (Owner-Approved Warm-Up 1->2->3/Day)
+
+on:
+  schedule:
+    # Independent Facebook pointer; YouTube is never cross-posted.
+    # Universal cautious warm-up anchored 2026-11-30:
+    #   Days 1-7   (Nov 30-Dec 06): 1 Reel/day at 15:05 UTC (16:05 Algeria)
+    #   Days 8-14  (Dec 07-Dec 13): 2 Reels/day at 15:05 & 22:05 UTC
+    #   Day 15+    (Dec 14 onward): 3 Reels/day at 11:05, 15:05 & 22:05 UTC maximum
+    - cron: '5 11 * * *'
+    - cron: '5 15 * * *'
+    - cron: '5 22 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Manual dispatch is QA-only; render without publishing'
+        required: false
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blockville-facebook-reels-warmup
+  cancel-in-progress: false
+
+jobs:
+  publish_facebook_reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Evaluate owner-approved Facebook Reels warm-up gate
+        id: warmup
+        shell: python3 {0}
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE_EXPR: ${{ github.event.schedule || '' }}
+          DRY_FLAG: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          import datetime as dt
+          import os
+
+          event = os.environ.get('EVENT_NAME', '')
+          schedule = os.environ.get('SCHEDULE_EXPR', '')
+          dry = os.environ.get('DRY_FLAG', 'false').lower() == 'true'
+          now = dt.datetime.now(dt.timezone.utc)
+          today = now.date()
+          anchor = dt.date(2026, 11, 30)
+          slot = {
+              '5 11 * * *': '11:05',
+              '5 15 * * *': '15:05',
+              '5 22 * * *': '22:05',
+          }.get(schedule, 'manual')
+          delta = (today - anchor).days
+          run_now = False
+          cap = 0
+
+          if event != 'schedule':
+              run_now = dry
+              slot = 'dry-run'
+              phase = 'MANUAL QA DRY-RUN' if dry else 'HOLD — manual live dispatch is disabled; scheduled warm-up only'
+          elif delta < 0:
+              phase = f'HOLD — Facebook warm-up begins {anchor.isoformat()}'
+          else:
+              day = delta + 1
+              if day <= 7:
+                  allowed = {'15:05'}
+                  cap = 1
+                  phase = f'Stage 1 cautious warm-up (Day {day}/7 — 1 Reel/day)'
+              elif day <= 14:
+                  allowed = {'15:05', '22:05'}
+                  cap = 2
+                  phase = f'Stage 2 cautious warm-up (Day {day}/14 — 2 Reels/day)'
+              else:
+                  allowed = {'11:05', '15:05', '22:05'}
+                  cap = 3
+                  phase = f'Stage 3 capped cruise (Day {day} — 3 Reels/day maximum)'
+              run_now = slot in allowed
+
+          print(f'[FB REELS WARM-UP] {today} UTC={now:%H:%M} slot={slot} | {phase} -> run={run_now}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f"run={str(run_now).lower()}\n")
+              out.write(f"slot={slot}\n")
+              out.write(f"cap={cap}\n")
+              out.write(f"phase={phase}\n")
+
+      - name: Human anti-bot random timing jitter (90s-420s)
+        if: steps.warmup.outputs.run == 'true' && github.event.inputs.dry_run != 'true'
+        shell: python3 {0}
+        run: |
+          import random, time
+          delay = random.randint(90, 420)
+          print(f'[HUMAN JITTER] Sleeping {delay}s ({delay/60:.1f} min)...', flush=True)
+          time.sleep(delay)
+
+      - name: Checkout repository
+        if: steps.warmup.outputs.run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        if: steps.warmup.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install FFmpeg, Python dependencies and Chromium
+        if: steps.warmup.outputs.run == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --upgrade pip
+          pip install -q -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Generate and publish one Facebook Reel only
+        if: steps.warmup.outputs.run == 'true'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FACEBOOK_REELS_PUBLISH_ENABLED: 'true'
+          FACEBOOK_REELS_APPROVAL_TOKEN: 'OWNER-APPROVED-FACEBOOK-REELS-WARMUP-2026-11-30'
+          FACEBOOK_REELS_FIRST_DATE_UTC: '2026-11-30'
+          FB_WARMUP_SLOT: ${{ steps.warmup.outputs.slot }}
+          FB_WARMUP_DAILY_CAP: ${{ steps.warmup.outputs.cap }}
+        run: |
+          DRY=""
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            DRY="--dry-run"
+          fi
+          python3 run_daily_blockville.py --mode short --count 1 --workers 3 --fps 24 --facebook-only $DRY
+
+      - name: Persist independent Facebook Reel pointer and history
+        if: steps.warmup.outputs.run == 'true' && github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name "Blockville Facebook Reels Bot"
+          git config user.email "bot@blockville.local"
+          git add state/facebook_reels_history.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(blockville): log Facebook Reels warm-up slot [skip ci]"
+            git pull --rebase --autostash origin main
+            git push origin main
+          fi

@@ -1,0 +1,63 @@
+{
+  "policy": {
+    "format": "facebook_reels_only",
+    "first_publish_date_utc": "2026-11-30",
+    "warmup": {
+      "days_1_7": 1,
+      "days_8_14": 2,
+      "day_15_plus": 3,
+      "maximum_per_day": 3
+    }
+  },
+  "season_progress": {
+    "short_season": 1,
+    "short_ep_index": 6,
+    "movie_season": 1,
+    "movie_ep_index": 1
+  },
+  "used_ids": [
+    "ep02_gravity_tax",
+    "ep03_mandatory_tip",
+    "ep04_sleep_tax",
+    "ep05_wifi_currency"
+  ],
+  "episodes": [
+    {
+      "mode": "facebook_reel",
+      "date": "2026-11-28",
+      "season_num": 1,
+      "ep_num": 2,
+      "episode_id": "ep02_gravity_tax",
+      "fb_reel_id": "2243387490391335",
+      "imported_from_existing_history": true
+    },
+    {
+      "mode": "facebook_reel",
+      "date": "2026-11-29",
+      "season_num": 1,
+      "ep_num": 3,
+      "episode_id": "ep03_mandatory_tip",
+      "fb_reel_id": "1686814470129843",
+      "imported_from_existing_history": true
+    },
+    {
+      "mode": "facebook_reel",
+      "date": "2026-11-29",
+      "season_num": 1,
+      "ep_num": 4,
+      "episode_id": "ep04_sleep_tax",
+      "fb_reel_id": "1947455316240600",
+      "imported_from_existing_history": true
+    },
+    {
+      "mode": "facebook_reel",
+      "date": "2026-11-29",
+      "season_num": 1,
+      "ep_num": 5,
+      "episode_id": "ep05_wifi_currency",
+      "fb_reel_id": "1531841329005546",
+      "imported_from_existing_history": true
+    }
+  ],
+  "custom_seasons": {}
+}

@@ -1,12 +1,9 @@
 #!/usr/bin/env python3
 """
 BLOCKVILLE 3D ANTHOLOGY AUTOPILOT — publisher_facebook_v1.py
-100% Direct Meta Graph API v24.0 Publisher ($0/mo, ZERO Buffer needed!) for `Watch Block Ville`:
-Supports ALL 4 Facebook Content Monetization formats natively from GitHub Actions:
-  1) Facebook Reels (9:16 MP4 -> /{page_id}/video_reels 3-phase rupload + custom cover)
-  2) Facebook Long-Form Watch Movies (16:9 12-15m MP4 -> chunked graph-video resumable upload + custom 16:9 thumb)
-  3) Facebook 4-Slide Portrait Photo Carousels (1080x1350 4:5 cards -> /{page_id}/photos + /feed)
-  4) Facebook Viral Engagement Discussion / Poll Posts (/{page_id}/feed)
+Direct Meta Graph API v24.0 publisher for Watch Block Ville.
+Owner policy: scheduled Facebook Reels warm-up only. Long-form videos, photos,
+carousels, and text posts remain hard-blocked even though legacy helpers are retained.
 """
 import json
 import os
@@ -19,6 +16,17 @@ import requests
 GRAPH_VER = "v24.0"
 GRAPH_URL = f"https://graph.facebook.com/{GRAPH_VER}"
 GRAPH_VIDEO_URL = f"https://graph-video.facebook.com/{GRAPH_VER}"
+FB_REELS_UNLOCK_TOKEN = "OWNER-APPROVED-FACEBOOK-REELS-WARMUP-2026-11-30"
+
+
+def _assert_facebook_reels_policy(*, reel: bool, surface: str) -> None:
+    """Fail closed: owner authorized only the scheduled Facebook Reels warm-up."""
+    flag = os.environ.get("FACEBOOK_REELS_PUBLISH_ENABLED", "0").strip().lower()
+    token = os.environ.get("FACEBOOK_REELS_APPROVAL_TOKEN", "").strip()
+    if not reel:
+        raise RuntimeError(f"[FACEBOOK REELS-ONLY POLICY] {surface} is disabled; only Reels may publish")
+    if flag not in {"1", "true", "yes", "on"} or token != FB_REELS_UNLOCK_TOKEN:
+        raise RuntimeError(f"[FACEBOOK REELS LOCK] {surface} is blocked outside the owner-approved warm-up workflow")
 
 
 def _fb_creds() -> tuple[str, str]:
@@ -62,7 +70,8 @@ def _build_fb_caption(episode: dict, is_reel: bool = True) -> str:
 
 
 def upload_fb_reel(mp4_path: str | Path, episode: dict, thumb_path: Optional[str | Path] = None) -> Optional[str]:
-    """Uploads a 9:16 Short directly as a native Facebook Reel via 3-phase rupload."""
+    """Uploads a 9:16 video only from the owner-approved Facebook Reels warm-up."""
+    _assert_facebook_reels_policy(reel=True, surface="Facebook Reel upload")
     pid, tok = _fb_creds()
     if not (pid and tok):
         print("[FB REEL] Skipped (FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN secrets not set yet)", flush=True)
@@ -137,7 +146,8 @@ def upload_fb_long_video(
     episode: dict,
     thumb_path: Optional[str | Path] = None,
 ) -> Optional[str]:
-    """Uploads a 12-15m 16:9 Full 3D Movie to Facebook Watch via chunked resumable upload + custom thumbnail."""
+    """Facebook long-form is intentionally blocked by the Reels-only policy."""
+    _assert_facebook_reels_policy(reel=False, surface="Facebook long-form video upload")
     pid, tok = _fb_creds()
     if not (pid and tok):
         print("[FB LONG VIDEO] Skipped (FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN secrets not set yet)", flush=True)
@@ -218,7 +228,8 @@ def upload_fb_long_video(
 
 
 def publish_fb_carousel(image_paths: List[str | Path], caption: str) -> Optional[str]:
-    """Publishes a multi-photo 4-slide Facebook Carousel via unpublished /photos + /feed attached_media."""
+    """Disabled: the page is governed by the Facebook Reels-only warm-up."""
+    _assert_facebook_reels_policy(reel=False, surface="Facebook carousel post")
     pid, tok = _fb_creds()
     if not (pid and tok):
         print("[FB CAROUSEL] Skipped (FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN secrets not set yet)", flush=True)
@@ -248,7 +259,8 @@ def publish_fb_carousel(image_paths: List[str | Path], caption: str) -> Optional
 
 
 def publish_fb_photo_post(image_path: str | Path, caption: str) -> Optional[str]:
-    """Publishes a single high-impact 1080x1350 Photo Poster directly to the Facebook Page feed."""
+    """Disabled: the page is governed by the Facebook Reels-only warm-up."""
+    _assert_facebook_reels_policy(reel=False, surface="Facebook photo post")
     pid, tok = _fb_creds()
     if not (pid and tok):
         print("[FB PHOTO] Skipped (FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN secrets not set yet)", flush=True)
@@ -268,7 +280,8 @@ def publish_fb_photo_post(image_path: str | Path, caption: str) -> Optional[str]
 
 
 def publish_fb_text_post(message: str) -> Optional[str]:
-    """Publishes a high-engagement native Facebook Discussion / Debate Text Post."""
+    """Disabled: the page is governed by the Facebook Reels-only warm-up."""
+    _assert_facebook_reels_policy(reel=False, surface="Facebook text post")
     pid, tok = _fb_creds()
     if not (pid and tok):
         print("[FB TEXT] Skipped (FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN secrets not set yet)", flush=True)

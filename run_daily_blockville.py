@@ -40,7 +40,7 @@ from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode
 from thumbnail_engine_v1 import generate_blockville_miniature, extract_vertical_reel_cover_9x16
 from publisher_youtube_v1 import generate_us_peak_publish_slots, upload_video_to_youtube
-from publisher_facebook_v1 import upload_fb_reel, upload_fb_long_video
+from publisher_facebook_v1 import upload_fb_reel
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -157,13 +157,7 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             is_short=True, privacy=args.privacy, publish_at_utc=pub_at,
         )
         fb_reel_id = ""
-        if args.youtube_only:
-            print("[YOUTUBE-ONLY] Facebook Reel cross-post skipped; Facebook keeps its independent cadence.", flush=True)
-        else:
-            try:
-                fb_reel_id = upload_fb_reel(mp4_path=mp4_path, episode=ep, thumb_path=mini_9x16_path) or ""
-            except Exception as fe:
-                print(f"[FB REEL] Non-fatal cross-post warning: {fe}", flush=True)
+        print("[FACEBOOK ISOLATED] YouTube never cross-posts; Facebook Reels use their own warm-up pointer and schedule.", flush=True)
         advance_season_progress(hist, mode="short", season_num=season["season_num"], ep_num=slot["ep_num"])
         if res.get("playlist_id"):
             hist.setdefault("season_playlists", {})[f"s{season['season_num']}_short"] = res["playlist_id"]
@@ -191,6 +185,90 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
     msg = "\n".join(summary)
     print(f"\n{msg}\n", flush=True)
     send_telegram(msg)
+
+
+def run_facebook_reel(args, hist_path: Path, out_dir: Path) -> None:
+    """Generate exactly one Reel using Facebook's independent season pointer and warm-up ledger."""
+    hist = _load_history(str(hist_path))
+    now = dt.datetime.now(dt.timezone.utc)
+    first_date = os.environ.get("FACEBOOK_REELS_FIRST_DATE_UTC", "2026-11-30").strip()
+    try:
+        first_day = dt.date.fromisoformat(first_date)
+    except ValueError as exc:
+        raise RuntimeError(f"Invalid FACEBOOK_REELS_FIRST_DATE_UTC={first_date!r}") from exc
+    if not args.dry_run and now.date() < first_day:
+        raise RuntimeError(f"[FB WARM-UP HOLD] First publication date is {first_day}; today is {now.date()}")
+
+    slot_name = os.environ.get("FB_WARMUP_SLOT", "").strip()
+    try:
+        daily_cap = max(0, int(os.environ.get("FB_WARMUP_DAILY_CAP", "0") or 0))
+    except ValueError:
+        daily_cap = 0
+    today = now.strftime("%Y-%m-%d")
+    today_rows = [e for e in hist.get("episodes", []) if e.get("date") == today]
+    if not args.dry_run and slot_name and any(e.get("warmup_slot") == slot_name for e in today_rows):
+        print(f"[FB WARM-UP GUARD] Slot {slot_name} already published today — clean no-op.", flush=True)
+        return
+    if not args.dry_run and daily_cap and len(today_rows) >= daily_cap:
+        print(f"[FB WARM-UP GUARD] Daily cap {daily_cap} already reached — clean no-op.", flush=True)
+        return
+
+    season, slot = get_next_season_episode(hist, mode="short")
+    print(
+        f"\n{'='*64}\n[FACEBOOK REEL] SEASON {season['season_num']} ({season['title']}) — EP {slot['ep_num']:02d}/28\n{'='*64}",
+        flush=True,
+    )
+    ep = generate_season_short(season, slot)
+    ep["next_ep_teaser"] = _build_next_episode_teaser(hist, "short", season["season_num"], slot["ep_num"])
+    ep_id = ep["episode_id"]
+    ts = now.strftime("%Y%m%d_%H%M%S")
+    ep_dir = out_dir / f"facebook_reel_s{season['season_num']}e{slot['ep_num']:02d}_{ts}"
+    ep_dir.mkdir(parents=True, exist_ok=True)
+
+    tl_path, m4a_path, timeline = build_episode_audio(
+        ep, str(ep_dir), fps=args.fps, aspect="9:16", min_dur=62.5
+    )
+    mp4_path = ep_dir / f"{ep_id}_facebook_reel_{ts}.mp4"
+    cover_path = ep_dir / f"{ep_id}_rawcover.jpg"
+    clean_shot = ep_dir / f"{ep_id}_cleanshot.jpg"
+    mini_path = ep_dir / f"{ep_id}_miniature_9x16safe.jpg"
+    info = render_episode(
+        Path(tl_path), Path(m4a_path), mp4_path, cover_path,
+        workers=args.workers, chunk_frames=args.chunk_frames, clean_shot_out=clean_shot,
+    )
+    generate_blockville_miniature(clean_shot, ep, mini_path, aspect="9:16")
+    mini_9x16_path = ep_dir / f"{ep_id}_miniature_1080x1920_reel.jpg"
+    extract_vertical_reel_cover_9x16(mini_path, mini_9x16_path)
+    _prepend_frame0_miniature(mp4_path, mini_9x16_path, fps=args.fps, hold_sec=0.35)
+
+    if args.dry_run:
+        print(f"[DRY-RUN FACEBOOK REEL] S{season['season_num']} EP{slot['ep_num']:02d} | {mp4_path.name} ({info['duration']:.1f}s)", flush=True)
+        return
+
+    fb_reel_id = upload_fb_reel(mp4_path=mp4_path, episode=ep, thumb_path=mini_9x16_path)
+    if not fb_reel_id:
+        raise RuntimeError("Facebook Reel upload returned no video id; Facebook pointer will not advance")
+
+    advance_season_progress(hist, mode="short", season_num=season["season_num"], ep_num=slot["ep_num"])
+    hist.setdefault("used_ids", []).append(ep_id)
+    hist.setdefault("episodes", []).append({
+        "mode": "facebook_reel",
+        "date": today,
+        "warmup_slot": slot_name,
+        "season_num": season["season_num"],
+        "ep_num": slot["ep_num"],
+        "episode_id": ep_id,
+        "title": ep.get("title", ""),
+        "fb_reel_id": str(fb_reel_id),
+        "duration": info["duration"],
+        "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    })
+    _save_history(str(hist_path), hist)
+    send_telegram(
+        f"🎬 <b>WATCH BLOCK VILLE — Facebook Reel LIVE!</b>\n"
+        f"S{season['season_num']} EP{slot['ep_num']:02d}: {ep.get('title', ep_id)}\n"
+        f"FB Reel ID: <code>{fb_reel_id}</code> | slot={slot_name}"
+    )
 
 
 def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
@@ -236,10 +314,7 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
         is_short=False, privacy=args.privacy, publish_at_utc=None,
     )
     fb_vid_id = ""
-    try:
-        fb_vid_id = upload_fb_long_video(mp4_path=mp4_path, episode=ep, thumb_path=mini_path) or ""
-    except Exception as fe:
-        print(f"[FB LONG VIDEO] Non-fatal cross-post warning: {fe}", flush=True)
+    print("[FACEBOOK REELS-ONLY] Long-form cross-post is disabled by owner policy.", flush=True)
     advance_season_progress(hist, mode="longform", season_num=season["season_num"], ep_num=slot["ep_num"])
     if res.get("playlist_id"):
         hist.setdefault("season_playlists", {})[f"s{season['season_num']}_longform"] = res["playlist_id"]
@@ -291,7 +366,8 @@ def main():
     ap.add_argument("--episode-id", default="")
     ap.add_argument("--force-vault", action="store_true")
     ap.add_argument("--share-now", action="store_true")
-    ap.add_argument("--youtube-only", action="store_true", help="Skip Facebook cross-posting; use the independent Facebook cadence")
+    ap.add_argument("--youtube-only", action="store_true", help="Legacy explicit isolation flag; YouTube is always isolated from Facebook")
+    ap.add_argument("--facebook-only", action="store_true", help="Publish through the independent Facebook Reels warm-up only")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--out-dir", default="/tmp/blockville_out")
     args = ap.parse_args()
@@ -300,7 +376,14 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     hist_path = BASE_DIR / "published_history.json"
 
-    if args.mode == "longform":
+    if args.facebook_only and args.youtube_only:
+        raise SystemExit("Choose only one isolation mode: --facebook-only or --youtube-only")
+    if args.facebook_only and args.mode != "short":
+        raise SystemExit("--facebook-only supports Reels/short mode only")
+
+    if args.facebook_only:
+        run_facebook_reel(args, BASE_DIR / "state" / "facebook_reels_history.json", out_dir)
+    elif args.mode == "longform":
         run_longform_movie(args, hist_path, out_dir)
     else:
         run_short_batch(args, hist_path, out_dir)
