@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-11-29T08:30:41Z",
+  "updated_utc": "2026-11-29T09:35:57Z",
   "source_short_id": "JtxFrZSDv3o",
   "source_short_title": "In Blockville, Your Credit Score Floats Over Your Head... #Shorts",
   "source_short_views": 1258,
-  "source_short_vpd": 1236.9,
+  "source_short_vpd": 1184.1,
   "consumed": false,
-  "wiki_or_topic_keyword": "Social credit system",
-  "expanded_angle": "We trace the real-world origins of social credit systems and how they inspired Blockville's floating score mechanic, examining the psychological and societal impacts of visible financial reputation. Then we dissect Milo's loophole, exploring whether gamified loopholes can actually subvert or reinforce systemic inequality.",
-  "cold_open_12s_script": "Imagine your credit score hovering like a neon halo—visible to everyone, dictating every door you can open. In Blockville, a single glitch drops it to negative one million. Will you survive?",
+  "wiki_or_topic_keyword": "Floating Credit Score",
+  "expanded_angle": "Explore how Blockville's literal floating credit scores create a visible hierarchy that dictates every citizen's access to resources, and examine Milo's legal loophole that could rewrite the entire system. We'll interview economists, sociologists, and the mayor to reveal the real-world parallels of credit scoring and social stratification.",
+  "cold_open_12s_script": "Imagine your credit score hovering like a neon billboard above your head—watch as Blockville's residents scramble, panic, and celebrate when mine plummets to negative one million!",
   "titles_abc": [
-    "Blockville's Floating Credit Score: Survival or Doom?",
-    "Negative One Million Credit Score Shakes Blockville",
-    "The Milo Loophole: Outsmarting Blockville's Credit Chaos"
+    "When Credit Scores Float: Blockville's Crazy Economy",
+    "The Hidden Cost of a Floating Credit Score in Blockville",
+    "Milo's Loophole: Surviving Negative One Million in Blockville"
   ],
-  "bridge_comment_for_short": "Want to see if Milo's loophole can save you? Watch the full story here: {LONG_URL}"
+  "bridge_comment_for_short": "Want to see if Milo's loophole can save a citizen with a -1,000,000 score? Dive into the full story here: {LONG_URL}"
 }
