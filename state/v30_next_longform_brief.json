@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-11-29T09:37:15Z",
+  "updated_utc": "2026-11-29T09:38:33Z",
   "source_short_id": "JtxFrZSDv3o",
   "source_short_title": "In Blockville, Your Credit Score Floats Over Your Head... #Shorts",
-  "source_short_views": 1257,
-  "source_short_vpd": 1182.2,
+  "source_short_views": 1258,
+  "source_short_vpd": 1182.1,
   "consumed": false,
   "wiki_or_topic_keyword": "Credit Score Visualization",
-  "expanded_angle": "Explore how visualizing credit scores as floating halos in Blockville reflects societal pressure and the psychological impact of financial status, while dissecting Milo's controversial loophole that lets citizens game the system. We'll interview economists, psychologists, and the creators to reveal the real-world parallels of digital credit tracking and its dystopian potential.",
-  "cold_open_12s_script": "Imagine walking down the street and your credit score glows above your head—bright green for riches, dark red for debt—then watch as mine plummets to a shocking NEGATIVE ONE MILLION. Welcome to Blockville, where money literally follows you.",
+  "expanded_angle": "Explore how visualizing financial health as floating scores could reshape societal behavior, mental health, and economic inequality, while dissecting the psychological impact of seeing wealth literally hover above you. We’ll also investigate Milo's controversial loophole, its legal gray area, and the mayor’s crackdown, revealing what such a system says about surveillance capitalism and personal agency.",
+  "cold_open_12s_script": "Imagine your credit score glowing like a neon halo—except yours just plunged into negative one million. In Blockville, numbers aren’t just data; they’re destiny. Stay tuned to see if Milo’s loophole can save you from a floating financial death sentence.",
   "titles_abc": [
-    "When Credit Scores Float Over Your Head: Blockville Exposed",
-    "The Hidden Cost of Visual Credit in Blockville",
-    "Milo's Loophole: Surviving a Negative One Million Score"
+    "When Credit Scores Float: Blockville's Dystopian Economy",
+    "Milo's Loophole vs. The Mayor: Surviving Negative One Million",
+    "Floating Scores, Real Consequences: Inside Blockville"
   ],
-  "bridge_comment_for_short": "Want to know how Milo pulls off that insane credit hack? Dive into the full story now! {LONG_URL}"
+  "bridge_comment_for_short": "Want to see if Milo’s loophole can rescue a -1,000,000 credit score? Watch the full deep dive here: {LONG_URL}"
 }
