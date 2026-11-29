@@ -157,10 +157,13 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             is_short=True, privacy=args.privacy, publish_at_utc=pub_at,
         )
         fb_reel_id = ""
-        try:
-            fb_reel_id = upload_fb_reel(mp4_path=mp4_path, episode=ep, thumb_path=mini_9x16_path) or ""
-        except Exception as fe:
-            print(f"[FB REEL] Non-fatal cross-post warning: {fe}", flush=True)
+        if args.youtube_only:
+            print("[YOUTUBE-ONLY] Facebook Reel cross-post skipped; Facebook keeps its independent cadence.", flush=True)
+        else:
+            try:
+                fb_reel_id = upload_fb_reel(mp4_path=mp4_path, episode=ep, thumb_path=mini_9x16_path) or ""
+            except Exception as fe:
+                print(f"[FB REEL] Non-fatal cross-post warning: {fe}", flush=True)
         advance_season_progress(hist, mode="short", season_num=season["season_num"], ep_num=slot["ep_num"])
         if res.get("playlist_id"):
             hist.setdefault("season_playlists", {})[f"s{season['season_num']}_short"] = res["playlist_id"]
@@ -288,6 +291,7 @@ def main():
     ap.add_argument("--episode-id", default="")
     ap.add_argument("--force-vault", action="store_true")
     ap.add_argument("--share-now", action="store_true")
+    ap.add_argument("--youtube-only", action="store_true", help="Skip Facebook cross-posting; use the independent Facebook cadence")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--out-dir", default="/tmp/blockville_out")
     args = ap.parse_args()

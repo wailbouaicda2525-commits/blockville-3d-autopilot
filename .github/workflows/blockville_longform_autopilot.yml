@@ -60,13 +60,13 @@ jobs:
           elif warm_path.exists():
               state = json.loads(warm_path.read_text())
               try:
-                  anchor = dt.datetime.fromisoformat(str(state['reset_anchor_utc']).replace('Z', '+00:00')).date()
-                  day_num = (dt.datetime.now(dt.timezone.utc).date() - anchor).days
+                  first_day = dt.date.fromisoformat(str(state['first_publish_date_utc']))
+                  publish_day = (dt.datetime.now(dt.timezone.utc).date() - first_day).days + 1
               except Exception:
-                  phase = 'HOLD — invalid warm-up anchor'
+                  phase = 'HOLD — invalid first-publish date'
               else:
-                  allow = day_num >= 10
-                  phase = f"{'ALLOW' if allow else 'HOLD'} — warm-up day {day_num}; long-form unlocks on day 10"
+                  allow = publish_day >= 10
+                  phase = f"{'ALLOW' if allow else 'HOLD'} — Shorts warm-up day {publish_day}; long-form unlocks on day 10"
           print(f'[WBV LONG-FORM WARM-UP GATE] {phase}')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
               out.write(f"allow={'true' if allow else 'false'}\n")

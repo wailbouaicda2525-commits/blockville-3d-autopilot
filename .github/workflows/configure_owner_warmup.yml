@@ -1,0 +1,83 @@
+name: One-Time — Configure Owner-Approved WBV YouTube Restart
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Must equal ARM-EP4-TOMORROW'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  configure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set runner-relative first publish date and rewind Shorts pointer to S1 EP04
+        env:
+          CONFIRM: ${{ github.event.inputs.confirm }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os
+          from pathlib import Path
+          if os.environ.get('CONFIRM') != 'ARM-EP4-TOMORROW':
+              raise SystemExit('Owner confirmation mismatch')
+
+          now = dt.datetime.now(dt.timezone.utc)
+          first_day = now.date() + dt.timedelta(days=1)
+          pending_path = Path('state/pending_youtube_deletions.json')
+          pending = json.loads(pending_path.read_text()) if pending_path.exists() else {}
+          pending.update({
+              'pending': False,
+              'completed_utc': now.strftime('%Y-%m-%dT%H:%M:%SZ'),
+              'completed_by': 'owner_manual_youtube_studio',
+              'blocked_by': None,
+              'retry_policy': None
+          })
+          pending_path.parent.mkdir(parents=True, exist_ok=True)
+          pending_path.write_text(json.dumps(pending, indent=2) + '\n')
+
+          warm = {
+              'configured_utc': now.strftime('%Y-%m-%dT%H:%M:%SZ'),
+              'first_publish_date_utc': first_day.isoformat(),
+              'owner_instruction': 'Exactly one YouTube Short per day for the first three days; S1 EP04 publishes first',
+              'shorts_ramp': {
+                  'days_1_3': '1/day',
+                  'days_4_10': '1/day stabilization',
+                  'days_11_20': '2/day measured scale',
+                  'day_21_plus': '3/day full cruise'
+              },
+              'longform_hold': 'Hold until Shorts warm-up day 10',
+              'youtube_only': True,
+              'first_episode': {'season': 1, 'episode': 4, 'episode_id': 'ep04_sleep_tax'}
+          }
+          Path('state/youtube_warmup.json').write_text(json.dumps(warm, indent=2) + '\n')
+
+          hist_path = Path('published_history.json')
+          hist = json.loads(hist_path.read_text())
+          progress = hist.setdefault('season_progress', {})
+          progress['short_season'] = 1
+          progress['short_ep_index'] = 4
+          deleted = {'QztHUGic0NM', 'OCucdIvSBWA'}
+          for row in hist.get('episodes') or []:
+              if row.get('video_id') in deleted:
+                  row['youtube_deleted'] = True
+                  row['youtube_deleted_utc'] = now.strftime('%Y-%m-%dT%H:%M:%SZ')
+                  row['youtube_delete_reason'] = 'Owner manually deleted during YouTube warm-up reset'
+          hist_path.write_text(json.dumps(hist, indent=2) + '\n')
+          print(f'[WBV RESTART ARMED] first_publish_date_utc={first_day} first_episode=S1 EP04 count=1')
+          PY
+
+      - name: Commit owner-approved restart state
+        run: |
+          git config user.name "Watch Block Ville Warm-Up Bot"
+          git config user.email "warmup@blockville.local"
+          git add state/pending_youtube_deletions.json state/youtube_warmup.json published_history.json
+          git commit -m "chore: arm owner-approved WBV warm-up with S1 EP04 first [skip ci]"
+          git pull --rebase origin main
+          git push
