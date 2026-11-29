@@ -1,4 +1,4 @@
-name: BLOCKVILLE 3D — YouTube Shorts Auto-Scale Autopilot (1->2->3/Day Direct YouTube API v3)
+name: BLOCKVILLE 3D — Pure Shorts Autopilot (3 Shorts/Day Direct YouTube API v3)
 
 on:
   # Triggered daily at 14:17 UTC (15:17 Algeria) via cron-job.org #8962968 with count='auto'
@@ -49,7 +49,7 @@ concurrency:
 jobs:
   publish-blockville-shorts:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 90
     steps:
       - name: Evaluate BLOCKVILLE 30-Day Auto-Scale Schedule
         id: scale
@@ -67,15 +67,8 @@ jobs:
               cnt = max(1, min(3, int(req)))
               phase = f"MANUAL OVERRIDE (count={cnt})"
           else:
-              if day_num <= 6:
-                  cnt = 1
-                  phase = f"Phase 1 Safe Launch (Day {day_num}/6 — Nov 28-Dec 4: 1 Short/day)"
-              elif day_num <= 20:
-                  cnt = 2
-                  phase = f"Phase 2 Momentum Ramp (Day {day_num}/20 — Dec 5-Dec 18: 2 Shorts/day)"
-              else:
-                  cnt = 3
-                  phase = f"Phase 3 Full Cruise (Day {day_num} — Dec 19+: 3 Shorts/day)"
+              cnt = 3
+              phase = f"PURE SHORTS MODE (Day {day_num} — 3 Shorts/day spaced across US Peak via publishAt!)"
 
           print(f"[BLOCKVILLE SHORTS AUTO-SCALE] Date={today} | {phase} -> count={cnt}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
