@@ -1,15 +1,18 @@
-name: BLOCKVILLE 3D — Pure Shorts Autopilot (3 Shorts/Day Direct YouTube API v3)
+name: BLOCKVILLE 3D — YouTube Shorts Warm-Up (0→1/2d→1→2→3/Day)
 
 on:
-  # Triggered daily at 14:17 UTC (15:17 Algeria) via cron-job.org #8962968 with count='auto'
-  # AUTOMATIC 30-DAY GROWTH RAMP FOR WATCH BLOCK VILLE (anchor: 2026-11-28):
-  #   - Days 0-6   (Nov 28 - Dec 04): 1 Short/day  (Direct YouTube API + Custom 9:16-Safe Miniature!)
-  #   - Days 7-20  (Dec 05 - Dec 18): 2 Shorts/day (Ep #1 LIVE + Ep #2 scheduled US Peak via publishAt)
-  #   - Day  21+   (Dec 19+):         3 Shorts/day FULL CRUISE (90 Shorts/month!)
+  # Triggered daily at 14:17 UTC via cron-job.org with count='auto'.
+  # Reset anchor is written only after the owner-confirmed cleanup succeeds.
+  # Automatic fail-closed ramp:
+  #   - Days 0-2:   0 Shorts/day (72-hour clean cooldown)
+  #   - Days 3-9:   1 Short every 2 days
+  #   - Days 10-17: 1 Short/day
+  #   - Days 18-27: 2 Shorts/day
+  #   - Day 28+:    3 Shorts/day full cruise
   workflow_dispatch:
     inputs:
       count:
-        description: "Publish mode: 'auto' (1->2->3/day Auto-Scale) or manual '1'..'3'"
+        description: "Publish mode: 'auto' (safe 0→1/2d→1→2→3 ramp) or owner manual '1'..'3'"
         required: false
         default: 'auto'
         type: choice
@@ -51,31 +54,66 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - name: Evaluate BLOCKVILLE 30-Day Auto-Scale Schedule
+      - name: Checkout repository and warm-up policy state
+        uses: actions/checkout@v4
+
+      - name: Evaluate fail-closed BLOCKVILLE YouTube warm-up schedule
         id: scale
         shell: python3 {0}
         env:
           REQ_COUNT: ${{ github.event.inputs.count || 'auto' }}
         run: |
-          import os, datetime
+          import datetime as dt, json, os
+          from pathlib import Path
+
           req = (os.environ.get("REQ_COUNT") or "auto").strip().lower()
-          today = datetime.datetime.now(datetime.timezone.utc).date()
-          anchor = datetime.date(2026, 11, 28)
-          day_num = max(0, (today - anchor).days)
+          today = dt.datetime.now(dt.timezone.utc).date()
+          pending_path = Path("state/pending_youtube_deletions.json")
+          warm_path = Path("state/youtube_warmup.json")
+          pending = json.loads(pending_path.read_text()) if pending_path.exists() else {}
 
-          if req != "auto" and req.isdigit():
-              cnt = max(1, min(3, int(req)))
-              phase = f"MANUAL OVERRIDE (count={cnt})"
+          if pending.get("pending"):
+              cnt = 0
+              phase = "HOLD — owner-confirmed cleanup waiting for YouTube quota reset"
+          elif not warm_path.exists():
+              cnt = 0
+              phase = "HOLD — no verified post-cleanup warm-up anchor"
           else:
-              cnt = 3
-              phase = f"PURE SHORTS MODE (Day {day_num} — 3 Shorts/day spaced across US Peak via publishAt!)"
+              state = json.loads(warm_path.read_text())
+              anchor_raw = str(state.get("reset_anchor_utc") or "")
+              try:
+                  anchor = dt.datetime.fromisoformat(anchor_raw.replace("Z", "+00:00")).date()
+              except Exception:
+                  cnt = 0
+                  phase = "HOLD — invalid warm-up anchor"
+              else:
+                  day_num = (today - anchor).days
+                  if req != "auto" and req.isdigit():
+                      cnt = max(1, min(3, int(req)))
+                      phase = f"OWNER MANUAL OVERRIDE (Day {day_num}, count={cnt})"
+                  elif day_num < 3:
+                      cnt = 0
+                      phase = f"Phase 0 clean cooldown (Day {day_num}/2)"
+                  elif day_num <= 9:
+                      cnt = 1 if day_num % 2 == 1 else 0
+                      phase = f"Phase 1 gentle discovery (Day {day_num}: 1 Short every 2 days)"
+                  elif day_num <= 17:
+                      cnt = 1
+                      phase = f"Phase 2 steady discovery (Day {day_num}: 1 Short/day)"
+                  elif day_num <= 27:
+                      cnt = 2
+                      phase = f"Phase 3 measured scale (Day {day_num}: 2 Shorts/day)"
+                  else:
+                      cnt = 3
+                      phase = f"Phase 4 full cruise (Day {day_num}: 3 Shorts/day)"
 
-          print(f"[BLOCKVILLE SHORTS AUTO-SCALE] Date={today} | {phase} -> count={cnt}")
+          print(f"[BLOCKVILLE YOUTUBE WARM-UP] Date={today} | {phase} -> count={cnt}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write(f"count={cnt}\n")
               out.write(f"phase={phase}\n")
 
       - name: Human Anti-Bot Random Timing Jitter (60s-360s)
+        if: steps.scale.outputs.count != '0'
         shell: python3 {0}
         env:
           DRY_FLAG: ${{ github.event.inputs.dry_run || 'false' }}
@@ -88,16 +126,15 @@ jobs:
               print(f'[HUMAN JITTER] Organic anti-bot delay: sleeping {d}s ({d/60:.1f} min)...', flush=True)
               time.sleep(d)
 
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
       - name: Set up Python 3.11
+        if: steps.scale.outputs.count != '0'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
       - name: Install FFmpeg, Python dependencies & Chromium for 3D WebGL Render
+        if: steps.scale.outputs.count != '0'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q --upgrade pip
@@ -105,6 +142,7 @@ jobs:
           playwright install chromium --with-deps
 
       - name: Render & Upload BLOCKVILLE 3D Short(s) + Custom 9:16-Safe Miniature via YouTube API v3
+        if: steps.scale.outputs.count != '0'
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
@@ -129,6 +167,6 @@ jobs:
           python3 run_daily_blockville.py $ARGS
 
       - name: Save published_history.json (atomic smart-merge)
-        if: ${{ (github.event.inputs.dry_run || 'false') != 'true' }}
+        if: ${{ steps.scale.outputs.count != '0' && (github.event.inputs.dry_run || 'false') != 'true' }}
         run: |
           python3 safe_push_history.py "chore(blockville): log published YouTube Short [skip ci]"

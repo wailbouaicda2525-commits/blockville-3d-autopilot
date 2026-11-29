@@ -1,14 +1,19 @@
-name: Emergency — Delete Confirmed Watch Block Ville YouTube Videos
+name: Emergency — Complete Pending Watch Block Ville YouTube Cleanup
 
 on:
+  # YouTube Data API quota normally resets at midnight Pacific time.
+  schedule:
+    - cron: '17 08 * * *'
   workflow_dispatch:
     inputs:
       video_ids:
-        description: 'Comma-separated YouTube video IDs'
-        required: true
+        description: 'Optional comma-separated IDs; blank uses the pending cleanup record'
+        required: false
+        default: ''
       confirm:
-        description: 'Must equal DELETE'
-        required: true
+        description: 'Must equal DELETE for a manual dispatch'
+        required: false
+        default: 'DELETE'
 
 permissions:
   contents: write
@@ -25,32 +30,55 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Resolve owner-confirmed pending cleanup
+        id: pending
+        shell: python3 {0}
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_IDS: ${{ github.event.inputs.video_ids || '' }}
+          INPUT_CONFIRM: ${{ github.event.inputs.confirm || '' }}
+        run: |
+          import json, os
+          from pathlib import Path
+
+          p = Path('state/pending_youtube_deletions.json')
+          state = json.loads(p.read_text()) if p.exists() else {}
+          event = os.environ.get('EVENT_NAME', '')
+          raw = os.environ.get('INPUT_IDS', '').strip()
+          if event == 'workflow_dispatch' and os.environ.get('INPUT_CONFIRM') != 'DELETE':
+              raise SystemExit('Refusing destructive action: confirm must equal DELETE')
+          ids = [x.strip() for x in raw.split(',') if x.strip()] if raw else list(state.get('video_ids') or [])
+          should_run = bool(state.get('pending')) and 0 < len(ids) <= 2
+          print(f'[PENDING CLEANUP] event={event} pending={state.get("pending")} ids={ids} should_run={should_run}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f"should_run={'true' if should_run else 'false'}\n")
+              out.write(f"video_ids={','.join(ids)}\n")
+
       - name: Set up Python
+        if: steps.pending.outputs.should_run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install YouTube API dependencies
+        if: steps.pending.outputs.should_run == 'true'
         run: pip install -q google-api-python-client google-auth google-auth-httplib2
 
       - name: Verify ownership and permanently delete only confirmed video IDs
+        if: steps.pending.outputs.should_run == 'true'
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          VIDEO_IDS: ${{ github.event.inputs.video_ids }}
-          CONFIRM: ${{ github.event.inputs.confirm }}
+          VIDEO_IDS: ${{ steps.pending.outputs.video_ids }}
         run: |
           python3 - <<'PY'
           import os
           from publisher_youtube_v1 import build_youtube_client
 
-          if os.environ.get('CONFIRM') != 'DELETE':
-              raise SystemExit('Refusing destructive action: confirm must equal DELETE')
           ids = [x.strip() for x in os.environ.get('VIDEO_IDS', '').split(',') if x.strip()]
           if not ids or len(ids) > 2:
               raise SystemExit(f'Refusing destructive action: expected 1-2 IDs, got {len(ids)}')
-
           yt = build_youtube_client()
           mine = yt.channels().list(part='id,snippet', mine=True).execute().get('items', [])
           if len(mine) != 1:
@@ -72,16 +100,35 @@ jobs:
               print(f'[PERMANENTLY DELETED] {vid}')
           PY
 
-      - name: Record a fresh YouTube warm-up reset anchor
+      - name: Record cleanup completion and fresh warm-up anchor
+        if: steps.pending.outputs.should_run == 'true'
         env:
-          VIDEO_IDS: ${{ github.event.inputs.video_ids }}
+          VIDEO_IDS: ${{ steps.pending.outputs.video_ids }}
         run: |
           python3 - <<'PY'
           import datetime as dt, json, os
           from pathlib import Path
           now = dt.datetime.now(dt.timezone.utc)
           ids = [x.strip() for x in os.environ['VIDEO_IDS'].split(',') if x.strip()]
-          state = {
+          pending_path = Path('state/pending_youtube_deletions.json')
+          pending = json.loads(pending_path.read_text())
+          pending.update({
+              'pending': False,
+              'completed_utc': now.strftime('%Y-%m-%dT%H:%M:%SZ'),
+              'blocked_by': None,
+              'retry_policy': None
+          })
+          pending_path.write_text(json.dumps(pending, indent=2) + '\n')
+          hist_path = Path('published_history.json')
+          if hist_path.exists():
+              hist = json.loads(hist_path.read_text())
+              for row in hist.get('episodes') or []:
+                  if row.get('video_id') in ids:
+                      row['youtube_deleted'] = True
+                      row['youtube_deleted_utc'] = now.strftime('%Y-%m-%dT%H:%M:%SZ')
+                      row['youtube_delete_reason'] = 'Owner-confirmed reset after zero-view same-day upload'
+              hist_path.write_text(json.dumps(hist, indent=2) + '\n')
+          warm = {
               'reset_anchor_utc': now.strftime('%Y-%m-%dT%H:%M:%SZ'),
               'deleted_video_ids': ids,
               'reason': 'Owner-requested YouTube reset after two zero-view Shorts',
@@ -91,20 +138,19 @@ jobs:
                   'days_10_17': '1/day',
                   'days_18_27': '2/day',
                   'day_28_plus': '3/day'
-              },
-              'longform_hold': 'No automated long-form during Shorts warm-up'
+              }
           }
           p = Path('state/youtube_warmup.json')
-          p.parent.mkdir(parents=True, exist_ok=True)
-          p.write_text(json.dumps(state, indent=2) + '\n', encoding='utf-8')
-          print(f'[WARM-UP RESET] {p} anchor={state["reset_anchor_utc"]}')
+          p.write_text(json.dumps(warm, indent=2) + '\n')
+          print(f'[WARM-UP RESET] anchor={warm["reset_anchor_utc"]}')
           PY
 
-      - name: Commit warm-up reset record
+      - name: Commit cleanup completion and warm-up reset
+        if: steps.pending.outputs.should_run == 'true'
         run: |
           git config user.name "Watch Block Ville Reset Bot"
           git config user.email "reset@blockville.local"
-          git add state/youtube_warmup.json
-          git commit -m "chore: reset WBV YouTube warm-up after owner-confirmed deletions [skip ci]"
+          git add state/pending_youtube_deletions.json state/youtube_warmup.json published_history.json
+          git commit -m "chore: complete owner-confirmed WBV YouTube reset [skip ci]"
           git pull --rebase origin main
           git push
