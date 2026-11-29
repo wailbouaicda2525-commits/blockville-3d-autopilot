@@ -1158,7 +1158,7 @@ def _apply_variant(yt, video_id: str, new_title: str, thumb_rel_path: str) -> bo
         }
         try:
             import seo_v10_core
-            _v10_tags, _ = seo_v10_core.build_yt_v10_tag_stack(new_title, _V10_BRAND_TAGS.get("behind_the_curtain", []), sn.get("tags") or [], 480)
+            _v10_tags, _ = seo_v10_core.build_yt_v10_tag_stack(new_title, _V10_BRAND_TAGS.get("watch_block_ville", []), sn.get("tags") or [], 480)
             if _v10_tags:
                 body["snippet"]["tags"] = _v10_tags
             elif sn.get("tags"):
