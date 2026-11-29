@@ -1,0 +1,18 @@
+{
+  "configured_utc": "2026-11-29T21:49:21Z",
+  "first_publish_date_utc": "2026-11-30",
+  "owner_instruction": "Exactly one YouTube Short per day for the first three days; S1 EP04 publishes first",
+  "shorts_ramp": {
+    "days_1_3": "1/day",
+    "days_4_10": "1/day stabilization",
+    "days_11_20": "2/day measured scale",
+    "day_21_plus": "3/day full cruise"
+  },
+  "longform_hold": "Hold until Shorts warm-up day 10",
+  "youtube_only": true,
+  "first_episode": {
+    "season": 1,
+    "episode": 4,
+    "episode_id": "ep04_sleep_tax"
+  }
+}

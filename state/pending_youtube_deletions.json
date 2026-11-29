@@ -1,14 +1,16 @@
 {
-  "pending": true,
+  "pending": false,
   "video_ids": [
     "QztHUGic0NM",
     "OCucdIvSBWA"
   ],
   "titles": [
-    "S1 EP04: Sleep Tax Zombies! Blockville’s Crazy Dream Meter #Shorts",
-    "S1 EP05: Wi‑Fi Bars vs Dollar Ban! Milo's Crazy Cash Crisis #Shorts"
+    "S1 EP04: Sleep Tax Zombies! Blockville\u2019s Crazy Dream Meter #Shorts",
+    "S1 EP05: Wi\u2011Fi Bars vs Dollar Ban! Milo's Crazy Cash Crisis #Shorts"
   ],
   "reason": "Owner explicitly confirmed permanent deletion of the latest two Watch Block Ville YouTube uploads",
-  "blocked_by": "YouTube Data API daily quota exhausted",
-  "retry_policy": "Scheduled cleanup retries after the next quota reset; all automatic WBV YouTube Shorts uploads remain held until success"
+  "blocked_by": null,
+  "retry_policy": null,
+  "completed_utc": "2026-11-29T21:49:21Z",
+  "completed_by": "owner_manual_youtube_studio"
 }
