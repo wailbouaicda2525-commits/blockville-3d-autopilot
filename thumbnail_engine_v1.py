@@ -345,6 +345,17 @@ def generate_blockville_miniature(
     brand_movie = _clean_words(f"{brand_short} • FULL MOVIE")[:28]
 
     if aspect == "9:16":
+        # V40 IDEA-1 DUAL-SAFE SHORTS TOP-BAR SHOCK REVEAL (500 DPI, 0% Character Covered!)
+        try:
+            from thumbnail_v40_idea1 import render_idea1_shorts_thumbnail
+            render_idea1_shorts_thumbnail(
+                clean_shot_path, top_line, pop_line, out_jpg,
+                left_color=(255, 232, 42), box_bg=(224, 24, 24), scrim_alpha=0.58, color_boost=1.22,
+            )
+            print(f"[MINIATURE 9:16 V40-IDEA1] {out_jpg.name} | {top_line} [{pop_line}] (500 DPI)", flush=True)
+            return out_jpg
+        except Exception as _wbv_se:
+            print(f"[MINIATURE 9:16 V40 WARN] {_wbv_se}", flush=True)
         # =====================================================================
         # RECALCULATED YOUTUBE SHORTS UNIVERSAL DUAL-SAFE 1280x720 MINIATURE
         # Verified directly against BOTH Android Mobile (3:5 = 432x720) AND
