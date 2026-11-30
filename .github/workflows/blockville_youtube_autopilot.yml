@@ -3,7 +3,7 @@ name: WATCH BLOCK VILLE — YouTube Shorts Permanent 2/Day
 on:
   # Triggered once daily at 14:17 UTC by cron-job.org.
   # Permanent owner policy: exactly 2 YouTube Shorts/day, indefinitely.
-  # Both Shorts are uploaded in one run and scheduled about four hours apart
+  # Both Shorts are uploaded in one run and scheduled exactly eight hours apart
   # inside US daytime/peak windows. Long-form publishing is disabled.
   workflow_dispatch:
     inputs:

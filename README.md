@@ -6,9 +6,10 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
 - **Exactly 2 YouTube Shorts per day, indefinitely.**
 - Shorts only: the long-form and complete-season movie workflows are disabled and also fail closed in workflow code.
 - Each vertical Short runs at least 62.5 seconds and receives a professional 9:16 frame-zero miniature.
-- The two daily Shorts are scheduled roughly four hours apart in US daytime/peak windows, with small organic timing variation.
-- YouTube is isolated from the independent Facebook Reels workflow.
-- Story progression continues across seasons, so the daily system has no finite campaign end date.
+- The two daily Shorts are scheduled exactly eight hours apart in US daytime/peak windows, with one shared organic timing shift.
+- Facebook also publishes exactly **2 Reels/day**, permanently, on independent slots eight hours apart.
+- YouTube and Facebook keep separate history pointers and never cross-post.
+- Story progression continues across seasons, so both daily systems have no finite campaign end date.
 
 ## Original IP and cast
 - **Hero:** `MILO` (crimson/white American varsity letterman jacket, backward teal cap, cheek band-aid, expressive cartoon eyes).
@@ -24,4 +25,4 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
 6. `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (optional status reports)
 
 ## Scheduling authority
-The workflow `.github/workflows/blockville_youtube_autopilot.yml` is invoked once daily through **cron-job.org** using GitHub `workflow_dispatch` with `count=2`. One run renders and uploads both Shorts, while YouTube `publishAt` keeps their public release times separated.
+The YouTube workflow is invoked once daily through **cron-job.org** using GitHub `workflow_dispatch` with `count=2`; one run uploads both Shorts and YouTube `publishAt` keeps them eight hours apart. The Facebook workflow is invoked at `15:05` and `23:05 UTC`, publishing one isolated Reel per run for the same permanent two-per-day, eight-hour policy.

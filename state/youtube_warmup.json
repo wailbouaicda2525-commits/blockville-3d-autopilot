@@ -5,7 +5,7 @@
     "daily_count": 2,
     "duration": "indefinite",
     "format": "YouTube Shorts only",
-    "spacing": "approximately four hours apart in US daytime/peak windows",
+    "spacing": "eight hours apart in US daytime/peak windows with one shared daily timing shift",
     "trigger_authority": "cron-job.org via GitHub workflow_dispatch"
   },
   "longform_policy": "disabled permanently; Shorts only",

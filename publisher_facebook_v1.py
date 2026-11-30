@@ -2,8 +2,8 @@
 """
 BLOCKVILLE 3D ANTHOLOGY AUTOPILOT — publisher_facebook_v1.py
 Direct Meta Graph API v24.0 publisher for Watch Block Ville.
-Owner policy: scheduled Facebook Reels warm-up only. Long-form videos, photos,
-carousels, and text posts remain hard-blocked even though legacy helpers are retained.
+Owner policy: exactly two scheduled Facebook Reels per day, eight hours apart,
+indefinitely. Long-form videos, photos, carousels, and text posts remain hard-blocked.
 """
 import json
 import os
@@ -16,17 +16,17 @@ import requests
 GRAPH_VER = "v24.0"
 GRAPH_URL = f"https://graph.facebook.com/{GRAPH_VER}"
 GRAPH_VIDEO_URL = f"https://graph-video.facebook.com/{GRAPH_VER}"
-FB_REELS_UNLOCK_TOKEN = "OWNER-APPROVED-FACEBOOK-REELS-WARMUP-2026-11-30"
+FB_REELS_UNLOCK_TOKEN = "OWNER-APPROVED-FACEBOOK-REELS-PERMANENT-2-DAY-8H"
 
 
 def _assert_facebook_reels_policy(*, reel: bool, surface: str) -> None:
-    """Fail closed: owner authorized only the scheduled Facebook Reels warm-up."""
+    """Fail closed: owner authorized only the permanent scheduled Reels workflow."""
     flag = os.environ.get("FACEBOOK_REELS_PUBLISH_ENABLED", "0").strip().lower()
     token = os.environ.get("FACEBOOK_REELS_APPROVAL_TOKEN", "").strip()
     if not reel:
         raise RuntimeError(f"[FACEBOOK REELS-ONLY POLICY] {surface} is disabled; only Reels may publish")
     if flag not in {"1", "true", "yes", "on"} or token != FB_REELS_UNLOCK_TOKEN:
-        raise RuntimeError(f"[FACEBOOK REELS LOCK] {surface} is blocked outside the owner-approved warm-up workflow")
+        raise RuntimeError(f"[FACEBOOK REELS LOCK] {surface} is blocked outside the owner-approved permanent workflow")
 
 
 def _fb_creds() -> tuple[str, str]:
@@ -64,13 +64,13 @@ def _build_fb_caption(episode: dict, is_reel: bool = True) -> str:
         f"🎬 S{s_num} EP{ep_num:02d} ({s_title}) — {kind}\n\n"
         f"{hook}\n\n"
         f"👇 {debate}\n"
-        f"🔔 Follow Watch Block Ville for new 3D episodes & full movies EVERY DAY!\n\n"
+        f"🔔 Follow Watch Block Ville for two new original 3D Reels every day!\n\n"
         f"{tags}"
     )[:2050]
 
 
 def upload_fb_reel(mp4_path: str | Path, episode: dict, thumb_path: Optional[str | Path] = None) -> Optional[str]:
-    """Uploads a 9:16 video only from the owner-approved Facebook Reels warm-up."""
+    """Uploads one 9:16 Reel only from the owner-approved permanent workflow."""
     _assert_facebook_reels_policy(reel=True, surface="Facebook Reel upload")
     pid, tok = _fb_creds()
     if not (pid and tok):
