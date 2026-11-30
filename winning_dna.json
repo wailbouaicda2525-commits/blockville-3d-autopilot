@@ -1,39 +1,39 @@
 {
   "channel": "Watch block ville",
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-11-28T22:57:56Z",
+  "updated_utc": "2026-11-30T02:27:02Z",
   "videos_analyzed": 3,
   "top_winner": {
-    "id": "JtxFrZSDv3o",
-    "title": "In Blockville, Your Credit Score Floats Over Your Head... #Shorts",
-    "views": 1247,
-    "views_per_day": 2013.5
+    "id": "AO9cu6pWQGw",
+    "title": "S1 EP03: Blocking Doors Costs 500% TIP?! 😱 #Shorts",
+    "views": 1037,
+    "views_per_day": 2063.8
   },
   "winning_hooks": [
-    "Start with a surprising visual hook",
-    "Pose a bold, curiosity‑driven question",
-    "Use a quirky metaphor that ties to Blockville lore"
+    "What if you could...",
+    "Watch this before...",
+    "The secret behind..."
   ],
   "winning_title_patterns": [
-    "[Action] in Blockville: [Unexpected Result]",
-    "S1 EP##: [Exciting Event] #Shorts",
-    "Shorts: [Verb] Makes [Noun] [Outcome]"
+    "How [X] Can Change Your [Y] in 60 Seconds",
+    "[Number] Shocking Ways to [Verb] in [Topic]",
+    "Why [Topic] Is Actually [Surprising]"
   ],
   "winning_topics": [
-    "Credit score visual gimmicks",
-    "Gravity tax physics comedy",
-    "Blockville chaos scenarios",
-    "Milo’s space adventures"
+    "Creative building hacks in Blockville",
+    "Funny physics glitches",
+    "Credit score jokes",
+    "Door blocking challenges"
   ],
   "avoid_patterns": [
-    "Generic clickbait without a clear Blockville tie",
-    "Overly long titles that hide the core hook"
+    "Clickbait unrelated titles",
+    "Overly long descriptions"
   ],
   "next_week_angles": [
-    "Short: A time‑loop tax glitch forces residents to relive the same day",
-    "Short: Blockville’s Wi‑Fi goes rogue and starts directing traffic",
-    "Long: A comedic deep‑dive on how credit scores shape everyday life in Blockville"
+    "Explore the 'Gravity Refund' tax twist in a short episode",
+    "Show how floating credit scores affect gameplay in a 60‑second clip",
+    "Challenge: Build a door that costs 0% to block and test it live"
   ],
-  "prompt_injection": "Focus on punchy visual hooks, keep titles under 60 characters, and prioritize high‑energy short formats.",
-  "top_winner_summary": "الفيديو الفائز هو \"In Blockville, Your Credit Score Floats Over Your Head... #Shorts\" لأنه يجذب المشاهدين بصريًا ويقدم فكرة فريدة وممتعة."
+  "prompt_injection": "Focus on punchy hooks within the first 3 seconds and embed clear, curiosity‑driven titles. Ensure each script highlights the absurd cost‑benefit twist that drives shares.",
+  "top_winner_summary": "الفيديو الفائز هو \"S1 EP03: Blocking Doors Costs 500% TIP?!\" لأنه يجذب المشاهدين بطرح سؤال صادم ومحتوى قصير جذاب."
 }
