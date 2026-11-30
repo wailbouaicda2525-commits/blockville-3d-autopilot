@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Unified Watch Block Ville episode publisher for YouTube Shorts, Facebook Reels and TikTok.
 
-Policy from 2026-12-02:
-  * one freshly rendered episode per random social slot;
-  * 3 episodes/day for the first 10 days, then 4/day forever;
-  * the exact same MP4 is cross-posted to all three platforms;
+Policy:
+  * 2026-12-01 bridge: 3 episodes on YouTube + Facebook;
+  * from 2026-12-02: 3 episodes/day for 10 days, then 4/day forever;
+  * the exact same MP4 is cross-posted to every active platform;
   * every episode has a never-reused professional miniature;
   * unified progression never starts before S01 EP07 and advances past any Dec 1
     YouTube-only bridge episodes so no YouTube Short is replayed.
@@ -68,6 +68,15 @@ def authorize() -> None:
         raise RuntimeError("Unified Watch Block Ville social approval token is invalid")
 
 
+def target_platforms() -> tuple[str, ...]:
+    raw = os.environ.get("BLOCKVILLE_SOCIAL_PLATFORMS", "youtube,facebook,tiktok")
+    requested = tuple(dict.fromkeys(part.strip().lower() for part in raw.split(",") if part.strip()))
+    allowed = {"youtube", "facebook", "tiktok"}
+    if not requested or any(platform not in allowed for platform in requested):
+        raise RuntimeError(f"Invalid Watch Block Ville social platforms: {requested}")
+    return requested
+
+
 def download(url: str, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with requests.get(url, stream=True, timeout=180) as response:
@@ -117,7 +126,7 @@ def reconcile_unified_start(history: dict) -> None:
     print(f"[UNIFIED RECONCILE] Highest pre-unification S01 episode={max_ep}; starting EP{next_ep:02d}", flush=True)
 
 
-def render_and_stage(history: dict, work: Path) -> dict:
+def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> dict:
     reconcile_unified_start(history)
     season, slot = get_next_season_episode(history, mode="short")
     if not history.get("episodes") and (
@@ -175,11 +184,7 @@ def render_and_stage(history: dict, work: Path) -> dict:
         },
         "miniature_sha256": mini_digest,
         "qa": qa,
-        "platforms": {
-            "youtube": {"status": "pending"},
-            "facebook": {"status": "pending"},
-            "tiktok": {"status": "pending"},
-        },
+        "platforms": {platform: {"status": "pending"} for platform in platforms},
         "created_at_utc": dt.datetime.now(UTC).isoformat(),
     }
 
@@ -230,6 +235,7 @@ def main() -> int:
     args = parser.parse_args()
 
     authorize()
+    targets = target_platforms()
     now = dt.datetime.now(UTC)
     date_key = now.strftime("%Y-%m-%d")
     slot_name = os.environ.get("BLOCKVILLE_SOCIAL_SLOT", "").strip()
@@ -243,8 +249,17 @@ def main() -> int:
     pending = load_json(pending_path, None)
     cap = expected_cap(now.date())
     env_cap = int(os.environ.get("BLOCKVILLE_SOCIAL_DAILY_CAP", str(cap)) or cap)
-    if cap == 0 or env_cap != cap:
-        raise RuntimeError(f"Social ramp cap mismatch: date={date_key} expected={cap} env={env_cap}")
+    bridge = os.environ.get("BLOCKVILLE_SOCIAL_BRIDGE_MODE", "0") == "1"
+    if bridge:
+        if now.date() != dt.date(2026, 12, 1) or set(targets) != {"youtube", "facebook"} or env_cap != 3:
+            raise RuntimeError(
+                f"Invalid Dec 1 bridge: date={date_key} platforms={targets} cap={env_cap}"
+            )
+        cap = 3
+    elif cap == 0 or env_cap != cap or set(targets) != {"youtube", "facebook", "tiktok"}:
+        raise RuntimeError(
+            f"Social ramp mismatch: date={date_key} expected_cap={cap} env_cap={env_cap} platforms={targets}"
+        )
 
     if pending is None:
         today_rows = [r for r in history.get("episodes") or [] if r.get("date") == date_key]
@@ -256,7 +271,7 @@ def main() -> int:
     work = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="blockville_social_"))
     work.mkdir(parents=True, exist_ok=True)
     if pending is None:
-        pending = render_and_stage(history, work)
+        pending = render_and_stage(history, work, targets)
         pending["date"] = date_key
         pending["social_slot"] = slot_name
         pending["content_key"] = f"{date_key}:{slot_name}:{pending['episode_id']}"
@@ -288,77 +303,80 @@ def main() -> int:
     save_json(receipt_path, receipt)
 
     try:
-        yt_state = pending["platforms"]["youtube"]
-        if yt_state["status"] == "pending":
-            yt = upload_video_to_youtube(
-                mp4_path=video,
-                thumb_jpg_path=cover,
-                episode=pending["episode"],
-                timeline=pending["timeline"],
-                is_short=True,
-                privacy="public",
-                publish_at_utc=None,
-            )
-            thumb_set = bool(yt.get("thumbnail_set"))
-            pending["platforms"]["youtube"] = {
-                "status": "sent" if thumb_set else "video_uploaded",
-                "video_id": yt["video_id"], "url": yt["url"],
-                "playlist_id": yt.get("playlist_id", ""), "thumbnail_set": thumb_set,
-            }
-            save_json(pending_path, pending)
-            row["platforms"] = pending["platforms"]
-            save_json(history_path, history)
+        if "youtube" in pending["platforms"]:
             yt_state = pending["platforms"]["youtube"]
-        if yt_state["status"] == "video_uploaded":
-            if not set_youtube_video_thumbnail(yt_state["video_id"], cover, is_short=True):
-                raise RuntimeError(f"YouTube miniature is not set on {yt_state['video_id']}")
-            yt_state["status"] = "sent"
-            yt_state["thumbnail_set"] = True
-            save_json(pending_path, pending)
-            row["platforms"] = pending["platforms"]
-            save_json(history_path, history)
+            if yt_state["status"] == "pending":
+                yt = upload_video_to_youtube(
+                    mp4_path=video,
+                    thumb_jpg_path=cover,
+                    episode=pending["episode"],
+                    timeline=pending["timeline"],
+                    is_short=True,
+                    privacy="public",
+                    publish_at_utc=None,
+                )
+                thumb_set = bool(yt.get("thumbnail_set"))
+                pending["platforms"]["youtube"] = {
+                    "status": "sent" if thumb_set else "video_uploaded",
+                    "video_id": yt["video_id"], "url": yt["url"],
+                    "playlist_id": yt.get("playlist_id", ""), "thumbnail_set": thumb_set,
+                }
+                save_json(pending_path, pending)
+                row["platforms"] = pending["platforms"]
+                save_json(history_path, history)
+                yt_state = pending["platforms"]["youtube"]
+            if yt_state["status"] == "video_uploaded":
+                if not set_youtube_video_thumbnail(yt_state["video_id"], cover, is_short=True):
+                    raise RuntimeError(f"YouTube miniature is not set on {yt_state['video_id']}")
+                yt_state["status"] = "sent"
+                yt_state["thumbnail_set"] = True
+                save_json(pending_path, pending)
+                row["platforms"] = pending["platforms"]
+                save_json(history_path, history)
 
-        fb_state = pending["platforms"]["facebook"]
-        if fb_state["status"] == "pending":
-            if not fb_is_configured():
-                raise RuntimeError("Watch Block Ville Facebook credentials are missing")
-            fb_id = upload_fb_reel(video, pending["episode"])
-            if not fb_id:
-                raise RuntimeError("Facebook Reel returned no video id")
-            pending["platforms"]["facebook"] = {
-                "status": "video_uploaded", "reel_id": str(fb_id), "thumbnail_set": False,
-            }
-            save_json(pending_path, pending)
-            row["platforms"] = pending["platforms"]
-            save_json(history_path, history)
+        if "facebook" in pending["platforms"]:
             fb_state = pending["platforms"]["facebook"]
-        if fb_state["status"] == "video_uploaded":
-            set_fb_reel_cover(fb_state["reel_id"], cover)
-            fb_state["status"] = "sent"
-            fb_state["thumbnail_set"] = True
-            save_json(pending_path, pending)
-            row["platforms"] = pending["platforms"]
-            save_json(history_path, history)
+            if fb_state["status"] == "pending":
+                if not fb_is_configured():
+                    raise RuntimeError("Watch Block Ville Facebook credentials are missing")
+                fb_id = upload_fb_reel(video, pending["episode"])
+                if not fb_id:
+                    raise RuntimeError("Facebook Reel returned no video id")
+                pending["platforms"]["facebook"] = {
+                    "status": "video_uploaded", "reel_id": str(fb_id), "thumbnail_set": False,
+                }
+                save_json(pending_path, pending)
+                row["platforms"] = pending["platforms"]
+                save_json(history_path, history)
+                fb_state = pending["platforms"]["facebook"]
+            if fb_state["status"] == "video_uploaded":
+                set_fb_reel_cover(fb_state["reel_id"], cover)
+                fb_state["status"] = "sent"
+                fb_state["thumbnail_set"] = True
+                save_json(pending_path, pending)
+                row["platforms"] = pending["platforms"]
+                save_json(history_path, history)
 
-        tt_state = pending["platforms"]["tiktok"]
-        if tt_state["status"] == "pending":
-            org_id, channel_id, channel_name = find_blockville_tiktok_channel()
-            accepted = publish_tiktok_now(channel_id, video, build_caption(pending["episode"]))
-            pending["platforms"]["tiktok"] = {
-                "status": "accepted", "post_id": str(accepted["id"]),
-                "org_id": org_id, "channel_id": channel_id, "channel": channel_name,
-            }
-            save_json(pending_path, pending)
-            row["platforms"] = pending["platforms"]
-            save_json(history_path, history)
+        if "tiktok" in pending["platforms"]:
             tt_state = pending["platforms"]["tiktok"]
-        if tt_state["status"] == "accepted":
-            verified = wait_sent(tt_state["org_id"], tt_state["channel_id"], tt_state["post_id"])
-            tt_state["status"] = "sent"
-            tt_state["external_link"] = verified.get("externalLink")
-            save_json(pending_path, pending)
-            row["platforms"] = pending["platforms"]
-            save_json(history_path, history)
+            if tt_state["status"] == "pending":
+                org_id, channel_id, channel_name = find_blockville_tiktok_channel()
+                accepted = publish_tiktok_now(channel_id, video, build_caption(pending["episode"]))
+                pending["platforms"]["tiktok"] = {
+                    "status": "accepted", "post_id": str(accepted["id"]),
+                    "org_id": org_id, "channel_id": channel_id, "channel": channel_name,
+                }
+                save_json(pending_path, pending)
+                row["platforms"] = pending["platforms"]
+                save_json(history_path, history)
+                tt_state = pending["platforms"]["tiktok"]
+            if tt_state["status"] == "accepted":
+                verified = wait_sent(tt_state["org_id"], tt_state["channel_id"], tt_state["post_id"])
+                tt_state["status"] = "sent"
+                tt_state["external_link"] = verified.get("externalLink")
+                save_json(pending_path, pending)
+                row["platforms"] = pending["platforms"]
+                save_json(history_path, history)
 
         if not all(v.get("status") == "sent" for v in pending["platforms"].values()):
             raise RuntimeError(f"Unified social episode is incomplete: {pending['platforms']}")
@@ -371,7 +389,7 @@ def main() -> int:
         row["platforms"] = pending["platforms"]
         row["status"] = "sent"
         row["completed_at_utc"] = dt.datetime.now(UTC).isoformat()
-        yt_playlist = pending["platforms"]["youtube"].get("playlist_id")
+        yt_playlist = (pending["platforms"].get("youtube") or {}).get("playlist_id")
         if yt_playlist:
             history.setdefault("season_playlists", {})[f"s{pending['season_num']}_short"] = yt_playlist
         save_json(history_path, history)
