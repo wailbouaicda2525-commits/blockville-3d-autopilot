@@ -9,6 +9,7 @@ BLOCKVILLE 3D ANTHOLOGY AUTOPILOT — run_daily_blockville.py
 """
 import argparse
 import datetime as dt
+import hashlib
 import json
 import os
 import urllib.request
@@ -39,7 +40,11 @@ def _build_next_episode_teaser(hist: dict, mode: str, cur_season_num: int, cur_e
 from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode
 from thumbnail_engine_v1 import generate_blockville_miniature, extract_vertical_reel_cover_9x16
-from publisher_youtube_v1 import generate_us_peak_publish_slots, upload_video_to_youtube
+from publisher_youtube_v1 import (
+    generate_us_peak_publish_slots,
+    set_youtube_video_thumbnail,
+    upload_video_to_youtube,
+)
 from publisher_facebook_v1 import upload_fb_reel
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -47,6 +52,24 @@ BASE_DIR = Path(__file__).resolve().parent
 
 def _save_history(path: str, hist: dict) -> None:
     Path(path).write_text(json.dumps(hist, indent=2), encoding="utf-8")
+
+
+def _sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def _assert_unique_episode_miniature(hist: dict, episode_id: str, digest: str) -> None:
+    for row in hist.get("episodes") or []:
+        if row.get("mode") != "short" or row.get("youtube_deleted"):
+            continue
+        if str(row.get("miniature_sha256") or "") == digest and str(row.get("episode_id") or "") != episode_id:
+            raise RuntimeError(
+                f"[MINIATURE UNIQUENESS] {episode_id} cover was already used by {row.get('episode_id')}"
+            )
 
 
 def send_telegram(msg: str) -> None:
@@ -144,6 +167,9 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
         generate_blockville_miniature(clean_shot, ep, mini_path, aspect="9:16")
         mini_9x16_path = ep_dir / f"{ep_id}_miniature_1080x1920_reel.jpg"
         extract_vertical_reel_cover_9x16(mini_path, mini_9x16_path)
+        miniature_sha256 = _sha256_file(mini_path)
+        vertical_miniature_sha256 = _sha256_file(mini_9x16_path)
+        _assert_unique_episode_miniature(hist, ep_id, miniature_sha256)
         _prepend_frame0_miniature(mp4_path, mini_9x16_path, fps=args.fps, hold_sec=0.35)
 
         pub_at = None if args.share_now else (slots[i] if slots[i] > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5) else None)
@@ -156,6 +182,12 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             mp4_path=mp4_path, thumb_jpg_path=mini_path, episode=ep, timeline=timeline,
             is_short=True, privacy=args.privacy, publish_at_utc=pub_at,
         )
+        if not res.get("thumbnail_set"):
+            res["thumbnail_set"] = set_youtube_video_thumbnail(
+                res["video_id"], mini_path, is_short=True
+            )
+        if not res.get("thumbnail_set"):
+            raise RuntimeError(f"YouTube miniature was not set for {ep_id} ({res['video_id']})")
         fb_reel_id = ""
         print("[FACEBOOK ISOLATED] YouTube never cross-posts; Facebook Reels use their own warm-up pointer and schedule.", flush=True)
         advance_season_progress(hist, mode="short", season_num=season["season_num"], ep_num=slot["ep_num"])
@@ -173,6 +205,9 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             "url": res["url"],
             "playlist_id": res.get("playlist_id", ""),
             "thumbnail_set": res["thumbnail_set"],
+            "miniature_sha256": miniature_sha256,
+            "vertical_miniature_sha256": vertical_miniature_sha256,
+            "miniature_unique": True,
             "duration": info["duration"],
             "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         })

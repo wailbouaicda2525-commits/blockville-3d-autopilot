@@ -74,17 +74,9 @@ jobs:
           if slot not in {'morning', 'evening', 'night', 'fourth'}:
               raise SystemExit(f'Unknown unified social slot: {slot!r}')
 
-          event = os.environ.get('EVENT_NAME', '')
           cap = 0 if day < 1 else (3 if day <= 10 else 4)
           phase = 'pre-launch' if day < 1 else ('days 1-10' if cap == 3 else 'day 11 onward')
-          # An explicit owner dispatch may publish a unified cross-post before the
-          # scheduled launch date without moving the permanent 2026-12-02 ramp.
-          if event == 'workflow_dispatch' and day < 1:
-              cap = 3
-              active = slot != 'fourth'
-              phase = 'owner-approved pre-launch unified slot'
-          else:
-              active = day >= 1 and not (slot == 'fourth' and cap < 4)
+          active = day >= 1 and not (slot == 'fourth' and cap < 4)
           print(f'[BLOCKVILLE POLICY] date={today} campaign_day={day} phase={phase} cap={cap} slot={slot} active={active}')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
               out.write(f'active={str(active).lower()}\n')
@@ -149,7 +141,6 @@ jobs:
           BLOCKVILLE_SOCIAL_APPROVAL_TOKEN: 'OWNER-APPROVED-BLOCKVILLE-UNIFIED-SOCIAL-3-THEN-4-2026-12-02'
           BLOCKVILLE_SOCIAL_SLOT: ${{ steps.policy.outputs.slot }}
           BLOCKVILLE_SOCIAL_DAILY_CAP: ${{ steps.policy.outputs.cap }}
-          BLOCKVILLE_SOCIAL_MANUAL_OVERRIDE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}

@@ -1,0 +1,122 @@
+name: WATCH BLOCK VILLE — YouTube Transition Through Dec 1
+
+on:
+  schedule:
+    # One-day bridge only: three unique YouTube Shorts on 2026-12-01.
+    - cron: '7 7 * * *'
+    - cron: '19 14 * * *'
+    - cron: '31 21 * * *'
+  workflow_dispatch:
+    inputs:
+      delay_minutes:
+        description: 'Owner-requested wait before publishing the next YouTube Short'
+        required: true
+        default: '240'
+        type: choice
+        options:
+          - '0'
+          - '240'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blockville-youtube-transition
+  cancel-in-progress: false
+
+jobs:
+  youtube-transition-short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 420
+    steps:
+      - name: Enforce the one-day transition policy
+        id: policy
+        shell: python3 {0}
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          DELAY_MINUTES: ${{ github.event.inputs.delay_minutes || '0' }}
+        run: |
+          import datetime as dt
+          import os
+
+          now = dt.datetime.now(dt.timezone.utc)
+          event = os.environ.get('EVENT_NAME', '')
+          if event == 'workflow_dispatch':
+              active = True
+              delay = int(os.environ.get('DELAY_MINUTES', '240'))
+              phase = 'owner EP06 after four hours'
+          else:
+              active = now.date() == dt.date(2026, 12, 1)
+              delay = 0
+              phase = 'Dec 1 YouTube-only three-Short bridge'
+          print(f'[YOUTUBE TRANSITION] utc={now.isoformat()} active={active} delay={delay} phase={phase}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f'active={str(active).lower()}\n')
+              out.write(f'delay={delay}\n')
+              out.write(f'phase={phase}\n')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('### Watch Block Ville — YouTube transition\n')
+              summary.write(f'- **Phase:** `{phase}`\n- **Active:** `{str(active).lower()}`\n')
+              summary.write(f'- **Delay:** `{delay} minutes`\n')
+              summary.write('- **Miniature:** new SHA-256-guarded cover for every episode\n')
+
+      - name: Wait four hours after the owner instruction
+        if: steps.policy.outputs.active == 'true' && steps.policy.outputs.delay != '0'
+        shell: python3 {0}
+        env:
+          DELAY_MINUTES: ${{ steps.policy.outputs.delay }}
+        run: |
+          import os, time
+          minutes = int(os.environ['DELAY_MINUTES'])
+          print(f'[OWNER DELAY] Sleeping {minutes} minutes before a fresh checkout.', flush=True)
+          time.sleep(minutes * 60)
+
+      - name: Add a random minute inside tomorrow's peak window
+        if: steps.policy.outputs.active == 'true' && github.event_name == 'schedule'
+        shell: python3 {0}
+        run: |
+          import secrets, time
+          delay = secrets.randbelow(31 * 60)
+          print(f'[RANDOM PEAK WINDOW] Sleeping {delay}s ({delay/60:.1f} minutes).', flush=True)
+          time.sleep(delay)
+
+      - name: Checkout latest YouTube progression
+        if: steps.policy.outputs.active == 'true'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        if: steps.policy.outputs.active == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install renderer dependencies
+        if: steps.policy.outputs.active == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q --upgrade pip
+          python -m pip install -q -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Publish exactly one new YouTube Short with a unique miniature
+        if: steps.policy.outputs.active == 'true'
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 run_daily_blockville.py \
+            --mode short --count 1 --workers 3 --fps 24 \
+            --youtube-only --share-now
+
+      - name: Persist the YouTube episode and miniature receipt
+        if: steps.policy.outputs.active == 'true'
+        run: |
+          python3 safe_push_history.py "chore(blockville): log YouTube transition Short [skip ci]"

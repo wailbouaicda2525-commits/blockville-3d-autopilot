@@ -6,7 +6,8 @@ Policy from 2026-12-02:
   * 3 episodes/day for the first 10 days, then 4/day forever;
   * the exact same MP4 is cross-posted to all three platforms;
   * every episode has a never-reused professional miniature;
-  * unified progression begins at S01 EP07 to avoid replaying YouTube/Facebook episodes.
+  * unified progression never starts before S01 EP07 and advances past any Dec 1
+    YouTube-only bridge episodes so no YouTube Short is replayed.
 """
 from __future__ import annotations
 
@@ -36,7 +37,7 @@ from publisher_facebook_v1 import fb_is_configured, set_fb_reel_cover, upload_fb
 from publisher_youtube_v1 import set_youtube_video_thumbnail, upload_video_to_youtube
 from renderer_v1 import render_episode
 from run_daily_blockville import _build_next_episode_teaser, _prepend_frame0_miniature
-from seasons_engine_v1 import advance_season_progress, get_next_season_episode
+from seasons_engine_v1 import advance_season_progress, get_next_season_episode, get_season_spec
 from story_director_v1 import generate_season_short
 from thumbnail_engine_v1 import extract_vertical_reel_cover_9x16, generate_blockville_miniature
 
@@ -77,10 +78,53 @@ def download(url: str, path: Path) -> None:
                     fh.write(chunk)
 
 
+def reconcile_unified_start(history: dict) -> None:
+    """Start after every non-deleted pre-unification episode, never replaying YouTube."""
+    if history.get("episodes"):
+        return
+    max_ep = int((history.get("season_progress") or {}).get("short_ep_index", 7)) - 1
+    ledgers = [
+        Path("published_history.json"),
+        Path("state/facebook_reels_history.json"),
+        Path("state/blockville_tiktok_history.json"),
+    ]
+    for ledger in ledgers:
+        if not ledger.exists():
+            continue
+        data = load_json(ledger, {})
+        for row in data.get("episodes") or data.get("posts") or []:
+            if row.get("youtube_deleted"):
+                continue
+            if row.get("mode") not in (None, "short"):
+                continue
+            if int(row.get("season_num") or row.get("season") or 1) != 1:
+                continue
+            max_ep = max(max_ep, int(row.get("ep_num") or row.get("episode") or 0))
+            digest = str(row.get("miniature_sha256") or "")
+            episode_id = str(row.get("episode_id") or "")
+            if digest and episode_id:
+                prior = history.setdefault("pre_unified_miniatures", [])
+                if not any(item.get("miniature_sha256") == digest for item in prior):
+                    prior.append({"episode_id": episode_id, "miniature_sha256": digest})
+    next_ep = min(28, max(7, max_ep + 1))
+    history.setdefault("season_progress", {})["short_season"] = 1
+    history["season_progress"]["short_ep_index"] = next_ep
+    spec = get_season_spec(1, history)
+    used = history.setdefault("used_ids", [])
+    for row in spec["episodes"][: next_ep - 1]:
+        if row[0] not in used:
+            used.append(row[0])
+    print(f"[UNIFIED RECONCILE] Highest pre-unification S01 episode={max_ep}; starting EP{next_ep:02d}", flush=True)
+
+
 def render_and_stage(history: dict, work: Path) -> dict:
+    reconcile_unified_start(history)
     season, slot = get_next_season_episode(history, mode="short")
-    if not history.get("episodes") and (int(season["season_num"]), int(slot["ep_num"])) != (1, 7):
-        raise RuntimeError(f"Unified Watch Block Ville stream must begin at S01 EP07, got S{season['season_num']} EP{slot['ep_num']}")
+    if not history.get("episodes") and (
+        int(season["season_num"]) < 1
+        or (int(season["season_num"]) == 1 and int(slot["ep_num"]) < 7)
+    ):
+        raise RuntimeError(f"Unified Watch Block Ville stream cannot replay before S01 EP07; got S{season['season_num']} EP{slot['ep_num']}")
 
     episode = generate_season_short(season, slot)
     episode["next_ep_teaser"] = _build_next_episode_teaser(history, "short", season["season_num"], slot["ep_num"])
@@ -199,11 +243,7 @@ def main() -> int:
     pending = load_json(pending_path, None)
     cap = expected_cap(now.date())
     env_cap = int(os.environ.get("BLOCKVILLE_SOCIAL_DAILY_CAP", str(cap)) or cap)
-    manual_override = os.environ.get("BLOCKVILLE_SOCIAL_MANUAL_OVERRIDE", "0") == "1"
-    if cap == 0 and manual_override and env_cap == 3:
-        cap = 3
-        print("[OWNER PRE-LAUNCH OVERRIDE] Unified three-platform slot authorized", flush=True)
-    elif cap == 0 or env_cap != cap:
+    if cap == 0 or env_cap != cap:
         raise RuntimeError(f"Social ramp cap mismatch: date={date_key} expected={cap} env={env_cap}")
 
     if pending is None:

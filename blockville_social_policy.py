@@ -22,7 +22,7 @@ def initial_history() -> dict:
         "policy": {
             "brand": "Watch Block Ville",
             "platforms": ["youtube_shorts", "facebook_reels", "tiktok"],
-            "unified_start": "S01 EP07",
+            "unified_start": "next unpublished after Dec 1 YouTube bridge; never before S01 EP07",
             "start_date_utc": START_DATE.isoformat(),
             "days_1_to_10": 3,
             "day_11_onward": 4,
@@ -48,7 +48,8 @@ def initial_history() -> dict:
 
 def assert_unique_miniature(history: dict, episode_id: str, digest: str) -> None:
     """Fail if a prior, different episode already owns this exact cover digest."""
-    for row in history.get("episodes") or []:
+    rows = list(history.get("episodes") or []) + list(history.get("pre_unified_miniatures") or [])
+    for row in rows:
         if str(row.get("miniature_sha256") or "") == digest and str(row.get("episode_id") or "") != episode_id:
             raise RuntimeError(
                 f"[MINIATURE UNIQUENESS] Cover for {episode_id} was already used by {row.get('episode_id')}"
