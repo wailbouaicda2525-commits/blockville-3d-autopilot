@@ -1,7 +1,7 @@
 {
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 6,
+    "short_ep_index": 7,
     "movie_season": 1,
     "movie_ep_index": 3
   },
@@ -15,7 +15,8 @@
     "ep02_gravity_tax",
     "ep03_mandatory_tip",
     "ep04_sleep_tax",
-    "ep05_wifi_currency"
+    "ep05_wifi_currency",
+    "ep06_rent_auction"
   ],
   "used_longform": [
     "ep01_credit_score",
@@ -154,6 +155,23 @@
       "thumbnail_set": true,
       "duration": 97.45833333333333,
       "created_utc": "2026-11-30T14:34:40Z"
+    },
+    {
+      "mode": "short",
+      "season_num": 1,
+      "ep_num": 6,
+      "episode_id": "ep06_rent_auction",
+      "title": "S1 EP06: Kitchen Auction Chaos: Karen Outbids Milo! #Shorts",
+      "video_id": "P2Sfv89ziMg",
+      "fb_reel_id": "",
+      "url": "https://www.youtube.com/shorts/P2Sfv89ziMg",
+      "playlist_id": "PLJNK62xzYtVQ",
+      "thumbnail_set": true,
+      "miniature_sha256": "7e41d31cf42ee64b5c657cd2a5f0080ce7805ee9bacd314979da537d0b13375a",
+      "vertical_miniature_sha256": "c414b1f9734cf2838e4ad3d613d081bb112200f648fdd9735b0cd98b9e718937",
+      "miniature_unique": true,
+      "duration": 75.08333333333333,
+      "created_utc": "2026-11-30T21:04:14Z"
     }
   ],
   "custom_seasons": {},
