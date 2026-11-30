@@ -11,7 +11,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 6,
+    "short_ep_index": 7,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -19,7 +19,8 @@
     "ep02_gravity_tax",
     "ep03_mandatory_tip",
     "ep04_sleep_tax",
-    "ep05_wifi_currency"
+    "ep05_wifi_currency",
+    "ep06_rent_auction"
   ],
   "episodes": [
     {
@@ -57,6 +58,18 @@
       "episode_id": "ep05_wifi_currency",
       "fb_reel_id": "1531841329005546",
       "imported_from_existing_history": true
+    },
+    {
+      "mode": "facebook_reel",
+      "date": "2026-11-30",
+      "warmup_slot": "15:05",
+      "season_num": 1,
+      "ep_num": 6,
+      "episode_id": "ep06_rent_auction",
+      "title": "S1 EP06: Karen Bought My Kitchen for $1! Shocking Law!",
+      "fb_reel_id": "1682479606603024",
+      "duration": 91.375,
+      "created_utc": "2026-11-30T15:16:44Z"
     }
   ],
   "custom_seasons": {}
