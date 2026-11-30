@@ -1,0 +1,21 @@
+{
+  "platform": "tiktok",
+  "channel": "watch.block.ville",
+  "season": 1,
+  "episode": 1,
+  "episode_id": "ep01_credit_score",
+  "title": "S1 EP01: Your Credit Score Is A CURSE?! 😱💸",
+  "status": "sent",
+  "buffer_post_id": "6b0d9a67519a87044999d73f",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7713991571502370087",
+  "published_at_utc": "2026-11-30T15:48:35.535292+00:00",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24.0,
+  "frames": 1822,
+  "duration_seconds": 75.927,
+  "miniature_dimensions": "1080x1920",
+  "frame_zero_miniature": true,
+  "thumbnail_offset_ms": 0,
+  "renderer_duration_seconds": 75.125
+}

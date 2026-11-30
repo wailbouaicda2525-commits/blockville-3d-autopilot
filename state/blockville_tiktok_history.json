@@ -7,11 +7,27 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 1,
+    "short_ep_index": 2,
     "movie_season": 1,
     "movie_ep_index": 1
   },
-  "used_ids": [],
-  "episodes": [],
+  "used_ids": [
+    "ep01_credit_score"
+  ],
+  "episodes": [
+    {
+      "platform": "tiktok",
+      "season_num": 1,
+      "ep_num": 1,
+      "episode_id": "ep01_credit_score",
+      "title": "S1 EP01: Your Credit Score Is A CURSE?! 😱💸",
+      "buffer_post_id": "6b0d9a67519a87044999d73f",
+      "status": "sent",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7713991571502370087",
+      "duration_seconds": 75.927,
+      "frame_zero_miniature": true,
+      "created_utc": "2026-11-30T15:48:35.534848+00:00"
+    }
+  ],
   "custom_seasons": {}
 }
