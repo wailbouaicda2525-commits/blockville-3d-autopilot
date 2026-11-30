@@ -1,27 +1,22 @@
-name: BLOCKVILLE 3D — YouTube Shorts Warm-Up (0→1/2d→1→2→3/Day)
+name: WATCH BLOCK VILLE — YouTube Shorts Permanent 2/Day
 
 on:
-  # Triggered daily at 14:17 UTC via cron-job.org with count='auto'.
-  # Owner-approved restart after manual deletion:
-  #   - Before the first-publish date: 0 Shorts/day
-  #   - Warm-up Days 1-3: exactly 1 Short/day
-  #   - Days 4-10: 1 Short/day stabilization
-  #   - Days 11-20: 2 Shorts/day measured scale
-  #   - Day 21+: 3 Shorts/day full cruise
+  # Triggered once daily at 14:17 UTC by cron-job.org.
+  # Permanent owner policy: exactly 2 YouTube Shorts/day, indefinitely.
+  # Both Shorts are uploaded in one run and scheduled about four hours apart
+  # inside US daytime/peak windows. Long-form publishing is disabled.
   workflow_dispatch:
     inputs:
       count:
-        description: "Publish mode: 'auto' (safe 0→1/2d→1→2→3 ramp) or owner manual '1'..'3'"
+        description: "Permanent publishing policy (both values resolve to exactly 2 Shorts/day)"
         required: false
-        default: 'auto'
+        default: '2'
         type: choice
         options:
-          - 'auto'
-          - '1'
           - '2'
-          - '3'
+          - 'auto'
       share_now:
-        description: 'Publish all episodes LIVE immediately instead of spacing via publishAt'
+        description: 'Legacy compatibility input; ignored so the two Shorts always stay separated'
         required: false
         default: 'false'
         type: choice
@@ -53,63 +48,46 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - name: Checkout repository and warm-up policy state
+      - name: Checkout repository and permanent Shorts ledger
         uses: actions/checkout@v4
 
-      - name: Evaluate fail-closed BLOCKVILLE YouTube warm-up schedule
+      - name: Enforce permanent two-Short daily policy
         id: scale
         shell: python3 {0}
         env:
-          REQ_COUNT: ${{ github.event.inputs.count || 'auto' }}
+          REQ_COUNT: ${{ github.event.inputs.count || '2' }}
         run: |
           import datetime as dt, json, os
           from pathlib import Path
 
-          req = (os.environ.get("REQ_COUNT") or "auto").strip().lower()
-          today = dt.datetime.now(dt.timezone.utc).date()
-          pending_path = Path("state/pending_youtube_deletions.json")
-          warm_path = Path("state/youtube_warmup.json")
-          pending = json.loads(pending_path.read_text()) if pending_path.exists() else {}
+          req = (os.environ.get("REQ_COUNT") or "2").strip().lower()
+          if req not in {"2", "auto"}:
+              raise SystemExit(f"Unsupported count={req!r}; permanent policy is exactly 2 Shorts/day")
 
-          if pending.get("pending"):
-              cnt = 0
-              phase = "HOLD — owner-confirmed cleanup waiting for YouTube quota reset"
-          elif not warm_path.exists():
-              cnt = 0
-              phase = "HOLD — no verified post-cleanup warm-up anchor"
-          else:
-              state = json.loads(warm_path.read_text())
-              first_raw = str(state.get("first_publish_date_utc") or "")
-              try:
-                  first_day = dt.date.fromisoformat(first_raw)
-              except Exception:
-                  cnt = 0
-                  phase = "HOLD — invalid first-publish date"
-              else:
-                  publish_day = (today - first_day).days + 1
-                  if req != "auto" and req.isdigit():
-                      cnt = max(1, min(3, int(req)))
-                      phase = f"OWNER MANUAL OVERRIDE (Warm-up Day {publish_day}, count={cnt})"
-                  elif publish_day <= 0:
-                      cnt = 0
-                      phase = f"HOLD — first warm-up Short begins {first_day.isoformat()}"
-                  elif publish_day <= 3:
-                      cnt = 1
-                      phase = f"Owner warm-up commitment (Day {publish_day}/3: exactly 1 Short/day)"
-                  elif publish_day <= 10:
-                      cnt = 1
-                      phase = f"Post-warm-up stabilization (Day {publish_day}: 1 Short/day)"
-                  elif publish_day <= 20:
-                      cnt = 2
-                      phase = f"Measured scale (Day {publish_day}: 2 Shorts/day)"
-                  else:
-                      cnt = 3
-                      phase = f"Full cruise (Day {publish_day}: 3 Shorts/day)"
+          now = dt.datetime.now(dt.timezone.utc)
+          today = now.date().isoformat()
+          history_path = Path("published_history.json")
+          history = json.loads(history_path.read_text(encoding="utf-8"))
+          existing = 0
+          for row in history.get("episodes") or []:
+              if row.get("mode") != "short" or row.get("youtube_deleted"):
+                  continue
+              if str(row.get("created_utc") or "")[:10] == today:
+                  existing += 1
 
-          print(f"[BLOCKVILLE YOUTUBE WARM-UP] Date={today} | {phase} -> count={cnt}")
+          target = 2
+          cnt = max(0, target - existing)
+          phase = f"OWNER PERMANENT CRUISE — 2 Shorts/day (already recorded={existing}, remaining={cnt})"
+          print(f"[WATCH BLOCK VILLE YOUTUBE SHORTS] Date={today} | {phase}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write(f"count={cnt}\n")
+              out.write(f"existing={existing}\n")
               out.write(f"phase={phase}\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write("### Watch Block Ville — permanent Shorts policy\n")
+              summary.write(f"- **UTC date:** `{today}`\n- **Daily target:** `2 Shorts`\n")
+              summary.write(f"- **Already recorded:** `{existing}`\n- **Generate now:** `{cnt}`\n")
+              summary.write("- **Long-form:** `disabled`\n- **Duration:** `indefinite`\n")
 
       - name: Human Anti-Bot Random Timing Jitter (60s-360s)
         if: steps.scale.outputs.count != '0'
@@ -151,10 +129,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
+          # --share-now is intentionally never passed: the two Shorts must stay separated.
           ARGS="--mode short --count ${{ steps.scale.outputs.count }} --workers 3 --fps 24 --youtube-only"
-          if [ "${{ github.event.inputs.share_now || 'false' }}" = "true" ]; then
-            ARGS="$ARGS --share-now"
-          fi
           if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
             ARGS="$ARGS --dry-run"
           fi
@@ -166,4 +142,4 @@ jobs:
       - name: Save published_history.json (atomic smart-merge)
         if: ${{ steps.scale.outputs.count != '0' && (github.event.inputs.dry_run || 'false') != 'true' }}
         run: |
-          python3 safe_push_history.py "chore(blockville): log published YouTube Short [skip ci]"
+          python3 safe_push_history.py "chore(blockville): log permanent two-Short daily batch [skip ci]"

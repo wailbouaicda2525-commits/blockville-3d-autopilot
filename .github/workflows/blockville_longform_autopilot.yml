@@ -38,6 +38,8 @@ concurrency:
 
 jobs:
   publish-blockville-longform:
+    # Permanent owner policy: Watch Block Ville publishes YouTube Shorts only.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 95
     steps:

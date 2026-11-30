@@ -35,6 +35,8 @@ concurrency:
 
 jobs:
   season-complete-movie:
+    # Permanent owner policy: Watch Block Ville publishes YouTube Shorts only.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:

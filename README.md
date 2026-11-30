@@ -1,22 +1,27 @@
-# 🎬 BLOCKVILLE — 100% Original Automated US 3D TikTok Studio ($0/mo)
+# 🎬 WATCH BLOCK VILLE — Permanent YouTube Shorts Autopilot
 
-Automated end-to-end 3D voxel-cartoon production & publishing engine designed specifically for **TikTok Creator Rewards (>60s US RPM)**.
+Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing engine for **Watch Block Ville**.
 
-## 100% Original IP & Cast (Zero Clone Penalty Risk)
+## Permanent publication policy
+- **Exactly 2 YouTube Shorts per day, indefinitely.**
+- Shorts only: the long-form and complete-season movie workflows are disabled and also fail closed in workflow code.
+- Each vertical Short runs at least 62.5 seconds and receives a professional 9:16 frame-zero miniature.
+- The two daily Shorts are scheduled roughly four hours apart in US daytime/peak windows, with small organic timing variation.
+- YouTube is isolated from the independent Facebook Reels workflow.
+- Story progression continues across seasons, so the daily system has no finite campaign end date.
+
+## Original IP and cast
 - **Hero:** `MILO` (crimson/white American varsity letterman jacket, backward teal cap, cheek band-aid, expressive cartoon eyes).
-- **Supporting Cast:** `Chad` (quarterback), `Mayor Sterling` (top hat + handlebar mustache), `Officer Brick` (US cop), `Grandma Bess` (pearls + lavender cardigan), `Karen` (HOA boss), `Professor Gizmo` (neon goggles + lab coat), `CEO Vex`.
-- **8 Original 3D American Sets:** Suburb Street, High School Lockers, Mega-Mart Aisle, Judge Courtroom, County Jail, Gizmo's Neon Lab, Central Bank Gold Vault, Downtown Square.
-- **Dynamic 3D Features:** Real-time lip-sync, 3D-projected floating holographic counters over characters' heads (`float_tag`), inflating giant-head gag (`head_scale`), falling 3D cash & gold bars, red emergency alert mode, bold yellow/white word-synced captions, and automatic `>62s` Creator Rewards runtime lock.
+- **Supporting cast:** `Chad`, `Mayor Sterling`, `Officer Brick`, `Grandma Bess`, `Karen`, `Professor Gizmo`, and `CEO Vex`.
+- Original 3D American sets, dynamic lip-sync, projected counters, visual comedy effects, captions, and recurring season progression.
 
-## Required GitHub Repository Secrets
-1. `GROQ_API_KEY` (Free tier — primary infinite comedy writer)
-2. `GEMINI_API_KEY` (Free tier — automatic backup writer)
-3. `BUFFER_API_KEY` (Buffer Free API key)
-4. `BUFFER_BLOCKVILLE_CHANNEL_ID` (Buffer TikTok Channel ID for your 2nd TikTok account)
-5. `TELEGRAM_BOT_TOKEN` (optional — daily status reports)
-6. `TELEGRAM_CHAT_ID` (optional — daily status reports)
+## Required GitHub repository secrets
+1. `YOUTUBE_CLIENT_ID`
+2. `YOUTUBE_CLIENT_SECRET`
+3. `YOUTUBE_REFRESH_TOKEN`
+4. `GROQ_API_KEY`
+5. `GEMINI_API_KEY` (optional backup)
+6. `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (optional status reports)
 
-*(Note: `GITHUB_TOKEN` is injected automatically by GitHub Actions for the ephemeral `media-cdn` Releases video host.)*
-
-## Scheduling via `cron-job.org`
-The workflow is `workflow_dispatch`-only for 100% precision. Schedule 1 daily POST job on `cron-job.org` (e.g., `07:17 UTC`) with body `{"ref":"main","inputs":{"count":"4"}}` — the script automatically randomizes 4 human-spaced PUBLIC TikTok posting times across US peak hours every single day!
+## Scheduling authority
+The workflow `.github/workflows/blockville_youtube_autopilot.yml` is invoked once daily through **cron-job.org** using GitHub `workflow_dispatch` with `count=2`. One run renders and uploads both Shorts, while YouTube `publishAt` keeps their public release times separated.
