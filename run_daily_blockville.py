@@ -9,7 +9,6 @@ BLOCKVILLE 3D ANTHOLOGY AUTOPILOT — run_daily_blockville.py
 """
 import argparse
 import datetime as dt
-import hashlib
 import json
 import os
 import urllib.request
@@ -39,7 +38,13 @@ def _build_next_episode_teaser(hist: dict, mode: str, cur_season_num: int, cur_e
         return ""
 from audio_engine_v1 import build_episode_audio
 from renderer_v1 import render_episode
-from thumbnail_engine_v1 import generate_blockville_miniature, extract_vertical_reel_cover_9x16
+from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_file
+from blockville_social_policy import assert_unique_miniature
+from thumbnail_engine_v1 import (
+    generate_blockville_miniature,
+    extract_vertical_reel_cover_9x16,
+    miniature_art_direction,
+)
 from publisher_youtube_v1 import (
     generate_us_peak_publish_slots,
     set_youtube_video_thumbnail,
@@ -54,22 +59,34 @@ def _save_history(path: str, hist: dict) -> None:
     Path(path).write_text(json.dumps(hist, indent=2), encoding="utf-8")
 
 
-def _sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
-def _assert_unique_episode_miniature(hist: dict, episode_id: str, digest: str) -> None:
-    for row in hist.get("episodes") or []:
-        if row.get("mode") != "short" or row.get("youtube_deleted"):
-            continue
-        if str(row.get("miniature_sha256") or "") == digest and str(row.get("episode_id") or "") != episode_id:
-            raise RuntimeError(
-                f"[MINIATURE UNIQUENESS] {episode_id} cover was already used by {row.get('episode_id')}"
+def _assert_unique_episode_miniature(
+    hist: dict,
+    episode_id: str,
+    digest: str,
+    fingerprint: dict,
+    art_direction: dict,
+) -> dict:
+    """Apply the same visual gate used by the unified three-platform stream."""
+    guard_history = {
+        "episodes": [
+            row for row in (hist.get("episodes") or [])
+            if not row.get("youtube_deleted")
+        ],
+        "pre_unified_miniatures": [],
+    }
+    social_path = BASE_DIR / "state" / "blockville_social_history.json"
+    if social_path.exists():
+        try:
+            social = json.loads(social_path.read_text(encoding="utf-8"))
+            guard_history["episodes"].extend(social.get("episodes") or [])
+            guard_history["pre_unified_miniatures"].extend(
+                social.get("pre_unified_miniatures") or []
             )
+        except Exception as exc:
+            raise RuntimeError(f"Cannot read unified miniature visual ledger: {exc}") from exc
+    return assert_unique_miniature(
+        guard_history, episode_id, digest, fingerprint, art_direction
+    )
 
 
 def send_telegram(msg: str) -> None:
@@ -95,7 +112,7 @@ def _prepend_frame0_miniature(mp4_path: Path, cover_9x16_jpg: Path, fps: int = 2
     """
     Prepends a crisp 0.35s 1080x1920 Frame-0 Miniature Poster onto the Short MP4 so
     YouTube /shorts tab (which ignores thumbnails.set and grabs Frame 0!) AND Facebook
-    Reels BOTH automatically show the explosive V2.1 Miniature!
+    Reels BOTH automatically show the visually unique V3 miniature.
     """
     import subprocess
     tmp_intro = mp4_path.with_name(mp4_path.stem + "_f0_intro.mp4")
@@ -124,7 +141,7 @@ def _prepend_frame0_miniature(mp4_path: Path, cover_9x16_jpg: Path, fps: int = 2
             "-movflags", "+faststart", str(tmp_out),
         ], check=True)
         tmp_out.replace(mp4_path)
-        print(f"[FRAME-0 BAKED OK] {mp4_path.name} (+{hold_sec}s V2.1 1080x1920 Miniature Poster)", flush=True)
+        print(f"[FRAME-0 BAKED OK] {mp4_path.name} (+{hold_sec}s V3 1080x1920 Miniature Poster)", flush=True)
     except Exception as exc:
         print(f"[FRAME-0] Non-fatal warning (keeping original MP4): {exc}", flush=True)
     finally:
@@ -167,9 +184,13 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
         generate_blockville_miniature(clean_shot, ep, mini_path, aspect="9:16")
         mini_9x16_path = ep_dir / f"{ep_id}_miniature_1080x1920_reel.jpg"
         extract_vertical_reel_cover_9x16(mini_path, mini_9x16_path)
-        miniature_sha256 = _sha256_file(mini_path)
-        vertical_miniature_sha256 = _sha256_file(mini_9x16_path)
-        _assert_unique_episode_miniature(hist, ep_id, miniature_sha256)
+        youtube_miniature_sha256 = sha256_file(mini_path)
+        miniature_sha256 = sha256_file(mini_9x16_path)
+        miniature_fingerprint = build_visual_fingerprint(mini_9x16_path)
+        miniature_art = miniature_art_direction(ep)
+        miniature_visual_check = _assert_unique_episode_miniature(
+            hist, ep_id, miniature_sha256, miniature_fingerprint, miniature_art
+        )
         _prepend_frame0_miniature(mp4_path, mini_9x16_path, fps=args.fps, hold_sec=0.35)
 
         pub_at = None if args.share_now else (slots[i] if slots[i] > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5) else None)
@@ -206,8 +227,12 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
             "playlist_id": res.get("playlist_id", ""),
             "thumbnail_set": res["thumbnail_set"],
             "miniature_sha256": miniature_sha256,
-            "vertical_miniature_sha256": vertical_miniature_sha256,
+            "youtube_miniature_sha256": youtube_miniature_sha256,
+            "miniature_fingerprint": miniature_fingerprint,
+            "miniature_art_direction": miniature_art,
+            "miniature_visual_check": miniature_visual_check,
             "miniature_unique": True,
+            "miniature_visual_unique": True,
             "duration": info["duration"],
             "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         })
@@ -274,6 +299,12 @@ def run_facebook_reel(args, hist_path: Path, out_dir: Path) -> None:
     generate_blockville_miniature(clean_shot, ep, mini_path, aspect="9:16")
     mini_9x16_path = ep_dir / f"{ep_id}_miniature_1080x1920_reel.jpg"
     extract_vertical_reel_cover_9x16(mini_path, mini_9x16_path)
+    miniature_sha256 = sha256_file(mini_9x16_path)
+    miniature_fingerprint = build_visual_fingerprint(mini_9x16_path)
+    miniature_art = miniature_art_direction(ep)
+    miniature_visual_check = _assert_unique_episode_miniature(
+        hist, ep_id, miniature_sha256, miniature_fingerprint, miniature_art
+    )
     _prepend_frame0_miniature(mp4_path, mini_9x16_path, fps=args.fps, hold_sec=0.35)
 
     if args.dry_run:
@@ -295,6 +326,12 @@ def run_facebook_reel(args, hist_path: Path, out_dir: Path) -> None:
         "episode_id": ep_id,
         "title": ep.get("title", ""),
         "fb_reel_id": str(fb_reel_id),
+        "miniature_sha256": miniature_sha256,
+        "miniature_fingerprint": miniature_fingerprint,
+        "miniature_art_direction": miniature_art,
+        "miniature_visual_check": miniature_visual_check,
+        "miniature_unique": True,
+        "miniature_visual_unique": True,
         "duration": info["duration"],
         "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     })
@@ -340,6 +377,14 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
     except Exception:
         pass
 
+    miniature_identity = f"longform:{ep_id}"
+    miniature_sha256 = sha256_file(mini_path)
+    miniature_fingerprint = build_visual_fingerprint(mini_path, composition="full-16x9")
+    miniature_art = miniature_art_direction(ep)
+    miniature_visual_check = _assert_unique_episode_miniature(
+        hist, miniature_identity, miniature_sha256, miniature_fingerprint, miniature_art
+    )
+
     if args.dry_run:
         print(f"[DRY-RUN MOVIE] S{season['season_num']} EP{slot['ep_num']:02d} | {mp4_path.name} ({info['duration']/60:.2f}m) | Playlist='{slot['playlist_title']}'", flush=True)
         return
@@ -365,6 +410,13 @@ def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
         "url": res["url"],
         "playlist_id": res.get("playlist_id", ""),
         "thumbnail_set": res["thumbnail_set"],
+        "miniature_identity": miniature_identity,
+        "miniature_sha256": miniature_sha256,
+        "miniature_fingerprint": miniature_fingerprint,
+        "miniature_art_direction": miniature_art,
+        "miniature_visual_check": miniature_visual_check,
+        "miniature_unique": True,
+        "miniature_visual_unique": True,
         "duration": info["duration"],
         "chapters": len(timeline.get("chapters") or []),
         "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

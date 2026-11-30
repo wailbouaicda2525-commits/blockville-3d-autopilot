@@ -4,6 +4,12 @@ from __future__ import annotations
 
 import datetime as dt
 
+from blockville_miniature_uniqueness import (
+    FINGERPRINT_VERSION,
+    MAX_VISUAL_SCORE,
+    visual_similarity,
+)
+
 APPROVAL = "OWNER-APPROVED-BLOCKVILLE-UNIFIED-SOCIAL-3-THEN-4-2026-12-02"
 START_DATE = dt.date(2026, 12, 2)
 
@@ -29,6 +35,9 @@ def initial_history() -> dict:
             "random_us_eu_peak_windows": True,
             "same_episode_crossposted": True,
             "unique_miniature_per_episode": True,
+            "visual_fingerprint_version": FINGERPRINT_VERSION,
+            "perceptual_similarity_fail_closed": True,
+            "deterministic_episode_art_direction": True,
         },
         "season_progress": {
             "short_season": 1,
@@ -41,16 +50,75 @@ def initial_history() -> dict:
             "ep04_sleep_tax", "ep05_wifi_currency", "ep06_rent_auction",
         ],
         "episodes": [],
+        "pre_unified_miniatures": [],
         "custom_seasons": {},
         "season_playlists": {},
     }
 
 
-def assert_unique_miniature(history: dict, episode_id: str, digest: str) -> None:
-    """Fail if a prior, different episode already owns this exact cover digest."""
+def assert_unique_miniature(
+    history: dict,
+    episode_id: str,
+    digest: str,
+    fingerprint: dict,
+    art_direction: dict | None = None,
+) -> dict:
+    """Fail closed when a different episode owns an exact or visual near-copy.
+
+    Retrying/cross-posting one episode is intentionally allowed.  Crossing an
+    episode boundary requires a new SHA-256, a supported perceptual fingerprint,
+    a distinct art-direction recipe, and a similarity score below the guard.
+    """
+    if not digest:
+        raise RuntimeError("[MINIATURE UNIQUENESS] Candidate SHA-256 is missing")
+    if not isinstance(fingerprint, dict) or fingerprint.get("version") != FINGERPRINT_VERSION:
+        raise RuntimeError("[MINIATURE UNIQUENESS] Candidate visual fingerprint is missing or unsupported")
+
     rows = list(history.get("episodes") or []) + list(history.get("pre_unified_miniatures") or [])
+    closest: dict | None = None
+    candidate_recipe = str((art_direction or {}).get("recipe") or "")
     for row in rows:
-        if str(row.get("miniature_sha256") or "") == digest and str(row.get("episode_id") or "") != episode_id:
+        prior_episode = str(row.get("miniature_identity") or row.get("episode_id") or "")
+        if not prior_episode or prior_episode == episode_id:
+            continue
+        if str(row.get("miniature_sha256") or "") == digest:
             raise RuntimeError(
-                f"[MINIATURE UNIQUENESS] Cover for {episode_id} was already used by {row.get('episode_id')}"
+                f"[MINIATURE UNIQUENESS] Cover for {episode_id} was already used by {prior_episode}"
             )
+
+        prior_fingerprint = row.get("miniature_fingerprint")
+        # Every cover produced by the corrected publisher must remain auditable.
+        # Legacy rows without either a digest or fingerprint are handled by the
+        # pre-unified YouTube backfill and are not misrepresented as checked.
+        if row.get("miniature_sha256") and not prior_fingerprint:
+            raise RuntimeError(
+                f"[MINIATURE UNIQUENESS] Prior cover for {prior_episode} has no visual fingerprint"
+            )
+        if prior_fingerprint:
+            # Vertical Shorts and complete 16:9 movie posters are separate visual
+            # canvases; enforce uniqueness within each comparable format.
+            if prior_fingerprint.get("normalized") != fingerprint.get("normalized"):
+                continue
+            metrics = visual_similarity(fingerprint, prior_fingerprint)
+            if closest is None or float(metrics["score"]) > float(closest["score"]):
+                closest = {"episode_id": prior_episode, **metrics}
+            if metrics["near_duplicate"]:
+                raise RuntimeError(
+                    "[MINIATURE VISUAL DUPLICATE] "
+                    f"{episode_id} is too similar to {prior_episode}: "
+                    f"score={metrics['score']:.3f}, layout={metrics['layout_similarity']:.3f}, "
+                    f"colour={metrics['colour_similarity']:.3f}"
+                )
+
+        prior_recipe = str((row.get("miniature_art_direction") or {}).get("recipe") or "")
+        if candidate_recipe and prior_recipe == candidate_recipe:
+            raise RuntimeError(
+                f"[MINIATURE ART DIRECTION] {episode_id} reused {prior_episode}'s recipe {candidate_recipe}"
+            )
+
+    return {
+        "visual_unique": True,
+        "fingerprint_version": FINGERPRINT_VERSION,
+        "maximum_similarity": MAX_VISUAL_SCORE,
+        "closest_prior": closest,
+    }

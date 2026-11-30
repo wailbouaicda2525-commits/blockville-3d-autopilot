@@ -21,11 +21,17 @@ import requests
 from PIL import Image
 
 from audio_engine_v1 import build_episode_audio
+from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_file
+from blockville_social_policy import assert_unique_miniature
 from renderer_v1 import render_episode
 from run_daily_blockville import _build_next_episode_teaser, _prepend_frame0_miniature
 from seasons_engine_v1 import advance_season_progress, get_next_season_episode
 from story_director_v1 import generate_season_short
-from thumbnail_engine_v1 import extract_vertical_reel_cover_9x16, generate_blockville_miniature
+from thumbnail_engine_v1 import (
+    extract_vertical_reel_cover_9x16,
+    generate_blockville_miniature,
+    miniature_art_direction,
+)
 
 BUFFER_GRAPHQL_URL = "https://api.buffer.com/graphql"
 RELEASE_TAG = "blockville-tiktok-media"
@@ -366,6 +372,12 @@ def main() -> int:
     generate_blockville_miniature(clean_shot, episode, miniature_safe, aspect="9:16")
     miniature_1080 = ep_dir / "S01E01_miniature_1080x1920.jpg"
     extract_vertical_reel_cover_9x16(miniature_safe, miniature_1080)
+    miniature_sha256 = sha256_file(miniature_1080)
+    miniature_fingerprint = build_visual_fingerprint(miniature_1080)
+    miniature_art = miniature_art_direction(episode)
+    miniature_visual_check = assert_unique_miniature(
+        history, slot["ep_slug"], miniature_sha256, miniature_fingerprint, miniature_art
+    )
     _prepend_frame0_miniature(video_path, miniature_1080, fps=24, hold_sec=0.8)
     qa = media_qa(video_path, miniature_1080)
     qa["renderer_duration_seconds"] = round(float(render_info["duration"]), 3)
@@ -387,6 +399,11 @@ def main() -> int:
         "status": "sent",
         "external_link": verified.get("externalLink"),
         "duration_seconds": qa["duration_seconds"],
+        "miniature_sha256": miniature_sha256,
+        "miniature_fingerprint": miniature_fingerprint,
+        "miniature_art_direction": miniature_art,
+        "miniature_visual_check": miniature_visual_check,
+        "miniature_visual_unique": True,
         "frame_zero_miniature": True,
         "created_utc": dt.datetime.now(UTC).isoformat(),
     })
@@ -402,6 +419,11 @@ def main() -> int:
         "status": "sent",
         "buffer_post_id": str(accepted["id"]),
         "external_link": verified.get("externalLink"),
+        "miniature_sha256": miniature_sha256,
+        "miniature_fingerprint": miniature_fingerprint,
+        "miniature_art_direction": miniature_art,
+        "miniature_visual_check": miniature_visual_check,
+        "miniature_visual_unique": True,
         "published_at_utc": dt.datetime.now(UTC).isoformat(),
         **qa,
     }

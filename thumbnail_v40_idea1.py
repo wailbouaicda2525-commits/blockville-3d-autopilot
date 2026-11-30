@@ -569,6 +569,7 @@ def render_idea1_thumbnail(
     scrim_alpha: float = 0.66,
     color_boost: float = 1.18,
     y_anchor: float = 0.5,
+    header_y: int = 56,
 ) -> Path:
     """
     16:9 LONG-FORM — IDEA-1 'TOP-BAR SHOCK REVEAL' (2560x1440 -> 1280x720 @ 500 DPI).
@@ -601,7 +602,7 @@ def render_idea1_thumbnail(
     max_w = W - 160
     pad_x, pad_y = 38, 16
     space_w = 34
-    y_top = 56
+    y_top = max(32, min(H - 300, int(header_y)))
 
     font = _load_v40_font(160)
     for sz in range(210, 104, -6):

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BLOCKVILLE 3D ANTHOLOGY AUTOPILOT — thumbnail_engine_v1.py (V2 RECALCULATED DUAL-SAFE + 6 SEASON TEMPLATES)
+BLOCKVILLE 3D ANTHOLOGY AUTOPILOT — thumbnail_engine_v1.py (V3 VISUAL-UNIQUE DUAL-SAFE)
 Recalculated to exact pixel geometry verified on real YouTube Android Shorts (3:5 = 432x720),
 Shorts Feed (9:16 = 405x720), Home Shelf (2:3 = 480x720), and Desktop/Playlists (16:9 = 1280x720):
   - FULL-BLEED 1280x720 SEAMLESS ARTWORK (ZERO hard vertical cut lines, ZERO skinny 405px box!)
@@ -9,7 +9,7 @@ Shorts Feed (9:16 = 405x720), Home Shelf (2:3 = 480x720), and Desktop/Playlists 
       * Uncovered Hero Portrait Window: y=74..420 (ZERO stickers covering character face/hat!)
       * Giant 2-Line Headline + Episode Tag: y=440..612 (clears YouTube bottom 'XX vues' at y=635..720!)
   - LONG-FORM 16:9 MOVIE POSTER: Full 1280x720 rule-of-thirds layout (bottom-right 100% clear for timestamp!)
-  - 6 COMPLETELY DISTINCT PER-SEASON MINIATURE TEMPLATES:
+  - 28 deterministic per-episode layout/palette/framing recipes plus 6 per-season visual languages:
       1) pixar_comic     (Season 1: Blockville)
       2) cyber_neon      (Season 2: Neon City 2099)
       3) gold_challenge  (Season 3: Island of Secrets)
@@ -17,6 +17,8 @@ Shorts Feed (9:16 = 405x720), Home Shelf (2:3 = 480x720), and Desktop/Playlists 
       5) emerald_heist   (Season 5+ Infinite)
       6) arctic_cinema   (Season 6+ Infinite)
 """
+import colorsys
+import hashlib
 import math
 import re
 from pathlib import Path
@@ -27,6 +29,25 @@ FONT_BLACK = str(BASE_DIR / "fonts" / "Montserrat-Black.ttf")
 FONT_BOLD = str(BASE_DIR / "fonts" / "Montserrat-Bold.ttf")
 
 # Per-Season Template Style Presets (distinct visual language per Season!)
+SHORT_LAYOUTS = (
+    "impact_bottom",
+    "headline_top",
+    "mid_billboards",
+    "diagonal_cards",
+    "split_reveal",
+    "portal_poster",
+    "asymmetric_stack",
+)
+SHORT_MOTIFS = (
+    "diagonal_speed",
+    "target_rings",
+    "checker_blocks",
+    "split_light",
+    "signal_bars",
+    "comic_arrows",
+    "portal_frame",
+)
+
 STYLE_PRESETS = {
     "pixar_comic": {
         "tint": (12, 22, 46),
@@ -77,6 +98,159 @@ STYLE_PRESETS = {
         "plate_mode": "cinema_bar",
     },
 }
+
+
+def miniature_art_direction(episode: dict) -> dict:
+    """Return a deterministic, visibly distinct recipe for one episode.
+
+    Adjacent episodes rotate layout, motif, hero framing, and hue by the golden
+    angle.  The recipe is persisted with publication history so a filename or
+    wording-only change can never masquerade as a new design.
+    """
+    season_num = int(episode.get("season_num") or 1)
+    ep_num = int(episode.get("ep_num") or 1)
+    episode_id = str(episode.get("episode_id") or episode.get("ep_slug") or f"s{season_num}e{ep_num}")
+    world = episode.get("world_theme") or {}
+    base_rgb = tuple(world.get("accent_rgb") or (255, 224, 27))
+    base_h, _, _ = colorsys.rgb_to_hsv(*(channel / 255.0 for channel in base_rgb))
+    hue = (base_h + (ep_num - 1) * 0.38196601125 + (season_num - 1) * 0.071) % 1.0
+    primary_f = colorsys.hsv_to_rgb(hue, 0.82, 1.0)
+    secondary_f = colorsys.hsv_to_rgb((hue + 0.43) % 1.0, 0.78, 0.96)
+    tint_f = colorsys.hsv_to_rgb((hue + 0.04) % 1.0, 0.72, 0.16)
+    primary = tuple(int(round(value * 255)) for value in primary_f)
+    secondary = tuple(int(round(value * 255)) for value in secondary_f)
+    tint = tuple(int(round(value * 255)) for value in tint_f)
+    layout = SHORT_LAYOUTS[(ep_num - 1) % len(SHORT_LAYOUTS)]
+    motif = SHORT_MOTIFS[((ep_num - 1) * 3 + season_num - 1) % len(SHORT_MOTIFS)]
+    composition_phase = ((ep_num - 1) // len(SHORT_LAYOUTS)) % 4
+    phase_treatment = ("open_cinema", "left_rail", "top_window", "diamond_cut")[composition_phase]
+    zoom = (1.00, 1.10, 1.20, 1.29)[(ep_num + season_num - 2) % 4]
+    x_shift = (-0.16, 0.13, -0.06, 0.18, 0.0)[(ep_num * 2 + season_num) % 5]
+    y_shift = (-0.10, 0.04, 0.12, -0.03)[(ep_num + season_num) % 4]
+    hue_degrees = int(round(hue * 359))
+    recipe = (
+        f"{layout}:{motif}:{phase_treatment}:h{hue_degrees:03d}:"
+        f"z{int(round(zoom * 100)):03d}:x{int(round((x_shift + 0.2) * 100)):02d}:"
+        f"y{int(round((y_shift + 0.2) * 100)):02d}"
+    )
+    return {
+        "version": "episode-art-v1",
+        "episode_id": episode_id,
+        "layout": layout,
+        "motif": motif,
+        "composition_phase": composition_phase,
+        "phase_treatment": phase_treatment,
+        "primary_rgb": list(primary),
+        "secondary_rgb": list(secondary),
+        "tint_rgb": list(tint),
+        "hero_zoom": zoom,
+        "hero_x_shift": x_shift,
+        "hero_y_shift": y_shift,
+        "recipe": recipe,
+        "id": hashlib.sha256(f"{season_num}:{ep_num}:{episode_id}:{recipe}".encode("utf-8")).hexdigest()[:16],
+    }
+
+
+def _reframe_for_episode(raw: Image.Image, direction: dict) -> Image.Image:
+    zoom = float(direction.get("hero_zoom") or 1.0)
+    if zoom <= 1.001:
+        return raw
+    width, height = raw.size
+    crop_w = max(2, int(round(width / zoom)))
+    crop_h = max(2, int(round(height / zoom)))
+    x_room = max(0, width - crop_w)
+    y_room = max(0, height - crop_h)
+    x_center = width / 2.0 + float(direction.get("hero_x_shift") or 0.0) * x_room
+    y_center = height / 2.0 + float(direction.get("hero_y_shift") or 0.0) * y_room
+    left = max(0, min(width - crop_w, int(round(x_center - crop_w / 2.0))))
+    top = max(0, min(height - crop_h, int(round(y_center - crop_h / 2.0))))
+    return raw.crop((left, top, left + crop_w, top + crop_h)).resize(raw.size, Image.Resampling.LANCZOS)
+
+
+def _apply_composition_phase(canvas: Image.Image, direction: dict, ep_num: int) -> None:
+    """Give each seven-episode block a radically different poster architecture."""
+    width, height = canvas.size
+    x0, x1 = 437, 843
+    primary = tuple(direction["primary_rgb"])
+    secondary = tuple(direction["secondary_rgb"])
+    phase = int(direction.get("composition_phase") or 0)
+    if phase == 0:
+        return
+    layer = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    if phase == 1:  # editorial left rail + offset picture window
+        draw.rectangle([x0, 65, x0 + 108, 630], fill=(5, 9, 18, 218))
+        draw.rectangle([x0 + 108, 65, x0 + 124, 630], fill=(*primary, 225))
+        draw.polygon([(x1, 65), (x1, 250), (x1 - 135, 65)], fill=(*secondary, 120))
+        draw.text((x0 + 54, 315), "EP", font=_font(FONT_BLACK, 34), fill=(*primary, 255), anchor="mm")
+        draw.text((x0 + 54, 370), f"{ep_num:02d}", font=_font(FONT_BLACK, 54), fill=(255, 255, 255, 255), anchor="mm")
+    elif phase == 2:  # horizontal cinematic window with hard colour shelves
+        draw.rectangle([x0, 65, x1, 236], fill=(5, 9, 18, 190))
+        draw.rectangle([x0, 236, x1, 252], fill=(*secondary, 235))
+        draw.polygon([(x0, 510), (x1, 430), (x1, 630), (x0, 630)], fill=(*primary, 112))
+        draw.line([(x0, 510), (x1, 430)], fill=(255, 255, 255, 195), width=7)
+        for x in range(x0 + 24, x1 - 10, 58):
+            draw.ellipse([x, 91, x + 18, 109], fill=(*primary, 210))
+    else:  # high-contrast diamond cut / four-corner frame
+        draw.polygon([(x0, 65), (640, 65), (x0, 330)], fill=(5, 9, 18, 205))
+        draw.polygon([(x1, 65), (640, 65), (x1, 330)], fill=(*primary, 132))
+        draw.polygon([(x0, 630), (640, 630), (x0, 365)], fill=(*secondary, 125))
+        draw.polygon([(x1, 630), (640, 630), (x1, 365)], fill=(5, 9, 18, 210))
+        draw.line([(640, 82), (820, 348), (640, 612), (460, 348), (640, 82)], fill=(255, 255, 255, 190), width=9)
+    canvas.alpha_composite(layer)
+
+
+def _apply_episode_motif(canvas: Image.Image, direction: dict) -> None:
+    """Paint a large episode-specific composition cue inside the vertical core."""
+    width, height = canvas.size
+    x0, x1 = 437, 843
+    primary = tuple(direction["primary_rgb"])
+    secondary = tuple(direction["secondary_rgb"])
+    motif = str(direction["motif"])
+    layer = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    if motif == "diagonal_speed":
+        for offset in range(-220, 720, 105):
+            draw.polygon(
+                [(x0, offset), (x0 + 42, offset - 34), (x1, offset + 240), (x1, offset + 294)],
+                fill=(*primary, 54),
+            )
+    elif motif == "target_rings":
+        for radius, alpha in ((250, 48), (190, 62), (128, 78)):
+            draw.ellipse(
+                [640 - radius, 300 - radius, 640 + radius, 300 + radius],
+                outline=(*secondary, alpha), width=18,
+            )
+    elif motif == "checker_blocks":
+        size = 68
+        for row, y in enumerate(range(72, 616, size)):
+            for col, x in enumerate(range(x0, x1, size)):
+                if (row + col) % 2 == 0:
+                    draw.rectangle([x, y, min(x + size, x1), min(y + size, 616)], fill=(*primary, 35))
+    elif motif == "split_light":
+        draw.polygon([(x0, 68), (650, 68), (575, 626), (x0, 626)], fill=(*primary, 66))
+        draw.polygon([(650, 68), (x1, 68), (x1, 626), (575, 626)], fill=(*secondary, 58))
+        draw.line([(650, 68), (575, 626)], fill=(255, 255, 255, 155), width=8)
+    elif motif == "signal_bars":
+        for index, bar_h in enumerate((92, 146, 206, 272, 342)):
+            left = x0 + 18 + index * 73
+            draw.rounded_rectangle(
+                [left, 392 - bar_h // 2, left + 42, 392 + bar_h // 2],
+                radius=16, fill=(*(primary if index % 2 == 0 else secondary), 52),
+            )
+    elif motif == "comic_arrows":
+        for cy, flip in ((198, False), (354, True), (510, False)):
+            if flip:
+                points = [(x1 - 18, cy), (x1 - 118, cy - 48), (x1 - 118, cy - 17), (x0 + 34, cy - 17), (x0 + 34, cy + 17), (x1 - 118, cy + 17), (x1 - 118, cy + 48)]
+            else:
+                points = [(x0 + 18, cy), (x0 + 118, cy - 48), (x0 + 118, cy - 17), (x1 - 34, cy - 17), (x1 - 34, cy + 17), (x0 + 118, cy + 17), (x0 + 118, cy + 48)]
+            draw.polygon(points, fill=(*secondary, 48))
+    else:  # portal_frame
+        draw.rounded_rectangle([x0 + 22, 82, x1 - 22, 610], radius=86, outline=(*primary, 130), width=18)
+        draw.rounded_rectangle([x0 + 42, 102, x1 - 42, 590], radius=72, outline=(*secondary, 96), width=8)
+        for corner_x, corner_y in ((x0 + 40, 100), (x1 - 40, 100), (x0 + 40, 592), (x1 - 40, 592)):
+            draw.ellipse([corner_x - 12, corner_y - 12, corner_x + 12, corner_y + 12], fill=(255, 255, 255, 185))
+    canvas.alpha_composite(layer)
 
 
 def _font(path: str, size: int) -> ImageFont.FreeTypeFont:
@@ -307,6 +481,115 @@ def _draw_tilted_stamp(text: str, bg_rgba: tuple, angle: float = 5.5, font_size:
     return box.rotate(angle, resample=Image.BICUBIC, expand=True)
 
 
+def _paste_headline_card(
+    canvas: Image.Image,
+    text: str,
+    font: ImageFont.FreeTypeFont,
+    center_y: int,
+    angle: float,
+    foreground: tuple[int, int, int],
+    background: tuple[int, int, int],
+) -> None:
+    card = Image.new("RGBA", (370, 92), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(card)
+    draw.rounded_rectangle([8, 13, 362, 83], radius=14, fill=(5, 9, 18, 220))
+    draw.rounded_rectangle([5, 5, 357, 75], radius=14, fill=(*background, 250), outline=(255, 255, 255, 235), width=4)
+    draw.text((181, 41), text, font=font, fill=(*foreground, 255), stroke_width=2, stroke_fill=(5, 9, 18, 255), anchor="mm")
+    card = card.rotate(angle, resample=Image.Resampling.BICUBIC, expand=True)
+    canvas.alpha_composite(card, (640 - card.width // 2, center_y - card.height // 2))
+
+
+def _draw_short_episode_layout(
+    canvas: Image.Image,
+    direction: dict,
+    style: str,
+    brand_short: str,
+    top_line: str,
+    pop_line: str,
+    stamp_txt: str,
+    top_text_rgb: tuple,
+    pill_text_rgb: tuple,
+) -> None:
+    """Draw one of seven alternating safe-zone compositions."""
+    primary = tuple(direction["primary_rgb"])
+    secondary = tuple(direction["secondary_rgb"])
+    layout = str(direction["layout"])
+    draw = ImageDraw.Draw(canvas)
+    safe_w = 304
+
+    pill_y = 576 if layout == "headline_top" else 86
+    pill_text = brand_short
+    pill_font = _fit_font(draw, pill_text, 21, 15, 224)
+    pill_w = min(256, int(draw.textlength(pill_text, font=pill_font)) + 34)
+    pill_box = [640 - pill_w // 2, pill_y, 640 + pill_w // 2, pill_y + 34]
+    dark_pill = style in ("cyber_neon", "mystic_dossier", "emerald_heist") or layout in (
+        "mid_billboards", "portal_poster",
+    )
+    if dark_pill:
+        draw.rounded_rectangle(pill_box, radius=8, fill=(8, 12, 24, 238), outline=(*primary, 255), width=3)
+        draw.text((640, pill_y + 17), pill_text, font=pill_font, fill=(*primary, 255), anchor="mm")
+    else:
+        draw.rounded_rectangle(pill_box, radius=12, fill=(*primary, 255), outline=(10, 14, 24, 255), width=4)
+        draw.text((640, pill_y + 17), pill_text, font=pill_font, fill=(*pill_text_rgb, 255), anchor="mm")
+
+    top_font = _fit_font(draw, top_line, 58, 31, safe_w)
+    pop_font = _fit_font(draw, pop_line, 62, 33, safe_w)
+    glow = (*primary, 130) if style in ("cyber_neon", "mystic_dossier", "emerald_heist") else None
+
+    stamp_y = 576
+    if layout == "headline_top":
+        _draw_3d_text(canvas, (640, 164), top_line, top_font, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
+        _draw_3d_text(canvas, (640, 238), pop_line, pop_font, (*primary, 255), stroke_w=9, extrude_px=6, glow_rgba=glow)
+        stamp_y = 284
+    elif layout == "mid_billboards":
+        top_card_font = _fit_font(draw, top_line, 48, 29, 292)
+        pop_card_font = _fit_font(draw, pop_line, 52, 31, 292)
+        _paste_headline_card(canvas, top_line, top_card_font, 286, 0.0, (255, 255, 255), secondary)
+        _paste_headline_card(canvas, pop_line, pop_card_font, 382, 0.0, (8, 12, 24), primary)
+        stamp_y = 492
+    elif layout == "diagonal_cards":
+        top_card_font = _fit_font(draw, top_line, 47, 29, 288)
+        pop_card_font = _fit_font(draw, pop_line, 51, 31, 288)
+        _paste_headline_card(canvas, top_line, top_card_font, 246, -5.5, (255, 255, 255), secondary)
+        _paste_headline_card(canvas, pop_line, pop_card_font, 504, 5.5, (8, 12, 24), primary)
+    elif layout == "split_reveal":
+        draw.rounded_rectangle([478, 156, 802, 222], radius=10, fill=(7, 11, 22, 225), outline=(*secondary, 255), width=4)
+        draw.text((790, 189), top_line, font=top_font, fill=(*top_text_rgb, 255), stroke_width=3, stroke_fill=(5, 8, 17, 255), anchor="rm")
+        draw.rounded_rectangle([478, 432, 802, 502], radius=10, fill=(*primary, 238), outline=(255, 255, 255, 230), width=4)
+        draw.text((490, 467), pop_line, font=pop_font, fill=(7, 11, 22, 255), stroke_width=1, stroke_fill=(255, 255, 255, 190), anchor="lm")
+        stamp_y = 536
+    elif layout == "portal_poster":
+        _draw_3d_text(canvas, (640, 154), top_line, top_font, (*primary, 255), stroke_w=8, extrude_px=5, glow_rgba=glow)
+        draw.rounded_rectangle([476, 480, 804, 553], radius=28, fill=(6, 10, 20, 235), outline=(*secondary, 255), width=5)
+        draw.text((640, 517), pop_line, font=pop_font, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(*secondary, 255), anchor="mm")
+    elif layout == "asymmetric_stack":
+        left_font = _fit_font(draw, top_line, 52, 30, 280)
+        right_font = _fit_font(draw, pop_line, 56, 32, 280)
+        draw.polygon([(472, 408), (806, 390), (806, 455), (472, 473)], fill=(6, 10, 20, 232), outline=(*primary, 255))
+        draw.text((492, 432), top_line, font=left_font, fill=(255, 255, 255, 255), stroke_width=3, stroke_fill=(4, 7, 15, 255), anchor="lm")
+        draw.polygon([(474, 493), (808, 511), (808, 576), (474, 558)], fill=(*secondary, 240), outline=(255, 255, 255, 230))
+        draw.text((788, 535), pop_line, font=right_font, fill=(255, 255, 255, 255), stroke_width=3, stroke_fill=(5, 8, 16, 255), anchor="rm")
+        stamp_y = 594
+    else:  # impact_bottom
+        _draw_3d_text(canvas, (640, 460), top_line, top_font, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
+        _draw_3d_text(canvas, (640, 532), pop_line, pop_font, (*primary, 255), stroke_w=9, extrude_px=6, glow_rgba=glow)
+
+    stamp_font = _fit_font(draw, stamp_txt, 20, 15, 232)
+    stamp_w = min(264, int(draw.textlength(stamp_txt, font=stamp_font)) + 34)
+    stamp_box = [640 - stamp_w // 2, stamp_y, 640 + stamp_w // 2, stamp_y + 32]
+    draw.rounded_rectangle(stamp_box, radius=8, fill=(*secondary, 248), outline=(255, 255, 255, 225), width=2)
+    draw.text((640, stamp_y + 16), stamp_txt, font=stamp_font, fill=(255, 255, 255, 255), anchor="mm")
+
+    # A thick alternating frame makes the composition difference visible even at
+    # Shorts-shelf size; it is inside the exact centered 9:16 crop.
+    if int(direction["id"][:2], 16) % 2:
+        draw.line([(446, 76), (446, 620)], fill=(*primary, 245), width=10)
+        draw.line([(834, 76), (834, 620)], fill=(*secondary, 210), width=5)
+    else:
+        draw.line([(446, 76), (834, 76)], fill=(*secondary, 235), width=8)
+        draw.line([(446, 620), (834, 620)], fill=(*primary, 245), width=10)
+
+
 def generate_blockville_miniature(
     clean_shot_path: str | Path,
     episode: dict,
@@ -326,6 +609,7 @@ def generate_blockville_miniature(
 
     raw = _enhance_pixar_plate(Image.open(clean_shot_path).convert("RGB"))
     top_line, pop_line, stamp_txt = _split_miniature_hook(episode)
+    direction = miniature_art_direction(episode)
 
     style = str(episode.get("miniature_style") or "pixar_comic")
     if style not in STYLE_PRESETS:
@@ -336,6 +620,11 @@ def generate_blockville_miniature(
     primary = tuple(wt.get("accent_rgb") or preset["primary"])
     secondary = tuple(wt.get("stamp_rgb") or preset["secondary"])
     tint = preset["tint"]
+    if aspect == "9:16":
+        primary = tuple(direction["primary_rgb"])
+        secondary = tuple(direction["secondary_rgb"])
+        tint = tuple(direction["tint_rgb"])
+        raw = _reframe_for_episode(raw, direction)
     top_text_rgb = preset["top_text"]
     pill_text_rgb = preset["pill_text"]
 
@@ -365,6 +654,8 @@ def generate_blockville_miniature(
             canvas = shifted
 
         _apply_season_fx(canvas, style, primary, secondary, cx=W // 2, cy=305, is_short=True)
+        _apply_composition_phase(canvas, direction, int(ep_num))
+        _apply_episode_motif(canvas, direction)
 
         # Smooth top, bottom, and gentle far-outer-wing cinema vignette (ZERO hard edges!)
         grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -382,60 +673,20 @@ def generate_blockville_miniature(
             gdr.line([(W - 1 - x, 0), (W - 1 - x, H)], fill=(6, 9, 18, a))
         canvas.alpha_composite(grad)
 
-        dr = ImageDraw.Draw(canvas)
-        SAFE_MAX_W = 324  # x=478..802 -> 42px padding inside 9:16/Desktop (408px), 54px inside 3:5 (432px)!
-
-        # 1) CLEAN TOP SEASON PILL (y=86..120 — 21px BELOW YouTube Desktop y=65 crop AND clear of ⋮ icon!)
-        top_pill_txt = brand_short
-        f_pill = _fit_font(dr, top_pill_txt, 21, 15, 224)
-        pw = min(256, int(dr.textlength(top_pill_txt, font=f_pill)) + 34)
-        px0, px1 = W // 2 - pw // 2, W // 2 + pw // 2
-        if style in ("cyber_neon", "mystic_dossier", "emerald_heist"):
-            dr.rounded_rectangle([px0, 86, px1, 120], radius=8, fill=(10, 14, 24, 235), outline=(*primary, 255), width=3)
-            dr.text((W // 2, 103), top_pill_txt, font=f_pill, fill=(*primary, 255), anchor="mm")
-        else:
-            dr.rounded_rectangle([px0, 86, px1, 120], radius=12, fill=(*primary, 255), outline=(10, 14, 24, 255), width=4)
-            dr.text((W // 2, 103), top_pill_txt, font=f_pill, fill=(*pill_text_rgb, 255), anchor="mm")
-
-        # 2) GIANT 2-LINE SEASON-STYLED SHOCK HEADLINE (y=438..564, strictly inside x=478..802!)
-        f1 = _fit_font(dr, top_line, 60, 34, SAFE_MAX_W)
-        f2 = _fit_font(dr, pop_line, 64, 36, SAFE_MAX_W)
-        glow = (*primary, 130) if style in ("cyber_neon", "mystic_dossier", "emerald_heist") else None
-
-        if style == "gold_challenge":
-            _draw_3d_text(canvas, (W // 2, 460), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
-            tw2 = int(dr.textlength(pop_line, font=f2))
-            bw2 = min(SAFE_MAX_W + 14, tw2 + 34)
-            dr = ImageDraw.Draw(canvas)
-            dr.rounded_rectangle([W // 2 - bw2 // 2, 498, W // 2 + bw2 // 2, 564], radius=10, fill=(*secondary, 255), outline=(*primary, 255), width=4)
-            dr.text((W // 2, 531), pop_line, font=f2, fill=(255, 255, 255, 255), anchor="mm")
-        elif style == "mystic_dossier":
-            _draw_3d_text(canvas, (W // 2, 460), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
-            _draw_3d_text(canvas, (W // 2, 530), pop_line, f2, (*primary, 255), stroke_w=8, extrude_px=5, glow_rgba=(*primary, 120))
-            dr = ImageDraw.Draw(canvas)
-            dr.line([(W // 2 - 120, 566), (W // 2 + 120, 566)], fill=(*primary, 235), width=4)
-        elif style == "cyber_neon":
-            _draw_3d_text(canvas, (W // 2, 460), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=4, glow_rgba=(*secondary, 100))
-            _draw_3d_text(canvas, (W // 2, 530), pop_line, f2, (*primary, 255), stroke_w=8, extrude_px=5, glow_rgba=(*primary, 140))
-        else:
-            _draw_3d_text(canvas, (W // 2, 460), top_line, f1, (*top_text_rgb, 255), stroke_w=8, extrude_px=5)
-            _draw_3d_text(canvas, (W // 2, 532), pop_line, f2, (*primary, 255), stroke_w=9, extrude_px=6, glow_rgba=glow)
-
-        # 3) SLEEK BOTTOM EPISODE / FINALE SUB-TAG (y=576..608 — strictly ABOVE YouTube 'XX vues'!)
-        dr = ImageDraw.Draw(canvas)
-        sub_txt = stamp_txt
-        f_sub = _fit_font(dr, sub_txt, 20, 15, 240)
-        sw = min(270, int(dr.textlength(sub_txt, font=f_sub)) + 34)
-        sx0, sx1 = W // 2 - sw // 2, W // 2 + sw // 2
-        if style == "gold_challenge":
-            dr.rounded_rectangle([sx0, 576, sx1, 608], radius=8, fill=(*primary, 255), outline=(10, 14, 24, 255), width=3)
-            dr.text((W // 2, 592), sub_txt, font=f_sub, fill=(10, 14, 24, 255), anchor="mm")
-        else:
-            dr.rounded_rectangle([sx0, 576, sx1, 608], radius=8, fill=(*secondary, 245), outline=(255, 255, 255, 220), width=2)
-            dr.text((W // 2, 592), sub_txt, font=f_sub, fill=(255, 255, 255, 255), anchor="mm")
+        _draw_short_episode_layout(
+            canvas=canvas,
+            direction=direction,
+            style=style,
+            brand_short=brand_short,
+            top_line=top_line,
+            pop_line=pop_line,
+            stamp_txt=stamp_txt,
+            top_text_rgb=top_text_rgb,
+            pill_text_rgb=pill_text_rgb,
+        )
 
         canvas.convert("RGB").save(out_jpg, quality=94, optimize=True)
-        print(f"[MINIATURE 9:16-V2.1 | {style}] {out_jpg.name} | '{top_line}' / '{pop_line}' ({out_jpg.stat().st_size/1024:.1f} KB)", flush=True)
+        print(f"[MINIATURE 9:16-V3 | {style} | {direction['layout']} | {direction['motif']}] {out_jpg.name} | '{top_line}' / '{pop_line}' ({out_jpg.stat().st_size/1024:.1f} KB)", flush=True)
         return out_jpg
 
     else:
@@ -446,7 +697,20 @@ def generate_blockville_miniature(
             from thumbnail_v40_idea1 import render_idea1_thumbnail
             render_idea1_thumbnail(
                 clean_shot_path, top_line, pop_line, out_jpg,
-                left_color=(255, 232, 42), box_bg=(224, 24, 24), scrim_alpha=0.54, color_boost=1.22,
+                left_color=tuple(direction["primary_rgb"]),
+                box_bg=tuple(direction["secondary_rgb"]),
+                scrim_alpha=0.48 + 0.05 * int(direction["composition_phase"]),
+                color_boost=1.10 + 0.04 * ((int(ep_num) - 1) % 4),
+                y_anchor=max(0.25, min(0.68, 0.44 + float(direction["hero_y_shift"]))),
+                header_y={
+                    "impact_bottom": 56,
+                    "headline_top": 260,
+                    "mid_billboards": 470,
+                    "diagonal_cards": 150,
+                    "split_reveal": 650,
+                    "portal_poster": 360,
+                    "asymmetric_stack": 90,
+                }[direction["layout"]],
             )
             print(f'[MINIATURE 16:9 V40-IDEA1] {out_jpg.name} | {top_line} [{pop_line}] (500 DPI)', flush=True)
             return out_jpg

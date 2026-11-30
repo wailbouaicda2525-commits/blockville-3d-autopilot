@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
-import hashlib
 import json
 import os
 import tempfile
@@ -22,6 +21,7 @@ from pathlib import Path
 import requests
 
 from audio_engine_v1 import build_episode_audio
+from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_file
 from blockville_social_policy import (
     APPROVAL, assert_unique_miniature, expected_cap, initial_history,
 )
@@ -39,7 +39,11 @@ from renderer_v1 import render_episode
 from run_daily_blockville import _build_next_episode_teaser, _prepend_frame0_miniature
 from seasons_engine_v1 import advance_season_progress, get_next_season_episode, get_season_spec
 from story_director_v1 import generate_season_short
-from thumbnail_engine_v1 import extract_vertical_reel_cover_9x16, generate_blockville_miniature
+from thumbnail_engine_v1 import (
+    extract_vertical_reel_cover_9x16,
+    generate_blockville_miniature,
+    miniature_art_direction,
+)
 
 UTC = dt.timezone.utc
 
@@ -51,14 +55,6 @@ def load_json(path: Path, default):
 def save_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-
-
-def sha256_file(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as fh:
-        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
 
 
 def authorize() -> None:
@@ -87,16 +83,97 @@ def download(url: str, path: Path) -> None:
                     fh.write(chunk)
 
 
+def _youtube_thumbnail_baseline(video_id: str) -> dict | None:
+    """Fetch the best obtainable public YouTube cover and fingerprint its 9:16 core."""
+    for variant in ("maxresdefault", "sddefault", "hqdefault"):
+        url = f"https://i.ytimg.com/vi/{video_id}/{variant}.jpg"
+        try:
+            response = requests.get(url, timeout=30)
+            if response.status_code != 200 or not response.content:
+                continue
+            with tempfile.NamedTemporaryFile(suffix=".jpg") as handle:
+                handle.write(response.content)
+                handle.flush()
+                fingerprint = build_visual_fingerprint(handle.name)
+                digest = sha256_file(handle.name)
+            return {
+                "miniature_sha256": digest,
+                "miniature_fingerprint": fingerprint,
+                "fingerprint_status": "captured",
+                "fingerprint_source": url,
+                "youtube_video_id": video_id,
+            }
+        except Exception as exc:
+            print(f"[MINIATURE BASELINE WARN] {video_id}/{variant}: {exc}", flush=True)
+    return None
+
+
+def reconcile_pre_unified_miniatures(history: dict, ledgers: list[Path]) -> None:
+    """Persist perceptual baselines for every obtainable pre-unified Short cover."""
+    candidates: dict[str, dict] = {}
+    for ledger in ledgers:
+        if not ledger.exists():
+            continue
+        data = load_json(ledger, {})
+        for row in data.get("episodes") or data.get("posts") or []:
+            if row.get("youtube_deleted"):
+                continue
+            mode = row.get("mode")
+            if mode not in (None, "short", "facebook_reel") and row.get("platform") != "tiktok":
+                continue
+            episode_id = str(row.get("episode_id") or "")
+            if not episode_id:
+                continue
+            item = candidates.setdefault(episode_id, {"episode_id": episode_id, "video_ids": []})
+            video_id = str(row.get("video_id") or "")
+            if video_id and video_id not in item["video_ids"]:
+                item["video_ids"].append(video_id)
+            if row.get("miniature_fingerprint"):
+                item["embedded"] = {
+                    "miniature_sha256": str(row.get("miniature_sha256") or ""),
+                    "miniature_fingerprint": row["miniature_fingerprint"],
+                    "miniature_art_direction": row.get("miniature_art_direction"),
+                    "fingerprint_status": "captured",
+                    "fingerprint_source": str(row.get("fingerprint_source") or ledger),
+                }
+
+    baselines = history.setdefault("pre_unified_miniatures", [])
+    by_episode = {str(row.get("episode_id") or ""): row for row in baselines}
+    for episode_id, item in candidates.items():
+        existing = by_episode.get(episode_id)
+        if existing and existing.get("miniature_fingerprint"):
+            continue
+        captured = item.get("embedded")
+        if not captured:
+            for video_id in item["video_ids"]:
+                captured = _youtube_thumbnail_baseline(video_id)
+                if captured:
+                    break
+        row = existing or {"episode_id": episode_id}
+        if captured:
+            row.update(captured)
+            print(f"[MINIATURE BASELINE] Captured visual fingerprint for {episode_id}", flush=True)
+        else:
+            row.update({
+                "fingerprint_status": "unavailable",
+                "checked_video_ids": item["video_ids"],
+            })
+        if existing is None:
+            baselines.append(row)
+            by_episode[episode_id] = row
+
+
 def reconcile_unified_start(history: dict) -> None:
-    """Start after every non-deleted pre-unification episode, never replaying YouTube."""
-    if history.get("episodes"):
-        return
-    max_ep = int((history.get("season_progress") or {}).get("short_ep_index", 7)) - 1
+    """Backfill old covers and start after all non-deleted pre-unification episodes."""
     ledgers = [
         Path("published_history.json"),
         Path("state/facebook_reels_history.json"),
         Path("state/blockville_tiktok_history.json"),
     ]
+    reconcile_pre_unified_miniatures(history, ledgers)
+    if history.get("episodes"):
+        return
+    max_ep = int((history.get("season_progress") or {}).get("short_ep_index", 7)) - 1
     for ledger in ledgers:
         if not ledger.exists():
             continue
@@ -109,12 +186,6 @@ def reconcile_unified_start(history: dict) -> None:
             if int(row.get("season_num") or row.get("season") or 1) != 1:
                 continue
             max_ep = max(max_ep, int(row.get("ep_num") or row.get("episode") or 0))
-            digest = str(row.get("miniature_sha256") or "")
-            episode_id = str(row.get("episode_id") or "")
-            if digest and episode_id:
-                prior = history.setdefault("pre_unified_miniatures", [])
-                if not any(item.get("miniature_sha256") == digest for item in prior):
-                    prior.append({"episode_id": episode_id, "miniature_sha256": digest})
     next_ep = min(28, max(7, max_ep + 1))
     history.setdefault("season_progress", {})["short_season"] = 1
     history["season_progress"]["short_ep_index"] = next_ep
@@ -156,14 +227,20 @@ def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> d
     generate_blockville_miniature(clean_shot, episode, mini_safe, aspect="9:16")
     mini_vertical = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_miniature_vertical.jpg"
     extract_vertical_reel_cover_9x16(mini_safe, mini_vertical)
-    _prepend_frame0_miniature(video, mini_vertical, fps=24, hold_sec=0.8)
-    qa = media_qa(video, mini_vertical)
-    qa["renderer_duration_seconds"] = round(float(render_info["duration"]), 3)
 
     # The native 9:16 file is the one and only platform cover: YouTube,
     # Facebook and TikTok's baked first frame all receive this exact file.
     mini_digest = sha256_file(mini_vertical)
-    assert_unique_miniature(history, episode_id, mini_digest)
+    mini_fingerprint = build_visual_fingerprint(mini_vertical)
+    art_direction = miniature_art_direction(episode)
+    visual_check = assert_unique_miniature(
+        history, episode_id, mini_digest, mini_fingerprint, art_direction
+    )
+
+    # Bake only after the fail-closed visual gate passes.
+    _prepend_frame0_miniature(video, mini_vertical, fps=24, hold_sec=0.8)
+    qa = media_qa(video, mini_vertical)
+    qa["renderer_duration_seconds"] = round(float(render_info["duration"]), 3)
 
     # Stage every asset before the first platform write. A partial platform outage
     # can then resume the exact same episode without re-rendering or duplicating it.
@@ -183,6 +260,9 @@ def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> d
             "cover_name": mini_vertical.name,
         },
         "miniature_sha256": mini_digest,
+        "miniature_fingerprint": mini_fingerprint,
+        "miniature_art_direction": art_direction,
+        "miniature_visual_check": visual_check,
         "qa": qa,
         "platforms": {platform: {"status": "pending"} for platform in platforms},
         "created_at_utc": dt.datetime.now(UTC).isoformat(),
@@ -198,6 +278,9 @@ def localize_assets(plan: dict, work: Path) -> tuple[Path, Path]:
             download(url, path)
     if sha256_file(cover) != plan["miniature_sha256"]:
         raise RuntimeError("Staged unified miniature digest mismatch")
+    if plan.get("miniature_fingerprint"):
+        if build_visual_fingerprint(cover) != plan["miniature_fingerprint"]:
+            raise RuntimeError("Staged unified miniature visual fingerprint mismatch")
     return video, cover
 
 
@@ -214,7 +297,11 @@ def sync_history_row(history: dict, plan: dict, date_key: str, slot_name: str) -
             "episode_id": plan["episode_id"],
             "title": plan["episode"].get("title", ""),
             "miniature_sha256": plan["miniature_sha256"],
+            "miniature_fingerprint": plan["miniature_fingerprint"],
+            "miniature_art_direction": plan["miniature_art_direction"],
+            "miniature_visual_check": plan["miniature_visual_check"],
             "miniature_unique": True,
+            "miniature_visual_unique": True,
             "same_episode_crossposted": True,
             "status": "partial",
             "platforms": plan["platforms"],
@@ -223,6 +310,13 @@ def sync_history_row(history: dict, plan: dict, date_key: str, slot_name: str) -
         rows.append(row)
     else:
         row["platforms"] = plan["platforms"]
+        for key in (
+            "miniature_sha256", "miniature_fingerprint", "miniature_art_direction",
+            "miniature_visual_check",
+        ):
+            row[key] = plan[key]
+        row["miniature_unique"] = True
+        row["miniature_visual_unique"] = True
     return row
 
 
@@ -247,6 +341,7 @@ def main() -> int:
     receipt_path = Path(args.receipt)
     history = load_json(history_path, initial_history())
     pending = load_json(pending_path, None)
+    reconcile_unified_start(history)
     cap = expected_cap(now.date())
     env_cap = int(os.environ.get("BLOCKVILLE_SOCIAL_DAILY_CAP", str(cap)) or cap)
     bridge = os.environ.get("BLOCKVILLE_SOCIAL_BRIDGE_MODE", "0") == "1"
@@ -281,10 +376,23 @@ def main() -> int:
         date_key = str(pending["date"])
         slot_name = str(pending["social_slot"])
 
-    assert_unique_miniature(history, pending["episode_id"], pending["miniature_sha256"])
+    video, cover = localize_assets(pending, work)
+    # Migrate a never-uploaded pending plan created by an older checkout, but do
+    # not allow it to reach any platform without the new perceptual gate.
+    if not pending.get("miniature_fingerprint"):
+        pending["miniature_fingerprint"] = build_visual_fingerprint(cover)
+    if not pending.get("miniature_art_direction"):
+        pending["miniature_art_direction"] = miniature_art_direction(pending["episode"])
+    pending["miniature_visual_check"] = assert_unique_miniature(
+        history,
+        pending["episode_id"],
+        pending["miniature_sha256"],
+        pending["miniature_fingerprint"],
+        pending["miniature_art_direction"],
+    )
+    save_json(pending_path, pending)
     row = sync_history_row(history, pending, date_key, slot_name)
     save_json(history_path, history)
-    video, cover = localize_assets(pending, work)
     receipt = {
         "brand": "Watch Block Ville",
         "content_key": pending["content_key"],
@@ -296,7 +404,11 @@ def main() -> int:
         "status": "partial",
         "platforms": pending["platforms"],
         "miniature_sha256": pending["miniature_sha256"],
+        "miniature_fingerprint": pending["miniature_fingerprint"],
+        "miniature_art_direction": pending["miniature_art_direction"],
+        "miniature_visual_check": pending["miniature_visual_check"],
         "miniature_unique": True,
+        "miniature_visual_unique": True,
         "same_episode_crossposted": True,
         **pending["qa"],
     }
