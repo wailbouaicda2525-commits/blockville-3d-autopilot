@@ -1,0 +1,34 @@
+{
+  "policy": {
+    "brand": "Watch Block Ville",
+    "platforms": [
+      "youtube_shorts",
+      "facebook_reels",
+      "tiktok"
+    ],
+    "unified_start": "S01 EP07",
+    "start_date_utc": "2026-12-02",
+    "days_1_to_10": 3,
+    "day_11_onward": 4,
+    "random_us_eu_peak_windows": true,
+    "same_episode_crossposted": true,
+    "unique_miniature_per_episode": true
+  },
+  "season_progress": {
+    "short_season": 1,
+    "short_ep_index": 7,
+    "movie_season": 1,
+    "movie_ep_index": 1
+  },
+  "used_ids": [
+    "ep01_credit_score",
+    "ep02_gravity_tax",
+    "ep03_mandatory_tip",
+    "ep04_sleep_tax",
+    "ep05_wifi_currency",
+    "ep06_rent_auction"
+  ],
+  "episodes": [],
+  "custom_seasons": {},
+  "season_playlists": {}
+}

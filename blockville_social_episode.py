@@ -1,0 +1,358 @@
+#!/usr/bin/env python3
+"""Unified Watch Block Ville episode publisher for YouTube Shorts, Facebook Reels and TikTok.
+
+Policy from 2026-12-02:
+  * one freshly rendered episode per random social slot;
+  * 3 episodes/day for the first 10 days, then 4/day forever;
+  * the exact same MP4 is cross-posted to all three platforms;
+  * every episode has a never-reused professional miniature;
+  * unified progression begins at S01 EP07 to avoid replaying YouTube/Facebook episodes.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import os
+import tempfile
+from pathlib import Path
+
+import requests
+
+from audio_engine_v1 import build_episode_audio
+from blockville_social_policy import (
+    APPROVAL, assert_unique_miniature, expected_cap, initial_history,
+)
+from blockville_tiktok_episode import (
+    build_caption,
+    find_blockville_tiktok_channel,
+    media_qa,
+    publish_now as publish_tiktok_now,
+    upload_release_asset,
+    wait_sent,
+)
+from publisher_facebook_v1 import fb_is_configured, set_fb_reel_cover, upload_fb_reel
+from publisher_youtube_v1 import set_youtube_video_thumbnail, upload_video_to_youtube
+from renderer_v1 import render_episode
+from run_daily_blockville import _build_next_episode_teaser, _prepend_frame0_miniature
+from seasons_engine_v1 import advance_season_progress, get_next_season_episode
+from story_director_v1 import generate_season_short
+from thumbnail_engine_v1 import extract_vertical_reel_cover_9x16, generate_blockville_miniature
+
+UTC = dt.timezone.utc
+
+
+def load_json(path: Path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def save_json(path: Path, data) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def authorize() -> None:
+    if os.environ.get("BLOCKVILLE_SOCIAL_PUBLISH_ENABLED", "") != "1":
+        raise RuntimeError("Unified Watch Block Ville social publishing is disabled")
+    if os.environ.get("BLOCKVILLE_SOCIAL_APPROVAL_TOKEN", "") != APPROVAL:
+        raise RuntimeError("Unified Watch Block Ville social approval token is invalid")
+
+
+def download(url: str, path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with requests.get(url, stream=True, timeout=180) as response:
+        response.raise_for_status()
+        with path.open("wb") as fh:
+            for chunk in response.iter_content(1024 * 1024):
+                if chunk:
+                    fh.write(chunk)
+
+
+def render_and_stage(history: dict, work: Path) -> dict:
+    season, slot = get_next_season_episode(history, mode="short")
+    if not history.get("episodes") and (int(season["season_num"]), int(slot["ep_num"])) != (1, 7):
+        raise RuntimeError(f"Unified Watch Block Ville stream must begin at S01 EP07, got S{season['season_num']} EP{slot['ep_num']}")
+
+    episode = generate_season_short(season, slot)
+    episode["next_ep_teaser"] = _build_next_episode_teaser(history, "short", season["season_num"], slot["ep_num"])
+    episode_id = str(slot["ep_slug"])
+    stamp = dt.datetime.now(UTC).strftime("%Y%m%d_%H%M%S")
+    ep_dir = work / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_{stamp}"
+    ep_dir.mkdir(parents=True, exist_ok=True)
+
+    timeline_path, audio_path, timeline = build_episode_audio(
+        episode, str(ep_dir), fps=24, aspect="9:16", min_dur=62.5
+    )
+    video = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_social.mp4"
+    raw_cover = ep_dir / "raw_cover.jpg"
+    clean_shot = ep_dir / "clean_shot.jpg"
+    mini_safe = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_miniature_youtube.jpg"
+    render_info = render_episode(
+        Path(timeline_path), Path(audio_path), video, raw_cover,
+        workers=3, chunk_frames=120, clean_shot_out=clean_shot,
+    )
+    generate_blockville_miniature(clean_shot, episode, mini_safe, aspect="9:16")
+    mini_vertical = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_miniature_vertical.jpg"
+    extract_vertical_reel_cover_9x16(mini_safe, mini_vertical)
+    _prepend_frame0_miniature(video, mini_vertical, fps=24, hold_sec=0.8)
+    qa = media_qa(video, mini_vertical)
+    qa["renderer_duration_seconds"] = round(float(render_info["duration"]), 3)
+
+    # The native 9:16 file is the one and only platform cover: YouTube,
+    # Facebook and TikTok's baked first frame all receive this exact file.
+    mini_digest = sha256_file(mini_vertical)
+    assert_unique_miniature(history, episode_id, mini_digest)
+
+    # Stage every asset before the first platform write. A partial platform outage
+    # can then resume the exact same episode without re-rendering or duplicating it.
+    video_url = upload_release_asset(video)
+    cover_url = upload_release_asset(mini_vertical)
+    return {
+        "episode": episode,
+        "timeline": timeline,
+        "season_num": int(season["season_num"]),
+        "ep_num": int(slot["ep_num"]),
+        "episode_id": episode_id,
+        "playlist_title": slot.get("playlist_title", ""),
+        "assets": {
+            "video_url": video_url,
+            "video_name": video.name,
+            "cover_url": cover_url,
+            "cover_name": mini_vertical.name,
+        },
+        "miniature_sha256": mini_digest,
+        "qa": qa,
+        "platforms": {
+            "youtube": {"status": "pending"},
+            "facebook": {"status": "pending"},
+            "tiktok": {"status": "pending"},
+        },
+        "created_at_utc": dt.datetime.now(UTC).isoformat(),
+    }
+
+
+def localize_assets(plan: dict, work: Path) -> tuple[Path, Path]:
+    assets = plan["assets"]
+    video = work / assets["video_name"]
+    cover = work / assets["cover_name"]
+    for url, path in ((assets["video_url"], video), (assets["cover_url"], cover)):
+        if not path.exists():
+            download(url, path)
+    if sha256_file(cover) != plan["miniature_sha256"]:
+        raise RuntimeError("Staged unified miniature digest mismatch")
+    return video, cover
+
+
+def sync_history_row(history: dict, plan: dict, date_key: str, slot_name: str) -> dict:
+    rows = history.setdefault("episodes", [])
+    row = next((r for r in rows if r.get("content_key") == plan["content_key"]), None)
+    if row is None:
+        row = {
+            "content_key": plan["content_key"],
+            "date": date_key,
+            "social_slot": slot_name,
+            "season_num": plan["season_num"],
+            "ep_num": plan["ep_num"],
+            "episode_id": plan["episode_id"],
+            "title": plan["episode"].get("title", ""),
+            "miniature_sha256": plan["miniature_sha256"],
+            "miniature_unique": True,
+            "same_episode_crossposted": True,
+            "status": "partial",
+            "platforms": plan["platforms"],
+            "created_at_utc": plan["created_at_utc"],
+        }
+        rows.append(row)
+    else:
+        row["platforms"] = plan["platforms"]
+    return row
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--history", default="state/blockville_social_history.json")
+    parser.add_argument("--pending", default="state/blockville_social_pending.json")
+    parser.add_argument("--receipt", default="state/blockville_social_receipt.json")
+    parser.add_argument("--work-dir", default="")
+    args = parser.parse_args()
+
+    authorize()
+    now = dt.datetime.now(UTC)
+    date_key = now.strftime("%Y-%m-%d")
+    slot_name = os.environ.get("BLOCKVILLE_SOCIAL_SLOT", "").strip()
+    if not slot_name:
+        raise RuntimeError("BLOCKVILLE_SOCIAL_SLOT is required")
+
+    history_path = Path(args.history)
+    pending_path = Path(args.pending)
+    receipt_path = Path(args.receipt)
+    history = load_json(history_path, initial_history())
+    pending = load_json(pending_path, None)
+    cap = expected_cap(now.date())
+    env_cap = int(os.environ.get("BLOCKVILLE_SOCIAL_DAILY_CAP", str(cap)) or cap)
+    manual_override = os.environ.get("BLOCKVILLE_SOCIAL_MANUAL_OVERRIDE", "0") == "1"
+    if cap == 0 and manual_override and env_cap == 3:
+        cap = 3
+        print("[OWNER PRE-LAUNCH OVERRIDE] Unified three-platform slot authorized", flush=True)
+    elif cap == 0 or env_cap != cap:
+        raise RuntimeError(f"Social ramp cap mismatch: date={date_key} expected={cap} env={env_cap}")
+
+    if pending is None:
+        today_rows = [r for r in history.get("episodes") or [] if r.get("date") == date_key]
+        if any(r.get("social_slot") == slot_name for r in today_rows):
+            raise RuntimeError(f"Duplicate Watch Block Ville social slot blocked: {date_key}/{slot_name}")
+        if len(today_rows) >= cap:
+            raise RuntimeError(f"Watch Block Ville daily social cap reached: {len(today_rows)}/{cap}")
+
+    work = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="blockville_social_"))
+    work.mkdir(parents=True, exist_ok=True)
+    if pending is None:
+        pending = render_and_stage(history, work)
+        pending["date"] = date_key
+        pending["social_slot"] = slot_name
+        pending["content_key"] = f"{date_key}:{slot_name}:{pending['episode_id']}"
+        save_json(pending_path, pending)
+    else:
+        print(f"[SOCIAL RESUME] Resuming {pending['content_key']} from staged exact assets", flush=True)
+        date_key = str(pending["date"])
+        slot_name = str(pending["social_slot"])
+
+    assert_unique_miniature(history, pending["episode_id"], pending["miniature_sha256"])
+    row = sync_history_row(history, pending, date_key, slot_name)
+    save_json(history_path, history)
+    video, cover = localize_assets(pending, work)
+    receipt = {
+        "brand": "Watch Block Ville",
+        "content_key": pending["content_key"],
+        "episode_id": pending["episode_id"],
+        "season": pending["season_num"],
+        "episode": pending["ep_num"],
+        "date": date_key,
+        "slot": slot_name,
+        "status": "partial",
+        "platforms": pending["platforms"],
+        "miniature_sha256": pending["miniature_sha256"],
+        "miniature_unique": True,
+        "same_episode_crossposted": True,
+        **pending["qa"],
+    }
+    save_json(receipt_path, receipt)
+
+    try:
+        yt_state = pending["platforms"]["youtube"]
+        if yt_state["status"] == "pending":
+            yt = upload_video_to_youtube(
+                mp4_path=video,
+                thumb_jpg_path=cover,
+                episode=pending["episode"],
+                timeline=pending["timeline"],
+                is_short=True,
+                privacy="public",
+                publish_at_utc=None,
+            )
+            thumb_set = bool(yt.get("thumbnail_set"))
+            pending["platforms"]["youtube"] = {
+                "status": "sent" if thumb_set else "video_uploaded",
+                "video_id": yt["video_id"], "url": yt["url"],
+                "playlist_id": yt.get("playlist_id", ""), "thumbnail_set": thumb_set,
+            }
+            save_json(pending_path, pending)
+            row["platforms"] = pending["platforms"]
+            save_json(history_path, history)
+            yt_state = pending["platforms"]["youtube"]
+        if yt_state["status"] == "video_uploaded":
+            if not set_youtube_video_thumbnail(yt_state["video_id"], cover, is_short=True):
+                raise RuntimeError(f"YouTube miniature is not set on {yt_state['video_id']}")
+            yt_state["status"] = "sent"
+            yt_state["thumbnail_set"] = True
+            save_json(pending_path, pending)
+            row["platforms"] = pending["platforms"]
+            save_json(history_path, history)
+
+        fb_state = pending["platforms"]["facebook"]
+        if fb_state["status"] == "pending":
+            if not fb_is_configured():
+                raise RuntimeError("Watch Block Ville Facebook credentials are missing")
+            fb_id = upload_fb_reel(video, pending["episode"])
+            if not fb_id:
+                raise RuntimeError("Facebook Reel returned no video id")
+            pending["platforms"]["facebook"] = {
+                "status": "video_uploaded", "reel_id": str(fb_id), "thumbnail_set": False,
+            }
+            save_json(pending_path, pending)
+            row["platforms"] = pending["platforms"]
+            save_json(history_path, history)
+            fb_state = pending["platforms"]["facebook"]
+        if fb_state["status"] == "video_uploaded":
+            set_fb_reel_cover(fb_state["reel_id"], cover)
+            fb_state["status"] = "sent"
+            fb_state["thumbnail_set"] = True
+            save_json(pending_path, pending)
+            row["platforms"] = pending["platforms"]
+            save_json(history_path, history)
+
+        tt_state = pending["platforms"]["tiktok"]
+        if tt_state["status"] == "pending":
+            org_id, channel_id, channel_name = find_blockville_tiktok_channel()
+            accepted = publish_tiktok_now(channel_id, video, build_caption(pending["episode"]))
+            pending["platforms"]["tiktok"] = {
+                "status": "accepted", "post_id": str(accepted["id"]),
+                "org_id": org_id, "channel_id": channel_id, "channel": channel_name,
+            }
+            save_json(pending_path, pending)
+            row["platforms"] = pending["platforms"]
+            save_json(history_path, history)
+            tt_state = pending["platforms"]["tiktok"]
+        if tt_state["status"] == "accepted":
+            verified = wait_sent(tt_state["org_id"], tt_state["channel_id"], tt_state["post_id"])
+            tt_state["status"] = "sent"
+            tt_state["external_link"] = verified.get("externalLink")
+            save_json(pending_path, pending)
+            row["platforms"] = pending["platforms"]
+            save_json(history_path, history)
+
+        if not all(v.get("status") == "sent" for v in pending["platforms"].values()):
+            raise RuntimeError(f"Unified social episode is incomplete: {pending['platforms']}")
+
+        advance_season_progress(
+            history, mode="short", season_num=pending["season_num"], ep_num=pending["ep_num"]
+        )
+        if pending["episode_id"] not in history.setdefault("used_ids", []):
+            history["used_ids"].append(pending["episode_id"])
+        row["platforms"] = pending["platforms"]
+        row["status"] = "sent"
+        row["completed_at_utc"] = dt.datetime.now(UTC).isoformat()
+        yt_playlist = pending["platforms"]["youtube"].get("playlist_id")
+        if yt_playlist:
+            history.setdefault("season_playlists", {})[f"s{pending['season_num']}_short"] = yt_playlist
+        save_json(history_path, history)
+        receipt["platforms"] = pending["platforms"]
+        receipt["status"] = "sent"
+        receipt["completed_at_utc"] = row["completed_at_utc"]
+        save_json(receipt_path, receipt)
+        pending_path.unlink(missing_ok=True)
+        print(f"[BLOCKVILLE UNIFIED SOCIAL SENT] {json.dumps(receipt, ensure_ascii=False, sort_keys=True)}", flush=True)
+        return 0
+    except Exception as exc:
+        row["platforms"] = pending["platforms"]
+        row["status"] = "partial"
+        row["last_error"] = str(exc)[:500]
+        row["updated_at_utc"] = dt.datetime.now(UTC).isoformat()
+        save_json(history_path, history)
+        receipt["platforms"] = pending["platforms"]
+        receipt["last_error"] = str(exc)[:500]
+        save_json(receipt_path, receipt)
+        raise
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

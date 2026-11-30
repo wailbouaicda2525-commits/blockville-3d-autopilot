@@ -2,8 +2,9 @@
 """
 BLOCKVILLE 3D ANTHOLOGY AUTOPILOT — publisher_facebook_v1.py
 Direct Meta Graph API v24.0 publisher for Watch Block Ville.
-Owner policy: exactly two scheduled Facebook Reels per day, eight hours apart,
-indefinitely. Long-form videos, photos, carousels, and text posts remain hard-blocked.
+Owner policy: unified cross-platform Shorts/Reels, three per day for campaign days
+1–10 and four per day afterward. Long-form videos, photos, carousels, and text
+posts remain hard-blocked.
 """
 import json
 import os
@@ -16,17 +17,17 @@ import requests
 GRAPH_VER = "v24.0"
 GRAPH_URL = f"https://graph.facebook.com/{GRAPH_VER}"
 GRAPH_VIDEO_URL = f"https://graph-video.facebook.com/{GRAPH_VER}"
-FB_REELS_UNLOCK_TOKEN = "OWNER-APPROVED-FACEBOOK-REELS-PERMANENT-2-DAY-8H"
+FB_REELS_UNLOCK_TOKEN = "OWNER-APPROVED-BLOCKVILLE-UNIFIED-SOCIAL-3-THEN-4-2026-12-02"
 
 
 def _assert_facebook_reels_policy(*, reel: bool, surface: str) -> None:
-    """Fail closed: owner authorized only the permanent scheduled Reels workflow."""
+    """Fail closed: only the owner-approved unified social workflow may publish."""
     flag = os.environ.get("FACEBOOK_REELS_PUBLISH_ENABLED", "0").strip().lower()
     token = os.environ.get("FACEBOOK_REELS_APPROVAL_TOKEN", "").strip()
     if not reel:
         raise RuntimeError(f"[FACEBOOK REELS-ONLY POLICY] {surface} is disabled; only Reels may publish")
     if flag not in {"1", "true", "yes", "on"} or token != FB_REELS_UNLOCK_TOKEN:
-        raise RuntimeError(f"[FACEBOOK REELS LOCK] {surface} is blocked outside the owner-approved permanent workflow")
+        raise RuntimeError(f"[FACEBOOK REELS LOCK] {surface} is blocked outside the owner-approved unified workflow")
 
 
 def _fb_creds() -> tuple[str, str]:
@@ -64,13 +65,43 @@ def _build_fb_caption(episode: dict, is_reel: bool = True) -> str:
         f"🎬 S{s_num} EP{ep_num:02d} ({s_title}) — {kind}\n\n"
         f"{hook}\n\n"
         f"👇 {debate}\n"
-        f"🔔 Follow Watch Block Ville for two new original 3D Reels every day!\n\n"
+        f"🔔 Follow Watch Block Ville for new original 3D Shorts every day!\n\n"
         f"{tags}"
     )[:2050]
 
 
+def set_fb_reel_cover(video_id: str, thumb_path: str | Path) -> None:
+    """Attach the exact per-episode miniature to an existing Facebook Reel."""
+    _, tok = _fb_creds()
+    if not tok:
+        raise RuntimeError("FB_PAGE_ACCESS_TOKEN is missing")
+    thumb_path = Path(thumb_path)
+    if not thumb_path.exists():
+        raise RuntimeError(f"Facebook Reel cover is missing: {thumb_path}")
+    last_error = "unknown response"
+    for attempt in range(3):
+        try:
+            time.sleep(2.5 if attempt == 0 else 4.0)
+            with thumb_path.open("rb") as tfh:
+                rt = requests.post(
+                    f"{GRAPH_URL}/{video_id}/thumbnails",
+                    data={"is_preferred": "true", "access_token": tok},
+                    files={"source": (thumb_path.name, tfh, "image/jpeg")},
+                    timeout=90,
+                )
+            payload = rt.json() if rt.content else {}
+            if rt.status_code < 400 and "error" not in payload and payload.get("success", True):
+                print(f"[FB REEL COVER OK!] video_id={video_id}", flush=True)
+                return
+            last_error = f"HTTP {rt.status_code}: {payload}"
+        except Exception as exc:
+            last_error = str(exc)
+            print(f"[FB REEL COVER WARN attempt {attempt+1}]: {exc}", flush=True)
+    raise RuntimeError(f"Facebook Reel {video_id} exact cover was not attached: {last_error}")
+
+
 def upload_fb_reel(mp4_path: str | Path, episode: dict, thumb_path: Optional[str | Path] = None) -> Optional[str]:
-    """Uploads one 9:16 Reel only from the owner-approved permanent workflow."""
+    """Upload one 9:16 Reel only from the owner-approved unified workflow."""
     _assert_facebook_reels_policy(reel=True, surface="Facebook Reel upload")
     pid, tok = _fb_creds()
     if not (pid and tok):
@@ -120,24 +151,8 @@ def upload_fb_reel(mp4_path: str | Path, episode: dict, thumb_path: Optional[str
     _check_resp(r3, "REEL_FINISH")
     print(f"[FB REEL LIVE!] video_id={video_id} | page={pid}", flush=True)
 
-    # Optional non-blocking custom Reel Cover attachment
-    if thumb_path and Path(thumb_path).exists():
-        for attempt in range(2):
-            try:
-                time.sleep(2.5 if attempt == 0 else 4.0)
-                with open(thumb_path, "rb") as tfh:
-                    rt = requests.post(
-                        f"{GRAPH_URL}/{video_id}/thumbnails",
-                        data={"is_preferred": "true", "access_token": tok},
-                        files={"source": (Path(thumb_path).name, tfh, "image/jpeg")},
-                        timeout=90,
-                    )
-                if rt.status_code < 400 and "error" not in rt.text:
-                    print(f"[FB REEL COVER OK!] video_id={video_id}", flush=True)
-                    break
-            except Exception as e:
-                print(f"[FB REEL COVER WARN attempt {attempt+1}]: {e}", flush=True)
-
+    if thumb_path:
+        set_fb_reel_cover(str(video_id), thumb_path)
     return video_id
 
 

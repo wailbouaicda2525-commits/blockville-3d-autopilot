@@ -228,6 +228,14 @@ def _set_thumbnail_with_shorts_guarantee(yt, vid_id: str, thumbnail_path: str, i
     return ok
 
 
+def set_youtube_video_thumbnail(video_id: str, thumb_jpg_path: str | Path, *, is_short: bool = True) -> bool:
+    """Set or retry the custom miniature on an already-uploaded YouTube video."""
+    yt = build_youtube_client()
+    return _set_thumbnail_with_shorts_guarantee(
+        yt, str(video_id), str(thumb_jpg_path), is_short=is_short
+    )
+
+
 def upload_video_to_youtube(
     mp4_path: str | Path,
     thumb_jpg_path: str | Path,
