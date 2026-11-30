@@ -1,51 +1,51 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-11-29T15:45:59Z",
+  "updated_utc": "2026-11-30T19:36:45Z",
   "outliers": [
     {
       "channel": "Nutshell Animations",
       "video_id": "0CSCZbTyZp8",
       "title": "Learning Spanish 😎 Orig: @MeloLingo  (Animation Meme) Anim: Thatry_Guy #shorts",
-      "views": 5699232,
-      "median": 684178,
-      "multiplier": 8.33
+      "views": 6340470,
+      "median": 1026778,
+      "multiplier": 6.18
     },
     {
       "channel": "Nutshell Animations",
-      "video_id": "FeR3a1CXpPY",
-      "title": "If Youre Homeless… 🤔 (Animation Meme) Anim: Don_Wakamole #shorts",
-      "views": 5083930,
-      "median": 684178,
-      "multiplier": 7.43
+      "video_id": "yJ2hgJHv_hA",
+      "title": "Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
+      "views": 5364820,
+      "median": 1026778,
+      "multiplier": 5.22
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "mdRzyiweZY0",
       "title": "Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 3599073,
-      "median": 684178,
-      "multiplier": 5.26
-    },
-    {
-      "channel": "Nutshell Animations",
-      "video_id": "Q1A8JXIMEMs",
-      "title": "Moms Be Like 😩 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 3261085,
-      "median": 684178,
-      "multiplier": 4.77
+      "views": 3849484,
+      "median": 1026778,
+      "multiplier": 3.75
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "vKKifNxhLVA",
       "title": "Splitting The Tab",
-      "views": 3043760,
-      "median": 1043045,
-      "multiplier": 2.92
+      "views": 3067229,
+      "median": 1123131,
+      "multiplier": 2.73
+    },
+    {
+      "channel": "The Land Of Boggs",
+      "video_id": "KMbECbqswCs",
+      "title": "Pumpkin Spice Boggo Returns!",
+      "views": 2542852,
+      "median": 1123131,
+      "multiplier": 2.26
     }
   ],
   "top_outlier_patterns": [
-    "(8.33x) Learning Spanish 😎 Orig: @MeloLingo  (Animation Meme) Anim: Thatry_Guy #shorts",
-    "(7.43x) If Youre Homeless… 🤔 (Animation Meme) Anim: Don_Wakamole #shorts",
-    "(5.26x) Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts"
+    "(6.18x) Learning Spanish 😎 Orig: @MeloLingo  (Animation Meme) Anim: Thatry_Guy #shorts",
+    "(5.22x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
+    "(3.75x) Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts"
   ]
 }
