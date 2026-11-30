@@ -1,7 +1,7 @@
 {
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 4,
+    "short_ep_index": 6,
     "movie_season": 1,
     "movie_ep_index": 3
   },
@@ -126,6 +126,34 @@
       "youtube_deleted": true,
       "youtube_deleted_utc": "2026-11-29T21:49:21Z",
       "youtube_delete_reason": "Owner manually deleted during YouTube warm-up reset"
+    },
+    {
+      "mode": "short",
+      "season_num": 1,
+      "ep_num": 4,
+      "episode_id": "ep04_sleep_tax",
+      "title": "S1 EP04: Mayor Charges $50 Per Hour To Sleep! \ud83d\udcb8 #Shorts",
+      "video_id": "7MeeNP85RoQ",
+      "fb_reel_id": "",
+      "url": "https://www.youtube.com/shorts/7MeeNP85RoQ",
+      "playlist_id": "PLJNK62xzYtVQ",
+      "thumbnail_set": true,
+      "duration": 95.83333333333333,
+      "created_utc": "2026-11-30T14:29:17Z"
+    },
+    {
+      "mode": "short",
+      "season_num": 1,
+      "ep_num": 5,
+      "episode_id": "ep05_wifi_currency",
+      "title": "S1 EP05: Wi-Fi Is Cash & Karen Owes You $1M #Shorts",
+      "video_id": "llpoLi3JrCY",
+      "fb_reel_id": "",
+      "url": "https://www.youtube.com/shorts/llpoLi3JrCY",
+      "playlist_id": "PLJNK62xzYtVQ",
+      "thumbnail_set": true,
+      "duration": 97.45833333333333,
+      "created_utc": "2026-11-30T14:34:40Z"
     }
   ],
   "custom_seasons": {},
