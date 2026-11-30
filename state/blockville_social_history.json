@@ -35,7 +35,7 @@
   "pre_unified_miniatures": [
     {
       "episode_id": "ep01_credit_score",
-      "miniature_sha256": "c4505c8d2438e7bbe0eeff37377fb6a72c28281c11c0a5d64fb43eb0fbe4032a",
+      "miniature_sha256": "f339c4683158b166f99c98fb19acb7132f66e5840d0782211a73c2ac4a6a4c63",
       "miniature_fingerprint": {
         "version": "blockville-visual-v1",
         "normalized": "center-9x16",
@@ -43,18 +43,47 @@
           1280,
           720
         ],
-        "layout_hash": "0000ffffffffffffff1fc00300630fff1fff9fffc00fc0030000000000000000",
-        "luminance_hash": "0000ffffffffef3fee0f800100610fef1fffbfffc003e001800000c000000000",
-        "difference_hash": "4b9f1f377a10e380e722e198e63ac432c4908324df24f64ce27c6072ec62e176",
-        "colour_grid": "26759236799040788a3e798e47798945798d32788d2577944fa5b459a1aa65947a6293786d95746d9c7b49a6ac46a9c078c0c12da3b11dbdb41fbaa926968725a69519d1cb55d8d140acb80c889f0eb1b1159f981d69661b77730fbcb534d9d02b6e7819323942473f504b3f544d3f5654443f5147637d6c392f31542f26a5806d8a8780d3a0789e8c79a29382aa917374433b924d3fd49c7fc8a990e09a75ceaa8ad8b28fe7cc9f70695d79615c92786d867066836d65897469967e6aabaa93768272655a3a63512d5a4628624e2961512f64593a777f6a5e5b5b532f246a2e237d423882524269392a5c261f64393e4b474b4517215d0d1d6d202c6a3e4759212b54232058242c28272c240e192d08152e0d172c20282a131e2d13172e141d"
+        "layout_hash": "00000038fffffffffffffffffff8fffcfffeffff1e7c000001e001c000000000",
+        "luminance_hash": "00000438ffff8ef7eef78e73ef78bff9bffcfffd8859808082c087e000000000",
+        "difference_hash": "0e33a78fee1bc619e611c618e79e91349632d2068f26d65e927e92b6ce77c6ce",
+        "colour_grid": "1f4d412758482d5745244e422d513d275a4d2a5b4e2e4f3d41805b33786352794d546d41556e415a7f50437b64336b6546805d3e6f5a479c7f3a7d694782685e9672537e655594835e81514069564aa3933c7d6b4788775e98815475585794835b794e3e6c5d66ab8f5283684f867275a27f45614e38595268774455846673967c93986487a75d69a26c4d735a405649617a4e54816c8c7c657f7f627aa2736bac5a858b5c5b5d4e5b6b44576d636175735b6e66617263717c667e786161604a4f5b34434e364f5a3a544f2d60552c5f59315050323f493b424d2f3342333f54445165645c6a62575c4241452e303e3530392a313b3b3145464340444c44453f3b3138392a2c322a10191c151b1f1f201e1f14152015161d1a1a1a1e1d15191a"
       },
       "fingerprint_status": "captured",
-      "fingerprint_source": "https://i.ytimg.com/vi/JtxFrZSDv3o/maxresdefault.jpg",
-      "youtube_video_id": "JtxFrZSDv3o"
+      "fingerprint_source": "owner-repair:state/thumbnail_repair/ep01_youtube_safe.jpg",
+      "youtube_video_id": "JtxFrZSDv3o",
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep01_credit_score",
+        "layout": "impact_bottom",
+        "motif": "diagonal_speed",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          255,
+          227,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          160,
+          245
+        ],
+        "tint_rgb": [
+          38,
+          41,
+          11
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.12,
+        "recipe": "impact_bottom:diagonal_speed:open_cinema:h052:z100:x38:y32",
+        "id": "070705f1a24b603b"
+      },
+      "repaired_at_utc": "2026-11-30T20:03:50.273185+00:00"
     },
     {
       "episode_id": "ep02_gravity_tax",
-      "miniature_sha256": "f0f80547cea82309f1b95a0686aed79bed1be224e435a0ac94063b8a0c82dfea",
+      "miniature_sha256": "508389824dd92549f33bb248ee60821600bce84d7a23765c3a767cfff822be03",
       "miniature_fingerprint": {
         "version": "blockville-visual-v1",
         "normalized": "center-9x16",
@@ -62,18 +91,47 @@
           1280,
           720
         ],
-        "layout_hash": "0000e007f81fffffffffffffffffffff038f038fc003c0010000000000000000",
-        "luminance_hash": "0000e007f007fcffffffff7fffff798f078f078fd001a8010201000000000000",
-        "difference_hash": "4e63b6737a123ec30ccc3f2c7f231cc412c792c6ddc4af5a896c48e57cc6f137",
-        "colour_grid": "1173961272921c6a7d2363712a62681e6576196f871274971c9fb81e92aa416f594368514a6d5047715420889713a0c91dc09c31b2c07071506e5e397f6c428475475aa09b35bed523b77642bfc5a39d70a18b5fa08a5db09660a4976061aca269ad89a6ad81b89b63ae8956a88354b9975da09c6c59b2b1538698918e68ae5d48b7614cb86f5ab54d40959b7b63b9b41651ad2d579d864743b26e3cb15956ac253490918981a7924961874e5e806f565f7d60577554577240496d6a71707c826b6f6666623d6c5c3268572e64532c65502b5e593b696c63494e4d4c4c365a4a35794f38774e3a53432e494a3d53585930363c2f353e302c36422b32412c352e29303e434840464f1f23291b20291d1d26201d23201d24211f2723262d23272f"
+        "layout_hash": "00007ffcffffff9fc001e001fffffffffffffffffff8fff00000000000000000",
+        "luminance_hash": "20007ffeffffff9dc001c001fffffffffffffffeeff0fbf88000000000000000",
+        "difference_hash": "3b3e1ed7acdfddc6e734d57c7e691d470b878b9ba37fb9ffae3ee33f43376a73",
+        "colour_grid": "2273802d87950d84980784980b81960981960c7f92256e7d14a1b712aec50eafc713aec6289fb82798b22995af4180961aaec43b96a54192a1448d9b477d8d467a8a4a7f90457d9618acc1237686267484276f7e27667629697a2c67773f7a9135b4c6268c9c288193516b8054687c35748624788945859b21d0e123e0e931d7df71b4bf78a3b251b2c43bbfcf549eb32bc5c42fd7cf2edbdc50c7c8579ead4aabbb3dbfcc4c9aac2eaeb12cb1b234b4ba50a9ad3ca6b139a3b2548c936a667033969232928d388a8a3d8d932a94a0308d9944727d4d4e6332797c277978287b8333737c267b88267d8c2a6f7c3c4c5e21474f333737374849294f592c4f591d5c661d535d22404a15222921191c272021211f271a2630132c35162d3511272f"
       },
       "fingerprint_status": "captured",
-      "fingerprint_source": "https://i.ytimg.com/vi/_T7aAYaeYSg/maxresdefault.jpg",
-      "youtube_video_id": "_T7aAYaeYSg"
+      "fingerprint_source": "owner-repair:state/thumbnail_repair/ep02_youtube_safe.jpg",
+      "youtube_video_id": "_T7aAYaeYSg",
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep02_gravity_tax",
+        "layout": "headline_top",
+        "motif": "split_light",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          46,
+          222,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          104
+        ],
+        "tint_rgb": [
+          11,
+          29,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.03,
+        "recipe": "headline_top:split_light:open_cinema:h189:z110:x04:y17",
+        "id": "8bd0655ce26b86e2"
+      },
+      "repaired_at_utc": "2026-11-30T20:04:06.230315+00:00"
     },
     {
       "episode_id": "ep03_mandatory_tip",
-      "miniature_sha256": "8d8d9c6de4bc855d616a1fed6e0a2e3b2d1d47ca66fc72022ce4aa1bf690062e",
+      "miniature_sha256": "704422c05bb377a8104a817ee7027dc1a9ac5cefaae7bf543724ae38e6f2a623",
       "miniature_fingerprint": {
         "version": "blockville-visual-v1",
         "normalized": "center-9x16",
@@ -81,18 +139,47 @@
           1280,
           720
         ],
-        "layout_hash": "0000fffff00ff00fffffffffffffffff339f038fc007c0030000000000000000",
-        "luminance_hash": "0000ffffe00ff00fffffffffffffffff318f078fd08b80010001000000000000",
-        "difference_hash": "4f43e67f72923ac20cc32f0c733c1cc418c692e6dcc4dc88daac58e5fcc6f367",
-        "colour_grid": "1173961274961d7088246a7c2c6973216c811a738c1274971c9fb71d91a84278664475624a785e467d662094a913a1ca1dc098289ca640432d423a204e44264f52352ca2b421c3e51cb77743b9bb978c609582569c875aa7915d90a7824abdc85fb1918fb294b59b64a18355a28455b5985d96925b4cb0b1799083ad9860ba7a51b77d57b77d57b67a53949d795fb7b727599e526680984235b06749ae4e4ca8333b92938b85a593485f864e5b7d6d554f725e4a7a51547340496f6f75748086676c685d5a435f472c5c452b5c452c5e462d5755436b6f69494f5146483c4d3e326e43366b42374f3e3246494353585b31373d2f363e28242e3d272d3a262f2f2a3140454a4046501e22291b1f29181a231919201718201b1d2523272d23272f"
+        "layout_hash": "00000000fc00ff047ffefffffffffffff87ffefefffe7ffe3bc0000000000000",
+        "luminance_hash": "00000004f602ff00806cffffffffff3fc007fce6fe3eb7ed3903018000000000",
+        "difference_hash": "cf0b661b73c92731e7374e670d576f8179690e3b074b90b698d898e14c63e4db",
+        "colour_grid": "2e09212b092128101d27111a5112256b212857352b4135267f2b5e6d27555a2439592238731d43791f496c3542574438a9377f98497a9473477d5c3b821f38871a378b2c327e353b9035696a43626a5e5a644c418d50359a502fb5764b88494477816467b46e68b6745eb1656ab9646fb66075ba5f6f844c9d5868886d6b7a6b6f71666a715f5d7964618c7669947461c2487f9c386e873467842d638d32648b31619d336d984e69a94762a9676fa96e727946477c464f8d5b65825973704a5b9540559b615b9561437f8446678050675e54625e75574b5e6b30467554576d3e3c7545436949425e3830413c5146585e421e2648282242231d462f384938433d293537384e274149130c18130c13180f121d16201f1b28191727201b2a161f25"
       },
       "fingerprint_status": "captured",
-      "fingerprint_source": "https://i.ytimg.com/vi/AO9cu6pWQGw/maxresdefault.jpg",
-      "youtube_video_id": "AO9cu6pWQGw"
+      "fingerprint_source": "owner-repair:state/thumbnail_repair/ep03_youtube_safe.jpg",
+      "youtube_video_id": "AO9cu6pWQGw",
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep03_mandatory_tip",
+        "layout": "mid_billboards",
+        "motif": "portal_frame",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          255,
+          46,
+          161
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          59
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          21
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": -0.1,
+        "recipe": "mid_billboards:portal_frame:open_cinema:h326:z120:x14:y10",
+        "id": "27edfec50c03efb0"
+      },
+      "repaired_at_utc": "2026-11-30T20:04:21.985949+00:00"
     },
     {
       "episode_id": "ep04_sleep_tax",
-      "miniature_sha256": "efc9e25448715adfbf5fb68e32b926cb777634b92d7ee38b45f65d64641f3bfb",
+      "miniature_sha256": "3f304c8885d5419b8fe327ac81ef9d865a3a71586785ce73627fda29acefb6fb",
       "miniature_fingerprint": {
         "version": "blockville-visual-v1",
         "normalized": "center-9x16",
@@ -100,14 +187,43 @@
           1280,
           720
         ],
-        "layout_hash": "0000c00fe03ffbffffffffffffffffff079f079fe70f80010000000000000000",
-        "luminance_hash": "0000c80fe00ff1fffffffefffffff19f071f079fb71d80010001000000000000",
-        "difference_hash": "0e43667762003c878d9c3e587e5919c435c7b48a918ecdccdae858e5fdcee377",
-        "colour_grid": "11739611708f196c812165752b63692165751c71881274971c9dae1b7b8840694f43694f4a6d4d47775b2298af13a1ca1fbf82479383695b377362397d6a3e7c815a44b5c326c2e232b45d70af8ca89362a0895ba48f61b1995e8e9b6f37bed2a3a564b4a46cba965da47f51b18d58b2975e859a7533bfd6758c72998560b5513db97a5fb75747ac685683a78e4bc0c62059a6445087a35227b27b5bae3139a74b5590a29c7fa8954b63885c607b81655d8c797279464e78596171757b747e86696d69635e3d645733645a366349286154325c5a3f696d68494f514748374d3d2c7248387148385b4a384a4c41555b5e31373d2e343c27222c432c323f29323d373e41464b4046501e22291b1f291e1c25201d231f1c2421222a24272e23272f"
+        "layout_hash": "0000000003fe3ffffffffffef87ef81efc3cfe7cfffffffcc7c001c000000000",
+        "luminance_hash": "000000048ff6b1fffffffffef87ef00efa18be70fffeefde8fc083f000000000",
+        "difference_hash": "ce63ae73e09b98479a63d19fac233c279bcd9f1c3dab694be0fce0be59934b0b",
+        "colour_grid": "0e1f200d232714282c10243f14305613335f194e6b16466027452f1f2d43294e3e2760582a6761286760256788205790404e5e663e7a4e428a3665b82e7eac2284b63199ca2e79a86267999167c18467c27666d16071d7507bdd5698e0407bb55186985e73bb5e64a75d519a6955b27a69c37068cd434e9d519ea042aacf1d4f8f1921632a3179384fa84181c32663923c918c3ac5d5257db1264479232d793f70af2b74a51c4b8741766f4f9093467b783c697045716e5291893880683469715caa4b4883383f71333d783c3a793d376e383c7d3c3763594b64423e4838514d5056648e4f6892304b6918334e1a294a2e3130242437242545393b69343d6d214864134355112e4819181e1916231815241717270d162d0920360b24350a202f"
       },
       "fingerprint_status": "captured",
-      "fingerprint_source": "https://i.ytimg.com/vi/7MeeNP85RoQ/maxresdefault.jpg",
-      "youtube_video_id": "7MeeNP85RoQ"
+      "fingerprint_source": "owner-repair:state/thumbnail_repair/ep04_youtube_safe.jpg",
+      "youtube_video_id": "7MeeNP85RoQ",
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep04_sleep_tax",
+        "layout": "diagonal_cards",
+        "motif": "checker_blocks",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          100,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          115,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          12,
+          41,
+          11
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": 0.04,
+        "recipe": "diagonal_cards:checker_blocks:open_cinema:h104:z129:x20:y24",
+        "id": "179b1d3fa8e117e7"
+      },
+      "repaired_at_utc": "2026-11-30T20:04:37.363448+00:00"
     }
   ]
 }

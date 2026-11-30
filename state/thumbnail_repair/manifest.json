@@ -4,7 +4,7 @@
   "user_instruction": "بدل 4 هادو . و كل نشر يكون عندو miniture خاص به",
   "public_episode_count": 4,
   "next_episode_id": "ep05_wifi_currency",
-  "status": "pending",
+  "status": "sent",
   "created_date_local": "2026-11-24",
   "videos": [
     {
@@ -54,7 +54,8 @@
         "recipe": "impact_bottom:diagonal_speed:open_cinema:h052:z100:x38:y32",
         "id": "070705f1a24b603b"
       },
-      "status": "pending"
+      "status": "sent",
+      "completed_at_utc": "2026-11-30T20:03:50.273185+00:00"
     },
     {
       "season_num": 1,
@@ -103,7 +104,8 @@
         "recipe": "headline_top:split_light:open_cinema:h189:z110:x04:y17",
         "id": "8bd0655ce26b86e2"
       },
-      "status": "pending"
+      "status": "sent",
+      "completed_at_utc": "2026-11-30T20:04:06.230315+00:00"
     },
     {
       "season_num": 1,
@@ -152,7 +154,8 @@
         "recipe": "mid_billboards:portal_frame:open_cinema:h326:z120:x14:y10",
         "id": "27edfec50c03efb0"
       },
-      "status": "pending"
+      "status": "sent",
+      "completed_at_utc": "2026-11-30T20:04:21.985949+00:00"
     },
     {
       "season_num": 1,
@@ -201,7 +204,11 @@
         "recipe": "diagonal_cards:checker_blocks:open_cinema:h104:z129:x20:y24",
         "id": "179b1d3fa8e117e7"
       },
-      "status": "pending"
+      "status": "sent",
+      "completed_at_utc": "2026-11-30T20:04:37.363448+00:00"
     }
-  ]
+  ],
+  "started_at_utc": "2026-11-30T20:03:34.517440+00:00",
+  "completed_at_utc": "2026-11-30T20:04:37.364605+00:00",
+  "next_publication": "S01 EP05 with its own visually unique miniature"
 }
