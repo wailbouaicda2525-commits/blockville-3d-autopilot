@@ -23,12 +23,12 @@ def expected_cap(day: dt.date) -> int:
 
 
 def initial_history() -> dict:
-    """Start the unified stream at S01 EP07 without replaying EP01–EP06."""
+    """Start after the four confirmed public Shorts, at S01 EP05."""
     return {
         "policy": {
             "brand": "Watch Block Ville",
             "platforms": ["youtube_shorts", "facebook_reels", "tiktok"],
-            "unified_start": "next unpublished after Dec 1 YouTube bridge; never before S01 EP07",
+            "unified_start": "next unpublished public YouTube episode; currently S01 EP05",
             "start_date_utc": START_DATE.isoformat(),
             "days_1_to_10": 3,
             "day_11_onward": 4,
@@ -41,13 +41,13 @@ def initial_history() -> dict:
         },
         "season_progress": {
             "short_season": 1,
-            "short_ep_index": 7,
+            "short_ep_index": 5,
             "movie_season": 1,
             "movie_ep_index": 1,
         },
         "used_ids": [
             "ep01_credit_score", "ep02_gravity_tax", "ep03_mandatory_tip",
-            "ep04_sleep_tax", "ep05_wifi_currency", "ep06_rent_auction",
+            "ep04_sleep_tax",
         ],
         "episodes": [],
         "pre_unified_miniatures": [],

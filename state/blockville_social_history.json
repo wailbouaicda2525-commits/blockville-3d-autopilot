@@ -6,7 +6,7 @@
       "facebook_reels",
       "tiktok"
     ],
-    "unified_start": "next unpublished after Dec 1 YouTube bridge; never before S01 EP07",
+    "unified_start": "next unpublished public YouTube episode; currently S01 EP05",
     "start_date_utc": "2026-12-02",
     "days_1_to_10": 3,
     "day_11_onward": 4,
@@ -19,7 +19,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 7,
+    "short_ep_index": 5,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -27,9 +27,7 @@
     "ep01_credit_score",
     "ep02_gravity_tax",
     "ep03_mandatory_tip",
-    "ep04_sleep_tax",
-    "ep05_wifi_currency",
-    "ep06_rent_auction"
+    "ep04_sleep_tax"
   ],
   "episodes": [],
   "custom_seasons": {},
@@ -110,18 +108,6 @@
       "fingerprint_status": "captured",
       "fingerprint_source": "https://i.ytimg.com/vi/7MeeNP85RoQ/maxresdefault.jpg",
       "youtube_video_id": "7MeeNP85RoQ"
-    },
-    {
-      "episode_id": "ep05_wifi_currency",
-      "fingerprint_status": "unavailable",
-      "checked_video_ids": [
-        "llpoLi3JrCY"
-      ]
-    },
-    {
-      "episode_id": "ep06_rent_auction",
-      "fingerprint_status": "unavailable",
-      "checked_video_ids": []
     }
   ]
 }

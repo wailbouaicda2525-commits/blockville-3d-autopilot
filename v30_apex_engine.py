@@ -1491,6 +1491,14 @@ def main() -> None:
     ap.add_argument("--mode", choices=["watchdog", "retro_boost", "snipe"], default="watchdog")
     args = ap.parse_args()
 
+    # The owner-approved four-cover repair runs through this already-authorized
+    # workflow so YouTube credentials never leave GitHub Secrets. Once its
+    # manifest is marked sent, normal Snipe behavior resumes automatically.
+    if args.brand == "watch_block_ville" and args.mode == "snipe":
+        from blockville_thumbnail_repair import run_pending_thumbnail_repair
+        if run_pending_thumbnail_repair():
+            return
+
     if args.mode == "snipe":
         snipe_youtube_demand(args.brand)
     elif args.mode == "retro_boost":

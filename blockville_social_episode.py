@@ -6,8 +6,8 @@ Policy:
   * from 2026-12-02: 3 episodes/day for 10 days, then 4/day forever;
   * the exact same MP4 is cross-posted to every active platform;
   * every episode has a never-reused professional miniature;
-  * unified progression never starts before S01 EP07 and advances past any Dec 1
-    YouTube-only bridge episodes so no YouTube Short is replayed.
+  * unified progression starts at the next actually public YouTube episode
+    (currently S01 EP05) and never trusts deleted/unavailable ledger rows.
 """
 from __future__ import annotations
 
@@ -149,15 +149,16 @@ def reconcile_pre_unified_miniatures(history: dict, ledgers: list[Path]) -> None
                 captured = _youtube_thumbnail_baseline(video_id)
                 if captured:
                     break
+        if not captured:
+            # A deleted/404 YouTube row or a platform-only ledger entry is not a
+            # published-cover baseline and must not advance the YouTube sequence.
+            if existing is not None and not existing.get("miniature_fingerprint"):
+                baselines.remove(existing)
+                by_episode.pop(episode_id, None)
+            continue
         row = existing or {"episode_id": episode_id}
-        if captured:
-            row.update(captured)
-            print(f"[MINIATURE BASELINE] Captured visual fingerprint for {episode_id}", flush=True)
-        else:
-            row.update({
-                "fingerprint_status": "unavailable",
-                "checked_video_ids": item["video_ids"],
-            })
+        row.update(captured)
+        print(f"[MINIATURE BASELINE] Captured visual fingerprint for {episode_id}", flush=True)
         if existing is None:
             baselines.append(row)
             by_episode[episode_id] = row
@@ -173,20 +174,24 @@ def reconcile_unified_start(history: dict) -> None:
     reconcile_pre_unified_miniatures(history, ledgers)
     if history.get("episodes"):
         return
-    max_ep = int((history.get("season_progress") or {}).get("short_ep_index", 7)) - 1
-    for ledger in ledgers:
-        if not ledger.exists():
-            continue
-        data = load_json(ledger, {})
-        for row in data.get("episodes") or data.get("posts") or []:
-            if row.get("youtube_deleted"):
+    max_ep = int((history.get("season_progress") or {}).get("short_ep_index", 5)) - 1
+    confirmed_public = {
+        str(row.get("episode_id") or "")
+        for row in history.get("pre_unified_miniatures") or []
+        if row.get("miniature_fingerprint")
+    }
+    youtube_ledger = Path("published_history.json")
+    if youtube_ledger.exists():
+        data = load_json(youtube_ledger, {})
+        for row in data.get("episodes") or []:
+            if row.get("youtube_deleted") or row.get("mode") != "short":
                 continue
-            if row.get("mode") not in (None, "short"):
+            if int(row.get("season_num") or 1) != 1:
                 continue
-            if int(row.get("season_num") or row.get("season") or 1) != 1:
+            if str(row.get("episode_id") or "") not in confirmed_public:
                 continue
-            max_ep = max(max_ep, int(row.get("ep_num") or row.get("episode") or 0))
-    next_ep = min(28, max(7, max_ep + 1))
+            max_ep = max(max_ep, int(row.get("ep_num") or 0))
+    next_ep = min(28, max(5, max_ep + 1))
     history.setdefault("season_progress", {})["short_season"] = 1
     history["season_progress"]["short_ep_index"] = next_ep
     spec = get_season_spec(1, history)
@@ -202,9 +207,9 @@ def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> d
     season, slot = get_next_season_episode(history, mode="short")
     if not history.get("episodes") and (
         int(season["season_num"]) < 1
-        or (int(season["season_num"]) == 1 and int(slot["ep_num"]) < 7)
+        or (int(season["season_num"]) == 1 and int(slot["ep_num"]) < 5)
     ):
-        raise RuntimeError(f"Unified Watch Block Ville stream cannot replay before S01 EP07; got S{season['season_num']} EP{slot['ep_num']}")
+        raise RuntimeError(f"Unified Watch Block Ville stream cannot replay before S01 EP05; got S{season['season_num']} EP{slot['ep_num']}")
 
     episode = generate_season_short(season, slot)
     episode["next_ep_teaser"] = _build_next_episode_teaser(history, "short", season["season_num"], slot["ep_num"])

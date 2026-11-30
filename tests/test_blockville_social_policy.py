@@ -44,12 +44,12 @@ class BlockvilleSocialPolicyTests(unittest.TestCase):
         self.assertEqual(expected_cap(dt.date(2026, 12, 12)), 4)
         self.assertEqual(expected_cap(dt.date(2030, 1, 1)), 4)
 
-    def test_unified_progression_starts_at_s01_ep07(self):
+    def test_unified_progression_starts_at_next_public_s01_ep05(self):
         history = initial_history()
         season, episode = get_next_season_episode(history, mode="short")
-        self.assertEqual((season["season_num"], episode["ep_num"]), (1, 7))
-        self.assertEqual(episode["ep_slug"], "ep07_word_limit")
-        self.assertEqual(len(history["used_ids"]), 6)
+        self.assertEqual((season["season_num"], episode["ep_num"]), (1, 5))
+        self.assertEqual(episode["ep_slug"], "ep05_wifi_currency")
+        self.assertEqual(len(history["used_ids"]), 4)
 
     def test_exact_digest_cannot_cross_episode_boundary(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -72,21 +72,16 @@ class BlockvilleSocialPolicyTests(unittest.TestCase):
                     miniature_art_direction({"season_num": 1, "ep_num": 8, "episode_id": "ep08_time_bank"}),
                 )
 
-    def test_live_ep02_to_ep04_baselines_reproduce_the_reported_defect(self):
-        state_path = Path(__file__).resolve().parents[1] / "state" / "blockville_social_history.json"
-        history = json.loads(state_path.read_text(encoding="utf-8"))
-        fingerprints = {
-            row["episode_id"]: row["miniature_fingerprint"]
-            for row in history["pre_unified_miniatures"]
-            if row.get("miniature_fingerprint")
-        }
-        pairs = (
-            ("ep02_gravity_tax", "ep03_mandatory_tip"),
-            ("ep02_gravity_tax", "ep04_sleep_tax"),
-            ("ep03_mandatory_tip", "ep04_sleep_tax"),
-        )
-        for left, right in pairs:
-            self.assertTrue(visual_similarity(fingerprints[left], fingerprints[right])["near_duplicate"])
+    def test_four_owner_repair_covers_are_pairwise_visually_distinct(self):
+        manifest_path = Path(__file__).resolve().parents[1] / "state" / "thumbnail_repair" / "manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        self.assertEqual(manifest["public_episode_count"], 4)
+        self.assertEqual(manifest["next_episode_id"], "ep05_wifi_currency")
+        fingerprints = [row["miniature_fingerprint"] for row in manifest["videos"]]
+        self.assertEqual(len(fingerprints), 4)
+        for index, left in enumerate(fingerprints):
+            for right in fingerprints[index + 1:]:
+                self.assertFalse(visual_similarity(left, right)["near_duplicate"])
 
     def test_wording_only_change_is_blocked_as_visual_duplicate(self):
         with tempfile.TemporaryDirectory() as tmp:

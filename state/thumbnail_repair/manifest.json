@@ -1,0 +1,207 @@
+{
+  "brand": "Watch Block Ville",
+  "approval": "OWNER-APPROVED-REPLACE-FOUR-PUBLIC-MINIATURES-2026-11-24",
+  "user_instruction": "بدل 4 هادو . و كل نشر يكون عندو miniture خاص به",
+  "public_episode_count": 4,
+  "next_episode_id": "ep05_wifi_currency",
+  "status": "pending",
+  "created_date_local": "2026-11-24",
+  "videos": [
+    {
+      "season_num": 1,
+      "ep_num": 1,
+      "episode_id": "ep01_credit_score",
+      "video_id": "JtxFrZSDv3o",
+      "thumbnail_path": "state/thumbnail_repair/ep01_youtube_safe.jpg",
+      "miniature_sha256": "f339c4683158b166f99c98fb19acb7132f66e5840d0782211a73c2ac4a6a4c63",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1280,
+          720
+        ],
+        "layout_hash": "00000038fffffffffffffffffff8fffcfffeffff1e7c000001e001c000000000",
+        "luminance_hash": "00000438ffff8ef7eef78e73ef78bff9bffcfffd8859808082c087e000000000",
+        "difference_hash": "0e33a78fee1bc619e611c618e79e91349632d2068f26d65e927e92b6ce77c6ce",
+        "colour_grid": "1f4d412758482d5745244e422d513d275a4d2a5b4e2e4f3d41805b33786352794d546d41556e415a7f50437b64336b6546805d3e6f5a479c7f3a7d694782685e9672537e655594835e81514069564aa3933c7d6b4788775e98815475585794835b794e3e6c5d66ab8f5283684f867275a27f45614e38595268774455846673967c93986487a75d69a26c4d735a405649617a4e54816c8c7c657f7f627aa2736bac5a858b5c5b5d4e5b6b44576d636175735b6e66617263717c667e786161604a4f5b34434e364f5a3a544f2d60552c5f59315050323f493b424d2f3342333f54445165645c6a62575c4241452e303e3530392a313b3b3145464340444c44453f3b3138392a2c322a10191c151b1f1f201e1f14152015161d1a1a1a1e1d15191a"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep01_credit_score",
+        "layout": "impact_bottom",
+        "motif": "diagonal_speed",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          255,
+          227,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          160,
+          245
+        ],
+        "tint_rgb": [
+          38,
+          41,
+          11
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.12,
+        "recipe": "impact_bottom:diagonal_speed:open_cinema:h052:z100:x38:y32",
+        "id": "070705f1a24b603b"
+      },
+      "status": "pending"
+    },
+    {
+      "season_num": 1,
+      "ep_num": 2,
+      "episode_id": "ep02_gravity_tax",
+      "video_id": "_T7aAYaeYSg",
+      "thumbnail_path": "state/thumbnail_repair/ep02_youtube_safe.jpg",
+      "miniature_sha256": "508389824dd92549f33bb248ee60821600bce84d7a23765c3a767cfff822be03",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1280,
+          720
+        ],
+        "layout_hash": "00007ffcffffff9fc001e001fffffffffffffffffff8fff00000000000000000",
+        "luminance_hash": "20007ffeffffff9dc001c001fffffffffffffffeeff0fbf88000000000000000",
+        "difference_hash": "3b3e1ed7acdfddc6e734d57c7e691d470b878b9ba37fb9ffae3ee33f43376a73",
+        "colour_grid": "2273802d87950d84980784980b81960981960c7f92256e7d14a1b712aec50eafc713aec6289fb82798b22995af4180961aaec43b96a54192a1448d9b477d8d467a8a4a7f90457d9618acc1237686267484276f7e27667629697a2c67773f7a9135b4c6268c9c288193516b8054687c35748624788945859b21d0e123e0e931d7df71b4bf78a3b251b2c43bbfcf549eb32bc5c42fd7cf2edbdc50c7c8579ead4aabbb3dbfcc4c9aac2eaeb12cb1b234b4ba50a9ad3ca6b139a3b2548c936a667033969232928d388a8a3d8d932a94a0308d9944727d4d4e6332797c277978287b8333737c267b88267d8c2a6f7c3c4c5e21474f333737374849294f592c4f591d5c661d535d22404a15222921191c272021211f271a2630132c35162d3511272f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep02_gravity_tax",
+        "layout": "headline_top",
+        "motif": "split_light",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          46,
+          222,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          104
+        ],
+        "tint_rgb": [
+          11,
+          29,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.03,
+        "recipe": "headline_top:split_light:open_cinema:h189:z110:x04:y17",
+        "id": "8bd0655ce26b86e2"
+      },
+      "status": "pending"
+    },
+    {
+      "season_num": 1,
+      "ep_num": 3,
+      "episode_id": "ep03_mandatory_tip",
+      "video_id": "AO9cu6pWQGw",
+      "thumbnail_path": "state/thumbnail_repair/ep03_youtube_safe.jpg",
+      "miniature_sha256": "704422c05bb377a8104a817ee7027dc1a9ac5cefaae7bf543724ae38e6f2a623",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1280,
+          720
+        ],
+        "layout_hash": "00000000fc00ff047ffefffffffffffff87ffefefffe7ffe3bc0000000000000",
+        "luminance_hash": "00000004f602ff00806cffffffffff3fc007fce6fe3eb7ed3903018000000000",
+        "difference_hash": "cf0b661b73c92731e7374e670d576f8179690e3b074b90b698d898e14c63e4db",
+        "colour_grid": "2e09212b092128101d27111a5112256b212857352b4135267f2b5e6d27555a2439592238731d43791f496c3542574438a9377f98497a9473477d5c3b821f38871a378b2c327e353b9035696a43626a5e5a644c418d50359a502fb5764b88494477816467b46e68b6745eb1656ab9646fb66075ba5f6f844c9d5868886d6b7a6b6f71666a715f5d7964618c7669947461c2487f9c386e873467842d638d32648b31619d336d984e69a94762a9676fa96e727946477c464f8d5b65825973704a5b9540559b615b9561437f8446678050675e54625e75574b5e6b30467554576d3e3c7545436949425e3830413c5146585e421e2648282242231d462f384938433d293537384e274149130c18130c13180f121d16201f1b28191727201b2a161f25"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep03_mandatory_tip",
+        "layout": "mid_billboards",
+        "motif": "portal_frame",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          255,
+          46,
+          161
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          59
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          21
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": -0.1,
+        "recipe": "mid_billboards:portal_frame:open_cinema:h326:z120:x14:y10",
+        "id": "27edfec50c03efb0"
+      },
+      "status": "pending"
+    },
+    {
+      "season_num": 1,
+      "ep_num": 4,
+      "episode_id": "ep04_sleep_tax",
+      "video_id": "7MeeNP85RoQ",
+      "thumbnail_path": "state/thumbnail_repair/ep04_youtube_safe.jpg",
+      "miniature_sha256": "3f304c8885d5419b8fe327ac81ef9d865a3a71586785ce73627fda29acefb6fb",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1280,
+          720
+        ],
+        "layout_hash": "0000000003fe3ffffffffffef87ef81efc3cfe7cfffffffcc7c001c000000000",
+        "luminance_hash": "000000048ff6b1fffffffffef87ef00efa18be70fffeefde8fc083f000000000",
+        "difference_hash": "ce63ae73e09b98479a63d19fac233c279bcd9f1c3dab694be0fce0be59934b0b",
+        "colour_grid": "0e1f200d232714282c10243f14305613335f194e6b16466027452f1f2d43294e3e2760582a6761286760256788205790404e5e663e7a4e428a3665b82e7eac2284b63199ca2e79a86267999167c18467c27666d16071d7507bdd5698e0407bb55186985e73bb5e64a75d519a6955b27a69c37068cd434e9d519ea042aacf1d4f8f1921632a3179384fa84181c32663923c918c3ac5d5257db1264479232d793f70af2b74a51c4b8741766f4f9093467b783c697045716e5291893880683469715caa4b4883383f71333d783c3a793d376e383c7d3c3763594b64423e4838514d5056648e4f6892304b6918334e1a294a2e3130242437242545393b69343d6d214864134355112e4819181e1916231815241717270d162d0920360b24350a202f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep04_sleep_tax",
+        "layout": "diagonal_cards",
+        "motif": "checker_blocks",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          100,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          115,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          12,
+          41,
+          11
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": 0.04,
+        "recipe": "diagonal_cards:checker_blocks:open_cinema:h104:z129:x20:y24",
+        "id": "179b1d3fa8e117e7"
+      },
+      "status": "pending"
+    }
+  ]
+}
