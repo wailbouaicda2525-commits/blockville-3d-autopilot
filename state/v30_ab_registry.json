@@ -9,7 +9,7 @@
       "How S1 EP02: Blockville Chaos: Gravity HOA Gone Wild C"
     ],
     "thumbs": {
-      "A": "state/v30_ab/Gry39PpRhzA/thumb_A.jpg",
+      "A": "thumbs_v40/Gry39PpRhzA.jpg",
       "B": "state/v30_ab/Gry39PpRhzA/thumb_B.jpg",
       "C": "state/v30_ab/Gry39PpRhzA/thumb_C.jpg"
     },
@@ -23,7 +23,9 @@
         "views_at_swap": 1,
         "new_title": "S1 EP02: Blockville Chaos: Gravity HOA Gone Wild!"
       }
-    ]
+    ],
+    "v40_thumb_sig": "v40_idea1:293528",
+    "locked_v40": false
   },
   "2PPLK9AmNm8": {
     "brand": "watch_block_ville",
@@ -35,7 +37,7 @@
       "How S1 EP01: Blockville Chaos: Credit Score Lockdown C"
     ],
     "thumbs": {
-      "A": "state/v30_ab/2PPLK9AmNm8/thumb_A.jpg",
+      "A": "thumbs_v40/2PPLK9AmNm8.jpg",
       "B": "state/v30_ab/2PPLK9AmNm8/thumb_B.jpg",
       "C": "state/v30_ab/2PPLK9AmNm8/thumb_C.jpg"
     },
@@ -49,6 +51,8 @@
         "views_at_swap": 30,
         "new_title": "S1 EP01: Blockville Chaos: Credit Score Lockdown!"
       }
-    ]
+    ],
+    "v40_thumb_sig": "v40_idea1:257163",
+    "locked_v40": false
   }
 }
