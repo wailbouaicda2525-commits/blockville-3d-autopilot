@@ -1,0 +1,17 @@
+{
+  "policy": {
+    "platform": "tiktok",
+    "channel": "Watch Block Ville",
+    "start": "Season 1 Episode 01",
+    "independent_from_youtube_and_facebook": true
+  },
+  "season_progress": {
+    "short_season": 1,
+    "short_ep_index": 1,
+    "movie_season": 1,
+    "movie_ep_index": 1
+  },
+  "used_ids": [],
+  "episodes": [],
+  "custom_seasons": {}
+}
