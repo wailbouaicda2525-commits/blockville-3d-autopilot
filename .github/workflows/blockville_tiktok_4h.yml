@@ -169,6 +169,7 @@ jobs:
           git config user.name "Watch Block Ville TikTok Bot"
           git config user.email "bot@blockville.local"
           git add -A -- state/
+          echo "::notice::state changes staged: $(git diff --staged --name-only | tr '\n' ' ')"
           if git diff --staged --quiet; then
             echo "No TikTok ledger change to persist."
             exit 0
