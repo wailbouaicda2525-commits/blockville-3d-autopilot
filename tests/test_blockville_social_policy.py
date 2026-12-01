@@ -180,13 +180,14 @@ class BlockvilleSocialPolicyTests(unittest.TestCase):
                 for right in fingerprints[index + 1:]:
                     self.assertFalse(visual_similarity(left, right)["near_duplicate"])
 
-    def test_policy_declares_visual_three_platform_crosspost(self):
+    def test_policy_declares_independent_youtube_stream(self):
+        # Owner policy 2026-12-01: YouTube runs alone on a random 4-5h cadence,
+        # TikTok keeps its own stream and Facebook is disabled.
         policy = initial_history()["policy"]
-        self.assertEqual(
-            policy["platforms"],
-            ["youtube_shorts", "facebook_reels", "tiktok"],
-        )
-        self.assertTrue(policy["same_episode_crossposted"])
+        self.assertEqual(policy["platforms"], ["youtube_shorts"])
+        self.assertFalse(policy["same_episode_crossposted"])
+        self.assertIn("4h", policy["cadence"])
+        self.assertIn("disabled", policy["facebook"])
         self.assertTrue(policy["unique_miniature_per_episode"])
         self.assertTrue(policy["perceptual_similarity_fail_closed"])
         self.assertTrue(policy["deterministic_episode_art_direction"])

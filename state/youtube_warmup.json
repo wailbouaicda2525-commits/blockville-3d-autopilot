@@ -1,13 +1,14 @@
 {
   "configured_utc": "2026-11-30T13:37:52Z",
-  "owner_instruction": "Publish exactly two YouTube Shorts every day, permanently and without an end date",
+  "owner_instruction": "One YouTube Short randomly between 4h and 5h after the previous upload, independently of TikTok (owner policy 2026-12-01)",
   "shorts_policy": {
-    "daily_count": 2,
-    "duration": "indefinite",
+    "cadence": "random 4h-5h window, hard 4h floor and 5h ceiling",
+    "spacing": "randomized inside the 4h-5h window by blockville_cadence.py",
     "format": "YouTube Shorts only",
-    "spacing": "eight hours apart in US daytime/peak windows with one shared daily timing shift",
-    "trigger_authority": "cron-job.org via GitHub workflow_dispatch"
+    "trigger_authority": "GitHub Actions schedule in blockville_youtube_4h.yml",
+    "facebook": "disabled"
   },
   "longform_policy": "disabled permanently; Shorts only",
-  "youtube_only": true
+  "youtube_only": true,
+  "updated_utc": "2026-12-01T16:40:00Z"
 }
