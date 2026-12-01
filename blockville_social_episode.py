@@ -22,6 +22,9 @@ import requests
 
 from audio_engine_v1 import build_episode_audio
 from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_file
+from blockville_platform_specs import (
+    SHARED_MAX_SECONDS, SHARED_MIN_SECONDS, assert_platform_media,
+)
 from blockville_social_policy import (
     APPROVAL, assert_unique_miniature, expected_cap, initial_history,
 )
@@ -219,7 +222,8 @@ def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> d
     ep_dir.mkdir(parents=True, exist_ok=True)
 
     timeline_path, audio_path, timeline = build_episode_audio(
-        episode, str(ep_dir), fps=24, aspect="9:16", min_dur=62.5
+        episode, str(ep_dir), fps=24, aspect="9:16",
+        min_dur=SHARED_MIN_SECONDS, max_dur=SHARED_MAX_SECONDS,
     )
     video = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_social.mp4"
     raw_cover = ep_dir / "raw_cover.jpg"
@@ -249,8 +253,21 @@ def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> d
 
     # Stage every asset before the first platform write. A partial platform outage
     # can then resume the exact same episode without re-rendering or duplicating it.
+    # Per-platform assets: YouTube requires a 1280x720 (16:9) custom thumbnail,
+    # Facebook Reels and TikTok want the native 1080x1920 vertical cover.
+    youtube_thumb = mini_safe
     video_url = upload_release_asset(video)
     cover_url = upload_release_asset(mini_vertical)
+    youtube_thumb_url = upload_release_asset(youtube_thumb)
+    platform_reports = {}
+    if "youtube" in platforms:
+        platform_reports["youtube"] = assert_platform_media(
+            "youtube_shorts", video, youtube_thumb, cover_kind="thumbnail"
+        )
+    if "facebook" in platforms:
+        platform_reports["facebook"] = assert_platform_media(
+            "facebook_reels", video, mini_vertical
+        )
     return {
         "episode": episode,
         "timeline": timeline,
@@ -263,7 +280,10 @@ def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> d
             "video_name": video.name,
             "cover_url": cover_url,
             "cover_name": mini_vertical.name,
+            "youtube_thumb_url": youtube_thumb_url,
+            "youtube_thumb_name": youtube_thumb.name,
         },
+        "platform_specs": platform_reports,
         "miniature_sha256": mini_digest,
         "miniature_fingerprint": mini_fingerprint,
         "miniature_art_direction": art_direction,
@@ -274,11 +294,16 @@ def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> d
     }
 
 
-def localize_assets(plan: dict, work: Path) -> tuple[Path, Path]:
+def localize_assets(plan: dict, work: Path) -> tuple[Path, Path, Path]:
     assets = plan["assets"]
     video = work / assets["video_name"]
     cover = work / assets["cover_name"]
-    for url, path in ((assets["video_url"], video), (assets["cover_url"], cover)):
+    # Older pending plans predate the dedicated 1280x720 YouTube thumbnail.
+    youtube_thumb = work / (assets.get("youtube_thumb_name") or assets["cover_name"])
+    pairs = [(assets["video_url"], video), (assets["cover_url"], cover)]
+    if assets.get("youtube_thumb_url"):
+        pairs.append((assets["youtube_thumb_url"], youtube_thumb))
+    for url, path in pairs:
         if not path.exists():
             download(url, path)
     if sha256_file(cover) != plan["miniature_sha256"]:
@@ -286,7 +311,7 @@ def localize_assets(plan: dict, work: Path) -> tuple[Path, Path]:
     if plan.get("miniature_fingerprint"):
         if build_visual_fingerprint(cover) != plan["miniature_fingerprint"]:
             raise RuntimeError("Staged unified miniature visual fingerprint mismatch")
-    return video, cover
+    return video, cover, youtube_thumb
 
 
 def sync_history_row(history: dict, plan: dict, date_key: str, slot_name: str) -> dict:
@@ -396,7 +421,7 @@ def main() -> int:
         date_key = str(pending["date"])
         slot_name = str(pending["social_slot"])
 
-    video, cover = localize_assets(pending, work)
+    video, cover, youtube_thumb = localize_assets(pending, work)
     # Migrate a never-uploaded pending plan created by an older checkout, but do
     # not allow it to reach any platform without the new perceptual gate.
     if not pending.get("miniature_fingerprint"):
@@ -430,6 +455,7 @@ def main() -> int:
         "miniature_unique": True,
         "miniature_visual_unique": True,
         "same_episode_crossposted": True,
+        "platform_specs": pending.get("platform_specs") or {},
         "tiktok_owner": "blockville_tiktok_stream.py (4h cadence)" if tiktok_handoff else "unified",
         **pending["qa"],
     }
@@ -441,7 +467,7 @@ def main() -> int:
             if yt_state["status"] == "pending":
                 yt = upload_video_to_youtube(
                     mp4_path=video,
-                    thumb_jpg_path=cover,
+                    thumb_jpg_path=youtube_thumb,
                     episode=pending["episode"],
                     timeline=pending["timeline"],
                     is_short=True,
@@ -459,7 +485,7 @@ def main() -> int:
                 save_json(history_path, history)
                 yt_state = pending["platforms"]["youtube"]
             if yt_state["status"] == "video_uploaded":
-                if not set_youtube_video_thumbnail(yt_state["video_id"], cover, is_short=True):
+                if not set_youtube_video_thumbnail(yt_state["video_id"], youtube_thumb, is_short=True):
                     raise RuntimeError(f"YouTube miniature is not set on {yt_state['video_id']}")
                 yt_state["status"] = "sent"
                 yt_state["thumbnail_set"] = True
