@@ -1,16 +1,16 @@
 {
-  "mode": "dry_run",
+  "mode": "live",
   "channel": "watch.block.ville",
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
   "ep_num": 1,
   "episode_id": "ep01_credit_score",
-  "title": "S1 EP01: Blockville's Credit Score Lockdown – Milo's Crazy Hack!",
+  "title": "S1 EP01: Your Credit Score Is Killing You! 💸",
   "fps": 30.0,
   "cover_style": "clean-poster-v1",
-  "cover_recipe": "clean-poster-v1:lower:left:medium:h267:z107:x30:y14:i40",
-  "miniature_sha256": "8fe5b847253aa7728e5d09d30c868dba0c5f4fa7d51800edb8312d20768639ae",
+  "cover_recipe": "clean-poster-v1:frame_only:lower:left:medium:h267:z107:x30:y14:i40",
+  "miniature_sha256": "106238ea9512a52ffc9672c3754299b8607b4f05c5453d364453cf39c407480d",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -18,14 +18,15 @@
       1080,
       1920
     ],
-    "layout_hash": "00000fe0fffffffff80ff81f3fff7fffffdfff8fff8fff8f0000000000000000",
-    "luminance_hash": "00401ff0fffffffff80ff80f1fffff7fccdfff8fff8fffdf0018000000000000",
-    "difference_hash": "007f01be87ee19fe1de2ce408fc611b8c6604ec623c427e7164fde4ccece43ff",
-    "colour_grid": "242543252c4b24365b2f3c623f3c5e39325029274223213d26407327477d2a4f83414b734846674243672b406f233d6d234f6f24538b24548f27538a2a518527508624528d26518b27575626587522406e1f2b52212c5220335924538c285b98224d4a3051604d497052365955385a5441604057882d5e9b294a6844496a6346646441645e3d5f634560564a6835599149507a4a4a7a62496c693f645f375c512b4f4d4166474d79696282847a9c8d7c9b886e86593453471b404a3c664941685f4d7e765a9a7b5a9b704c81572c6a51226154387b4d3b6f3829563f2a633d26612a16442f184c361f57432c653c2d58221c36211b361f1933160f261610261d162f271f3c261e3a1c162d1d172f201a3123192f23192d2019301d18301a152b"
+    "layout_hash": "00000ff0fffffc0ff80fffff7fffffffffcfff8fff87ffdf0000000000000000",
+    "luminance_hash": "00401ff0fffff80ff80fffff1f7fffffc88fff8fff8fffff0008000000000000",
+    "difference_hash": "007f01be87fe0df28e62ce4c938397b8ee645ae627e427e7164fd644e9ae43bf",
+    "colour_grid": "242543252c4c24365c323c61403c5d38314e28264223223e26407326477d2b4e81434a70484667404368294170233d6d244f7324538c224e8422437025416b22426f224d8526518b27585929587a3044722d2544312745312e4b284f84275995224e4b364d5a5d48676241655e3e61604765485684325e98294f71334a75584364663e62623d6062405c5c49643d588a49538040467f52427264395d5e355c4d20464e4067474c7768618282799c8a7a9d866b8559375743183a4a3b654841675f4d7e765a9a7c5d9e6f508657316f50266554377a4d3b6f3729553f2a623f28632917452f194c331d54422c653c2d58221c37211b36211b361f162e20162e211832271f3c261e3a1c162d1d182f201a32241c32241b2f211b321d18301a152b"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v1",
     "episode_id": "ep01_credit_score",
+    "layout_variant": "frame_only",
     "anchor": "lower",
     "align": "left",
     "strength": "medium",
@@ -50,8 +51,8 @@
     "hero_y_bias": -0.06,
     "frame_inset": 40,
     "ghost_word": true,
-    "recipe": "clean-poster-v1:lower:left:medium:h267:z107:x30:y14:i40",
-    "id": "bead5a33c500378f"
+    "recipe": "clean-poster-v1:frame_only:lower:left:medium:h267:z107:x30:y14:i40",
+    "id": "890f73ec15063d52"
   },
   "miniature_visual_check": {
     "visual_unique": true,
@@ -59,11 +60,11 @@
     "maximum_similarity": 0.9,
     "closest_prior": {
       "episode_id": "ep07_word_limit",
-      "score": 0.670532,
-      "layout_similarity": 0.640625,
-      "luminance_similarity": 0.671875,
-      "difference_similarity": 0.503906,
-      "colour_similarity": 0.830392,
+      "score": 0.658692,
+      "layout_similarity": 0.621094,
+      "luminance_similarity": 0.652344,
+      "difference_similarity": 0.519531,
+      "colour_similarity": 0.83174,
       "near_duplicate": false
     }
   },
@@ -72,10 +73,14 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 79.767,
-  "video_path": "build/tiktok_4h/S01E01_ep01_credit_score_20261201_130518/S01E01_ep01_credit_score_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E01_ep01_credit_score_20261201_130518/S01E01_cover_1080x1920.jpg",
-  "status": "dry_run",
+  "duration_seconds": 76.033,
+  "video_path": "build/tiktok_4h/S01E01_ep01_credit_score_20261201_131040/S01E01_ep01_credit_score_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E01_ep01_credit_score_20261201_131040/S01E01_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e01_ep01_credit_score.jpg",
+  "status": "sent",
+  "buffer_post_id": "6b0ec7fce16998ff8f24c56d",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7714323165895363873",
+  "published_at_utc": "2026-12-01T13:15:19.614382+00:00",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -83,25 +88,33 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 79.73,
-    "duration_after_seconds": 79.77
+    "duration_before_seconds": 76.0,
+    "duration_after_seconds": 76.03
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00416,
-    "live_frame_delta": 0.40424,
+    "first_frame_delta": 0.00406,
+    "live_frame_delta": 0.40387,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 79.77
+    "duration_seconds": 76.03
+  },
+  "cover_audit": {
+    "episodes": 0,
+    "unique_covers": 0,
+    "unique_recipes": 0,
+    "duplicates": [],
+    "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2393,
+  "frames": 2281,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
-  "renderer_duration_seconds": 79.733,
-  "created_at_utc": "2026-12-01T13:08:44.646164+00:00"
+  "renderer_duration_seconds": 76.0,
+  "next_episode": "S1 EP02",
+  "completed_at_utc": "2026-12-01T13:15:19.614937+00:00"
 }
