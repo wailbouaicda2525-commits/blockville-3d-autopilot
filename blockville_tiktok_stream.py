@@ -312,6 +312,11 @@ def main() -> int:
         org_id = channel_id = ""
         channel_name = os.environ.get("TIKTOK_USERNAME", "watch.block.ville")
 
+    # A dry run must never overwrite the receipt of the last real publication.
+    receipt_path = Path(args.receipt)
+    if not live:
+        receipt_path = receipt_path.with_name(f"{receipt_path.stem}_dryrun{receipt_path.suffix}")
+
     work = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="blockville_tiktok_4h_"))
     work.mkdir(parents=True, exist_ok=True)
 
@@ -359,7 +364,7 @@ def main() -> int:
             **bundle["qa"],
             "created_at_utc": dt.datetime.now(UTC).isoformat(),
         }
-        save_json(Path(args.receipt), receipt)
+        save_json(receipt_path, receipt)
         print(f"[TIKTOK 4H DRY-RUN] {json.dumps(receipt, ensure_ascii=False, sort_keys=True)}", flush=True)
         return 0
 
@@ -413,7 +418,7 @@ def main() -> int:
         ),
         "completed_at_utc": dt.datetime.now(UTC).isoformat(),
     }
-    save_json(Path(args.receipt), receipt)
+    save_json(receipt_path, receipt)
     print(f"[BLOCKVILLE TIKTOK 4H SENT] {json.dumps(receipt, ensure_ascii=False, sort_keys=True)}", flush=True)
     send_telegram(
         f"🎬 <b>TikTok 4h stream</b> — S{row['season_num']} EP{row['ep_num']:02d}\n"
