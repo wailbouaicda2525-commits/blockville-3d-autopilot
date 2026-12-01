@@ -1,0 +1,138 @@
+name: WATCH BLOCK VILLE — TikTok Every 4 Hours (Single-Frame Clean Cover)
+
+# Owner policy (2026-12-01): one TikTok episode every 4 hours, starting at
+# S1 EP01, each with its own clean-poster cover baked as EXACTLY one frame at
+# 0.000 s (1/30 s) and thumbnailOffset = 0.
+on:
+  schedule:
+    - cron: '0 */4 * * *'   # 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry-run = render + cover + single-frame proof only (no post) | live = publish now'
+        required: true
+        default: 'dry-run'
+        type: choice
+        options:
+          - dry-run
+          - live
+      force:
+        description: 'Owner override of the 4-hour cadence guard'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blockville-tiktok-4h
+  cancel-in-progress: false
+
+jobs:
+  tiktok-episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Resolve run mode
+        id: mode
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_MODE: ${{ github.event.inputs.mode || 'dry-run' }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            MODE="live"
+          else
+            MODE="$INPUT_MODE"
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "### Watch Block Ville TikTok 4h stream" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Mode:** \`$MODE\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Cover:** clean poster, real 3D frame + thin frame + one big name" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Frame 0:** exactly 1 frame @ 0.000 s (1/30 s), thumbnailOffset = 0 ms" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Checkout ledgers
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install renderer and publisher dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q --upgrade pip
+          python -m pip install -q -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Render, cover, and publish one TikTok episode
+        id: stream
+        continue-on-error: true
+        env:
+          BLOCKVILLE_TIKTOK_PUBLISH_ENABLED: ${{ steps.mode.outputs.mode == 'live' && '1' || '0' }}
+          BLOCKVILLE_TIKTOK_STREAM_APPROVAL_TOKEN: OWNER-APPROVED-BLOCKVILLE-TIKTOK-4H-STREAM-2026-12-01
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TIKTOK_USERNAME: watch.block.ville
+          RUN_MODE: ${{ steps.mode.outputs.mode }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          set -euo pipefail
+          FLAGS="--work-dir build/tiktok_4h"
+          if [ "$FORCE" = "true" ]; then FLAGS="$FLAGS --force"; fi
+          if [ "$RUN_MODE" = "live" ]; then
+            python3 blockville_tiktok_stream.py $FLAGS --publish-now \
+              --confirm PUBLISH_BLOCKVILLE_TIKTOK_4H_STREAM
+          else
+            python3 blockville_tiktok_stream.py $FLAGS --dry-run
+          fi
+
+      - name: Upload cover + receipt artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tiktok-4h-${{ github.run_id }}
+          if-no-files-found: ignore
+          retention-days: 14
+          path: |
+            build/tiktok_4h/**/*.jpg
+            state/blockville_tiktok_stream_receipt.json
+
+      - name: Persist TikTok 4h ledger
+        if: always() && github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "Watch Block Ville TikTok Bot"
+          git config user.email "bot@blockville.local"
+          git add -A -- state/
+          if git diff --staged --quiet; then
+            echo "No TikTok ledger change to persist."
+            exit 0
+          fi
+          git commit -m "chore(blockville): log TikTok 4h episode [skip ci]"
+          for attempt in 1 2 3 4; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "TikTok ledger push attempt $attempt failed; retrying..." >&2
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Surface publication failure after state persistence
+        if: steps.stream.outcome == 'failure'
+        run: |
+          echo 'The TikTok 4h episode was not published. The staged receipt shows exactly how far it got.' >&2
+          exit 1

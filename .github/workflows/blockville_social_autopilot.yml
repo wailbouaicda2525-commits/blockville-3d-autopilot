@@ -89,7 +89,7 @@ jobs:
               summary.write(f'- **UTC date / campaign day:** `{today}` / `{day}`\n')
               summary.write(f'- **Phase / cap:** `{phase}` / `{cap}`\n')
               summary.write(f'- **Randomized window:** `{slot}`\n- **Active:** `{str(active).lower()}`\n')
-              summary.write('- **Cross-post:** same episode + exact same miniature to YouTube, Facebook, TikTok\n')
+              summary.write('- **Cross-post:** same episode + exact same miniature to YouTube, Facebook, TikTok\n- **TikTok owner:** `blockville_tiktok_4h.yml` (one episode every 4 hours, single-frame clean cover)\n')
 
       - name: Apply owner-requested delay
         if: steps.policy.outputs.active == 'true' && github.event_name == 'workflow_dispatch' && github.event.inputs.owner_delay_minutes != '0'
@@ -140,6 +140,10 @@ jobs:
           BLOCKVILLE_SOCIAL_PUBLISH_ENABLED: '1'
           BLOCKVILLE_SOCIAL_APPROVAL_TOKEN: 'OWNER-APPROVED-BLOCKVILLE-UNIFIED-SOCIAL-3-THEN-4-2026-12-02'
           BLOCKVILLE_SOCIAL_SLOT: ${{ steps.policy.outputs.slot }}
+          # Since 2026-12-01 TikTok is published by the 4-hourly single-frame
+          # stream (blockville_tiktok_4h.yml); this run keeps YouTube + Facebook.
+          BLOCKVILLE_SOCIAL_PLATFORMS: youtube,facebook
+          BLOCKVILLE_SOCIAL_TIKTOK_HANDOFF: '1'
           BLOCKVILLE_SOCIAL_DAILY_CAP: ${{ steps.policy.outputs.cap }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}

@@ -1,0 +1,328 @@
+#!/usr/bin/env python3
+"""Watch Block Ville — TikTok stream, one episode every 4 hours.
+
+Owner policy (2026-12-01):
+
+* the stream restarts at **Season 1 Episode 01** and advances one episode per run;
+* **one video every 4 hours** (six per day), forever;
+* every video is a native 1080x1920, +60 s episode rendered at 30 fps;
+* every video carries the owner's **clean poster cover** — real 3D frame, one
+  thin frame, one huge name — baked as **exactly one frame at 0.000 s**
+  (1/30 s) with ``thumbnailOffset = 0``, so the poster is the platform cover but
+  the live scene and audio start on the very next frame;
+* every cover is still fingerprint-unique across every Watch Block Ville ledger.
+
+Run modes
+---------
+``--dry-run``     render, cover, bake and verify only (no network writes)
+``--publish-now`` render and publish immediately through Buffer
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import os
+import tempfile
+from pathlib import Path
+
+from audio_engine_v1 import build_episode_audio
+from blockville_cover_clean import clean_cover_direction, render_clean_cover
+from blockville_frame_zero import (
+    SINGLE_FRAME_FPS,
+    THUMBNAIL_OFFSET_MS,
+    bake_single_frame_cover,
+    verify_single_frame_cover,
+)
+from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_file
+from blockville_social_policy import assert_unique_miniature
+from blockville_tiktok_episode import (
+    build_caption,
+    find_blockville_tiktok_channel,
+    media_qa,
+    publish_now,
+    wait_sent,
+)
+from renderer_v1 import capture_clean_vertical_shot, render_episode
+from run_daily_blockville import _build_next_episode_teaser, send_telegram
+from seasons_engine_v1 import advance_season_progress, get_next_season_episode
+from story_director_v1 import generate_season_short
+
+UTC = dt.timezone.utc
+STREAM_APPROVAL = "OWNER-APPROVED-BLOCKVILLE-TIKTOK-4H-STREAM-2026-12-01"
+STREAM_CONFIRM = "PUBLISH_BLOCKVILLE_TIKTOK_4H_STREAM"
+CADENCE_HOURS = 4
+MIN_GAP_HOURS = 3.4
+FPS = 30
+
+
+def load_json(path: Path, default):
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_json(path: Path, data) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def initial_history() -> dict:
+    return {
+        "policy": {
+            "platform": "tiktok",
+            "channel": "Watch Block Ville",
+            "series": "tiktok_4h_stream",
+            "start": "Season 1 Episode 01",
+            "cadence": f"one video every {CADENCE_HOURS} hours",
+            "fps": FPS,
+            "cover_style": "clean-poster-v1",
+            "frame_zero": "single frame @ 0.000s (1/30s)",
+            "thumbnail_offset_ms": THUMBNAIL_OFFSET_MS,
+            "independent_from_youtube_and_facebook": True,
+        },
+        "season_progress": {
+            "short_season": 1,
+            "short_ep_index": 1,
+            "movie_season": 1,
+            "movie_ep_index": 1,
+        },
+        "used_ids": [],
+        "episodes": [],
+        "custom_seasons": {},
+        "lineage": {
+            "previous_ledger": "state/blockville_tiktok_history.json",
+            "note": (
+                "The 2026-11-30 TikTok EP01 post used the old full poster. This stream "
+                "restarts from S1 EP01 with the single-frame clean cover and its own ledger."
+            ),
+        },
+    }
+
+
+def uniqueness_history(own: dict) -> dict:
+    """Merge every Watch Block Ville ledger that carries auditable cover fingerprints."""
+    rows: list[dict] = []
+    for ledger in (
+        Path("state/blockville_social_history.json"),
+        Path("state/blockville_tiktok_history.json"),
+        Path("published_history.json"),
+        Path("state/facebook_reels_history.json"),
+    ):
+        if not ledger.exists():
+            continue
+        data = load_json(ledger, {})
+        for row in data.get("episodes") or data.get("posts") or []:
+            if row.get("miniature_fingerprint"):
+                rows.append(row)
+    for row in own.get("episodes") or []:
+        if row.get("miniature_fingerprint"):
+            rows.append(row)
+    return {"episodes": rows, "pre_unified_miniatures": list(own.get("pre_unified_miniatures") or [])}
+
+
+def hours_since_last_publish(history: dict) -> float | None:
+    stamps = [
+        str(row.get("published_at_utc") or "")
+        for row in history.get("episodes") or []
+        if str(row.get("status") or "") == "sent"
+    ]
+    stamps = [stamp for stamp in stamps if stamp]
+    if not stamps:
+        return None
+    newest = max(dt.datetime.fromisoformat(stamp.replace("Z", "+00:00")) for stamp in stamps)
+    return (dt.datetime.now(UTC) - newest).total_seconds() / 3600.0
+
+
+def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
+    season, slot = get_next_season_episode(history, mode="short")
+    episode = generate_season_short(season, slot)
+    episode["next_ep_teaser"] = _build_next_episode_teaser(
+        history, "short", season["season_num"], slot["ep_num"]
+    )
+    episode_id = str(slot["ep_slug"])
+    stamp = dt.datetime.now(UTC).strftime("%Y%m%d_%H%M%S")
+    ep_dir = work / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_{stamp}"
+    ep_dir.mkdir(parents=True, exist_ok=True)
+
+    timeline_path, audio_path, timeline = build_episode_audio(
+        episode, str(ep_dir), fps=fps, aspect="9:16", min_dur=62.5
+    )
+    video = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_tiktok.mp4"
+    raw_cover = ep_dir / "raw_cover.jpg"
+    landscape_shot = ep_dir / "clean_shot_1280x720.jpg"
+    vertical_shot = ep_dir / "clean_shot_540x960.jpg"
+    cover_path = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_cover_1080x1920.jpg"
+
+    render_info = render_episode(
+        Path(timeline_path), Path(audio_path), video, raw_cover,
+        workers=3, chunk_frames=120, clean_shot_out=landscape_shot,
+    )
+    capture_clean_vertical_shot(Path(timeline_path), vertical_shot)
+
+    direction = clean_cover_direction(episode)
+    render_clean_cover(vertical_shot, episode, cover_path, direction=direction)
+
+    digest = sha256_file(cover_path)
+    fingerprint = build_visual_fingerprint(cover_path)
+    visual_check = assert_unique_miniature(
+        uniqueness_history(history), episode_id, digest, fingerprint, direction
+    )
+
+    bake = bake_single_frame_cover(video, cover_path, fps=fps)
+    verify = verify_single_frame_cover(video, cover_path, max_cover_frames=1)
+    qa = media_qa(video, cover_path)
+    qa["renderer_duration_seconds"] = round(float(render_info["duration"]), 3)
+    if int(bake["cover_frames"]) != 1 or int(verify["cover_frames"]) != 1:
+        raise RuntimeError("Single-frame cover contract violated")
+
+    return {
+        "episode": episode,
+        "season_num": int(season["season_num"]),
+        "ep_num": int(slot["ep_num"]),
+        "episode_id": episode_id,
+        "timeline": timeline,
+        "video_path": video,
+        "cover_path": cover_path,
+        "cover_direction": direction,
+        "cover_sha256": digest,
+        "cover_fingerprint": fingerprint,
+        "visual_check": visual_check,
+        "bake": bake,
+        "verify": verify,
+        "qa": qa,
+        "work_dir": ep_dir,
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--history", default="state/blockville_tiktok_4h_history.json")
+    parser.add_argument("--receipt", default="state/blockville_tiktok_stream_receipt.json")
+    parser.add_argument("--work-dir", default="")
+    parser.add_argument("--fps", type=int, default=FPS)
+    parser.add_argument("--publish-now", action="store_true")
+    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--force", action="store_true")
+    parser.add_argument("--confirm", default="")
+    args = parser.parse_args()
+
+    history_path = Path(args.history)
+    history = load_json(history_path, initial_history())
+    history.setdefault("policy", initial_history()["policy"])
+    history.setdefault("season_progress", initial_history()["season_progress"])
+    history.setdefault("episodes", [])
+    history.setdefault("used_ids", [])
+
+    gap = hours_since_last_publish(history)
+    if gap is not None and gap < MIN_GAP_HOURS and not args.force and not args.dry_run:
+        print(
+            f"[TIKTOK 4H] Cadence guard: last episode was {gap:.2f}h ago "
+            f"(minimum {MIN_GAP_HOURS}h). Nothing to do.",
+            flush=True,
+        )
+        return 0
+
+    live = args.publish_now and not args.dry_run
+    if live:
+        if os.environ.get("BLOCKVILLE_TIKTOK_PUBLISH_ENABLED", "") != "1":
+            raise RuntimeError("Watch Block Ville TikTok publishing is not enabled")
+        if os.environ.get("BLOCKVILLE_TIKTOK_STREAM_APPROVAL_TOKEN", "") != STREAM_APPROVAL:
+            raise RuntimeError("Watch Block Ville TikTok 4h stream approval token is invalid")
+        if args.confirm != STREAM_CONFIRM:
+            raise RuntimeError(f"Live TikTok publication requires confirmation {STREAM_CONFIRM}")
+        org_id, channel_id, channel_name = find_blockville_tiktok_channel()
+    else:
+        org_id = channel_id = ""
+        channel_name = os.environ.get("TIKTOK_USERNAME", "watch.block.ville")
+
+    work = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="blockville_tiktok_4h_"))
+    work.mkdir(parents=True, exist_ok=True)
+
+    bundle = render_episode_bundle(history, work, fps=args.fps)
+    episode = bundle["episode"]
+    row = {
+        "platform": "tiktok",
+        "series": "tiktok_4h_stream",
+        "season_num": bundle["season_num"],
+        "ep_num": bundle["ep_num"],
+        "episode_id": bundle["episode_id"],
+        "title": episode.get("title", ""),
+        "fps": args.fps,
+        "cover_style": bundle["cover_direction"]["version"],
+        "cover_recipe": bundle["cover_direction"]["recipe"],
+        "miniature_sha256": bundle["cover_sha256"],
+        "miniature_fingerprint": bundle["cover_fingerprint"],
+        "miniature_art_direction": bundle["cover_direction"],
+        "miniature_visual_check": bundle["visual_check"],
+        "miniature_visual_unique": True,
+        "single_frame_cover": True,
+        "cover_frames": int(bundle["verify"]["cover_frames"]),
+        "cover_frame_seconds": bundle["verify"]["cover_frame_seconds"],
+        "thumbnail_offset_ms": THUMBNAIL_OFFSET_MS,
+        "duration_seconds": bundle["qa"]["duration_seconds"],
+        "video_path": str(bundle["video_path"]),
+        "cover_path": str(bundle["cover_path"]),
+    }
+
+    if not live:
+        row["status"] = "dry_run"
+        receipt = {
+            "mode": "dry_run",
+            "channel": channel_name,
+            **row,
+            "bake": bundle["bake"],
+            "verify": bundle["verify"],
+            **bundle["qa"],
+            "created_at_utc": dt.datetime.now(UTC).isoformat(),
+        }
+        save_json(Path(args.receipt), receipt)
+        print(f"[TIKTOK 4H DRY-RUN] {json.dumps(receipt, ensure_ascii=False, sort_keys=True)}", flush=True)
+        return 0
+
+    accepted = publish_now(channel_id, bundle["video_path"], build_caption(episode))
+    verified = wait_sent(org_id, channel_id, str(accepted["id"]))
+    if str(verified.get("status") or "").lower() != "sent":
+        raise RuntimeError(f"TikTok publication did not reach sent state: {verified}")
+
+    row.update(
+        {
+            "status": "sent",
+            "buffer_post_id": str(accepted["id"]),
+            "external_link": verified.get("externalLink"),
+            "published_at_utc": dt.datetime.now(UTC).isoformat(),
+        }
+    )
+    history.setdefault("episodes", []).append(row)
+    if bundle["episode_id"] not in history.setdefault("used_ids", []):
+        history["used_ids"].append(bundle["episode_id"])
+    advance_season_progress(
+        history, mode="short", season_num=bundle["season_num"], ep_num=bundle["ep_num"]
+    )
+    save_json(history_path, history)
+
+    receipt = {
+        "mode": "live",
+        "channel": channel_name,
+        **row,
+        "bake": bundle["bake"],
+        "verify": bundle["verify"],
+        **bundle["qa"],
+        "next_episode": (
+            f"S{history['season_progress']['short_season']} "
+            f"EP{history['season_progress']['short_ep_index']:02d}"
+        ),
+        "completed_at_utc": dt.datetime.now(UTC).isoformat(),
+    }
+    save_json(Path(args.receipt), receipt)
+    print(f"[BLOCKVILLE TIKTOK 4H SENT] {json.dumps(receipt, ensure_ascii=False, sort_keys=True)}", flush=True)
+    send_telegram(
+        f"🎬 <b>TikTok 4h stream</b> — S{row['season_num']} EP{row['ep_num']:02d}\n"
+        f"{row['title']}\n🔗 {row.get('external_link')}\n"
+        f"🖼️ Clean cover • 1 frame @ 0.000s • offset 0 ms"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

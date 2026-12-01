@@ -350,12 +350,27 @@ def main() -> int:
     cap = expected_cap(now.date())
     env_cap = int(os.environ.get("BLOCKVILLE_SOCIAL_DAILY_CAP", str(cap)) or cap)
     bridge = os.environ.get("BLOCKVILLE_SOCIAL_BRIDGE_MODE", "0") == "1"
+    tiktok_handoff = os.environ.get("BLOCKVILLE_SOCIAL_TIKTOK_HANDOFF", "0") == "1"
     if bridge:
         if now.date() != dt.date(2026, 12, 1) or set(targets) != {"youtube", "facebook"} or env_cap != 3:
             raise RuntimeError(
                 f"Invalid Dec 1 bridge: date={date_key} platforms={targets} cap={env_cap}"
             )
         cap = 3
+    elif tiktok_handoff:
+        # Since 2026-12-01 TikTok is owned by blockville_tiktok_stream.py, which
+        # posts one episode every 4 hours with the single-frame clean cover.
+        # This unified run therefore keeps YouTube + Facebook only.
+        if cap == 0 or env_cap != cap or set(targets) != {"youtube", "facebook"}:
+            raise RuntimeError(
+                f"TikTok handoff mismatch: date={date_key} expected_cap={cap} "
+                f"env_cap={env_cap} platforms={targets}"
+            )
+        print(
+            "[TIKTOK HANDOFF] TikTok is published by the 4-hourly single-frame stream; "
+            "this run publishes YouTube + Facebook only.",
+            flush=True,
+        )
     elif cap == 0 or env_cap != cap or set(targets) != {"youtube", "facebook", "tiktok"}:
         raise RuntimeError(
             f"Social ramp mismatch: date={date_key} expected_cap={cap} env_cap={env_cap} platforms={targets}"
@@ -415,6 +430,7 @@ def main() -> int:
         "miniature_unique": True,
         "miniature_visual_unique": True,
         "same_episode_crossposted": True,
+        "tiktok_owner": "blockville_tiktok_stream.py (4h cadence)" if tiktok_handoff else "unified",
         **pending["qa"],
     }
     save_json(receipt_path, receipt)
