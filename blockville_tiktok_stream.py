@@ -39,6 +39,7 @@ from blockville_frame_zero import (
 from blockville_cadence import (
     DEFAULT_MAX_HOURS,
     DEFAULT_MIN_HOURS,
+    last_publish_time,
     plan_next_run,
 )
 from blockville_miniature_uniqueness import (
@@ -379,6 +380,21 @@ def main() -> int:
             f"(target {plan.get('target_utc')}, planned gap {plan.get('planned_gap_hours')}h)",
             flush=True,
         )
+
+    # Hard safety net for real publications, whatever caller triggered the run:
+    # never two TikTok posts inside the 4h floor (protects against duplicated
+    # schedules, manual retries and resumed runs).
+    if live and not args.force:
+        last = last_publish_time(history)
+        if last is not None:
+            gap = (dt.datetime.now(UTC) - last).total_seconds() / 3600.0
+            if gap < args.min_hours - 0.02:
+                print(
+                    f"[TIKTOK 4H] Floor guard: last episode was {gap:.2f}h ago "
+                    f"(minimum {args.min_hours}h). Nothing published.",
+                    flush=True,
+                )
+                return 0
     if live and not args.no_wait and not args.force:
         wait = float(plan.get("sleep_seconds") or 0.0)
         if wait > 0:
