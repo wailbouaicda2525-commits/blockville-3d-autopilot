@@ -249,6 +249,11 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
 
 def run_facebook_reel(args, hist_path: Path, out_dir: Path) -> None:
     """Generate exactly one Reel using Facebook's independent season pointer and warm-up ledger."""
+    from blockville_shorts_only import assert_facebook_enabled
+
+    # Owner policy (2026-12-01): Facebook Reels are disabled permanently, so the
+    # Facebook path stops before it renders a single frame.
+    assert_facebook_enabled("run_daily_blockville --mode facebook")
     hist = _load_history(str(hist_path))
     now = dt.datetime.now(dt.timezone.utc)
     first_date = os.environ.get("FACEBOOK_REELS_FIRST_DATE_UTC", "2026-11-30").strip()
