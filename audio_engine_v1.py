@@ -217,7 +217,7 @@ def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5, m
     elif max_dur and est_total > float(max_dur):
         # Facebook Reels stops at 90s: tighten the inter-beat breaths so one
         # master satisfies Shorts + Reels + TikTok at once.
-        extra_gap_per_beat = max(-0.42, (float(max_dur) - 0.9 - est_total) / max(1, n_beats))
+        extra_gap_per_beat = max(-0.90, (float(max_dur) - 0.9 - est_total) / max(1, n_beats))
         print(f"[AUDIO] Tightening {extra_gap_per_beat:.2f}s/beat -> fits the {max_dur}s platform ceiling!", flush=True)
 
     voice_chunks = []
@@ -265,8 +265,21 @@ def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5, m
 
     total_dur = max(float(min_dur or 0.0), round(cur_t + 0.35, 3))
     if max_dur and total_dur > float(max_dur):
-        print(f"[AUDIO] WARNING hard clamp {total_dur:.2f}s -> {float(max_dur):.2f}s (platform ceiling)", flush=True)
+        # Platform ceiling is a hard requirement (Facebook Reels stops at 90s):
+        # trim the tail and drop the beats that no longer fit, never overlap them.
+        print(
+            f"[AUDIO] Trimming tail {total_dur:.2f}s -> {float(max_dur):.2f}s "
+            f"(platform ceiling)",
+            flush=True,
+        )
         total_dur = float(max_dur)
+        timeline_beats = [b for b in timeline_beats if float(b["start"]) < total_dur - 0.05]
+        for beat in timeline_beats:
+            beat["end"] = round(min(float(beat["end"]), total_dur - 0.02), 4)
+            beat["voice_end"] = round(min(float(beat["voice_end"]), float(beat["end"])), 4)
+        kept_ids = {beat["id"] for beat in timeline_beats}
+        all_words = [w for w in all_words if w["beat_id"] in kept_ids and float(w["start"]) < total_dur]
+        sfx_events = [event for event in sfx_events if float(event[0]) < total_dur]
     total_frames = int(math.ceil(total_dur * fps))
     total_dur = total_frames / float(fps)
 
@@ -274,8 +287,11 @@ def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5, m
     voice_bus = np.zeros(n_total, dtype=np.float32)
     for st, arr in voice_chunks:
         i0 = int(round(st * SR))
+        if i0 >= n_total:
+            continue
         i1 = min(n_total, i0 + len(arr))
-        voice_bus[i0:i1] += arr[: i1 - i0]
+        if i1 > i0:
+            voice_bus[i0:i1] += arr[: i1 - i0]
 
     # Exact per-frame Lip-Sync RMS envelope!
     lip_env = []
