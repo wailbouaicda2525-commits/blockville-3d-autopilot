@@ -539,5 +539,36 @@ def main() -> int:
     return 0
 
 
+ERROR_RECEIPT = Path("state/blockville_tiktok_stream_error.json")
+
+
+def _record_failure() -> None:
+    """Persist the traceback so a failed CI run is readable from the repository."""
+    import traceback
+
+    ERROR_RECEIPT.parent.mkdir(parents=True, exist_ok=True)
+    ERROR_RECEIPT.write_text(
+        json.dumps(
+            {
+                "when_utc": dt.datetime.now(UTC).isoformat(),
+                "error": traceback.format_exc()[-6000:],
+            },
+            indent=2,
+            ensure_ascii=False,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        code = main()
+    except SystemExit:
+        raise
+    except BaseException:
+        _record_failure()
+        raise
+    else:
+        ERROR_RECEIPT.unlink(missing_ok=True)
+    raise SystemExit(code)

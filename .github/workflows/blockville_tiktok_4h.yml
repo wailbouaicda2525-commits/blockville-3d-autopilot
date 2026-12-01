@@ -162,6 +162,7 @@ jobs:
             build/tiktok_4h/**/*.jpg
             state/blockville_tiktok_stream_receipt.json
             state/blockville_tiktok_stream_receipt_dryrun.json
+            state/blockville_tiktok_stream_error.json
             state/tiktok_covers/*.jpg
 
       - name: Persist TikTok ledger
