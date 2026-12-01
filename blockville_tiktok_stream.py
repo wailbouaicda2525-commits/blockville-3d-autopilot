@@ -527,6 +527,8 @@ def main() -> int:
         "cadence_plan": plan,
         "channel": channel_name,
         **row,
+        # The public URL is what the owner actually looks for; keep it first-class.
+        "video_url": row.get("external_link"),
         "bake": bundle["bake"],
         "verify": bundle["verify"],
         "cover_audit": cover_audit,

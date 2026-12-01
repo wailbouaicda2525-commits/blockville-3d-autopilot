@@ -126,8 +126,11 @@ and why both workflows print a `::warning::` when a stream is overdue.
 If GitHub starves the schedule again, the window is only ever missed until the
 next tick; nothing drifts permanently, because the ledger timestamp is the only
 input to the cadence. For a hard guarantee, point an external trigger
-(cron-job.org, UptimeRobot, …) at the two workflows — it only needs a token with
-`actions:write`, and one request per workflow does the job:
+(**cron-job.org** — the owner's choice — or UptimeRobot) at the two workflows. A
+15-minute heartbeat is safe: `mode=live` is re-checked inside the workflow, so a
+ping outside the 4 h–5 h window renders nothing, publishes nothing and exits in
+about 20 seconds. Full step-by-step recipe:
+[`docs/external-trigger-cron-job-org.md`](docs/external-trigger-cron-job-org.md).
 
 ```bash
 # TikTok — publish only if the 4-5h window is open (recommended every 30 min)
@@ -143,6 +146,8 @@ curl -X POST -H "Authorization: Bearer $GH_PAT" \
   -d '{"ref":"main","inputs":{"mode":"live"}}'
 ```
 
-`mode=live` still honours the 4 h floor: a dispatch that lands too early simply
-exits and publishes nothing. To publish this second (owner override), add
-`"force":"true"` (TikTok) or use the same flag on YouTube.
+`mode=live` honours the 4 h floor: the workflow re-runs `blockville_cadence.py`
+and a dispatch that lands too early exits without publishing (verified
+2026-12-01: a `mode=live, force=false` ping outside the window finishes in ~25 s
+with zero uploads). To publish this second, send `"force":"true"`; `mode=dry-run`
+renders and proves the spec but never uploads.
