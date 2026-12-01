@@ -193,7 +193,7 @@ async def _synthesize_all(episode, out_dir, rate_override=None, concurrency=6):
     return res
 
 
-def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5):
+def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5, max_dur=None):
     """Synthesizes multi-voice episode + SFX + BGM for Shorts (>62s) OR 12-15m 16:9 Long-Form Sagas."""
     os.makedirs(out_dir, exist_ok=True)
     synth_res = asyncio.run(_synthesize_all(episode, out_dir, concurrency=6))
@@ -214,6 +214,11 @@ def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5):
     if min_dur and est_total < float(min_dur):
         extra_gap_per_beat = min(0.55, (float(min_dur) + 0.7 - est_total) / max(1, n_beats))
         print(f"[AUDIO] Padding +{extra_gap_per_beat:.2f}s cinematic breath/beat -> guarantees >62.5s Creator Rewards!", flush=True)
+    elif max_dur and est_total > float(max_dur):
+        # Facebook Reels stops at 90s: tighten the inter-beat breaths so one
+        # master satisfies Shorts + Reels + TikTok at once.
+        extra_gap_per_beat = max(-0.42, (float(max_dur) - 0.9 - est_total) / max(1, n_beats))
+        print(f"[AUDIO] Tightening {extra_gap_per_beat:.2f}s/beat -> fits the {max_dur}s platform ceiling!", flush=True)
 
     voice_chunks = []
     timeline_beats = []
@@ -225,7 +230,7 @@ def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5):
         b = episode["beats"][idx]
         start_t = cur_t
         end_t = start_t + dur
-        gap = float(b.get("gap_after", 0.13)) + extra_gap_per_beat
+        gap = max(0.02, float(b.get("gap_after", 0.13)) + extra_gap_per_beat)
 
         voice_chunks.append((start_t, arr))
         for w in words:
@@ -259,6 +264,9 @@ def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5):
         cur_t = end_t + gap
 
     total_dur = max(float(min_dur or 0.0), round(cur_t + 0.35, 3))
+    if max_dur and total_dur > float(max_dur):
+        print(f"[AUDIO] WARNING hard clamp {total_dur:.2f}s -> {float(max_dur):.2f}s (platform ceiling)", flush=True)
+        total_dur = float(max_dur)
     total_frames = int(math.ceil(total_dur * fps))
     total_dur = total_frames / float(fps)
 

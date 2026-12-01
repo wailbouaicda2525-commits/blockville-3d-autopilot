@@ -371,6 +371,9 @@ def generate_season_movie(season: dict, slot: dict) -> dict:
 
 
 def generate_longform_movie(history_path: str, saga_id_override: str = "") -> dict:
+    from blockville_shorts_only import assert_shorts_only
+
+    assert_shorts_only("longform_director_v1.generate_longform_movie")
     """Builds a complete 12-to-15 minute 5-Chapter 3D Blockville Movie episode JSON."""
     hist = _load_history(history_path)
     used_lf = set(hist.get("used_longform", []))

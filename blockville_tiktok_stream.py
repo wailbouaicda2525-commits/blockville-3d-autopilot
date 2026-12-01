@@ -42,6 +42,9 @@ from blockville_cadence import (
     last_publish_time,
     plan_next_run,
 )
+from blockville_platform_specs import (
+    SHARED_MAX_SECONDS, SHARED_MIN_SECONDS, assert_platform_media,
+)
 from blockville_miniature_uniqueness import (
     build_visual_fingerprint,
     sha256_file,
@@ -276,7 +279,8 @@ def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
     ep_dir.mkdir(parents=True, exist_ok=True)
 
     timeline_path, audio_path, timeline = build_episode_audio(
-        episode, str(ep_dir), fps=fps, aspect="9:16", min_dur=62.5
+        episode, str(ep_dir), fps=fps, aspect="9:16",
+        min_dur=SHARED_MIN_SECONDS, max_dur=SHARED_MAX_SECONDS,
     )
     video = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_tiktok.mp4"
     raw_cover = ep_dir / "raw_cover.jpg"
@@ -300,7 +304,11 @@ def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
 
     bake = bake_single_frame_cover(video, cover_path, fps=fps)
     verify = verify_single_frame_cover(video, cover_path, max_cover_frames=1)
+    spec_report = assert_platform_media(
+        "tiktok", video, cover_path, caption=build_caption(episode)
+    )
     qa = media_qa(video, cover_path)
+    qa["platform_specs"] = {"tiktok": spec_report}
     qa["renderer_duration_seconds"] = round(float(render_info["duration"]), 3)
     if int(bake["cover_frames"]) != 1 or int(verify["cover_frames"]) != 1:
         raise RuntimeError("Single-frame cover contract violated")

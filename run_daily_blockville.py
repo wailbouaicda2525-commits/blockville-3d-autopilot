@@ -170,7 +170,7 @@ def run_short_batch(args, hist_path: Path, out_dir: Path) -> None:
         ep_dir.mkdir(parents=True, exist_ok=True)
 
         tl_path, m4a_path, timeline = build_episode_audio(
-            ep, str(ep_dir), fps=args.fps, aspect="9:16", min_dur=62.5
+            ep, str(ep_dir), fps=args.fps, aspect="9:16", min_dur=62.5, max_dur=88.0
         )
         mp4_path = ep_dir / f"{ep_id}_short_{ts}.mp4"
         cover_path = ep_dir / f"{ep_id}_rawcover.jpg"
@@ -286,7 +286,7 @@ def run_facebook_reel(args, hist_path: Path, out_dir: Path) -> None:
     ep_dir.mkdir(parents=True, exist_ok=True)
 
     tl_path, m4a_path, timeline = build_episode_audio(
-        ep, str(ep_dir), fps=args.fps, aspect="9:16", min_dur=62.5
+        ep, str(ep_dir), fps=args.fps, aspect="9:16", min_dur=62.5, max_dur=88.0
     )
     mp4_path = ep_dir / f"{ep_id}_facebook_reel_{ts}.mp4"
     cover_path = ep_dir / f"{ep_id}_rawcover.jpg"
@@ -344,6 +344,9 @@ def run_facebook_reel(args, hist_path: Path, out_dir: Path) -> None:
 
 
 def run_longform_movie(args, hist_path: Path, out_dir: Path) -> None:
+    from blockville_shorts_only import assert_shorts_only
+
+    assert_shorts_only("run_daily_blockville --mode longform")
     hist = _load_history(str(hist_path))
     season, slot = get_next_season_episode(hist, mode="longform")
     print(

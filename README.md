@@ -45,6 +45,29 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
   `gh workflow run blockville_tiktok_4h.yml -f mode=live -f force=true`.
 - Inspect the next randomized slot locally: `python3 blockville_cadence.py`.
 
+## Platform specs — Shorts · Reels · TikTok only
+One vertical master is rendered once and **validated against each platform's
+official measurements** before any upload (`blockville_platform_specs.py`,
+fail closed):
+
+| Platform | Frame | Duration | Cover / thumbnail | Text limit |
+|---|---|---|---|---|
+| **TikTok** | 1080x1920 (9:16), ≤4 GB | 3 s – 10 min | 1080x1920 cover, `thumbnailOffset = 0` | caption ≤ 2200 |
+| **YouTube Shorts** | 1080x1920 (9:16) | 60 s – 3 min (Shorts) | 1280x720 (16:9) JPEG/PNG ≤ 2 MB | title ≤ 100, description ≤ 5000 |
+| **Facebook Reels** | 1080x1920 (9:16), ≤4 GB | 3 s – 90 s | 1080x1920 cover | caption ≤ 2200 |
+
+The shared render target is **62.5 s – 88 s at 1080x1920 / 30 fps**, so one
+master satisfies all three platforms (the audio engine tightens inter-beat
+breaths instead of exceeding the ceiling). The YouTube upload receives the
+1280x720 thumbnail; Facebook and TikTok receive the native vertical cover.
+
+## Long-form is disabled
+`blockville_shorts_only.assert_shorts_only()` guards every long-form entry point
+(`run_daily_blockville --mode longform`, `season_complete_movie.py`,
+`longform_director_v1.generate_longform_movie`) and the two long-form workflows
+fail closed on their first step. Only `BLOCKVILLE_LONGFORM_ENABLED=1` (never set
+by any workflow) can bypass it.
+
 ## Original IP and cast
 - **Hero:** `MILO` (crimson/white American varsity letterman jacket, backward teal cap, cheek band-aid, expressive cartoon eyes).
 - **Supporting cast:** `Chad`, `Mayor Sterling`, `Officer Brick`, `Grandma Bess`, `Karen`, `Professor Gizmo`, and `CEO Vex`.

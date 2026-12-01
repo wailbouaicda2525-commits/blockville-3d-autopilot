@@ -346,6 +346,9 @@ def run_season_complete_movie(
 
 
 def main():
+    from blockville_shorts_only import assert_shorts_only
+
+    assert_shorts_only("season_complete_movie")
     ap = argparse.ArgumentParser(description="Watch Block Ville — Full Season Complete Movie Finale Engine")
     ap.add_argument("--season", type=int, required=True, help="Completed Season number (e.g. 1, 2, 3...)")
     ap.add_argument("--workers", type=int, default=3)

@@ -360,7 +360,8 @@ def main() -> int:
     ep_dir.mkdir(parents=True, exist_ok=True)
 
     timeline_path, audio_path, timeline = build_episode_audio(
-        episode, str(ep_dir), fps=24, aspect="9:16", min_dur=62.5
+        episode, str(ep_dir), fps=24, aspect="9:16",
+        min_dur=62.5, max_dur=88.0
     )
     video_path = ep_dir / f"S01E01_{slot['ep_slug']}_tiktok.mp4"
     raw_cover = ep_dir / "raw_cover.jpg"

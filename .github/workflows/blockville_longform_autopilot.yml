@@ -43,6 +43,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 95
     steps:
+      - name: Long-form is disabled by owner policy (Shorts / Reels / TikTok only)
+        run: |
+          echo "::error::Long-form publishing is disabled (owner policy 2026-12-01). Use the Shorts pipelines."
+          echo "Guarded entry points: run_daily_blockville --mode longform, season_complete_movie, longform_director_v1."
+          exit 1
       - name: Checkout repository and warm-up policy state
         uses: actions/checkout@v4
 

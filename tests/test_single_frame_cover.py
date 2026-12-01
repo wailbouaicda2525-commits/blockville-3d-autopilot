@@ -116,11 +116,38 @@ def test_cover_is_generated_not_rotated_and_never_resembles_a_sibling() -> None:
         assert audit_history(history)["duplicates"] == []
 
 
+def test_platform_specs_fail_closed() -> None:
+    from blockville_platform_specs import (
+        SHARED_MAX_SECONDS, assert_caption, assert_platform_media, platform_spec,
+    )
+
+    assert 60.0 <= SHARED_MAX_SECONDS <= 90.0  # one master must fit YouTube + Reels
+    assert platform_spec("tiktok")["video"]["max_duration"] == 600.0
+
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_path = Path(tmp)
+        clip = _synthetic_clip(tmp_path / "short2s.mp4", seconds=2)
+        cover = tmp_path / "cover.jpg"
+        Image.new("RGB", (1080, 1920), (20, 10, 40)).save(cover)
+        for platform in ("tiktok", "facebook_reels", "youtube_shorts"):
+            try:
+                assert_platform_media(platform, clip, cover, cover_kind="cover")
+            except RuntimeError as exc:
+                assert "duration" in str(exc), exc
+            else:  # pragma: no cover - a 2 s clip must never pass
+                raise AssertionError(f"{platform} accepted a 2 s clip")
+
+    assert assert_caption("tiktok", "x" * 300)["ok"] is True
+    assert assert_caption("tiktok", "x" * 2300)["ok"] is False
+
+
 def _main() -> int:
     test_single_frame_cover_is_exactly_one_frame()
     print("[TEST] single-frame cover: exactly 1 frame @ 0.000s — OK")
     test_cover_is_generated_not_rotated_and_never_resembles_a_sibling()
     print("[TEST] covers are generated (no rotation) and never resemble a sibling — OK")
+    test_platform_specs_fail_closed()
+    print("[TEST] per-platform specs fail closed (duration / cover / caption) — OK")
     return 0
 
 
