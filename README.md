@@ -20,9 +20,16 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
 - **Why 30-minute wakeups:** runs inside the 4 h floor exit in seconds without
   installing anything; the run that opens the 4 h–5 h window sleeps a random
   amount and lands the post inside it, so the grid never shows a machine pattern.
-- **Cover:** `blockville_cover_clean.py` renders the owner's clean poster —
-  the real 3D frame, one thin inset frame, small brand line, one huge name in the
-  violet house palette (`clean-poster-v1`). No badges, pills or emoji.
+- **Cover — generated, never a rotating template:** `blockville_cover_clean.py`
+  builds each poster from a continuous genome (structure, title position,
+  alignment, accent line, hue, grading, zoom, framing, inset, type scale,
+  decorations) keyed by season + episode + slug + a nonce (`clean-poster-v2`).
+  There is **no template cycle**: the publisher regenerates with a new nonce until
+  the perceptual fingerprint is clearly unlike **every** cover ever published
+  (house margin 0.88, fail closed after 16 attempts), so no miniature ever
+  resembles its siblings — indefinitely.
+- **Season + episode are written on every poster** (`S1 · EP 04` chip plus a
+  `SEASON 1 • EPISODE 04` microline) and in the ledger, receipt and caption.
 - **Frame zero trick:** `blockville_frame_zero.py` bakes the poster as
   **exactly one frame at `0.000 s` (`1/30 s`)** and pins `thumbnailOffset = 0`,
   so the platform shows the cover while the live scene and audio start on the
@@ -30,9 +37,8 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
   `verify_single_frame_cover()` decodes the finished MP4 and fails closed if the
   poster holds more than one frame.
 - **Isolation:** since 2026-12-01 the unified YouTube/Facebook run hands TikTok
-  over (`BLOCKVILLE_SOCIAL_TIKTOK_HANDOFF=1`), so the 4-hourly stream is the only
-  TikTok publisher and covers never collide (`clean-poster-v1` recipes are
-  unique per episode and fingerprint-checked against every ledger).
+  over (`BLOCKVILLE_SOCIAL_TIKTOK_HANDOFF=1`), so the 4–5 hourly stream is the only
+  TikTok publisher and covers are fingerprint-checked against every ledger.
 - Manual dry run: `gh workflow run blockville_tiktok_4h.yml -f mode=dry-run`
   (renders, bakes and verifies, posts nothing).
 - Immediate publication (owner override of the 4h–5h window):

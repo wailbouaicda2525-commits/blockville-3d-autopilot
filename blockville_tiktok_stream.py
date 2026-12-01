@@ -41,7 +41,11 @@ from blockville_cadence import (
     DEFAULT_MIN_HOURS,
     plan_next_run,
 )
-from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_file
+from blockville_miniature_uniqueness import (
+    build_visual_fingerprint,
+    sha256_file,
+    visual_similarity,
+)
 from blockville_social_policy import assert_unique_miniature
 from blockville_tiktok_episode import (
     build_caption,
@@ -130,6 +134,10 @@ def uniqueness_history(own: dict) -> dict:
     return {"episodes": rows, "pre_unified_miniatures": list(own.get("pre_unified_miniatures") or [])}
 
 
+# House margin: a new cover must stay below this similarity to EVERY published
+# cover, not merely below the platform-abuse threshold.
+HOUSE_SIMILARITY_MARGIN = 0.88
+MAX_COVER_ATTEMPTS = 16
 COVER_PREVIEW_DIR = Path("state/tiktok_covers")
 COVER_PREVIEW_KEEP = 40
 
@@ -183,6 +191,78 @@ def audit_history(history: dict) -> dict:
     }
 
 
+def render_unique_cover(
+    shot_path: Path,
+    episode: dict,
+    out_path: Path,
+    history: dict,
+    episode_id: str,
+    attempts: int = MAX_COVER_ATTEMPTS,
+) -> dict:
+    """Generate cover genomes until none of them resembles a published sibling.
+
+    There is no template rotation: each genome comes from a continuous parameter
+    space keyed by the episode identity plus a nonce, and a poster is only accepted
+    when its perceptual fingerprint is clearly unlike every cover already published
+    (all Watch Block Ville ledgers) — so the series can run forever without two
+    miniatures ever looking alike.
+    """
+    prior_rows = [
+        row for row in history.get("episodes") or [] if row.get("miniature_fingerprint")
+    ]
+    rejected: list[dict] = []
+    for nonce in range(attempts):
+        direction = clean_cover_direction(episode, nonce=nonce)
+        render_clean_cover(shot_path, episode, out_path, direction=direction)
+        fingerprint = build_visual_fingerprint(out_path)
+        digest = sha256_file(out_path)
+
+        closest_score = 0.0
+        closest_episode = ""
+        for row in prior_rows:
+            prior = row.get("miniature_fingerprint")
+            if not prior or prior.get("normalized") != fingerprint.get("normalized"):
+                continue
+            metrics = visual_similarity(fingerprint, prior)
+            if float(metrics["score"]) > closest_score:
+                closest_score = float(metrics["score"])
+                closest_episode = str(row.get("episode_id") or "")
+        if closest_score >= HOUSE_SIMILARITY_MARGIN:
+            rejected.append(
+                {"nonce": nonce, "score": round(closest_score, 3), "closest": closest_episode}
+            )
+            print(
+                f"[COVER RETRY] {episode_id} nonce={nonce} too close to "
+                f"{closest_episode or 'a published cover'} ({closest_score:.3f} ≥ "
+                f"{HOUSE_SIMILARITY_MARGIN}); regenerating",
+                flush=True,
+            )
+            continue
+
+        visual_check = assert_unique_miniature(
+            history, episode_id, digest, fingerprint, direction
+        )
+        print(
+            f"[COVER NEW] {episode_id} | {direction['recipe']} | closest prior "
+            f"{closest_episode or 'none'} = {closest_score:.3f}",
+            flush=True,
+        )
+        return {
+            "direction": direction,
+            "digest": digest,
+            "fingerprint": fingerprint,
+            "visual_check": visual_check,
+            "closest_prior_score": round(closest_score, 3),
+            "closest_prior_episode": closest_episode,
+            "nonce": nonce,
+            "rejected": rejected,
+        }
+    raise RuntimeError(
+        f"[COVER UNIQUENESS] {episode_id} could not produce a miniature unlike its "
+        f"siblings in {attempts} attempts: {rejected[-4:]}"
+    )
+
+
 def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
     season, slot = get_next_season_episode(history, mode="short")
     episode = generate_season_short(season, slot)
@@ -209,14 +289,13 @@ def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
     )
     capture_clean_vertical_shot(Path(timeline_path), vertical_shot)
 
-    direction = clean_cover_direction(episode)
-    render_clean_cover(vertical_shot, episode, cover_path, direction=direction)
-
-    digest = sha256_file(cover_path)
-    fingerprint = build_visual_fingerprint(cover_path)
-    visual_check = assert_unique_miniature(
-        uniqueness_history(history), episode_id, digest, fingerprint, direction
+    cover = render_unique_cover(
+        vertical_shot, episode, cover_path, uniqueness_history(history), episode_id
     )
+    direction = cover["direction"]
+    digest = cover["digest"]
+    fingerprint = cover["fingerprint"]
+    visual_check = cover["visual_check"]
 
     bake = bake_single_frame_cover(video, cover_path, fps=fps)
     verify = verify_single_frame_cover(video, cover_path, max_cover_frames=1)
@@ -237,6 +316,13 @@ def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
         "cover_sha256": digest,
         "cover_fingerprint": fingerprint,
         "visual_check": visual_check,
+        "cover_uniqueness": {
+            "nonce": cover["nonce"],
+            "closest_prior_score": cover["closest_prior_score"],
+            "closest_prior_episode": cover["closest_prior_episode"],
+            "house_margin": HOUSE_SIMILARITY_MARGIN,
+            "regenerated": cover["rejected"],
+        },
         "bake": bake,
         "verify": verify,
         "qa": qa,
@@ -336,6 +422,7 @@ def main() -> int:
         "ep_num": bundle["ep_num"],
         "episode_id": bundle["episode_id"],
         "title": episode.get("title", ""),
+        "season_episode_label": bundle["cover_direction"]["label"],
         "fps": args.fps,
         "cover_style": bundle["cover_direction"]["version"],
         "cover_recipe": bundle["cover_direction"]["recipe"],
@@ -343,6 +430,7 @@ def main() -> int:
         "miniature_fingerprint": bundle["cover_fingerprint"],
         "miniature_art_direction": bundle["cover_direction"],
         "miniature_visual_check": bundle["visual_check"],
+        "cover_uniqueness": bundle["cover_uniqueness"],
         "miniature_visual_unique": True,
         "single_frame_cover": True,
         "cover_frames": int(bundle["verify"]["cover_frames"]),
