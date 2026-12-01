@@ -26,6 +26,8 @@ import os
 import tempfile
 from pathlib import Path
 
+from PIL import Image
+
 from audio_engine_v1 import build_episode_audio
 from blockville_cover_clean import clean_cover_direction, render_clean_cover
 from blockville_frame_zero import (
@@ -132,6 +134,29 @@ def hours_since_last_publish(history: dict) -> float | None:
         return None
     newest = max(dt.datetime.fromisoformat(stamp.replace("Z", "+00:00")) for stamp in stamps)
     return (dt.datetime.now(UTC) - newest).total_seconds() / 3600.0
+
+
+COVER_PREVIEW_DIR = Path("state/tiktok_covers")
+COVER_PREVIEW_KEEP = 40
+
+
+def save_cover_preview(cover_path: Path, season_num: int, ep_num: int, episode_id: str) -> Path:
+    """Publish a small, reviewable copy of the new miniature and prune old ones.
+
+    Every new video keeps its own miniature on disk, so the owner can audit the
+    cover gallery in ``state/tiktok_covers`` without shipping full-size assets.
+    """
+    COVER_PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
+    out = COVER_PREVIEW_DIR / f"s{season_num:02d}e{ep_num:02d}_{episode_id}.jpg"
+    with Image.open(cover_path) as image:
+        image.convert("RGB").resize((540, 960), Image.LANCZOS).save(
+            out, quality=82, optimize=True
+        )
+    previews = sorted(COVER_PREVIEW_DIR.glob("*.jpg"), key=lambda path: path.stat().st_mtime)
+    for stale in previews[:-COVER_PREVIEW_KEEP]:
+        stale.unlink(missing_ok=True)
+    print(f"[COVER GALLERY] {out} ({out.stat().st_size / 1024:.0f} KB)", flush=True)
+    return out
 
 
 def audit_history(history: dict) -> dict:
@@ -299,6 +324,11 @@ def main() -> int:
         "video_path": str(bundle["video_path"]),
         "cover_path": str(bundle["cover_path"]),
     }
+
+    preview = save_cover_preview(
+        bundle["cover_path"], bundle["season_num"], bundle["ep_num"], bundle["episode_id"]
+    )
+    row["cover_preview_path"] = str(preview)
 
     if not live:
         row["status"] = "dry_run"
