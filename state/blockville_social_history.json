@@ -19,7 +19,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 5,
+    "short_ep_index": 8,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -27,11 +27,101 @@
     "ep01_credit_score",
     "ep02_gravity_tax",
     "ep03_mandatory_tip",
-    "ep04_sleep_tax"
+    "ep04_sleep_tax",
+    "ep05_wifi_currency",
+    "ep06_rent_auction",
+    "ep07_word_limit"
   ],
-  "episodes": [],
+  "episodes": [
+    {
+      "content_key": "2026-12-01:bridge-night:ep07_word_limit",
+      "date": "2026-12-01",
+      "social_slot": "bridge-night",
+      "season_num": 1,
+      "ep_num": 7,
+      "episode_id": "ep07_word_limit",
+      "title": "S1 EP07: In Blockville, Your Credit Score Floats Over Your Head...",
+      "miniature_sha256": "dedb8ec2bd6c10dba3039677b678503ad94f907982434a1ba07e3cc44a478621",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000fffffffffe00fe06fe0ffe00c300c7f007f8fffcbffc07f000000000",
+        "luminance_hash": "00000000bffffffffc00fccffc0ff92fc300b3f883fcbffcbffc87e000000000",
+        "difference_hash": "6e4f8e4e92b3f6ded6aed661eeb3edb2e1be9a2c925ea36f933be2fe633d9d4b",
+        "colour_grid": "084c5c0c4b5c0c50590a4b5c0d50591862431559520e4b5b22706f506d3f3e7a4738794f3d7d4f3f8744647c2e7474308f8b38aa7a169d811d668343558250568450657c386b762ea49c4eb88b3ca28745276f82096d8e076a92176067484934a09f5db08d4e9b8858227381177378146a902d7c766969455a8889656d845c68841776961568991b639b307271735d433581873e5e863e5b762a78782d64812e58791b4247242d382e64724a4f644e53636d777b797d83757d7f3c595020263652558c993da19e57a1af75aab476acac7ca78f73924d3255495a716a4d72795e7aa2639caa60a29b5e978f518b5d2f5a3e5452314840514e577d567d7e557d5d5064444a5045444c262d33272b32292d34282d342a2d34292d34272d33292d33"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep07_word_limit",
+        "layout": "asymmetric_stack",
+        "motif": "signal_bars",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          46,
+          255,
+          174
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          208
+        ],
+        "tint_rgb": [
+          11,
+          41,
+          37
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.1,
+        "recipe": "asymmetric_stack:signal_bars:open_cinema:h156:z120:x04:y10",
+        "id": "eb4cf9779749c2f4"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep04_sleep_tax",
+          "score": 0.730891,
+          "layout_similarity": 0.714844,
+          "luminance_similarity": 0.757812,
+          "difference_similarity": 0.550781,
+          "colour_similarity": 0.83844,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "Fl4Uz7IzYTs",
+          "url": "https://www.youtube.com/shorts/Fl4Uz7IzYTs",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        },
+        "facebook": {
+          "status": "sent",
+          "reel_id": "2117506992214645",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-01T10:17:57.884751+00:00",
+      "completed_at_utc": "2026-12-01T10:19:10.597178+00:00"
+    }
+  ],
   "custom_seasons": {},
-  "season_playlists": {},
+  "season_playlists": {
+    "s1_short": "PLJNK62xzYtVQ"
+  },
   "pre_unified_miniatures": [
     {
       "episode_id": "ep01_credit_score",
@@ -224,6 +314,44 @@
         "id": "179b1d3fa8e117e7"
       },
       "repaired_at_utc": "2026-11-30T20:04:37.363448+00:00"
+    },
+    {
+      "episode_id": "ep05_wifi_currency",
+      "miniature_sha256": "ce4448ad39b04a3918b4253020c497d009e59dce0de28183f0a8f356f662b5d1",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1280,
+          720
+        ],
+        "layout_hash": "0000fffffffffffffc3fffffffffdfff9ffcfff8f00000000000000000000000",
+        "luminance_hash": "0000fffffffffffff81f7dffffff8fff0db0fdb8f0300000000003c000000000",
+        "difference_hash": "2e43ee767a991ac98c4d2e8af33ac4ddcccc8cced49ecedec2f670ff5d07fd7d",
+        "colour_grid": "117396137496216f84266a7b296b791b6f8a1774911274971b9fb51f9db9448f85468c804b8f7e499485229db6129dbe1dc1921fc1d926b5cb26adbd27adbd2db6c323bfda24b1ac1bb66a19c8de24a0b330665f376a6060906587aa6189a54f17b5bc19c1ec53acb397845a9e8657aa9258a58e5aa8905b2186c11c78c8678296b07854b37653aa92687e93667690633766a83e68a7917a72b05e3fb045459e826f2f8b6a12856076828a73797f7a6d6a755454805d607f746e496e641568545b626355554157543848452b54502f585738474f302848364d5458494b415e4e40794d3f7e524260503f474a3c3a454441464b40464c4a464f6047436048454b464d3c424732394424272d23273023273024272a24272b23273023272d21262e"
+      },
+      "fingerprint_status": "captured",
+      "fingerprint_source": "https://i.ytimg.com/vi/llpoLi3JrCY/maxresdefault.jpg",
+      "youtube_video_id": "llpoLi3JrCY"
+    },
+    {
+      "episode_id": "ep06_rent_auction",
+      "miniature_sha256": "c9e60c7f1428e2d0f0d1502cce513ee2040b23b16fe8130c7e3e3c7296261594",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1280,
+          720
+        ],
+        "layout_hash": "0000c00fe03ffbffffffffffffffffff079f071fc007c0030000000000000000",
+        "luminance_hash": "0000c80fe00ff1fffffffefffffff19f071f051fc003a0110041000000000000",
+        "difference_hash": "0e43667762003c878d9c3e587e5919c435c68484dcc4baaaba3858e57dcfe377",
+        "colour_grid": "11739611708f196c812165752b63692165751c71881274971c9dae1b7b8840694f43694f4a6d4d47775b2298af13a1ca1fbf82479383695b377362397d6a3e7c815a44b5c326c2e232b45d70af8ca89362a0895ba48f61b1995e8e9b6f37bed2a3a564b4a46cba965da47f51b18d58b2975e859a7533bfd6758c72998560b5513db97a5fb75747ac685683a78e4bc0c62059a6435088a45026b37b5aaf3038a84a5592a49e80a996496288535877764f4a765b557b484e7550586e737878838a6c7065665f3a64502a5f502c67532b67582f615e3c6c6f644a4f4d4949344f3e2b734837774e3a6250374c4c3c53575730363c2d333b27222b432c323f29323c363d40454a40464f1d21281b1f291e1c25201d231f1c2421222a24272e23272f"
+      },
+      "fingerprint_status": "captured",
+      "fingerprint_source": "https://i.ytimg.com/vi/P2Sfv89ziMg/maxresdefault.jpg",
+      "youtube_video_id": "P2Sfv89ziMg"
     }
   ]
 }
