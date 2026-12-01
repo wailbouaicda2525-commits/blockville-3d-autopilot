@@ -10,7 +10,10 @@ name: WATCH BLOCK VILLE — TikTok Random 4–5h (Single-Frame Clean Cover)
 # anything.
 on:
   schedule:
+    # Two interleaved wakeups: GitHub occasionally delays or drops a scheduled
+    # run, and the plan step makes the extra wakeups free (they exit in seconds).
     - cron: '*/30 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       mode:
