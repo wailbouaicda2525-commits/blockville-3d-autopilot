@@ -14,13 +14,14 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 3,
+    "short_ep_index": 4,
     "movie_season": 1,
     "movie_ep_index": 1
   },
   "used_ids": [
     "ep01_credit_score",
-    "ep02_gravity_tax"
+    "ep02_gravity_tax",
+    "ep03_mandatory_tip"
   ],
   "episodes": [
     {
@@ -204,6 +205,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7714357865238023463",
       "published_at_utc": "2026-12-01T15:29:57.068704+00:00",
       "planned_gap_hours": 2.002040549166667
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 3,
+      "episode_id": "ep03_mandatory_tip",
+      "title": "S1 EP03: 500% TIP LAW! Blockville's Crazy Cash Chaos",
+      "season_episode_label": "S1 · EP 03",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:center:first:y32:h289:s65:z105:x30:y09:i45:t094:g62:n00",
+      "miniature_sha256": "b898a8fe26c94bad3428f86633fd78c34b05bedc7e2818c4a6a09f58315e571e",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000180000000003c9e7ffe3ffc0007c00fc00ff80ffc1ffc0ffc1ffffe7ffc",
+        "luminance_hash": "000003c000000000388c7ffe0f30148fc08fc08ffc8ffc9ffc1ffc9ffffe7ffc",
+        "difference_hash": "007f80fec3ee0df01c63269b0399d655e445e866be64c644c646664709bf017f",
+        "colour_grid": "2b263e2d2b453238564243624f446044374f322a402d253c2e395e2e3d6434446c4c4768534662473f5b353b5e2f385d31405a37426e353f6b363a6238395f32385d343f6b33416c4a465f73508f6e4b87643f726e437b6743766f4d8d4b4879424b546462787769867a6079765b747c627a6a58724851764144664f456a644463643d5b653d5e663e5f5b446a464d7c5d4c7944386f4f34626531516b365d652c55664a755e5078655579524474543b68632b466b365563294b6b50796a557b775d89785d8a7557825c36555f3c56623d607a5d8a7b608c634c76644d79654e7838284339273e4a36577b5e8d7a5d8b644974674d7a6a4f7b6b496e6d496d704e77765886684d796246706e517e7b5d8c8964878b637d7e5d8b6d517d563d66"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep03_mandatory_tip",
+        "season_num": 1,
+        "ep_num": 3,
+        "label": "S1 · EP 03",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "center",
+        "accent_line": "first",
+        "anchor_y": 0.3206,
+        "hue": 289,
+        "accent_rgb": [
+          224,
+          89,
+          255
+        ],
+        "glow_rgb": [
+          241,
+          56,
+          245
+        ],
+        "tint_rgb": [
+          37,
+          12,
+          48
+        ],
+        "hero_zoom": 1.053,
+        "hero_x_bias": 0.1025,
+        "hero_y_bias": -0.11,
+        "frame_inset": 45,
+        "type_scale": 0.9432,
+        "grade_strength": 0.6165,
+        "tilt": 6.78,
+        "decoration": [
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:ghost:center:first:y32:h289:s65:z105:x30:y09:i45:t094:g62:n00",
+        "id": "49a8e1caa6db5c16"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep02_gravity_tax",
+          "score": 0.642852,
+          "layout_similarity": 0.5625,
+          "luminance_similarity": 0.566406,
+          "difference_similarity": 0.652344,
+          "colour_similarity": 0.915822,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.643,
+        "closest_prior_episode": "ep02_gravity_tax",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 81.167,
+      "video_path": "build/tiktok_4h/S01E03_ep03_mandatory_tip_20261201_204532/S01E03_ep03_mandatory_tip_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E03_ep03_mandatory_tip_20261201_204532/S01E03_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e03_ep03_mandatory_tip.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b0f33180a0698b02eadc397",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7714440936041762087",
+      "published_at_utc": "2026-12-01T20:52:20.724029+00:00",
+      "planned_gap_hours": 5.245
     }
   ],
   "custom_seasons": {},
