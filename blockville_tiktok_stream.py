@@ -279,13 +279,20 @@ def main() -> int:
     # Randomized 4–5 hour cadence: never faster than 4 h, never slower than 5 h
     # unless a run was genuinely missed (late recovery).
     plan = load_json(Path(args.plan_json), None) if args.plan_json else None
+    decided_by_caller = plan is not None
     if not plan:
         plan = plan_next_run(
             history, min_hours=args.min_hours, max_hours=args.max_hours
         )
-    if not plan.get("due") and not args.force:
+    if not decided_by_caller and not plan.get("due") and not args.force:
         print(f"[TIKTOK 4H] Not due yet — {plan.get('reason')}", flush=True)
         return 0
+    if decided_by_caller:
+        print(
+            f"[TIKTOK 4H] Cadence decided by the workflow "
+            f"(target {plan.get('target_utc')}, planned gap {plan.get('planned_gap_hours')}h)",
+            flush=True,
+        )
     if live and not args.no_wait and not args.force:
         wait = float(plan.get("sleep_seconds") or 0.0)
         if wait > 0:
