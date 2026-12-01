@@ -21,6 +21,7 @@ import requests
 from PIL import Image
 
 from audio_engine_v1 import build_episode_audio
+from blockville_frame_zero import bake_single_frame_cover, verify_single_frame_cover
 from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_file
 from blockville_social_policy import assert_unique_miniature
 from renderer_v1 import render_episode
@@ -378,8 +379,10 @@ def main() -> int:
     miniature_visual_check = assert_unique_miniature(
         history, slot["ep_slug"], miniature_sha256, miniature_fingerprint, miniature_art
     )
-    _prepend_frame0_miniature(video_path, miniature_1080, fps=24, hold_sec=0.8)
+    bake_single_frame_cover(video_path, miniature_1080, fps=24)
+    single_frame = verify_single_frame_cover(video_path, miniature_1080)
     qa = media_qa(video_path, miniature_1080)
+    qa["cover_frames"] = single_frame["cover_frames"]
     qa["renderer_duration_seconds"] = round(float(render_info["duration"]), 3)
 
     accepted = publish_now(channel_id, video_path, build_caption(episode))

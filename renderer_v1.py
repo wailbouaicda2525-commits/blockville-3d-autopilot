@@ -163,6 +163,19 @@ def _render_chunk(args):
     raise RuntimeError(f"Chunk {chunk_idx} failed after 3 attempts: {last_err}")
 
 
+def peak_beauty_beat_seconds(timeline: dict) -> float:
+    """Timestamp of the most camera-worthy dramatic beat of the episode."""
+    beats = timeline.get("beats") or []
+    pick_beat = beats[0] if beats else {"start": 0.5, "voice_end": 3.0}
+    for b in beats[:6]:
+        if b.get("camera") in ("closeup", "dramatic_zoom") or b.get("vfx") in ("red_alert", "cash_rain", "gold_rain", "comic_pow"):
+            pick_beat = b
+            break
+    start = float(pick_beat["start"])
+    end = float(pick_beat.get("voice_end", start + 2.0))
+    return round(start + (end - start) * 0.45, 2)
+
+
 def capture_clean_thumbnail_shot(timeline_path: Path, out_jpg: Path, port: int = None) -> Path:
     """
     Captures a NATIVE FULL-BLEED 1280x720 ZERO-SUBTITLE, ZERO-HUD 3D scene frame from the peak dramatic beat
@@ -173,13 +186,7 @@ def capture_clean_thumbnail_shot(timeline_path: Path, out_jpg: Path, port: int =
     timeline = json.loads(timeline_path.read_text(encoding="utf-8"))
     thumb_tl = dict(timeline)
     thumb_tl["aspect"] = "thumb_hd"
-    beats = timeline.get("beats") or []
-    pick_beat = beats[0] if beats else {"start": 0.5, "voice_end": 3.0}
-    for b in beats[:6]:
-        if b.get("camera") in ("closeup", "dramatic_zoom") or b.get("vfx") in ("red_alert", "cash_rain", "gold_rain", "comic_pow"):
-            pick_beat = b
-            break
-    shot_t = round(float(pick_beat["start"]) + (float(pick_beat.get("voice_end", pick_beat["start"] + 2.0)) - float(pick_beat["start"])) * 0.45, 2)
+    shot_t = peak_beauty_beat_seconds(timeline)
 
     own_server = None
     if port is None:
@@ -197,6 +204,39 @@ def capture_clean_thumbnail_shot(timeline_path: Path, out_jpg: Path, port: int =
         if own_server is not None:
             own_server.shutdown()
     print(f"[THUMB-SHOT 1280x720] Native full-bleed 3D frame @ t={shot_t:.2f}s -> {out_jpg.name}", flush=True)
+    return out_jpg
+
+
+def capture_clean_vertical_shot(timeline_path: Path, out_jpg: Path, port: int = None) -> Path:
+    """Native 540x960 (9:16) HUD-free hero frame for the clean vertical cover poster.
+
+    The 9:16 cover must be built from a real vertical scene frame: cropping the
+    1280x720 landscape still to 9:16 would upscale only ~405 px of width and
+    produce the blurry, low-quality poster the new style forbids.
+    """
+    from playwright.sync_api import sync_playwright
+
+    timeline = json.loads(timeline_path.read_text(encoding="utf-8"))
+    vertical_tl = dict(timeline)
+    vertical_tl["aspect"] = "9:16"
+    shot_t = peak_beauty_beat_seconds(timeline)
+
+    own_server = None
+    if port is None:
+        own_server, port = start_local_server(BASE_DIR)
+    try:
+        with sync_playwright() as p:
+            browser, page = launch_browser_page(p, port, vertical_tl)
+            try:
+                b64 = page.evaluate("([t, q]) => window.__captureAtTime(t, q, true)", [shot_t, 0.96])
+                out_jpg.parent.mkdir(parents=True, exist_ok=True)
+                out_jpg.write_bytes(base64.b64decode(b64))
+            finally:
+                browser.close()
+    finally:
+        if own_server is not None:
+            own_server.shutdown()
+    print(f"[CLEAN-SHOT 540x960] Native vertical 3D frame @ t={shot_t:.2f}s -> {out_jpg.name}", flush=True)
     return out_jpg
 
 

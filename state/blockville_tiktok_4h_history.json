@@ -1,0 +1,27 @@
+{
+  "policy": {
+    "platform": "tiktok",
+    "channel": "Watch Block Ville",
+    "series": "tiktok_4h_stream",
+    "start": "Season 1 Episode 01",
+    "cadence": "one video every 4 hours",
+    "fps": 30,
+    "cover_style": "clean-poster-v1",
+    "frame_zero": "single frame @ 0.000s (1/30s)",
+    "thumbnail_offset_ms": 0,
+    "independent_from_youtube_and_facebook": true
+  },
+  "season_progress": {
+    "short_season": 1,
+    "short_ep_index": 1,
+    "movie_season": 1,
+    "movie_ep_index": 1
+  },
+  "used_ids": [],
+  "episodes": [],
+  "custom_seasons": {},
+  "lineage": {
+    "previous_ledger": "state/blockville_tiktok_history.json",
+    "note": "The 2026-11-30 TikTok EP01 post used the old full poster. This stream restarts from S1 EP01 with the single-frame clean cover and its own ledger."
+  }
+}
