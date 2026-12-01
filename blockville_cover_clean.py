@@ -35,6 +35,7 @@ WIDTH, HEIGHT = 1080, 1920
 ANCHORS = ("lower", "upper", "middle")
 ALIGNS = ("left", "center")
 STRENGTHS = ("soft", "medium", "deep")
+VARIANTS = ("frame_only", "band", "ghost")
 
 
 def _font(path: str, size: int) -> ImageFont.FreeTypeFont:
@@ -56,7 +57,10 @@ def clean_cover_direction(episode: dict) -> dict:
     episode_id = str(episode.get("episode_id") or episode.get("ep_slug") or f"s{season_num}e{ep_num}")
     seed = hashlib.sha256(f"{CLEAN_COVER_VERSION}:{season_num}:{ep_num}:{episode_id}".encode()).digest()
 
-    anchor = ANCHORS[(ep_num + season_num - 2) % len(ANCHORS)]
+    # Nine distinct poster structures (3 variants x 3 anchors) before any repeat,
+    # so every new video really gets a new miniature.
+    variant = VARIANTS[(ep_num - 1) % len(VARIANTS)]
+    anchor = ANCHORS[(((ep_num - 1) // len(VARIANTS)) + season_num - 1) % len(ANCHORS)]
     align = ALIGNS[(seed[0] + ep_num) % len(ALIGNS)]
     strength = STRENGTHS[((ep_num - 1) // 2 + season_num) % len(STRENGTHS)]
     hue = 258 + (seed[1] % 27)  # 258..284 deg — always the violet house family
@@ -73,13 +77,14 @@ def clean_cover_direction(episode: dict) -> dict:
     glow = _rgb(hue + 8, 0.85, 0.92)
     tint = _rgb(hue - 6, 0.78, 0.20)
     recipe = (
-        f"{CLEAN_COVER_VERSION}:{anchor}:{align}:{strength}:"
+        f"{CLEAN_COVER_VERSION}:{variant}:{anchor}:{align}:{strength}:"
         f"h{hue:03d}:z{int(round(zoom * 100)):03d}:"
         f"x{int(round((x_bias + 0.2) * 100)):02d}:y{int(round((y_bias + 0.2) * 100)):02d}:i{inset:02d}"
     )
     return {
         "version": CLEAN_COVER_VERSION,
         "episode_id": episode_id,
+        "layout_variant": variant,
         "anchor": anchor,
         "align": align,
         "strength": strength,
@@ -289,24 +294,53 @@ def render_clean_cover(
     else:
         block_top = int(HEIGHT * 0.47 - block_h / 2.0)
 
-    # Legibility scrim tied to the title block (never a full black bar).
-    scrim = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
-    sdraw = ImageDraw.Draw(scrim)
-    scrim_top = max(0, block_top - 260)
-    for y in range(scrim_top, HEIGHT):
-        progress = (y - scrim_top) / float(max(1, HEIGHT - scrim_top))
-        sdraw.line([(0, y), (WIDTH, y)], fill=(6, 4, 18, int(200 * progress ** 1.15)))
-    canvas.alpha_composite(scrim)
+    variant = str(direction.get("layout_variant") or "frame_only")
+    micro_y = min(HEIGHT - inset - 96, block_top + block_h + 34)
 
-    # Faint oversized ghost word (reference-set depth cue).
-    if direction["ghost_word"]:
+    # Favicon-grade legibility scrim (variant dependent, never a lazy black bar).
+    if variant == "band":
+        band_top = max(inset + 60, block_top - 96)
+        band_bottom = min(HEIGHT - inset, block_top + block_h + 112)
+        band = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
+        bdraw = ImageDraw.Draw(band)
+        bdraw.rectangle([0, band_top, WIDTH, band_bottom],
+                        fill=(*direction["tint_rgb"], 244))
+        bdraw.rectangle([0, band_top, WIDTH, band_top + 5], fill=(*accent, 235))
+        canvas.alpha_composite(band)
+        brand_y = band_top + 46 if brand_y > band_top else brand_y
+        micro_y = min(band_bottom - 74, block_top + block_h + 26)
+    elif variant == "ghost":
+        back = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
+        bdraw = ImageDraw.Draw(back)
+        for y in range(0, HEIGHT):
+            weight = 1.0 - abs(y - (block_top + block_h / 2)) / (HEIGHT * 0.75)
+            alpha = int(max(0.0, weight) * 150)
+            if alpha:
+                bdraw.line([(0, y), (WIDTH, y)], fill=(8, 5, 22, alpha))
+        canvas.alpha_composite(back)
         ghost_font = _font(FONT_BLACK, 300)
         ghost = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
         ImageDraw.Draw(ghost).text(
-            (WIDTH // 2, block_top - 60), lines[0][:9], font=ghost_font,
-            fill=(*accent, 26), anchor="mm",
+            (-40, block_top + block_h + 40), lines[-1][:9], font=ghost_font,
+            fill=(*accent, 54), anchor="la",
         )
-        canvas.alpha_composite(ghost.filter(ImageFilter.GaussianBlur(3)))
+        canvas.alpha_composite(ghost.filter(ImageFilter.GaussianBlur(1.5)))
+    else:
+        scrim = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
+        sdraw = ImageDraw.Draw(scrim)
+        scrim_top = max(0, block_top - 260)
+        for y in range(scrim_top, HEIGHT):
+            progress = (y - scrim_top) / float(max(1, HEIGHT - scrim_top))
+            sdraw.line([(0, y), (WIDTH, y)], fill=(6, 4, 18, int(200 * progress ** 1.15)))
+        canvas.alpha_composite(scrim)
+        if direction["ghost_word"]:
+            ghost_font = _font(FONT_BLACK, 300)
+            ghost = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
+            ImageDraw.Draw(ghost).text(
+                (WIDTH // 2, block_top - 60), lines[0][:9], font=ghost_font,
+                fill=(*accent, 26), anchor="mm",
+            )
+            canvas.alpha_composite(ghost.filter(ImageFilter.GaussianBlur(3)))
 
     # Thin house frame + a whisper of top scrim so the brand line always reads.
     top_scrim = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
@@ -345,14 +379,14 @@ def render_clean_cover(
         _draw_glow_text(canvas, line, title_font, (x, y), fill, glow_rgb, text_anchor)
 
     # Micro line under the name.
-    micro_y = min(HEIGHT - inset - 96, block_top + block_h + 34)
     _draw_tracked(ImageDraw.Draw(canvas), stamp_text, micro_font,
                   (226, 220, 250, 178), micro_y, 7, align, margin)
 
     canvas.convert("RGB").save(out_jpg, quality=94, optimize=True)
     print(
-        f"[CLEAN COVER] {out_jpg.name} | {direction['anchor']}/{direction['align']}/"
-        f"{direction['strength']} hue={direction['hue']} size={title_size}px "
+        f"[CLEAN COVER] {out_jpg.name} | {direction['layout_variant']}/"
+        f"{direction['anchor']}/{direction['align']}/{direction['strength']} "
+        f"hue={direction['hue']} size={title_size}px "
         f"| '{' / '.join(lines)}' ({out_jpg.stat().st_size / 1024:.0f} KB)",
         flush=True,
     )
