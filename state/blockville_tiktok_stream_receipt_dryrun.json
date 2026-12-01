@@ -1,0 +1,123 @@
+{
+  "mode": "dry_run",
+  "cadence_plan": {
+    "due": false,
+    "earliest_utc": "2026-12-01T17:15:19.614382+00:00",
+    "last_publish_utc": "2026-12-01T13:15:19.614382+00:00",
+    "latest_utc": "2026-12-01T18:15:19.614382+00:00",
+    "now_utc": "2026-12-01T13:21:32.422016+00:00",
+    "planned_gap_hours": 3.8964423238888886,
+    "reason": "inside the 4h floor; nothing to publish yet",
+    "sleep_seconds": 0.0,
+    "target_utc": "2026-12-01T17:15:19.614382+00:00",
+    "window_hours": [
+      4.0,
+      5.0
+    ]
+  },
+  "channel": "watch.block.ville",
+  "platform": "tiktok",
+  "series": "tiktok_4h_stream",
+  "season_num": 1,
+  "ep_num": 2,
+  "episode_id": "ep02_gravity_tax",
+  "title": "S1 EP02: Gravity is Now $299/Month! 😱",
+  "fps": 30.0,
+  "cover_style": "clean-poster-v1",
+  "cover_recipe": "clean-poster-v1:band:lower:center:medium:h278:z107:x30:y26:i64",
+  "miniature_sha256": "893f56f76cb460699b2bfe4c3524f9b4bbb5a47889651a1eccb1540cc3821d3b",
+  "miniature_fingerprint": {
+    "version": "blockville-visual-v1",
+    "normalized": "center-9x16",
+    "source_size": [
+      1080,
+      1920
+    ],
+    "layout_hash": "00000ff0fffffffff80ff83f7fff1fff0ff01ff007e007e0000000007ffe7ffc",
+    "luminance_hash": "00400ff0fffffffff00ff89f3fff666700001ff803c03ffc00000000fffe7ffc",
+    "difference_hash": "003f41bd42fd1bf55d654ec50f067339451dc57df8e1107f1d7f4ecd4ecf01ff",
+    "colour_grid": "252240272948283459333b62453d5f41345330274328213d283d6f284478304f84494e78544a6d4d466a34416e2a3d6d2a4f6d2c53892b538c2e5187314f822f4f832d528d2e518c2e57552e57702a3a6327284d2a2a4e29355b2d5690305b98294d4a3f515e5c47695e385c613b5d5f466648588a345f9b2f3e5b4c3e5d633d5d61375d5e355b613c5b534063364e882a1842412d545e476a5c43675b43675942653e2a4f29194426123a39244b5a46687965847762824e395c331e4526113a2e14444a1b685623746f3d8971408a54236f4519602d14432f1643421b5c441b5f41195b3f1a59401a5a3d1b5530184445305d45315e432e593a23483b244948315b523b6a4b34624c3564563f6e6147776b4a716d4968644776573f7045305d"
+  },
+  "miniature_art_direction": {
+    "version": "clean-poster-v1",
+    "episode_id": "ep02_gravity_tax",
+    "layout_variant": "band",
+    "anchor": "lower",
+    "align": "center",
+    "strength": "medium",
+    "hue": 278,
+    "accent_rgb": [
+      188,
+      71,
+      255
+    ],
+    "glow_rgb": [
+      188,
+      35,
+      235
+    ],
+    "tint_rgb": [
+      32,
+      11,
+      51
+    ],
+    "hero_zoom": 1.07,
+    "hero_x_bias": 0.1,
+    "hero_y_bias": 0.06,
+    "frame_inset": 64,
+    "ghost_word": false,
+    "recipe": "clean-poster-v1:band:lower:center:medium:h278:z107:x30:y26:i64",
+    "id": "c81f34f634c51404"
+  },
+  "miniature_visual_check": {
+    "visual_unique": true,
+    "fingerprint_version": "blockville-visual-v1",
+    "maximum_similarity": 0.9,
+    "closest_prior": {
+      "episode_id": "ep01_credit_score",
+      "score": 0.719908,
+      "layout_similarity": 0.679688,
+      "luminance_similarity": 0.671875,
+      "difference_similarity": 0.605469,
+      "colour_similarity": 0.924932,
+      "near_duplicate": false
+    }
+  },
+  "miniature_visual_unique": true,
+  "single_frame_cover": true,
+  "cover_frames": 1,
+  "cover_frame_seconds": 0.033333,
+  "thumbnail_offset_ms": 0,
+  "duration_seconds": 93.333,
+  "video_path": "build/tiktok_4h/S01E02_ep02_gravity_tax_20261201_133312/S01E02_ep02_gravity_tax_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E02_ep02_gravity_tax_20261201_133312/S01E02_cover_1080x1920.jpg",
+  "status": "dry_run",
+  "bake": {
+    "single_frame_cover": true,
+    "cover_frames": 1,
+    "cover_frame_seconds": 0.033333,
+    "cover_fps": 30.0,
+    "thumbnail_offset_ms": 0,
+    "audio_delay_ms": 33,
+    "duration_before_seconds": 93.3,
+    "duration_after_seconds": 93.33
+  },
+  "verify": {
+    "single_frame_cover": true,
+    "cover_frames": 1,
+    "cover_frame_seconds": 0.033333,
+    "first_frame_matches_cover": true,
+    "first_frame_delta": 0.00516,
+    "live_frame_delta": 0.35629,
+    "thumbnail_offset_ms": 0,
+    "fps": 30.0,
+    "duration_seconds": 93.33
+  },
+  "width": 1080,
+  "height": 1920,
+  "frames": 2800,
+  "miniature_dimensions": "1080x1920",
+  "frame_zero_miniature": true,
+  "renderer_duration_seconds": 93.3,
+  "created_at_utc": "2026-12-01T13:36:41.200377+00:00"
+}
