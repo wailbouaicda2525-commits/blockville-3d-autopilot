@@ -4,21 +4,23 @@
     "channel": "Watch Block Ville",
     "series": "tiktok_4h_stream",
     "start": "Season 1 Episode 01",
-    "cadence": "one video every 4 hours",
+    "cadence": "one video randomly between 4 and 5 hours after the previous one",
     "fps": 30,
     "cover_style": "clean-poster-v1",
     "frame_zero": "single frame @ 0.000s (1/30s)",
     "thumbnail_offset_ms": 0,
-    "independent_from_youtube_and_facebook": true
+    "independent_from_youtube_and_facebook": true,
+    "cadence_mode": "randomized_4h_5h"
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 2,
+    "short_ep_index": 3,
     "movie_season": 1,
     "movie_ep_index": 1
   },
   "used_ids": [
-    "ep01_credit_score"
+    "ep01_credit_score",
+    "ep02_gravity_tax"
   ],
   "episodes": [
     {
@@ -102,6 +104,106 @@
       "buffer_post_id": "6b0ec7fce16998ff8f24c56d",
       "external_link": "https://tiktok.com/@watch.block.ville/video/7714323165895363873",
       "published_at_utc": "2026-12-01T13:15:19.614382+00:00"
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 2,
+      "episode_id": "ep02_gravity_tax",
+      "title": "S1 EP02: Gravity Now Costs $299/Month! 😱 #Blockville",
+      "season_episode_label": "S1 · EP 02",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:band:right:first:y65:h291:s79:z105:x24:y04:i75:t088:g52:n00",
+      "miniature_sha256": "3cc21245a9036a0260230c3892a7cd7c54a3730bce7271d486d18090853ed432",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000ff07fff7fff783f3c7f1fff1fff00000018003c0ffc0030fffcfffc3ffc",
+        "luminance_hash": "00003bf87fff3fff781f4dff1fff3dbf00000034003c0ffc0000fffcfffc3ffc",
+        "difference_hash": "401f08df09fd09ed0c4d668d03311ec570c7709b4e834a8b6e4f093f017f037f",
+        "colour_grid": "302c4b383553373e613a476f514969574561453751342c48394c7d4458903f5e99455e9459597d5853764a4f7a394b7d345b653962873c65a23b65a13c639d3e64a03e63a33d609e335e4f3b68633a526b3639553b3c59425888416bad406bad2f4f443e5b56655b6a754d617a5063745a744c6aa44270b23d3246544e6f754b667843607844606b4a694a5a9143609f3b1e43381f48431c4e632167621f6661256c5a296e432758392045371d44411e4c541f5b56225e73457a7851804c2e56381d44442a4f6e54757158766e55747b638079607f4e34574a2e574d315a553a61583b5f5c3e625e4169583c65482e566b4c797353827c5b8c8660818861807f5d8e6c4e7c553c665f416d6d4e7c7d5c8c8d637a8b64857d5d8c6c4d7a543963"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep02_gravity_tax",
+        "season_num": 1,
+        "ep_num": 2,
+        "label": "S1 · EP 02",
+        "nonce": 0,
+        "structure": "band",
+        "align": "right",
+        "accent_line": "first",
+        "anchor_y": 0.6455,
+        "hue": 291,
+        "accent_rgb": [
+          225,
+          54,
+          255
+        ],
+        "glow_rgb": [
+          217,
+          20,
+          213
+        ],
+        "tint_rgb": [
+          34,
+          5,
+          45
+        ],
+        "hero_zoom": 1.0544,
+        "hero_x_bias": 0.0375,
+        "hero_y_bias": -0.1575,
+        "frame_inset": 75,
+        "type_scale": 0.8788,
+        "grade_strength": 0.5195,
+        "tilt": -6.4,
+        "decoration": [
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:band:right:first:y65:h291:s79:z105:x24:y04:i75:t088:g52:n00",
+        "id": "64f7b23a0420f758"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep01_credit_score",
+          "score": 0.631072,
+          "layout_similarity": 0.566406,
+          "luminance_similarity": 0.582031,
+          "difference_similarity": 0.5625,
+          "colour_similarity": 0.877628,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.631,
+        "closest_prior_episode": "ep01_credit_score",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 63.633,
+      "video_path": "build/tiktok_4h/S01E02_ep02_gravity_tax_20261201_152444/S01E02_ep02_gravity_tax_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E02_ep02_gravity_tax_20261201_152444/S01E02_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e02_ep02_gravity_tax.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b0ee788c4b03d54f5040d4d",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7714357865238023463",
+      "published_at_utc": "2026-12-01T15:29:57.068704+00:00",
+      "planned_gap_hours": 2.002040549166667
     }
   ],
   "custom_seasons": {},
