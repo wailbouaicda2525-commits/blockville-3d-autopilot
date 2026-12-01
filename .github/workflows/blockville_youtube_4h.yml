@@ -79,12 +79,14 @@ jobs:
           scheduled = os.environ.get("EVENT_NAME") == "schedule"
           force = os.environ.get("FORCE_INPUT") == "true"
           mode = "live" if scheduled or os.environ.get("MODE_INPUT") == "live" else "dry-run"
-          if scheduled:
-              due = bool(plan["due"])
-              wait = float(plan["sleep_seconds"])
+          if force:
+              due, wait = True, 0.0            # owner override
+          elif mode == "dry-run":
+              due, wait = True, 0.0            # validation run, publishes nothing
           else:
-              due = True
-              wait = 0.0
+              # Live from any source (GitHub schedule or an external pinger such
+              # as cron-job.org) still obeys the randomized 4h–5h window.
+              due, wait = bool(plan["due"]), float(plan["sleep_seconds"])
           # Unique per-run slot: the YouTube stream publishes several times a day,
           # unlike the legacy named peak windows.
           import datetime as dt

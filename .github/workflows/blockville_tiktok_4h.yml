@@ -74,15 +74,17 @@ jobs:
           scheduled = os.environ.get("EVENT_NAME") == "schedule"
           force = os.environ.get("FORCE_INPUT") == "true"
           mode = "live" if scheduled or os.environ.get("MODE_INPUT") == "live" else "dry-run"
-          if scheduled:
-              # The only randomized path: honour the 4h–5h window exactly.
-              due = bool(plan["due"])
-              wait = float(plan["sleep_seconds"])
+          if force:
+              # Owner override: publish immediately, ignore the 4h–5h window.
+              due, wait = True, 0.0
+          elif mode == "dry-run":
+              # Validation run: render everything, publish nothing.
+              due, wait = True, 0.0
           else:
-              # Owner-triggered runs act immediately (mode=dry-run validates,
-              # mode=live publishes now).
-              due = True
-              wait = 0.0
+              # Every live trigger — GitHub schedule *or* an external pinger such
+              # as cron-job.org — goes through the randomized 4h–5h planner, so a
+              # 15-minute heartbeat can never publish faster than the 4h floor.
+              due, wait = bool(plan["due"]), float(plan["sleep_seconds"])
           print(f"[CADENCE] due={due} mode={mode} wait={wait/60:.1f}min "
                 f"planned_gap={plan['planned_gap_hours']}h :: {plan['reason']}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
