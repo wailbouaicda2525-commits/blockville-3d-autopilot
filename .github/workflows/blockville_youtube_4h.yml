@@ -17,8 +17,11 @@ name: WATCH BLOCK VILLE — YouTube Shorts Random 4–5h (Independent)
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
-    - cron: '7,37 * * * *'
+    # Hourly + two extra windows: GitHub throttles high-frequency crons (the old
+    # */30 pair never fired on 2026-12-01). A late wakeup publishes immediately
+    # through the 5h late-recovery rule, so the 4h floor is still respected.
+    - cron: '17 * * * *'
+    - cron: '47 5,13,21 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -69,6 +72,10 @@ jobs:
           import json, os
 
           plan = json.load(open("build/youtube_cadence_plan.json"))
+          gap = plan.get("planned_gap_hours")
+          if gap and gap > 5.0:
+              print(f"::warning::YouTube stream is overdue: last upload was {gap:.1f}h ago "
+                    f"(GitHub dropped the scheduled wakeups). Publishing immediately.")
           scheduled = os.environ.get("EVENT_NAME") == "schedule"
           force = os.environ.get("FORCE_INPUT") == "true"
           mode = "live" if scheduled or os.environ.get("MODE_INPUT") == "live" else "dry-run"

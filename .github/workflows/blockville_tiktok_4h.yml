@@ -4,16 +4,19 @@ name: WATCH BLOCK VILLE — TikTok Random 4–5h (Single-Frame Clean Cover)
 # after the previous one, starting at S1 EP01, each with its own clean-poster
 # cover baked as EXACTLY one frame at 0.000 s (1/30 s), thumbnailOffset = 0.
 #
-# Why a 30-minute cron: the exact publication minute is chosen at random inside
-# the open 4h–5h window by blockville_cadence.py, so the grid never shows a
-# machine pattern. Runs that are not due exit in a few seconds without installing
-# anything.
+# Why an hourly cron: the exact publication minute is chosen at random inside the
+# open 4h–5h window by blockville_cadence.py, so the grid never shows a machine
+# pattern, and runs that are not due exit in a few seconds without installing
+# anything. 2026-12-01: GitHub silently dropped the previous */30 pair (zero
+# scheduled runs all day), so the wakeups are now plain hourly entries — much
+# less likely to be throttled — and a late wakeup still publishes immediately
+# through the 5h late-recovery rule.
 on:
   schedule:
-    # Two interleaved wakeups: GitHub occasionally delays or drops a scheduled
-    # run, and the plan step makes the extra wakeups free (they exit in seconds).
-    - cron: '*/30 * * * *'
-    - cron: '7,37 * * * *'
+    # Hourly + two extra windows. The plan step makes the extra wakeups free
+    # (they exit in seconds), and a dropped wakeup is caught by the next one.
+    - cron: '13 * * * *'
+    - cron: '43 3,11,19 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -64,6 +67,10 @@ jobs:
           import json, os
 
           plan = json.load(open("build/cadence_plan.json"))
+          gap = plan.get("planned_gap_hours")
+          if gap and gap > 5.0:
+              print(f"::warning::TikTok stream is overdue: last publish was {gap:.1f}h ago "
+                    f"(GitHub dropped the scheduled wakeups). Publishing immediately.")
           scheduled = os.environ.get("EVENT_NAME") == "schedule"
           force = os.environ.get("FORCE_INPUT") == "true"
           mode = "live" if scheduled or os.environ.get("MODE_INPUT") == "live" else "dry-run"

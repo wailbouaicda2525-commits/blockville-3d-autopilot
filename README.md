@@ -109,10 +109,40 @@ by any workflow) can bypass it.
 5. `GEMINI_API_KEY` (optional backup)
 6. `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (optional status reports)
 
-## Scheduling authority
-GitHub Actions is the only publisher, and both schedules are self-gating:
-`blockville_tiktok_4h.yml` and `blockville_youtube_4h.yml` share the
-`*/30` + `7,37` cron pair, and each run asks `blockville_cadence.py` whether its
-own window is open. Runs that are not due exit in seconds without installing
-anything, so the published minute stays random inside the 4 h–5 h window. No
-external cron service and no Facebook publisher are involved.
+## Scheduling authority (and its one known weakness)
+
+GitHub Actions is the only publisher. Both streams are self-gating: each run asks
+`blockville_cadence.py` whether **its own** window is open, and runs that are not
+due exit in seconds without installing anything. The published minute stays
+random inside the 4 h–5 h window; a wakeup that arrives after the 5 h ceiling
+publishes immediately (late recovery) instead of silently stopping.
+
+**Measured on 2026-12-01:** GitHub silently dropped the old `*/30` cron pair —
+zero scheduled runs all day, only manual dispatches — while the daily crons fired
+with 30 min–3 h delay. That is why the two streams now use plain **hourly** crons
+(`13 * * * *` for TikTok, `17 * * * *` for YouTube, plus two extra windows each),
+and why both workflows print a `::warning::` when a stream is overdue.
+
+If GitHub starves the schedule again, the window is only ever missed until the
+next tick; nothing drifts permanently, because the ledger timestamp is the only
+input to the cadence. For a hard guarantee, point an external trigger
+(cron-job.org, UptimeRobot, …) at the two workflows — it only needs a token with
+`actions:write`, and one request per workflow does the job:
+
+```bash
+# TikTok — publish only if the 4-5h window is open (recommended every 30 min)
+curl -X POST -H "Authorization: Bearer $GH_PAT" \
+  -H "Accept: application/vnd.github+json" \
+  https://api.github.com/repos/OWNER/REPO/actions/workflows/blockville_tiktok_4h.yml/dispatches \
+  -d '{"ref":"main","inputs":{"mode":"live"}}'
+
+# YouTube — same idea
+curl -X POST -H "Authorization: Bearer $GH_PAT" \
+  -H "Accept: application/vnd.github+json" \
+  https://api.github.com/repos/OWNER/REPO/actions/workflows/blockville_youtube_4h.yml/dispatches \
+  -d '{"ref":"main","inputs":{"mode":"live"}}'
+```
+
+`mode=live` still honours the 4 h floor: a dispatch that lands too early simply
+exits and publishes nothing. To publish this second (owner override), add
+`"force":"true"` (TikTok) or use the same flag on YouTube.
