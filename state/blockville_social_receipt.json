@@ -1,27 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-01:bridge-night:ep07_word_limit",
-  "episode_id": "ep07_word_limit",
+  "content_key": "2026-12-01:stream-20261201T1629:ep08_time_bank",
+  "episode_id": "ep08_time_bank",
   "season": 1,
-  "episode": 7,
+  "episode": 8,
   "date": "2026-12-01",
-  "slot": "bridge-night",
+  "slot": "stream-20261201T1629",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "Fl4Uz7IzYTs",
-      "url": "https://www.youtube.com/shorts/Fl4Uz7IzYTs",
+      "video_id": "G0qXs3MRhjY",
+      "url": "https://www.youtube.com/shorts/G0qXs3MRhjY",
       "playlist_id": "PLJNK62xzYtVQ",
-      "thumbnail_set": true
-    },
-    "facebook": {
-      "status": "sent",
-      "reel_id": "2117506992214645",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "dedb8ec2bd6c10dba3039677b678503ad94f907982434a1ba07e3cc44a478621",
+  "miniature_sha256": "f376c0f3f34fd230db7a27b53b94752e243df37a446d375c98684d0f4789d15b",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -29,64 +24,116 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000fffffffffe00fe06fe0ffe00c300c7f007f8fffcbffc07f000000000",
-    "luminance_hash": "00000000bffffffffc00fccffc0ff92fc300b3f883fcbffcbffc87e000000000",
-    "difference_hash": "6e4f8e4e92b3f6ded6aed661eeb3edb2e1be9a2c925ea36f933be2fe633d9d4b",
-    "colour_grid": "084c5c0c4b5c0c50590a4b5c0d50591862431559520e4b5b22706f506d3f3e7a4738794f3d7d4f3f8744647c2e7474308f8b38aa7a169d811d668343558250568450657c386b762ea49c4eb88b3ca28745276f82096d8e076a92176067484934a09f5db08d4e9b8858227381177378146a902d7c766969455a8889656d845c68841776961568991b639b307271735d433581873e5e863e5b762a78782d64812e58791b4247242d382e64724a4f644e53636d777b797d83757d7f3c595020263652558c993da19e57a1af75aab476acac7ca78f73924d3255495a716a4d72795e7aa2639caa60a29b5e978f518b5d2f5a3e5452314840514e577d567d7e557d5d5064444a5045444c262d33272b32292d34282d342a2d34292d34272d33292d33"
+    "layout_hash": "0000000707ff0fff0fff0fff0fff3fff3ff70fff0fff000303c103e000000000",
+    "luminance_hash": "800060010fff0fff0fff0fbf0fff6fff60e30feb1eff000303c107e700000000",
+    "difference_hash": "bf7a7f8c0720267127700183238f2678347803648a64253ca33060710d69ed39",
+    "colour_grid": "25648630547933426327445b313f5d2c455d2d485c314f672e445341435e6c3e706741656c416a754b6d6b67525c835d1724373826549c4e889a6872a87076a56c7ca68d6699ab772f243d4a2652a95d87b17f7fa97672a98079ba8879b9a1702e1f3648224aac5b89bd8476a46862b77c73bd8873a9826a4d345e6e3a74ae477ec15963c07c7fbd6a69b25a60a27a7b4c4465684d779f266bb23046b47583ad345ba21d47987086201d38524760805c717f625c85727a845a6883526a7e6789271b3540224c5b28615e265c56315b5f2c615a2c5a6e5c7b1f172c2f163d583458705e5c6f635e5e3d584f2c505f4f6c3921484223514e32565341505c4951472e4b472753543c621c1c2b1d1e2c1816260e0b1b14121f0f0d1c131121232130"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "ep07_word_limit",
-    "layout": "asymmetric_stack",
-    "motif": "signal_bars",
-    "composition_phase": 0,
-    "phase_treatment": "open_cinema",
+    "episode_id": "ep08_time_bank",
+    "layout": "impact_bottom",
+    "motif": "diagonal_speed",
+    "composition_phase": 1,
+    "phase_treatment": "left_rail",
     "primary_rgb": [
+      235,
       46,
-      255,
-      174
+      255
     ],
     "secondary_rgb": [
+      152,
       245,
-      54,
-      208
+      54
     ],
     "tint_rgb": [
-      11,
       41,
-      37
+      11,
+      36
     ],
-    "hero_zoom": 1.2,
-    "hero_x_shift": -0.16,
-    "hero_y_shift": -0.1,
-    "recipe": "asymmetric_stack:signal_bars:open_cinema:h156:z120:x04:y10",
-    "id": "eb4cf9779749c2f4"
+    "hero_zoom": 1.29,
+    "hero_x_shift": -0.06,
+    "hero_y_shift": 0.04,
+    "recipe": "impact_bottom:diagonal_speed:left_rail:h294:z129:x14:y24",
+    "id": "d0b8acbf16b7eccb"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep04_sleep_tax",
-      "score": 0.730891,
-      "layout_similarity": 0.714844,
-      "luminance_similarity": 0.757812,
-      "difference_similarity": 0.550781,
-      "colour_similarity": 0.83844,
+      "episode_id": "ep01_credit_score",
+      "score": 0.764645,
+      "layout_similarity": 0.789062,
+      "luminance_similarity": 0.703125,
+      "difference_similarity": 0.527344,
+      "colour_similarity": 0.875177,
       "near_duplicate": false
     }
   },
   "miniature_unique": true,
   "miniature_visual_unique": true,
   "same_episode_crossposted": true,
+  "platform_specs": {
+    "youtube": {
+      "platform": "youtube_shorts",
+      "video": {
+        "platform": "youtube_shorts",
+        "label": "YouTube Shorts",
+        "video": "build/youtube_4h/S01E08_ep08_time_bank_20261201_163112/S01E08_ep08_time_bank_social.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": 24.0,
+        "duration_seconds": 84.42,
+        "size_bytes": 35385134,
+        "checks": {
+          "width": {
+            "value": 1080,
+            "expected": 1080
+          },
+          "height": {
+            "value": 1920,
+            "expected": 1920
+          },
+          "min_width": {
+            "value": 1080,
+            "expected": 1080
+          },
+          "min_height": {
+            "value": 1920,
+            "expected": 1920
+          },
+          "min_duration": {
+            "value": 84.42,
+            "expected": 60.0
+          }
+        },
+        "problems": [],
+        "ok": true
+      },
+      "thumbnail": {
+        "platform": "youtube_shorts",
+        "thumbnail": "build/youtube_4h/S01E08_ep08_time_bank_20261201_163112/S01E08_miniature_youtube.jpg",
+        "thumbnail_width": 1280,
+        "thumbnail_height": 720,
+        "thumbnail_size_bytes": 157189,
+        "problems": [],
+        "ok": true
+      },
+      "problems": [],
+      "ok": true
+    }
+  },
+  "tiktok_owner": "blockville_tiktok_stream.py (4h cadence)",
+  "facebook_owner": "disabled by owner policy (2026-12-01)",
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2064,
-  "duration_seconds": 86.018,
+  "frames": 2026,
+  "duration_seconds": 84.418,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 85.208,
-  "completed_at_utc": "2026-12-01T10:19:10.597178+00:00"
+  "renderer_duration_seconds": 83.625,
+  "completed_at_utc": "2026-12-01T16:35:42.512739+00:00"
 }

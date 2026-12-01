@@ -19,7 +19,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 8,
+    "short_ep_index": 9,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -30,7 +30,8 @@
     "ep04_sleep_tax",
     "ep05_wifi_currency",
     "ep06_rent_auction",
-    "ep07_word_limit"
+    "ep07_word_limit",
+    "ep08_time_bank"
   ],
   "episodes": [
     {
@@ -116,6 +117,85 @@
       },
       "created_at_utc": "2026-12-01T10:17:57.884751+00:00",
       "completed_at_utc": "2026-12-01T10:19:10.597178+00:00"
+    },
+    {
+      "content_key": "2026-12-01:stream-20261201T1629:ep08_time_bank",
+      "date": "2026-12-01",
+      "social_slot": "stream-20261201T1629",
+      "season_num": 1,
+      "ep_num": 8,
+      "episode_id": "ep08_time_bank",
+      "title": "S1 EP08: Chad Broke By Friday! 💸⏰",
+      "miniature_sha256": "f376c0f3f34fd230db7a27b53b94752e243df37a446d375c98684d0f4789d15b",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000707ff0fff0fff0fff0fff3fff3ff70fff0fff000303c103e000000000",
+        "luminance_hash": "800060010fff0fff0fff0fbf0fff6fff60e30feb1eff000303c107e700000000",
+        "difference_hash": "bf7a7f8c0720267127700183238f2678347803648a64253ca33060710d69ed39",
+        "colour_grid": "25648630547933426327445b313f5d2c455d2d485c314f672e445341435e6c3e706741656c416a754b6d6b67525c835d1724373826549c4e889a6872a87076a56c7ca68d6699ab772f243d4a2652a95d87b17f7fa97672a98079ba8879b9a1702e1f3648224aac5b89bd8476a46862b77c73bd8873a9826a4d345e6e3a74ae477ec15963c07c7fbd6a69b25a60a27a7b4c4465684d779f266bb23046b47583ad345ba21d47987086201d38524760805c717f625c85727a845a6883526a7e6789271b3540224c5b28615e265c56315b5f2c615a2c5a6e5c7b1f172c2f163d583458705e5c6f635e5e3d584f2c505f4f6c3921484223514e32565341505c4951472e4b472753543c621c1c2b1d1e2c1816260e0b1b14121f0f0d1c131121232130"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep08_time_bank",
+        "layout": "impact_bottom",
+        "motif": "diagonal_speed",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          235,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          152,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          36
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": 0.04,
+        "recipe": "impact_bottom:diagonal_speed:left_rail:h294:z129:x14:y24",
+        "id": "d0b8acbf16b7eccb"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep01_credit_score",
+          "score": 0.764645,
+          "layout_similarity": 0.789062,
+          "luminance_similarity": 0.703125,
+          "difference_similarity": 0.527344,
+          "colour_similarity": 0.875177,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "G0qXs3MRhjY",
+          "url": "https://www.youtube.com/shorts/G0qXs3MRhjY",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-01T16:34:53.778893+00:00",
+      "completed_at_utc": "2026-12-01T16:35:42.512739+00:00"
     }
   ],
   "custom_seasons": {},
