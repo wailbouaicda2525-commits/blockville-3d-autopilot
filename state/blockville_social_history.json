@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 9,
+    "short_ep_index": 10,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -33,7 +33,8 @@
     "ep05_wifi_currency",
     "ep06_rent_auction",
     "ep07_word_limit",
-    "ep08_time_bank"
+    "ep08_time_bank",
+    "ep09_sunlight_paywall"
   ],
   "episodes": [
     {
@@ -198,6 +199,85 @@
       },
       "created_at_utc": "2026-12-01T16:34:53.778893+00:00",
       "completed_at_utc": "2026-12-01T16:35:42.512739+00:00"
+    },
+    {
+      "content_key": "2026-12-01:stream-20261201T2055:ep09_sunlight_paywall",
+      "date": "2026-12-01",
+      "social_slot": "stream-20261201T2055",
+      "season_num": 1,
+      "ep_num": 9,
+      "episode_id": "ep09_sunlight_paywall",
+      "title": "S1 EP09: Sunlight Subscription Canceled? 🌧️💸",
+      "miniature_sha256": "7d444197f4aba3439721e2435668951e01f494142b3fea5d3737803ee2e751c6",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00001f8f1e071fff0fff0ff71fffffffffdf1fdf0f9f060f001f003e00000000",
+        "luminance_hash": "90040fff08073fff0f0309334fff7fdfff8f0f8f0d8f0d9f08090fff00000000",
+        "difference_hash": "df7326e366c2936485b8959c672824c426c6a6e7aee5a6c4eece4c8d7cc5f32f",
+        "colour_grid": "1a747e1d757c2676732c7069326e62286e7022767e1b7888305e50366252457c593372682865781d5b82266ead247ac43c592b5b69546e775c646b5e575d63555d6a4e6b8d327dcd3b55224c5a345f683c626b435a63435b6244555e49437eae455a244f5c2268733b636e615e69646368545968583d90b363783b738237a08a419e7f8b8e6c978f58777b8c9554a4c460714b6e7e49a68f28ad85659656769235617f8aa77098a93c4b2848552895722a9863618a4d6b87315a787c9d7286a7394325414c257567366f5761674f656848626a72906b7a932f39203a462158672d4e5a384c583952614659666e56627538432a3f4b2c4955294854284854294d592e525e454d584d1e23291b20291d1e25201e231f1d2420202624282d23272f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep09_sunlight_paywall",
+        "layout": "headline_top",
+        "motif": "split_light",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          214,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          96,
+          245
+        ],
+        "tint_rgb": [
+          28,
+          41,
+          11
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": 0.12,
+        "recipe": "headline_top:split_light:left_rail:h072:z100:x20:y32",
+        "id": "34810c33200fd416"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep08_time_bank",
+          "score": 0.778811,
+          "layout_similarity": 0.8125,
+          "luminance_similarity": 0.710938,
+          "difference_similarity": 0.539062,
+          "colour_similarity": 0.872181,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "MF5OMYTMlb8",
+          "url": "https://www.youtube.com/shorts/MF5OMYTMlb8",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-01T20:59:47.560291+00:00",
+      "completed_at_utc": "2026-12-01T21:00:39.472050+00:00"
     }
   ],
   "custom_seasons": {},
