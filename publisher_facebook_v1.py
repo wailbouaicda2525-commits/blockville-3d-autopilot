@@ -102,6 +102,10 @@ def set_fb_reel_cover(video_id: str, thumb_path: str | Path) -> None:
 
 def upload_fb_reel(mp4_path: str | Path, episode: dict, thumb_path: Optional[str | Path] = None) -> Optional[str]:
     """Upload one 9:16 Reel only from the owner-approved unified workflow."""
+    from blockville_shorts_only import assert_facebook_enabled
+
+    # Owner policy (2026-12-01): Facebook publishing is switched off for good.
+    assert_facebook_enabled("publisher_facebook_v1.upload_fb_reel")
     _assert_facebook_reels_policy(reel=True, surface="Facebook Reel upload")
     pid, tok = _fb_creds()
     if not (pid and tok):

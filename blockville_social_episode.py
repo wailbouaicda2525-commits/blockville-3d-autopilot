@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Unified Watch Block Ville episode publisher for YouTube Shorts, Facebook Reels and TikTok.
+"""Watch Block Ville Shorts publisher (YouTube Shorts, historically + Reels/TikTok).
 
-Policy:
-  * 2026-12-01 bridge: 3 episodes on YouTube + Facebook;
-  * from 2026-12-02: 3 episodes/day for 10 days, then 4/day forever;
+Policy (owner, 2026-12-01):
+  * **YouTube Shorts** runs on its own randomized 4-5 h cadence
+    (``.github/workflows/blockville_youtube_4h.yml``) against its own ledger
+    counter, independent of TikTok, which keeps its own 4-5 h stream;
+  * **Facebook is disabled** — every Facebook entry point fails closed unless
+    ``BLOCKVILLE_FACEBOOK_ENABLED=1`` (see :mod:`blockville_shorts_only`);
+  * legacy bridge/ramp modes are kept only for the historical 2026-12-01 ledger;
   * the exact same MP4 is cross-posted to every active platform;
   * every episode has a never-reused professional miniature;
   * unified progression starts at the next actually public YouTube episode
@@ -25,6 +29,7 @@ from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_fil
 from blockville_platform_specs import (
     SHARED_MAX_SECONDS, SHARED_MIN_SECONDS, assert_platform_media,
 )
+from blockville_shorts_only import assert_facebook_enabled
 from blockville_social_policy import (
     APPROVAL, assert_unique_miniature, expected_cap, initial_history,
 )
@@ -73,6 +78,9 @@ def target_platforms() -> tuple[str, ...]:
     allowed = {"youtube", "facebook", "tiktok"}
     if not requested or any(platform not in allowed for platform in requested):
         raise RuntimeError(f"Invalid Watch Block Ville social platforms: {requested}")
+    if "facebook" in requested:
+        # Owner policy: Facebook Reels are switched off for good.
+        assert_facebook_enabled("blockville_social_episode")
     return requested
 
 
@@ -350,6 +358,66 @@ def sync_history_row(history: dict, plan: dict, date_key: str, slot_name: str) -
     return row
 
 
+YOUTUBE_STREAM_CAP = 10_000
+
+
+def resolve_platform_cap(
+    targets: tuple[str, ...],
+    *,
+    date_key: str,
+    day: dt.date,
+    expected: int,
+    env_cap: int,
+    bridge: bool,
+    tiktok_handoff: bool,
+    youtube_stream: bool,
+) -> int:
+    """Validate the owner platform policy for this run; return the daily cap.
+
+    Fails closed: any combination the owner did not ask for raises instead of
+    publishing something slightly different.
+    """
+    if youtube_stream:
+        # Owner policy (2026-12-01): YouTube Shorts runs on its own randomized
+        # 4-5 h cadence (blockville_youtube_4h.yml) and never waits for TikTok,
+        # which keeps its own 4-5 h stream. The phase difference is irrelevant.
+        if set(targets) != {"youtube"}:
+            raise RuntimeError(
+                f"YouTube stream publishes YouTube only; got {sorted(targets)}"
+            )
+        if bridge or tiktok_handoff:
+            raise RuntimeError("YouTube stream cannot be combined with bridge/handoff modes")
+        print(
+            "[YOUTUBE STREAM] independent 4-5h cadence; the daily ramp cap does not apply.",
+            flush=True,
+        )
+        return YOUTUBE_STREAM_CAP
+    if bridge:
+        if day != dt.date(2026, 12, 1) or set(targets) != {"youtube", "facebook"} or env_cap != 3:
+            raise RuntimeError(
+                f"Invalid Dec 1 bridge: date={date_key} platforms={targets} cap={env_cap}"
+            )
+        return 3
+    if tiktok_handoff:
+        # Historical mode: TikTok is owned by blockville_tiktok_stream.py.
+        if expected == 0 or env_cap != expected or set(targets) != {"youtube", "facebook"}:
+            raise RuntimeError(
+                f"TikTok handoff mismatch: date={date_key} expected_cap={expected} "
+                f"env_cap={env_cap} platforms={targets}"
+            )
+        print(
+            "[TIKTOK HANDOFF] TikTok is published by the 4-hourly single-frame stream; "
+            "this run publishes YouTube + Facebook only.",
+            flush=True,
+        )
+        return expected
+    if expected == 0 or env_cap != expected or set(targets) != {"youtube", "facebook", "tiktok"}:
+        raise RuntimeError(
+            f"Social ramp mismatch: date={date_key} expected_cap={expected} env_cap={env_cap} platforms={targets}"
+        )
+    return expected
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--history", default="state/blockville_social_history.json")
@@ -372,34 +440,23 @@ def main() -> int:
     history = load_json(history_path, initial_history())
     pending = load_json(pending_path, None)
     reconcile_unified_start(history)
-    cap = expected_cap(now.date())
-    env_cap = int(os.environ.get("BLOCKVILLE_SOCIAL_DAILY_CAP", str(cap)) or cap)
     bridge = os.environ.get("BLOCKVILLE_SOCIAL_BRIDGE_MODE", "0") == "1"
     tiktok_handoff = os.environ.get("BLOCKVILLE_SOCIAL_TIKTOK_HANDOFF", "0") == "1"
-    if bridge:
-        if now.date() != dt.date(2026, 12, 1) or set(targets) != {"youtube", "facebook"} or env_cap != 3:
-            raise RuntimeError(
-                f"Invalid Dec 1 bridge: date={date_key} platforms={targets} cap={env_cap}"
-            )
-        cap = 3
-    elif tiktok_handoff:
-        # Since 2026-12-01 TikTok is owned by blockville_tiktok_stream.py, which
-        # posts one episode every 4 hours with the single-frame clean cover.
-        # This unified run therefore keeps YouTube + Facebook only.
-        if cap == 0 or env_cap != cap or set(targets) != {"youtube", "facebook"}:
-            raise RuntimeError(
-                f"TikTok handoff mismatch: date={date_key} expected_cap={cap} "
-                f"env_cap={env_cap} platforms={targets}"
-            )
-        print(
-            "[TIKTOK HANDOFF] TikTok is published by the 4-hourly single-frame stream; "
-            "this run publishes YouTube + Facebook only.",
-            flush=True,
-        )
-    elif cap == 0 or env_cap != cap or set(targets) != {"youtube", "facebook", "tiktok"}:
-        raise RuntimeError(
-            f"Social ramp mismatch: date={date_key} expected_cap={cap} env_cap={env_cap} platforms={targets}"
-        )
+    youtube_stream = os.environ.get("BLOCKVILLE_SOCIAL_YOUTUBE_STREAM", "0") == "1"
+    stage_only = os.environ.get("BLOCKVILLE_SOCIAL_STAGE_ONLY", "0") == "1"
+    expected = expected_cap(now.date())
+    raw_cap = os.environ.get("BLOCKVILLE_SOCIAL_DAILY_CAP", "").strip()
+    env_cap = int(raw_cap) if raw_cap else expected
+    cap = resolve_platform_cap(
+        targets,
+        date_key=date_key,
+        day=now.date(),
+        expected=expected,
+        env_cap=env_cap,
+        bridge=bridge,
+        tiktok_handoff=tiktok_handoff,
+        youtube_stream=youtube_stream,
+    )
 
     if pending is None:
         today_rows = [r for r in history.get("episodes") or [] if r.get("date") == date_key]
@@ -436,6 +493,24 @@ def main() -> int:
         pending["miniature_art_direction"],
     )
     save_json(pending_path, pending)
+    if stage_only:
+        # Dry run: everything was rendered, gated and validated against each
+        # platform's official spec, but nothing is published and nothing is
+        # consumed — the staged pending post is discarded so the episode stays
+        # available for the real run.
+        report = {
+            "mode": "stage_only",
+            "episode_id": pending["episode_id"],
+            "season": pending["season_num"],
+            "episode": pending["ep_num"],
+            "platforms": list(pending["platforms"]),
+            "platform_specs": pending.get("platform_specs") or {},
+            "qa": pending["qa"],
+            "miniature_visual_check": pending["miniature_visual_check"],
+        }
+        pending_path.unlink(missing_ok=True)
+        print("[STAGE ONLY] " + json.dumps(report, ensure_ascii=False), flush=True)
+        return 0
     row = sync_history_row(history, pending, date_key, slot_name)
     save_json(history_path, history)
     receipt = {
@@ -456,7 +531,8 @@ def main() -> int:
         "miniature_visual_unique": True,
         "same_episode_crossposted": True,
         "platform_specs": pending.get("platform_specs") or {},
-        "tiktok_owner": "blockville_tiktok_stream.py (4h cadence)" if tiktok_handoff else "unified",
+        "tiktok_owner": "blockville_tiktok_stream.py (4h cadence)",
+        "facebook_owner": "disabled by owner policy (2026-12-01)",
         **pending["qa"],
     }
     save_json(receipt_path, receipt)

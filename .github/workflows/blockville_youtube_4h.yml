@@ -1,0 +1,213 @@
+name: WATCH BLOCK VILLE — YouTube Shorts Random 4–5h (Independent)
+
+# Owner policy (2026-12-01):
+#   * YouTube Shorts runs **on its own**, one video randomly between 4 h and 5 h
+#     after its previous upload (hard 4 h floor, hard 5 h ceiling);
+#   * it never waits for TikTok and TikTok never waits for it — the phase
+#     difference between the two streams is irrelevant;
+#   * TikTok keeps its own 4–5 h stream (blockville_tiktok_4h.yml);
+#   * Facebook is disabled, so nothing here touches Facebook;
+#   * every episode still gets a brand-new 9:16 miniature (fail closed) plus the
+#     official 1280x720 YouTube thumbnail, and is validated against YouTube's
+#     official Shorts spec before the upload.
+#
+# The cadence ledger is state/blockville_social_history.json (the real YouTube
+# publication history), so the planner always anchors on the last *published*
+# Short. Runs that are not due exit in a few seconds without installing anything.
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry-run = render + spec proof only (no upload) | live = publish'
+        required: true
+        default: 'dry-run'
+        type: choice
+        options:
+          - dry-run
+          - live
+      force:
+        description: 'Ignore the 4h–5h cadence (owner override, publishes immediately)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blockville-youtube-4h
+  cancel-in-progress: false
+
+jobs:
+  youtube-short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - name: Checkout ledgers
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Plan the randomized 4–5 hour YouTube slot
+        id: plan
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          MODE_INPUT: ${{ github.event.inputs.mode || 'dry-run' }}
+          FORCE_INPUT: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          python3 blockville_cadence.py \
+            --history state/blockville_social_history.json \
+            --output build/youtube_cadence_plan.json > /dev/null
+          python3 - <<'PY'
+          import json, os
+
+          plan = json.load(open("build/youtube_cadence_plan.json"))
+          scheduled = os.environ.get("EVENT_NAME") == "schedule"
+          force = os.environ.get("FORCE_INPUT") == "true"
+          mode = "live" if scheduled or os.environ.get("MODE_INPUT") == "live" else "dry-run"
+          if scheduled:
+              due = bool(plan["due"])
+              wait = float(plan["sleep_seconds"])
+          else:
+              due = True
+              wait = 0.0
+          # Unique per-run slot: the YouTube stream publishes several times a day,
+          # unlike the legacy named peak windows.
+          import datetime as dt
+          stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M")
+          slot = f"stream-{stamp}"
+          print(f"[CADENCE] due={due} mode={mode} wait={wait/60:.1f}min "
+                f"planned_gap={plan['planned_gap_hours']}h :: {plan['reason']}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"due={'true' if due else 'false'}\n")
+              out.write(f"mode={mode}\n")
+              out.write(f"wait_seconds={wait:.1f}\n")
+              out.write(f"planned_gap_hours={plan['planned_gap_hours']}\n")
+              out.write(f"target_utc={plan['target_utc']}\n")
+              out.write(f"slot={slot}\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write("### Watch Block Ville — YouTube Shorts random 4–5h slot\n")
+              summary.write(f"- **Mode:** `{mode}` · **Due:** `{due}`\n")
+              summary.write(f"- **Randomized target:** `{plan['target_utc']}` "
+                            f"(wait {wait/60:.1f} min, planned gap {plan['planned_gap_hours']} h)\n")
+              summary.write(f"- **Why:** {plan['reason']}\n")
+              summary.write("- **Independence:** YouTube runs alone here; TikTok keeps its own 4–5h stream\n")
+              summary.write("- **Facebook:** disabled by owner policy\n")
+              summary.write("- **Spec gate:** 1080x1920 · 60–180 s · thumbnail 1280x720 ≤2 MB\n")
+          PY
+
+      - name: Set up Python 3.11
+        if: steps.plan.outputs.due == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install renderer and publisher dependencies
+        if: steps.plan.outputs.due == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q --upgrade pip
+          python -m pip install -q -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Audit the miniatures — every video must own a new one
+        if: steps.plan.outputs.due == 'true'
+        run: |
+          python3 - <<'PY'
+          import json
+          history = json.load(open("state/blockville_social_history.json"))
+          rows = [r for r in history.get("episodes") or [] if r.get("status") == "sent"]
+          digests = [r.get("miniature_sha256") for r in rows if r.get("miniature_sha256")]
+          if len(digests) != len(set(digests)):
+              raise SystemExit("[YOUTUBE AUDIT] duplicate miniature found in the ledger")
+          print(f"[YOUTUBE AUDIT] {len(rows)} published Shorts, "
+                f"{len(set(digests))} unique miniatures — OK")
+          PY
+
+      - name: Wait for the randomized publication minute
+        if: steps.plan.outputs.due == 'true' && steps.plan.outputs.wait_seconds != '0.0'
+        run: |
+          python3 - <<'PY'
+          import time
+          wait = float("${{ steps.plan.outputs.wait_seconds }}")
+          print(f"[RANDOM WINDOW] sleeping {wait/60:.1f} min before publication", flush=True)
+          time.sleep(wait)
+          PY
+
+      - name: Render, gate, and publish one YouTube Short
+        id: stream
+        if: steps.plan.outputs.due == 'true'
+        continue-on-error: true
+        env:
+          BLOCKVILLE_SOCIAL_PUBLISH_ENABLED: '1'
+          BLOCKVILLE_SOCIAL_APPROVAL_TOKEN: OWNER-APPROVED-BLOCKVILLE-UNIFIED-SOCIAL-3-THEN-4-2026-12-02
+          BLOCKVILLE_SOCIAL_PLATFORMS: youtube
+          BLOCKVILLE_SOCIAL_YOUTUBE_STREAM: '1'
+          BLOCKVILLE_SOCIAL_SLOT: ${{ steps.plan.outputs.slot }}
+          # dry-run renders + proves the spec but never uploads, and carries no
+          # YouTube credentials at all so an accidental publish fails closed.
+          BLOCKVILLE_SOCIAL_STAGE_ONLY: ${{ steps.plan.outputs.mode == 'live' && '0' || '1' }}
+          YOUTUBE_CLIENT_ID: ${{ steps.plan.outputs.mode == 'live' && secrets.YOUTUBE_CLIENT_ID || '' }}
+          YOUTUBE_CLIENT_SECRET: ${{ steps.plan.outputs.mode == 'live' && secrets.YOUTUBE_CLIENT_SECRET || '' }}
+          YOUTUBE_REFRESH_TOKEN: ${{ steps.plan.outputs.mode == 'live' && secrets.YOUTUBE_REFRESH_TOKEN || '' }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+          PUBLIC_REPO: ${{ github.repository }}
+          PUBLIC_RELEASE_TAG: blockville-social-media
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          set -euo pipefail
+          python3 blockville_social_episode.py --work-dir build/youtube_4h
+
+      - name: Upload miniature + receipt artifacts
+        if: always() && steps.plan.outputs.due == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-4h-${{ github.run_id }}
+          if-no-files-found: ignore
+          retention-days: 14
+          path: |
+            build/youtube_4h/**/*.jpg
+            state/blockville_social_receipt.json
+            state/blockville_social_history.json
+
+      - name: Persist YouTube ledger
+        if: always() && steps.plan.outputs.due == 'true' && github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "Watch Block Ville YouTube Bot"
+          git config user.email "bot@blockville.local"
+          git add -A -- state/
+          echo "::notice::state changes staged: $(git diff --staged --name-only | tr '\n' ' ')"
+          if git diff --staged --quiet; then
+            echo "No YouTube ledger change to persist."
+            exit 0
+          fi
+          git commit -m "chore(blockville): log YouTube random-4-5h Short [skip ci]"
+          for attempt in 1 2 3 4; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "YouTube ledger push attempt $attempt failed; retrying..." >&2
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Surface publication failure after state persistence
+        if: steps.stream.outcome == 'failure'
+        run: |
+          echo 'The YouTube Short was not published. state/blockville_social_receipt.json shows exactly how far it got.' >&2
+          exit 1

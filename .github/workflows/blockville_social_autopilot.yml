@@ -1,197 +1,35 @@
-name: WATCH BLOCK VILLE — Unified Shorts 3→4 Daily
+name: WATCH BLOCK VILLE — Unified Shorts (RETIRED 2026-12-01)
+
+# RETIRED by the owner on 2026-12-01. There is no schedule any more: nothing in
+# this file can publish on its own.
+#
+# What replaced it:
+#   * YouTube Shorts  → .github/workflows/blockville_youtube_4h.yml
+#     (independent random 4–5 h cadence, own ledger, official spec gate)
+#   * TikTok          → .github/workflows/blockville_tiktok_4h.yml
+#     (independent random 4–5 h cadence, single-frame clean cover)
+#   * Facebook        → disabled for good (blockville_shorts_only.assert_facebook_enabled)
+#
+# Manual runs fail closed on purpose: they only explain the retirement instead of
+# silently publishing a 3–4/day unified cross-post to a killed platform.
 
 on:
-  schedule:
-    # Each cron starts a broad regional peak window; a secure random delay below
-    # varies the actual publication minute every day.
-    - cron: '17 0 * * *'   # night: US evening / Europe late night
-    - cron: '11 7 * * *'   # morning: Europe morning
-    - cron: '23 17 * * *'  # evening: Europe evening / US daytime
-    - cron: '31 13 * * *'  # fourth window, enabled only from campaign day 11
   workflow_dispatch:
-    inputs:
-      slot:
-        description: 'Manual unified slot (the date ramp and duplicate guards still apply)'
-        required: true
-        default: 'morning'
-        type: choice
-        options:
-          - morning
-          - evening
-          - night
-          - fourth
-      skip_random_delay:
-        description: 'Skip the randomized window delay for an owner-triggered run'
-        required: false
-        default: true
-        type: boolean
-      owner_delay_minutes:
-        description: 'Owner-requested delay before checkout and publication'
-        required: false
-        default: '0'
-        type: choice
-        options:
-          - '0'
-          - '240'
 
 permissions:
-  contents: write
-
-concurrency:
-  # Scheduled runs stay serialized. Owner-dispatched windows may wait in parallel
-  # (for example: one now and another exactly four hours later).
-  group: blockville-unified-social-${{ github.event_name }}-${{ github.event.inputs.slot || 'scheduled' }}
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  publish-unified-short:
+  retired:
     runs-on: ubuntu-latest
-    timeout-minutes: 420
     steps:
-      - name: Resolve campaign day, ramp, and social window
-        id: policy
-        shell: python3 {0}
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
-          MANUAL_SLOT: ${{ github.event.inputs.slot || 'morning' }}
+      - name: Explain the retirement and fail closed
         run: |
-          import datetime as dt
-          import os
-
-          start = dt.date(2026, 12, 2)
-          today = dt.datetime.now(dt.timezone.utc).date()
-          day = (today - start).days + 1
-          schedule_slots = {
-              '17 0 * * *': 'night',
-              '11 7 * * *': 'morning',
-              '23 17 * * *': 'evening',
-              '31 13 * * *': 'fourth',
-          }
-          slot = (os.environ.get('MANUAL_SLOT') or 'morning').strip()
-          if os.environ.get('EVENT_NAME') == 'schedule':
-              slot = schedule_slots.get(os.environ.get('SCHEDULE', ''), '')
-          if slot not in {'morning', 'evening', 'night', 'fourth'}:
-              raise SystemExit(f'Unknown unified social slot: {slot!r}')
-
-          cap = 0 if day < 1 else (3 if day <= 10 else 4)
-          phase = 'pre-launch' if day < 1 else ('days 1-10' if cap == 3 else 'day 11 onward')
-          active = day >= 1 and not (slot == 'fourth' and cap < 4)
-          print(f'[BLOCKVILLE POLICY] date={today} campaign_day={day} phase={phase} cap={cap} slot={slot} active={active}')
-          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
-              out.write(f'active={str(active).lower()}\n')
-              out.write(f'day={day}\n')
-              out.write(f'cap={cap}\n')
-              out.write(f'slot={slot}\n')
-              out.write(f'phase={phase}\n')
-          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
-              summary.write('### Watch Block Ville — unified Shorts policy\n')
-              summary.write(f'- **UTC date / campaign day:** `{today}` / `{day}`\n')
-              summary.write(f'- **Phase / cap:** `{phase}` / `{cap}`\n')
-              summary.write(f'- **Randomized window:** `{slot}`\n- **Active:** `{str(active).lower()}`\n')
-              summary.write('- **Cross-post:** same episode + exact same miniature to YouTube, Facebook, TikTok\n- **TikTok owner:** `blockville_tiktok_4h.yml` (one episode every 4 hours, single-frame clean cover)\n')
-
-      - name: Apply owner-requested delay
-        if: steps.policy.outputs.active == 'true' && github.event_name == 'workflow_dispatch' && github.event.inputs.owner_delay_minutes != '0'
-        shell: python3 {0}
-        env:
-          DELAY_MINUTES: ${{ github.event.inputs.owner_delay_minutes || '0' }}
-        run: |
-          import os, time
-          minutes = int(os.environ['DELAY_MINUTES'])
-          print(f'[OWNER DELAY] Waiting {minutes} minutes before fresh checkout and publication.', flush=True)
-          time.sleep(minutes * 60)
-
-      - name: Checkout unified history
-        if: steps.policy.outputs.active == 'true'
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Randomize time inside the selected peak window
-        if: steps.policy.outputs.active == 'true' && github.event.inputs.skip_random_delay != 'true'
-        shell: python3 {0}
-        run: |
-          import secrets, time
-          delay = secrets.randbelow(46 * 60)
-          print(f'[RANDOM PEAK WINDOW] Sleeping {delay}s ({delay / 60:.1f} minutes)', flush=True)
-          time.sleep(delay)
-
-      - name: Set up Python 3.11
-        if: steps.policy.outputs.active == 'true'
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-          cache: 'pip'
-
-      - name: Install renderer and publisher dependencies
-        if: steps.policy.outputs.active == 'true'
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          python -m pip install -q --upgrade pip
-          python -m pip install -q -r requirements.txt
-          playwright install chromium --with-deps
-
-      - name: Render once and cross-post the identical Short
-        id: publish
-        if: steps.policy.outputs.active == 'true'
-        continue-on-error: true
-        env:
-          BLOCKVILLE_SOCIAL_PUBLISH_ENABLED: '1'
-          BLOCKVILLE_SOCIAL_APPROVAL_TOKEN: 'OWNER-APPROVED-BLOCKVILLE-UNIFIED-SOCIAL-3-THEN-4-2026-12-02'
-          BLOCKVILLE_SOCIAL_SLOT: ${{ steps.policy.outputs.slot }}
-          # Since 2026-12-01 TikTok is published by the 4-hourly single-frame
-          # stream (blockville_tiktok_4h.yml); this run keeps YouTube + Facebook.
-          BLOCKVILLE_SOCIAL_PLATFORMS: youtube,facebook
-          BLOCKVILLE_SOCIAL_TIKTOK_HANDOFF: '1'
-          BLOCKVILLE_SOCIAL_DAILY_CAP: ${{ steps.policy.outputs.cap }}
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
-          FACEBOOK_REELS_PUBLISH_ENABLED: 'true'
-          FACEBOOK_REELS_APPROVAL_TOKEN: 'OWNER-APPROVED-BLOCKVILLE-UNIFIED-SOCIAL-3-THEN-4-2026-12-02'
-          TIKTOK_USERNAME: watch.block.ville
-          AYRSHARE_API_KEY: ${{ secrets.AYRSHARE_API_KEY }}
-          AYRSHARE_PROFILE_KEY: ${{ secrets.AYRSHARE_PROFILE_KEY }}
-          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
-          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
-          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
-          GITHUB_TOKEN: ${{ github.token }}
-          GH_TOKEN: ${{ github.token }}
-          PUBLIC_REPO: ${{ github.repository }}
-          PUBLIC_RELEASE_TAG: blockville-social-media
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python3 blockville_social_episode.py
-
-      - name: Persist unified ledger, receipt, and resumable pending state
-        if: steps.policy.outputs.active == 'true' && always()
-        shell: bash
-        run: |
-          set -euo pipefail
-          git config user.name "Watch Block Ville Social Bot"
-          git config user.email "bot@blockville.local"
-          git add -A -- state/
-          if git diff --staged --quiet; then
-            echo "No unified social state change to persist."
-            exit 0
-          fi
-          git commit -m "chore(blockville): log unified ${{ steps.policy.outputs.slot }} social slot [skip ci]"
-          for attempt in 1 2 3 4; do
-            if git pull --rebase origin main && git push origin HEAD:main; then
-              exit 0
-            fi
-            echo "State push attempt $attempt failed; retrying..." >&2
-            sleep $((attempt * 5))
-          done
-          exit 1
-
-      - name: Surface publication failure after state persistence
-        if: steps.policy.outputs.active == 'true' && steps.publish.outcome == 'failure'
-        run: |
-          echo 'The cross-post was incomplete. Exact staged assets and per-platform receipts were persisted for safe resume.' >&2
+          cat >&2 <<'MSG'
+          [RETIRED] The unified 3-then-4 daily cross-post no longer exists.
+            • YouTube Shorts : blockville_youtube_4h.yml (random 4–5 h, independent)
+            • TikTok         : blockville_tiktok_4h.yml (random 4–5 h, independent)
+            • Facebook       : disabled by owner policy
+          Nothing was published.
+          MSG
           exit 1
