@@ -77,36 +77,50 @@ def test_single_frame_cover_is_exactly_one_frame() -> None:
         assert verify["thumbnail_offset_ms"] == 0
 
 
-def test_clean_cover_is_1080x1920_and_episode_unique() -> None:
+def test_cover_is_generated_not_rotated_and_never_resembles_a_sibling() -> None:
+    from blockville_tiktok_stream import audit_history, render_unique_cover
+
     with tempfile.TemporaryDirectory() as tmp:
         tmp_path = Path(tmp)
-        episodes = [
-            dict(season_num=1, ep_num=1, episode_id="ep01_credit_score",
-                 thumb_top="CREDIT SCORE", thumb_bottom="OVER HEAD?!", thumb_stamp="S1 • EP 01"),
-            dict(season_num=1, ep_num=2, episode_id="ep02_gravity_tax",
-                 thumb_top="GRAVITY TAX", thumb_bottom="$299/MO?!", thumb_stamp="S1 • EP 02"),
+        # Worst case for uniqueness: every episode shares the exact same scene.
+        shot = _scene_shot(tmp_path / "shared_scene.jpg", (20, 40, 90))
+        history: dict = {"episodes": []}
+        accepted = []
+        titles = [
+            ("CREDIT SCORE", "OVER HEAD?!"), ("GRAVITY TAX", "$299/MO?!"),
+            ("500% TIP LAW", "MANDATORY?!"), ("RENT AUCTION", "BID WARS?!"),
+            ("NOISE LAW", "WHISPER?!"),
         ]
-        palettes = [(20, 40, 90), (120, 40, 20)]
-        covers = []
-        for episode, palette in zip(episodes, palettes):
-            shot = _scene_shot(tmp_path / f"{episode['episode_id']}.jpg", palette)
+        for index, (top, bottom) in enumerate(titles, start=1):
+            episode = dict(season_num=1, ep_num=index, episode_id=f"ep{index:02d}_test",
+                           thumb_top=top, thumb_bottom=bottom)
             out = tmp_path / f"{episode['episode_id']}_cover.jpg"
-            render_clean_cover(shot, episode, out)
+            cover = render_unique_cover(shot, episode, out, history, episode["episode_id"])
             with Image.open(out) as image:
                 assert image.size == (1080, 1920)
-            covers.append(out)
+            assert cover["closest_prior_score"] < 0.88, cover
+            assert cover["direction"]["label"] == f"S1 · EP {index:02d}"
+            history["episodes"].append({
+                "episode_id": episode["episode_id"],
+                "status": "sent",
+                "miniature_sha256": cover["digest"],
+                "miniature_fingerprint": cover["fingerprint"],
+                "cover_recipe": cover["direction"]["recipe"],
+            })
+            accepted.append((cover["fingerprint"], cover["direction"]["recipe"]))
 
-        first, second = (build_visual_fingerprint(path) for path in covers)
-        metrics = visual_similarity(first, second)
-        assert metrics["near_duplicate"] is False, metrics
-        assert clean_cover_direction(episodes[0])["recipe"] != clean_cover_direction(episodes[1])["recipe"]
+        for i in range(len(accepted)):
+            for j in range(i + 1, len(accepted)):
+                assert visual_similarity(accepted[i][0], accepted[j][0])["near_duplicate"] is False
+                assert accepted[i][1] != accepted[j][1]
+        assert audit_history(history)["duplicates"] == []
 
 
 def _main() -> int:
     test_single_frame_cover_is_exactly_one_frame()
     print("[TEST] single-frame cover: exactly 1 frame @ 0.000s — OK")
-    test_clean_cover_is_1080x1920_and_episode_unique()
-    print("[TEST] clean poster cover: 1080x1920 + episode-unique — OK")
+    test_cover_is_generated_not_rotated_and_never_resembles_a_sibling()
+    print("[TEST] covers are generated (no rotation) and never resemble a sibling — OK")
     return 0
 
 
