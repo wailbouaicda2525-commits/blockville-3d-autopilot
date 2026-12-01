@@ -1,15 +1,20 @@
-name: WATCH BLOCK VILLE — TikTok Every 4 Hours (Single-Frame Clean Cover)
+name: WATCH BLOCK VILLE — TikTok Random 4–5h (Single-Frame Clean Cover)
 
-# Owner policy (2026-12-01): one TikTok episode every 4 hours, starting at
-# S1 EP01, each with its own clean-poster cover baked as EXACTLY one frame at
-# 0.000 s (1/30 s) and thumbnailOffset = 0.
+# Owner policy (2026-12-01): one TikTok episode **randomly between 4 and 5 hours**
+# after the previous one, starting at S1 EP01, each with its own clean-poster
+# cover baked as EXACTLY one frame at 0.000 s (1/30 s), thumbnailOffset = 0.
+#
+# Why a 30-minute cron: the exact publication minute is chosen at random inside
+# the open 4h–5h window by blockville_cadence.py, so the grid never shows a
+# machine pattern. Runs that are not due exit in a few seconds without installing
+# anything.
 on:
   schedule:
-    - cron: '0 */4 * * *'   # 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC
+    - cron: '*/30 * * * *'
   workflow_dispatch:
     inputs:
       mode:
-        description: 'dry-run = render + cover + single-frame proof only (no post) | live = publish now'
+        description: 'dry-run = render + cover + single-frame proof only (no post) | live = publish'
         required: true
         default: 'dry-run'
         type: choice
@@ -17,7 +22,7 @@ on:
           - dry-run
           - live
       force:
-        description: 'Owner override of the 4-hour cadence guard'
+        description: 'Ignore the 4h–5h cadence (owner override, publishes immediately)'
         required: false
         default: false
         type: boolean
@@ -32,39 +37,69 @@ concurrency:
 jobs:
   tiktok-episode:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
-      - name: Resolve run mode
-        id: mode
-        shell: bash
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          INPUT_MODE: ${{ github.event.inputs.mode || 'dry-run' }}
-        run: |
-          set -euo pipefail
-          if [ "$EVENT_NAME" = "schedule" ]; then
-            MODE="live"
-          else
-            MODE="$INPUT_MODE"
-          fi
-          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
-          echo "### Watch Block Ville TikTok 4h stream" >> "$GITHUB_STEP_SUMMARY"
-          echo "- **Mode:** \`$MODE\`" >> "$GITHUB_STEP_SUMMARY"
-          echo "- **Cover:** clean poster, real 3D frame + thin frame + one big name" >> "$GITHUB_STEP_SUMMARY"
-          echo "- **Frame 0:** exactly 1 frame @ 0.000 s (1/30 s), thumbnailOffset = 0 ms" >> "$GITHUB_STEP_SUMMARY"
-
       - name: Checkout ledgers
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
+      - name: Plan the randomized 4–5 hour slot
+        id: plan
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          MODE_INPUT: ${{ github.event.inputs.mode || 'dry-run' }}
+          FORCE_INPUT: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          python3 blockville_cadence.py \
+            --history state/blockville_tiktok_4h_history.json \
+            --output build/cadence_plan.json > /dev/null
+          python3 - <<'PY'
+          import json, os
+
+          plan = json.load(open("build/cadence_plan.json"))
+          scheduled = os.environ.get("EVENT_NAME") == "schedule"
+          force = os.environ.get("FORCE_INPUT") == "true"
+          mode = "live" if scheduled or os.environ.get("MODE_INPUT") == "live" else "dry-run"
+          if scheduled:
+              # The only randomized path: honour the 4h–5h window exactly.
+              due = bool(plan["due"])
+              wait = float(plan["sleep_seconds"])
+          else:
+              # Owner-triggered runs act immediately (mode=dry-run validates,
+              # mode=live publishes now).
+              due = True
+              wait = 0.0
+          print(f"[CADENCE] due={due} mode={mode} wait={wait/60:.1f}min "
+                f"planned_gap={plan['planned_gap_hours']}h :: {plan['reason']}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"due={'true' if due else 'false'}\n")
+              out.write(f"mode={mode}\n")
+              out.write(f"wait_seconds={wait:.1f}\n")
+              out.write(f"planned_gap_hours={plan['planned_gap_hours']}\n")
+              out.write(f"target_utc={plan['target_utc']}\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write("### Watch Block Ville — TikTok random 4–5h slot\n")
+              summary.write(f"- **Mode:** `{mode}` · **Due:** `{due}`\n")
+              summary.write(f"- **Randomized target:** `{plan['target_utc']}` "
+                            f"(wait {wait/60:.1f} min, planned gap {plan['planned_gap_hours']} h)\n")
+              summary.write(f"- **Why:** {plan['reason']}\n")
+              summary.write("- **Frame 0:** exactly 1 frame @ 0.000 s (1/30 s), thumbnailOffset = 0 ms\n")
+              summary.write("- **Cover:** clean poster, real 3D frame + thin frame + one huge name\n")
+          PY
+
       - name: Set up Python 3.11
+        if: steps.plan.outputs.due == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
       - name: Install renderer and publisher dependencies
+        if: steps.plan.outputs.due == 'true'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           python -m pip install -q --upgrade pip
@@ -72,13 +107,25 @@ jobs:
           playwright install chromium --with-deps
 
       - name: Audit the ledger — every video must own a new miniature
+        if: steps.plan.outputs.due == 'true'
         run: python3 blockville_tiktok_stream.py --audit
+
+      - name: Wait for the randomized publication minute
+        if: steps.plan.outputs.due == 'true' && steps.plan.outputs.wait_seconds != '0.0'
+        run: |
+          python3 - <<'PY'
+          import time
+          wait = float("${{ steps.plan.outputs.wait_seconds }}")
+          print(f"[RANDOM WINDOW] sleeping {wait/60:.1f} min before publication", flush=True)
+          time.sleep(wait)
+          PY
 
       - name: Render, cover, and publish one TikTok episode
         id: stream
+        if: steps.plan.outputs.due == 'true'
         continue-on-error: true
         env:
-          BLOCKVILLE_TIKTOK_PUBLISH_ENABLED: ${{ steps.mode.outputs.mode == 'live' && '1' || '0' }}
+          BLOCKVILLE_TIKTOK_PUBLISH_ENABLED: ${{ steps.plan.outputs.mode == 'live' && '1' || '0' }}
           BLOCKVILLE_TIKTOK_STREAM_APPROVAL_TOKEN: OWNER-APPROVED-BLOCKVILLE-TIKTOK-4H-STREAM-2026-12-01
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -88,11 +135,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TIKTOK_USERNAME: watch.block.ville
-          RUN_MODE: ${{ steps.mode.outputs.mode }}
+          RUN_MODE: ${{ steps.plan.outputs.mode }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
         run: |
           set -euo pipefail
-          FLAGS="--work-dir build/tiktok_4h"
+          FLAGS="--work-dir build/tiktok_4h --plan-json build/cadence_plan.json --no-wait"
           if [ "$FORCE" = "true" ]; then FLAGS="$FLAGS --force"; fi
           if [ "$RUN_MODE" = "live" ]; then
             python3 blockville_tiktok_stream.py $FLAGS --publish-now \
@@ -102,7 +149,7 @@ jobs:
           fi
 
       - name: Upload cover + receipt artifacts
-        if: always()
+        if: always() && steps.plan.outputs.due == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: tiktok-4h-${{ github.run_id }}
@@ -111,9 +158,10 @@ jobs:
           path: |
             build/tiktok_4h/**/*.jpg
             state/blockville_tiktok_stream_receipt.json
+            state/tiktok_covers/*.jpg
 
-      - name: Persist TikTok 4h ledger
-        if: always() && github.ref == 'refs/heads/main'
+      - name: Persist TikTok ledger
+        if: always() && steps.plan.outputs.due == 'true' && github.ref == 'refs/heads/main'
         shell: bash
         run: |
           set -euo pipefail
@@ -124,7 +172,7 @@ jobs:
             echo "No TikTok ledger change to persist."
             exit 0
           fi
-          git commit -m "chore(blockville): log TikTok 4h episode [skip ci]"
+          git commit -m "chore(blockville): log TikTok random-4-5h episode [skip ci]"
           for attempt in 1 2 3 4; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               exit 0
@@ -137,5 +185,5 @@ jobs:
       - name: Surface publication failure after state persistence
         if: steps.stream.outcome == 'failure'
         run: |
-          echo 'The TikTok 4h episode was not published. The staged receipt shows exactly how far it got.' >&2
+          echo 'The TikTok episode was not published. The staged receipt shows exactly how far it got.' >&2
           exit 1

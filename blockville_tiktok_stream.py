@@ -36,6 +36,11 @@ from blockville_frame_zero import (
     bake_single_frame_cover,
     verify_single_frame_cover,
 )
+from blockville_cadence import (
+    DEFAULT_MAX_HOURS,
+    DEFAULT_MIN_HOURS,
+    plan_next_run,
+)
 from blockville_miniature_uniqueness import build_visual_fingerprint, sha256_file
 from blockville_social_policy import assert_unique_miniature
 from blockville_tiktok_episode import (
@@ -54,8 +59,9 @@ UTC = dt.timezone.utc
 STREAM_APPROVAL = "OWNER-APPROVED-BLOCKVILLE-TIKTOK-4H-STREAM-2026-12-01"
 STREAM_CONFIRM = "PUBLISH_BLOCKVILLE_TIKTOK_4H_STREAM"
 CADENCE_HOURS = 4
-MIN_GAP_HOURS = 3.4
+CADENCE_WINDOW = "randomized 4–5 hours"
 FPS = 30
+import time as _time
 
 
 def load_json(path: Path, default):
@@ -76,7 +82,8 @@ def initial_history() -> dict:
             "channel": "Watch Block Ville",
             "series": "tiktok_4h_stream",
             "start": "Season 1 Episode 01",
-            "cadence": f"one video every {CADENCE_HOURS} hours",
+            "cadence": "one video randomly between 4 and 5 hours after the previous one",
+            "cadence_mode": "randomized_4h_5h",
             "fps": FPS,
             "cover_style": "clean-poster-v1",
             "frame_zero": "single frame @ 0.000s (1/30s)",
@@ -121,19 +128,6 @@ def uniqueness_history(own: dict) -> dict:
         if row.get("miniature_fingerprint"):
             rows.append(row)
     return {"episodes": rows, "pre_unified_miniatures": list(own.get("pre_unified_miniatures") or [])}
-
-
-def hours_since_last_publish(history: dict) -> float | None:
-    stamps = [
-        str(row.get("published_at_utc") or "")
-        for row in history.get("episodes") or []
-        if str(row.get("status") or "") == "sent"
-    ]
-    stamps = [stamp for stamp in stamps if stamp]
-    if not stamps:
-        return None
-    newest = max(dt.datetime.fromisoformat(stamp.replace("Z", "+00:00")) for stamp in stamps)
-    return (dt.datetime.now(UTC) - newest).total_seconds() / 3600.0
 
 
 COVER_PREVIEW_DIR = Path("state/tiktok_covers")
@@ -261,11 +255,17 @@ def main() -> int:
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--confirm", default="")
     parser.add_argument("--audit", action="store_true")
+    parser.add_argument("--plan-json", default="")
+    parser.add_argument("--no-wait", action="store_true")
+    parser.add_argument("--min-hours", type=float, default=DEFAULT_MIN_HOURS)
+    parser.add_argument("--max-hours", type=float, default=DEFAULT_MAX_HOURS)
     args = parser.parse_args()
 
     history_path = Path(args.history)
     history = load_json(history_path, initial_history())
     history.setdefault("policy", initial_history()["policy"])
+    history["policy"]["cadence"] = initial_history()["policy"]["cadence"]
+    history["policy"]["cadence_mode"] = initial_history()["policy"]["cadence_mode"]
     history.setdefault("season_progress", initial_history()["season_progress"])
     history.setdefault("episodes", [])
     history.setdefault("used_ids", [])
@@ -274,16 +274,32 @@ def main() -> int:
         print(json.dumps(audit_history(history), ensure_ascii=False, sort_keys=True), flush=True)
         return 0
 
-    gap = hours_since_last_publish(history)
-    if gap is not None and gap < MIN_GAP_HOURS and not args.force and not args.dry_run:
-        print(
-            f"[TIKTOK 4H] Cadence guard: last episode was {gap:.2f}h ago "
-            f"(minimum {MIN_GAP_HOURS}h). Nothing to do.",
-            flush=True,
-        )
-        return 0
-
     live = args.publish_now and not args.dry_run
+
+    # Randomized 4–5 hour cadence: never faster than 4 h, never slower than 5 h
+    # unless a run was genuinely missed (late recovery).
+    plan = load_json(Path(args.plan_json), None) if args.plan_json else None
+    if not plan:
+        plan = plan_next_run(
+            history, min_hours=args.min_hours, max_hours=args.max_hours
+        )
+    if not plan.get("due") and not args.force:
+        print(f"[TIKTOK 4H] Not due yet — {plan.get('reason')}", flush=True)
+        return 0
+    if live and not args.no_wait and not args.force:
+        wait = float(plan.get("sleep_seconds") or 0.0)
+        if wait > 0:
+            print(
+                f"[TIKTOK 4H] Randomized slot: sleeping {wait / 60:.1f} min "
+                f"→ target {plan.get('target_utc')} "
+                f"(planned gap {plan.get('planned_gap_hours')}h)",
+                flush=True,
+            )
+            deadline = _time.time() + wait
+            while _time.time() < deadline:
+                _time.sleep(min(30.0, max(0.0, deadline - _time.time())))
+    print(f"[TIKTOK 4H] Cadence: {plan.get('reason')} | planned gap "
+          f"{plan.get('planned_gap_hours')}h | target {plan.get('target_utc')}", flush=True)
     if live:
         if os.environ.get("BLOCKVILLE_TIKTOK_PUBLISH_ENABLED", "") != "1":
             raise RuntimeError("Watch Block Ville TikTok publishing is not enabled")
@@ -325,15 +341,17 @@ def main() -> int:
         "cover_path": str(bundle["cover_path"]),
     }
 
-    preview = save_cover_preview(
-        bundle["cover_path"], bundle["season_num"], bundle["ep_num"], bundle["episode_id"]
-    )
-    row["cover_preview_path"] = str(preview)
+    if live:
+        preview = save_cover_preview(
+            bundle["cover_path"], bundle["season_num"], bundle["ep_num"], bundle["episode_id"]
+        )
+        row["cover_preview_path"] = str(preview)
 
     if not live:
         row["status"] = "dry_run"
         receipt = {
             "mode": "dry_run",
+            "cadence_plan": plan,
             "channel": channel_name,
             **row,
             "bake": bundle["bake"],
@@ -369,6 +387,7 @@ def main() -> int:
             "buffer_post_id": str(accepted["id"]),
             "external_link": verified.get("externalLink"),
             "published_at_utc": dt.datetime.now(UTC).isoformat(),
+            "planned_gap_hours": plan.get("planned_gap_hours"),
         }
     )
     history.setdefault("episodes", []).append(row)
@@ -381,6 +400,7 @@ def main() -> int:
 
     receipt = {
         "mode": "live",
+        "cadence_plan": plan,
         "channel": channel_name,
         **row,
         "bake": bundle["bake"],

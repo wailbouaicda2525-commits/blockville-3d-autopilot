@@ -11,10 +11,15 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
 - YouTube and Facebook keep separate history pointers and never cross-post.
 - Story progression continues across seasons, so both daily systems have no finite campaign end date.
 
-## TikTok: one episode every 4 hours (single-frame clean cover)
-- **Cadence:** `.github/workflows/blockville_tiktok_4h.yml` runs at `0 */4 * * *`
-  (00/04/08/12/16/20 UTC) and publishes **one TikTok episode every 4 hours**,
-  starting again at **S1 EP01**. Ledger: `state/blockville_tiktok_4h_history.json`.
+## TikTok: one episode every 4–5 hours, at a random minute (single-frame clean cover)
+- **Cadence:** `.github/workflows/blockville_tiktok_4h.yml` wakes every 30 minutes
+  and `blockville_cadence.py` publishes **one TikTok episode randomly between 4 h
+  and 5 h after the previous one** — never faster than 4 h, never slower than the
+  5 h ceiling (a missed run books an honest late recovery instead of stopping).
+  The stream restarts at **S1 EP01**. Ledger: `state/blockville_tiktok_4h_history.json`.
+- **Why 30-minute wakeups:** runs inside the 4 h floor exit in seconds without
+  installing anything; the run that opens the 4 h–5 h window sleeps a random
+  amount and lands the post inside it, so the grid never shows a machine pattern.
 - **Cover:** `blockville_cover_clean.py` renders the owner's clean poster —
   the real 3D frame, one thin inset frame, small brand line, one huge name in the
   violet house palette (`clean-poster-v1`). No badges, pills or emoji.
@@ -28,8 +33,11 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
   over (`BLOCKVILLE_SOCIAL_TIKTOK_HANDOFF=1`), so the 4-hourly stream is the only
   TikTok publisher and covers never collide (`clean-poster-v1` recipes are
   unique per episode and fingerprint-checked against every ledger).
-- Manual dry run: `gh workflow run blockville_tiktok_4h.yml -f mode=dry-run`.
-  Immediate publication: `-f mode=live -f force=true`.
+- Manual dry run: `gh workflow run blockville_tiktok_4h.yml -f mode=dry-run`
+  (renders, bakes and verifies, posts nothing).
+- Immediate publication (owner override of the 4h–5h window):
+  `gh workflow run blockville_tiktok_4h.yml -f mode=live -f force=true`.
+- Inspect the next randomized slot locally: `python3 blockville_cadence.py`.
 
 ## Original IP and cast
 - **Hero:** `MILO` (crimson/white American varsity letterman jacket, backward teal cap, cheek band-aid, expressive cartoon eyes).
