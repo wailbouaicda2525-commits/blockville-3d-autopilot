@@ -71,6 +71,9 @@ jobs:
           python -m pip install -q -r requirements.txt
           playwright install chromium --with-deps
 
+      - name: Audit the ledger — every video must own a new miniature
+        run: python3 blockville_tiktok_stream.py --audit
+
       - name: Render, cover, and publish one TikTok episode
         id: stream
         continue-on-error: true

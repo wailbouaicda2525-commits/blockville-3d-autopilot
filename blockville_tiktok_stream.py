@@ -134,6 +134,36 @@ def hours_since_last_publish(history: dict) -> float | None:
     return (dt.datetime.now(UTC) - newest).total_seconds() / 3600.0
 
 
+def audit_history(history: dict) -> dict:
+    """Prove that every published video owns a brand-new miniature."""
+    rows = [row for row in history.get("episodes") or [] if row.get("status") == "sent"]
+    digests: dict[str, str] = {}
+    recipes: dict[str, str] = {}
+    duplicates: list[dict] = []
+    for row in rows:
+        episode_id = str(row.get("episode_id") or "")
+        digest = str(row.get("miniature_sha256") or "")
+        recipe = str(row.get("cover_recipe") or "")
+        if not digest or not row.get("miniature_fingerprint"):
+            raise RuntimeError(f"[COVER AUDIT] {episode_id} has no auditable cover fingerprint")
+        if digest in digests and digests[digest] != episode_id:
+            duplicates.append({"cover_sha256": digest, "episodes": [digests[digest], episode_id]})
+        if recipe and recipe in recipes and recipes[recipe] != episode_id:
+            duplicates.append({"cover_recipe": recipe, "episodes": [recipes[recipe], episode_id]})
+        digests[digest] = episode_id
+        if recipe:
+            recipes[recipe] = episode_id
+    if duplicates:
+        raise RuntimeError(f"[COVER AUDIT] Reused miniature detected: {duplicates}")
+    return {
+        "episodes": len(rows),
+        "unique_covers": len(digests),
+        "unique_recipes": len(recipes),
+        "duplicates": duplicates,
+        "verdict": "every video has its own miniature",
+    }
+
+
 def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
     season, slot = get_next_season_episode(history, mode="short")
     episode = generate_season_short(season, slot)
@@ -205,6 +235,7 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--confirm", default="")
+    parser.add_argument("--audit", action="store_true")
     args = parser.parse_args()
 
     history_path = Path(args.history)
@@ -213,6 +244,10 @@ def main() -> int:
     history.setdefault("season_progress", initial_history()["season_progress"])
     history.setdefault("episodes", [])
     history.setdefault("used_ids", [])
+
+    if args.audit:
+        print(json.dumps(audit_history(history), ensure_ascii=False, sort_keys=True), flush=True)
+        return 0
 
     gap = hours_since_last_publish(history)
     if gap is not None and gap < MIN_GAP_HOURS and not args.force and not args.dry_run:
@@ -280,6 +315,19 @@ def main() -> int:
         print(f"[TIKTOK 4H DRY-RUN] {json.dumps(receipt, ensure_ascii=False, sort_keys=True)}", flush=True)
         return 0
 
+    # Hard contract: a new video always ships a new miniature.
+    prior_digests = {
+        str(row.get("miniature_sha256"))
+        for row in uniqueness_history(history).get("episodes") or []
+        if str(row.get("miniature_sha256"))
+    }
+    if bundle["cover_sha256"] in prior_digests:
+        raise RuntimeError(
+            f"[TIKTOK 4H] {bundle['episode_id']} would reuse an existing miniature "
+            f"({bundle['cover_sha256'][:12]}…); refusing to publish"
+        )
+    cover_audit = audit_history(history)
+
     accepted = publish_now(channel_id, bundle["video_path"], build_caption(episode))
     verified = wait_sent(org_id, channel_id, str(accepted["id"]))
     if str(verified.get("status") or "").lower() != "sent":
@@ -307,6 +355,7 @@ def main() -> int:
         **row,
         "bake": bundle["bake"],
         "verify": bundle["verify"],
+        "cover_audit": cover_audit,
         **bundle["qa"],
         "next_episode": (
             f"S{history['season_progress']['short_season']} "
