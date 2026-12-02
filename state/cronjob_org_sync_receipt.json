@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-02T22:42:19.719924+00:00",
+  "synced_at_utc": "2026-12-02T22:48:37.462695+00:00",
   "provider": "cron-job.org",
   "github_trigger_mode": "workflow_dispatch",
   "repository": "wailbouaicda2525-commits/blockville-3d-autopilot",
@@ -10,5 +10,5 @@
   "secrets_persisted_in_receipt": false,
   "jobs": [],
   "status": "error",
-  "error": "cron-job.org list failed (429): {}"
+  "error": "cron-job.org list failed (cron-job.org rate limit / outage) after 240s of retries"
 }
