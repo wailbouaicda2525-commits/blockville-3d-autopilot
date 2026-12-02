@@ -83,3 +83,20 @@ def test_dry_run_does_not_touch_the_network(monkeypatch, capsys):
     out = capsys.readouterr().out
     assert "would upsert" in out
     assert "Bearer" not in out
+
+
+def test_failure_writes_a_redacted_error_receipt(monkeypatch, tmp_path):
+    receipt_path = tmp_path / "receipt.json"
+    monkeypatch.setattr(cs, "RECEIPT", receipt_path)
+    monkeypatch.delenv("CRONJOB_API_KEY", raising=False)
+    monkeypatch.delenv("GH_MONITOR_PAT", raising=False)
+    with pytest.raises(RuntimeError):
+        cs.main([])
+    payload = json.loads(receipt_path.read_text())
+    assert payload["status"] == "error"
+    assert "CRONJOB_API_KEY is not configured" in payload["error"]
+
+
+def test_sanitize_error_redacts_the_secret_value(monkeypatch):
+    monkeypatch.setenv("CRONJOB_API_KEY", "s3cr3t-value")
+    assert "s3cr3t-value" not in cs.sanitize_error("boom s3cr3t-value boom")

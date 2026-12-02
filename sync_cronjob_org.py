@@ -316,6 +316,16 @@ def verify_only(requests_mod, cron_key: str, github_pat: str) -> dict:
     return receipt
 
 
+def sanitize_error(message: str) -> str:
+    """Keep the failure readable without ever echoing a credential."""
+    text = str(message)
+    for name in ("CRONJOB_API_KEY", "GH_MONITOR_PAT"):
+        value = os.environ.get(name, "").strip()
+        if value:
+            text = text.replace(value, "***REDACTED***")
+    return text[:500]
+
+
 def write_receipt(receipt: dict) -> None:
     RECEIPT.parent.mkdir(parents=True, exist_ok=True)
     RECEIPT.write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -337,12 +347,20 @@ def main(argv: list[str] | None = None) -> int:
 
     import requests  # imported late so --dry-run and tests need no network stack
 
-    cron_key = require("CRONJOB_API_KEY")
-    github_pat = require("GH_MONITOR_PAT")
-    if args.verify_only:
-        verify_only(requests, cron_key, github_pat)
-    else:
-        sync(requests, cron_key, github_pat)
+    try:
+        cron_key = require("CRONJOB_API_KEY")
+        github_pat = require("GH_MONITOR_PAT")
+        if args.verify_only:
+            verify_only(requests, cron_key, github_pat)
+        else:
+            sync(requests, cron_key, github_pat)
+    except Exception as exc:  # surfaced even when Actions logs are unreadable
+        receipt = sanitized_receipt([], ["CRONJOB_API_KEY", "GH_MONITOR_PAT"])
+        receipt["status"] = "error"
+        receipt["error"] = sanitize_error(str(exc))
+        write_receipt(receipt)
+        print(f"[CRON SYNC] FAILED: {receipt['error']}", flush=True)
+        raise
     return 0
 
 
