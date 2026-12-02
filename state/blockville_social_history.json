@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 13,
+    "short_ep_index": 14,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -37,7 +37,8 @@
     "ep09_sunlight_paywall",
     "ep10_parking_walk",
     "ep11_grocery_surge",
-    "ep12_speed_walk"
+    "ep12_speed_walk",
+    "ep13_subscription_house"
   ],
   "episodes": [
     {
@@ -518,6 +519,85 @@
       },
       "created_at_utc": "2026-12-02T17:21:01.874027+00:00",
       "completed_at_utc": "2026-12-02T17:22:26.499303+00:00"
+    },
+    {
+      "content_key": "2026-12-02:stream-20261202T2135:ep13_subscription_house",
+      "date": "2026-12-02",
+      "social_slot": "stream-20261202T2135",
+      "season_num": 1,
+      "ep_num": 13,
+      "episode_id": "ep13_subscription_house",
+      "title": "S1 EP13: Fridge Fees & Stair Taxes: Blockville's Crazy Subscription Law",
+      "miniature_sha256": "24d316078e3a15b667f1ae465a0f06a2efe8351386d402398b872fe24867f4e3",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007ff000f000707ff0fff0fff07ff07ff03ff07ff1fff07ff03f000000000",
+        "luminance_hash": "00003fff000f000307ff0fff07ff01bf673f01bf05bf3fbf03bf07e000000000",
+        "difference_hash": "f39c038325e198b465984231c2747486318b848b048c08dc009960331e0bae7f",
+        "colour_grid": "1d678721668825698d286d893067802f6b802c6b8826708d274641344b53435277445b82435a7e466178618f7d69aa841a2c272c205b362666402d76422d7c42327b4b51816fac88152a1d2229376955637d6a5a806c5d8c785c59898d52c2b722312e36363e8c6776a27d5aac895fa7966961b1ac2ec8e53b414b4f43588c4160b36c5cb24f4ba77e7282b7ac5bc0b53a42414a49568a454eb67054b43540ab74799aa5a78da29f252a293432357c3550a05b529f4141987270929896939c9e2e312a5d5e4979715d888163756c547c78607b7d667a7e7c191b262e2c3351494b7e7a527c78516a6a5f5f61656165702c26492f284f473c5d655860675c62524a66453f67403d5f21243122263022263024242724262b2326312124311c202c"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep13_subscription_house",
+        "layout": "portal_poster",
+        "motif": "target_rings",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          122,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          234,
+          54
+        ],
+        "tint_rgb": [
+          29,
+          11,
+          41
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": 0.12,
+        "recipe": "portal_poster:target_rings:left_rail:h261:z100:x14:y32",
+        "id": "5acd268e18986f98"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep10_parking_walk",
+          "score": 0.802169,
+          "layout_similarity": 0.8125,
+          "luminance_similarity": 0.785156,
+          "difference_similarity": 0.578125,
+          "colour_similarity": 0.902642,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "IrX7ibwi3L0",
+          "url": "https://www.youtube.com/shorts/IrX7ibwi3L0",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-02T21:54:24.615810+00:00",
+      "completed_at_utc": "2026-12-02T21:55:38.289579+00:00"
     }
   ],
   "custom_seasons": {},

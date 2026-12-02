@@ -1,0 +1,55 @@
+{
+ "assignments": {
+  "S1EP13": {
+   "episode_key": "S1EP13",
+   "template": "mt01_snap",
+   "template_name": "Snap Cuts",
+   "voice": "vp10_us_rapid",
+   "voice_name": "Rapid US"
+  }
+ },
+ "last_template": "mt01_snap",
+ "last_voice": "vp10_us_rapid",
+ "template_bag": [
+  "mt11_chill",
+  "mt16_street",
+  "mt20_minimal",
+  "mt12_court",
+  "mt05_money",
+  "mt14_lab",
+  "mt04_slow",
+  "mt10_drama",
+  "mt17_storm",
+  "mt06_low",
+  "mt13_giant",
+  "mt09_rapid",
+  "mt19_epic",
+  "mt08_wide",
+  "mt03_zoom",
+  "mt02_steady",
+  "mt15_vault",
+  "mt18_comedy",
+  "mt07_pingpong"
+ ],
+ "voice_bag": [
+  "vp05_gb_stage",
+  "vp12_us_female_lead",
+  "vp19_us_hype",
+  "vp16_us_deadpan",
+  "vp13_us_male_lead",
+  "vp18_us_anchor",
+  "vp04_gb_news",
+  "vp02_warm_us",
+  "vp06_au_lift",
+  "vp14_us_mixed_a",
+  "vp20_us_calm",
+  "vp11_us_slow",
+  "vp15_us_mixed_b",
+  "vp01_bright_us",
+  "vp03_crisp_us",
+  "vp17_us_theatrical",
+  "vp08_ie_lilt",
+  "vp09_us_deep",
+  "vp07_ca_friendly"
+ ]
+}
