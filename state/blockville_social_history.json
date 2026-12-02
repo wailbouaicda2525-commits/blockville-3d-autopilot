@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 11,
+    "short_ep_index": 12,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -35,7 +35,8 @@
     "ep07_word_limit",
     "ep08_time_bank",
     "ep09_sunlight_paywall",
-    "ep10_parking_walk"
+    "ep10_parking_walk",
+    "ep11_grocery_surge"
   ],
   "episodes": [
     {
@@ -358,6 +359,85 @@
       },
       "created_at_utc": "2026-12-02T07:49:42.838237+00:00",
       "completed_at_utc": "2026-12-02T07:50:44.237757+00:00"
+    },
+    {
+      "content_key": "2026-12-02:stream-20261202T1150:ep11_grocery_surge",
+      "date": "2026-12-02",
+      "social_slot": "stream-20261202T1150",
+      "season_num": 1,
+      "ep_num": 11,
+      "episode_id": "ep11_grocery_surge",
+      "title": "S1 EP11: Mega Mart’s $4,200 Milk Law Crashes Blockville!",
+      "miniature_sha256": "7ddff6bb92631c16fcc137c835f1f9ff3f42a1d754fd5c9b804234bc2b98dd52",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000f003f0fff7fff7fff0fff0fff0e3f0e3f061f000f03ff01e000000000",
+        "luminance_hash": "0000001f002f0fff7fff7fff0fff0e3f263f063f0607400707ff03e100000000",
+        "difference_hash": "33cdedc0e620a706258e08b7a3b22398279c8316a2b86e80a376c2b2f399f39c",
+        "colour_grid": "19444b1b41482240481b41471f3f461c5560266a7c216f823a1e2a2b1a226127345f2b33612e355c4d583a908d25ab9949272e40292b9f584e9e745aac775a9b8f816cb2a342c3a6617459629f7484ae7e8aba8b93b680a0b67f90ba8749c9af5f4c44596a56858d6e89a87982ac7a7caf8367bc8a3ebfae682b3a632937ae6563b75f53ab423f93816b739c8c4ab3c3602e42563338a8666ab63d4aae162ea77e858ca0927eab974f1c3257222da55863b23f50b3243fa15a70a6677c907d7ea0334f8e2a448431478a32488e304787384f96445b8d6a73502232411e2c60464a6d826c6f826d68686a645e6961676a291f2b100e1824242827403729453e404a4f42424d41484f191a25080c160c0f190d0e180d111b20242d24242e232630"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep11_grocery_surge",
+        "layout": "diagonal_cards",
+        "motif": "checker_blocks",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          255,
+          46,
+          91
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          123
+        ],
+        "tint_rgb": [
+          41,
+          12,
+          11
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": -0.1,
+        "recipe": "diagonal_cards:checker_blocks:left_rail:h346:z120:x38:y10",
+        "id": "8f8b5ee1befaf2ee"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep08_time_bank",
+          "score": 0.820981,
+          "layout_similarity": 0.859375,
+          "luminance_similarity": 0.773438,
+          "difference_similarity": 0.578125,
+          "colour_similarity": 0.885376,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "PasL82perkQ",
+          "url": "https://www.youtube.com/shorts/PasL82perkQ",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-02T12:40:37.665697+00:00",
+      "completed_at_utc": "2026-12-02T12:42:04.679220+00:00"
     }
   ],
   "custom_seasons": {},
