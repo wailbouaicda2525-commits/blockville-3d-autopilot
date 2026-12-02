@@ -30,6 +30,19 @@ Links are ~5 h because a GitHub job may not run longer than 6 h. The handoff
 happens 20 minutes before the budget ends, and `concurrency` keeps one link at a
 time. A `41 */5 * * *` cron only **re-seeds** the chain if a handoff ever fails.
 
+## Guards against a runaway chain
+A first live test with a 12-minute link spawned a new link every minute — the
+handoff margin (20 min) was longer than the whole budget. Fixed and now covered by
+tests:
+
+| Guard | Behaviour |
+|---|---|
+| **Minimum link length** | a link shorter than **1 h** refuses to chain (override with `--allow-short-links`, tests only) |
+| **Scaled margin** | the handoff margin is `min(20 min, budget/6)`, so short links never hand over immediately |
+| **Duplicate-link check** | before dispatching, the link asks GitHub for other `in_progress` **and** `queued` heartbeat runs; if any exist it does not chain |
+| **Kill switch** | `BLOCKVILLE_HEARTBEAT=off` stops the running link and the next one |
+| **`--no-handoff` / `--checks N`** | bounded manual tests |
+
 ## Stopping it
 Set the repository variable `BLOCKVILLE_HEARTBEAT=off`
 (Settings → Secrets and variables → Actions → **Variables**). The next link

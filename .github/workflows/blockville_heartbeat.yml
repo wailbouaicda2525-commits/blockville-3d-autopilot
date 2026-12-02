@@ -60,8 +60,7 @@ jobs:
           set -euo pipefail
           echo "BLOCKVILLE_HEARTBEAT=${HEARTBEAT_FLAG:-<unset>}"
           if [ "${HEARTBEAT_FLAG}" = "off" ]; then
-            echo "::notice::Heartbeat is switched off by the owner (BLOCKVILLE_HEARTBEAT=off)."
-            echo "heartbeat=off" >> "$GITHUB_OUTPUT" 2>/dev/null || true
+            echo "::notice::Heartbeat is switched off by the owner (BLOCKVILLE_HEARTBEAT=off). The next step exits without chaining."
           fi
 
       - name: Keep the 4h-5h cadence alive
