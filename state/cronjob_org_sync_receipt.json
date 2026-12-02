@@ -1,0 +1,14 @@
+{
+  "synced_at_utc": "2026-12-02T09:38:05.755858+00:00",
+  "provider": "cron-job.org",
+  "github_trigger_mode": "workflow_dispatch",
+  "repository": "wailbouaicda2525-commits/blockville-3d-autopilot",
+  "secrets_used": [
+    "CRONJOB_API_KEY",
+    "GH_MONITOR_PAT"
+  ],
+  "secrets_persisted_in_receipt": false,
+  "jobs": [],
+  "status": "error",
+  "error": "CRONJOB_API_KEY is not configured (add it in Settings → Secrets and variables → Actions)"
+}
