@@ -85,16 +85,34 @@ def test_dry_run_does_not_touch_the_network(monkeypatch, capsys):
     assert "Bearer" not in out
 
 
+def test_secret_name_aliases_are_accepted(monkeypatch):
+    for name in cs.CRON_KEY_NAMES:
+        monkeypatch.setenv(name, "cron-key")
+    monkeypatch.setenv("GH_DISPATCH_PAT", "pat")
+    name, value = cs.require_any(cs.CRON_KEY_NAMES, "cron key")
+    assert name == "CRONJOB_API_KEY" and value == "cron-key"
+    name, value = cs.require_any(cs.PAT_NAMES, "pat")
+    assert name == "GH_DISPATCH_PAT" and value == "pat"
+
+
+def test_owner_named_pat_is_used_when_it_is_the_only_one(monkeypatch):
+    for name in cs.PAT_NAMES:
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setenv("GH_DISPATCH_PAT", "pat-value")
+    name, value = cs.require_any(cs.PAT_NAMES, "pat")
+    assert (name, value) == ("GH_DISPATCH_PAT", "pat-value")
+
+
 def test_failure_writes_a_redacted_error_receipt(monkeypatch, tmp_path):
     receipt_path = tmp_path / "receipt.json"
     monkeypatch.setattr(cs, "RECEIPT", receipt_path)
-    monkeypatch.delenv("CRONJOB_API_KEY", raising=False)
-    monkeypatch.delenv("GH_MONITOR_PAT", raising=False)
+    for name in cs.CRON_KEY_NAMES + cs.PAT_NAMES:
+        monkeypatch.delenv(name, raising=False)
     with pytest.raises(RuntimeError):
         cs.main([])
     payload = json.loads(receipt_path.read_text())
     assert payload["status"] == "error"
-    assert "CRONJOB_API_KEY is not configured" in payload["error"]
+    assert "not configured" in payload["error"]
 
 
 def test_sanitize_error_redacts_the_secret_value(monkeypatch):

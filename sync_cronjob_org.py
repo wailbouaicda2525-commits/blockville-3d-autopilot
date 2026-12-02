@@ -51,6 +51,11 @@ RECEIPT = Path("state/cronjob_org_sync_receipt.json")
 
 SAFE_INPUTS = {"mode": "live", "force": "false"}
 
+# The owner may name the secrets slightly differently; accept the known spellings
+# in priority order instead of failing on a naming difference.
+CRON_KEY_NAMES = ("CRONJOB_API_KEY", "CRONJOB_ORG_API_KEY", "CRON_JOB_API_KEY", "CRONJOB_KEY")
+PAT_NAMES = ("GH_DISPATCH_PAT", "GH_MONITOR_PAT", "DISPATCH_PAT", "GH_PAT")
+
 JOB_SPECS: list[dict] = [
     {
         "title": "Blockville • TikTok 4-5h trigger",
@@ -179,11 +184,16 @@ def sanitized_receipt(entries: list[dict], secrets_used: list[str]) -> dict:
 # --------------------------------------------------------------------------- #
 # network helpers
 # --------------------------------------------------------------------------- #
-def require(name: str) -> str:
-    value = os.environ.get(name, "").strip()
-    if not value:
-        raise RuntimeError(f"{name} is not configured (add it in Settings → Secrets and variables → Actions)")
-    return value
+def require_any(names: tuple[str, ...], label: str) -> tuple[str, str]:
+    """First configured secret of ``names`` — returns (name, value)."""
+    for name in names:
+        value = os.environ.get(name, "").strip()
+        if value:
+            return name, value
+    raise RuntimeError(
+        f"{label} is not configured — add ONE of {', '.join(names)} in "
+        f"Settings → Secrets and variables → Actions"
+    )
 
 
 def _check(resp, label: str) -> dict:
@@ -215,7 +225,8 @@ def list_jobs(requests_mod, headers: dict) -> list[dict]:
     return list(listing.get("jobs") or [])
 
 
-def sync(requests_mod, cron_key: str, github_pat: str) -> dict:
+def sync(requests_mod, cron_key: str, github_pat: str,
+         secrets_used: list[str] | None = None) -> dict:
     headers = {"Authorization": f"Bearer {cron_key}", "Content-Type": "application/json"}
     current = list_jobs(requests_mod, headers)
     print(f"[CRON SYNC] provider has {len(current)} job(s) before sync", flush=True)
@@ -243,7 +254,8 @@ def sync(requests_mod, cron_key: str, github_pat: str) -> dict:
         entries.append(state_entry(requests_mod, headers, spec, job_id, step["action"]))
 
     _verify(requests_mod, headers, entries)
-    receipt = sanitized_receipt(entries, ["CRONJOB_API_KEY", "GH_MONITOR_PAT"])
+    receipt = sanitized_receipt(entries, secrets_used or ["CRONJOB_API_KEY", "GH_DISPATCH_PAT"])
+    receipt["status"] = "ok"
     write_receipt(receipt)
     print(json.dumps(receipt, indent=2, ensure_ascii=False), flush=True)
     return receipt
@@ -277,7 +289,8 @@ def _verify(requests_mod, headers: dict, entries: list[dict]) -> None:
             )
 
 
-def verify_only(requests_mod, cron_key: str, github_pat: str) -> dict:
+def verify_only(requests_mod, cron_key: str, github_pat: str,
+                secrets_used: list[str] | None = None) -> dict:
     headers = {"Authorization": f"Bearer {cron_key}", "Content-Type": "application/json"}
     jobs = list_jobs(requests_mod, headers)
     entries = []
@@ -309,8 +322,9 @@ def verify_only(requests_mod, cron_key: str, github_pat: str) -> dict:
             }
         )
         time.sleep(0.9)
-    receipt = sanitized_receipt(entries, ["CRONJOB_API_KEY", "GH_MONITOR_PAT"])
+    receipt = sanitized_receipt(entries, secrets_used or ["CRONJOB_API_KEY", "GH_DISPATCH_PAT"])
     receipt["mode"] = "verify_only"
+    receipt["status"] = "ok"
     write_receipt(receipt)
     print(json.dumps(receipt, indent=2, ensure_ascii=False), flush=True)
     return receipt
@@ -319,7 +333,7 @@ def verify_only(requests_mod, cron_key: str, github_pat: str) -> dict:
 def sanitize_error(message: str) -> str:
     """Keep the failure readable without ever echoing a credential."""
     text = str(message)
-    for name in ("CRONJOB_API_KEY", "GH_MONITOR_PAT"):
+    for name in CRON_KEY_NAMES + PAT_NAMES:
         value = os.environ.get(name, "").strip()
         if value:
             text = text.replace(value, "***REDACTED***")
@@ -348,14 +362,15 @@ def main(argv: list[str] | None = None) -> int:
     import requests  # imported late so --dry-run and tests need no network stack
 
     try:
-        cron_key = require("CRONJOB_API_KEY")
-        github_pat = require("GH_MONITOR_PAT")
+        cron_key_name, cron_key = require_any(CRON_KEY_NAMES, "the cron-job.org API key")
+        pat_name, github_pat = require_any(PAT_NAMES, "the GitHub dispatch PAT")
+        print(f"[CRON SYNC] using secrets {cron_key_name} + {pat_name}", flush=True)
         if args.verify_only:
-            verify_only(requests, cron_key, github_pat)
+            verify_only(requests, cron_key, github_pat, [cron_key_name, pat_name])
         else:
-            sync(requests, cron_key, github_pat)
+            sync(requests, cron_key, github_pat, [cron_key_name, pat_name])
     except Exception as exc:  # surfaced even when Actions logs are unreadable
-        receipt = sanitized_receipt([], ["CRONJOB_API_KEY", "GH_MONITOR_PAT"])
+        receipt = sanitized_receipt([], list(CRON_KEY_NAMES[:1]) + list(PAT_NAMES[:1]))
         receipt["status"] = "error"
         receipt["error"] = sanitize_error(str(exc))
         write_receipt(receipt)

@@ -68,8 +68,16 @@ jobs:
 
       - name: Upsert or verify the cron-job.org jobs
         env:
+          # The owner's preferred names come first; the alternates keep older
+          # setups working without touching the repository again.
           CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
+          CRONJOB_ORG_API_KEY: ${{ secrets.CRONJOB_ORG_API_KEY }}
+          CRON_JOB_API_KEY: ${{ secrets.CRON_JOB_API_KEY }}
+          CRONJOB_KEY: ${{ secrets.CRONJOB_KEY }}
+          GH_DISPATCH_PAT: ${{ secrets.GH_DISPATCH_PAT }}
           GH_MONITOR_PAT: ${{ secrets.GH_MONITOR_PAT }}
+          DISPATCH_PAT: ${{ secrets.DISPATCH_PAT }}
+          GH_PAT: ${{ secrets.GH_PAT }}
         run: |
           set -euo pipefail
           if [ "${{ inputs.mode || 'sync' }}" = "verify_only" ] || [ "${{ inputs.confirm }}" = "VERIFY_CRONJOB_ORG" ]; then
