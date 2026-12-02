@@ -99,27 +99,27 @@ def run_watchdog(dry_run: bool = False) -> int:
 
 def other_links_running(current_run_id: str = "") -> list[int]:
     """Heartbeat links already alive or queued — used to avoid double chains."""
+    result = subprocess.run(
+        ["gh", "run", "list", "--workflow", WORKFLOW,
+         "--json", "databaseId,status", "--limit", "20"],
+        capture_output=True, text=True,
+    )
+    if result.returncode != 0:
+        _say(f"could not list heartbeat runs ({result.stderr.strip()[:120]}); assuming none")
+        return []
+    try:
+        runs = json.loads(result.stdout or "[]")
+    except json.JSONDecodeError:
+        return []
     found: list[int] = []
-    for status in ("in_progress", "queued"):
-        result = subprocess.run(
-            ["gh", "run", "list", "--workflow", WORKFLOW, "--status", status,
-             "--json", "databaseId", "--limit", "20"],
-            capture_output=True, text=True,
-        )
-        if result.returncode != 0:
-            _say(f"could not list {status} heartbeat runs "
-                 f"({result.stderr.strip()[:120]}); assuming none")
+    for run in runs if isinstance(runs, list) else []:
+        if str(run.get("status")) not in {"in_progress", "queued"}:
             continue
-        try:
-            runs = json.loads(result.stdout or "[]")
-        except json.JSONDecodeError:
+        run_id = str(run.get("databaseId"))
+        if run_id == str(current_run_id) or not run_id.isdigit():
             continue
-        for run in runs:
-            run_id = str(run.get("databaseId"))
-            if run_id == str(current_run_id):
-                continue
-            if run_id.isdigit() and int(run_id) not in found:
-                found.append(int(run_id))
+        if int(run_id) not in found:
+            found.append(int(run_id))
     return found
 
 
