@@ -1,0 +1,74 @@
+name: BLOCKVILLE — Delete duplicate YouTube uploads
+
+# Cleans the channel when two runs published the same episode. The runtime fix
+# ("Re-sync the ledger before deciding") stops new duplicates; this removes the
+# ones already online. Dry-run by default: it prints the plan and deletes nothing.
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type DEDUP_YOUTUBE to confirm you are touching the live channel'
+        required: true
+        default: ''
+      apply:
+        description: 'false = only print the plan, true = delete the duplicates'
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blockville-dedup-youtube
+  cancel-in-progress: false
+
+jobs:
+  dedup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Validate the confirmation
+        shell: bash
+        env:
+          CONFIRM: ${{ github.event.inputs.confirm }}
+        run: |
+          set -euo pipefail
+          if [ "$CONFIRM" != "DEDUP_YOUTUBE" ]; then
+            echo "::error::confirm must be DEDUP_YOUTUBE (got '$CONFIRM')"
+            exit 1
+          fi
+
+      - name: Checkout the ledger
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install the YouTube client
+        run: pip install --quiet google-api-python-client google-auth google-auth-oauthlib
+
+      - name: Inspect the channel
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          APPLY: ${{ github.event.inputs.apply }}
+        run: |
+          set -euo pipefail
+          for name in YOUTUBE_CLIENT_ID YOUTUBE_CLIENT_SECRET YOUTUBE_REFRESH_TOKEN; do
+            if [ -z "${!name}" ]; then
+              echo "::error::$name is not configured"
+              exit 1
+            fi
+          done
+          if [ "$APPLY" = "true" ]; then
+            python3 blockville_dedup_youtube.py --apply
+          else
+            python3 blockville_dedup_youtube.py
+          fi
