@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-02T10:19:05.951922+00:00",
+  "synced_at_utc": "2026-12-02T14:09:05.649552+00:00",
   "provider": "cron-job.org",
   "github_trigger_mode": "workflow_dispatch",
   "repository": "wailbouaicda2525-commits/blockville-3d-autopilot",
@@ -10,25 +10,28 @@
   "secrets_persisted_in_receipt": false,
   "jobs": [
     {
-      "job_id": 8991682,
-      "action": "update",
       "title": "Blockville • TikTok 4-5h trigger",
-      "workflow": "blockville_tiktok_4h.yml",
+      "present": true,
+      "job_id": 8991682,
       "enabled": true,
-      "schedule_utc": "hours=[-1] minutes=[2, 17, 32, 47]",
-      "next_execution": 1796207520,
-      "last_status": 1
+      "next_execution": 1796221020,
+      "last_execution": 1796220138,
+      "last_status": 1,
+      "latest_http_status": 204,
+      "latest_planned": 1796220120
     },
     {
-      "job_id": 8991683,
-      "action": "update",
       "title": "Blockville • YouTube Shorts 4-5h trigger",
-      "workflow": "blockville_youtube_4h.yml",
+      "present": true,
+      "job_id": 8991683,
       "enabled": true,
-      "schedule_utc": "hours=[-1] minutes=[5, 20, 35, 50]",
-      "next_execution": 1796206800,
-      "last_status": 0
+      "next_execution": 1796221200,
+      "last_execution": 1796220330,
+      "last_status": 1,
+      "latest_http_status": 204,
+      "latest_planned": 1796220300
     }
   ],
+  "mode": "verify_only",
   "status": "ok"
 }
