@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-02:stream-20261202T1150:ep11_grocery_surge",
-  "episode_id": "ep11_grocery_surge",
+  "content_key": "2026-12-02:stream-20261202T1650:ep12_speed_walk",
+  "episode_id": "ep12_speed_walk",
   "season": 1,
-  "episode": 11,
+  "episode": 12,
   "date": "2026-12-02",
-  "slot": "stream-20261202T1150",
+  "slot": "stream-20261202T1650",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "PasL82perkQ",
-      "url": "https://www.youtube.com/shorts/PasL82perkQ",
+      "video_id": "VJq7tzkymKY",
+      "url": "https://www.youtube.com/shorts/VJq7tzkymKY",
       "playlist_id": "PLJNK62xzYtVQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "7ddff6bb92631c16fcc137c835f1f9ff3f42a1d754fd5c9b804234bc2b98dd52",
+  "miniature_sha256": "f1f5249632897159530279b837b19db642ea393b482ec2113cbf781dde7977de",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,38 +24,38 @@
       1080,
       1920
     ],
-    "layout_hash": "0000000f003f0fff7fff7fff0fff0fff0e3f0e3f061f000f03ff01e000000000",
-    "luminance_hash": "0000001f002f0fff7fff7fff0fff0e3f263f063f0607400707ff03e100000000",
-    "difference_hash": "33cdedc0e620a706258e08b7a3b22398279c8316a2b86e80a376c2b2f399f39c",
-    "colour_grid": "19444b1b41482240481b41471f3f461c5560266a7c216f823a1e2a2b1a226127345f2b33612e355c4d583a908d25ab9949272e40292b9f584e9e745aac775a9b8f816cb2a342c3a6617459629f7484ae7e8aba8b93b680a0b67f90ba8749c9af5f4c44596a56858d6e89a87982ac7a7caf8367bc8a3ebfae682b3a632937ae6563b75f53ab423f93816b739c8c4ab3c3602e42563338a8666ab63d4aae162ea77e858ca0927eab974f1c3257222da55863b23f50b3243fa15a70a6677c907d7ea0334f8e2a448431478a32488e304787384f96445b8d6a73502232411e2c60464a6d826c6f826d68686a645e6961676a291f2b100e1824242827403729453e404a4f42424d41484f191a25080c160c0f190d0e180d111b20242d24242e232630"
+    "layout_hash": "0000000007fd0fff0fff0fff0fff0fff1fff1fff3fff0ff907e0000000000000",
+    "luminance_hash": "f00008000e780fff0e7f0fff0fff2fff6c710ffd7fff0ff107e0067f00000000",
+    "difference_hash": "7e530c6fc68d2754255ce6e126e7271a2618249a3c62269ae2b8679c6794f794",
+    "colour_grid": "13716c14707e1066660d5e600e605d0f5d62135e61125b62193c3d1e47522f70512e644b2f674a3c6c564e4870513977172728293a41587357616450636350726d587b5b729259911c27333a3f526a6f697768637466647669677b6868a172820a2c33133d396e9353af955e9c7f5390704dac945db59b632141412d514c70895bb47a5db47f62b48a6fb77962b788602b374a4459576a7e58a23935a7574eaa827ba52a39ac4c4d1e3f3737874549974b5d8e425f9a4a5f9e58648844926c53223131355f43577b537569607675696c7e626d583e7d4d3e141d211828264e574d804f7783567f6c575e65252b6534321d3b2c1f422e2e553b2a493227442d2d4b2e25422b334b3b172127191f29191f280b131a080e160e1319070f15161c24"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "ep11_grocery_surge",
-    "layout": "diagonal_cards",
-    "motif": "checker_blocks",
+    "episode_id": "ep12_speed_walk",
+    "layout": "split_reveal",
+    "motif": "comic_arrows",
     "composition_phase": 1,
     "phase_treatment": "left_rail",
     "primary_rgb": [
-      255,
       46,
-      91
+      255,
+      61
     ],
     "secondary_rgb": [
+      179,
       54,
-      245,
-      123
+      245
     ],
     "tint_rgb": [
+      11,
       41,
-      12,
-      11
+      21
     ],
-    "hero_zoom": 1.2,
-    "hero_x_shift": 0.18,
-    "hero_y_shift": -0.1,
-    "recipe": "diagonal_cards:checker_blocks:left_rail:h346:z120:x38:y10",
-    "id": "8f8b5ee1befaf2ee"
+    "hero_zoom": 1.29,
+    "hero_x_shift": -0.16,
+    "hero_y_shift": 0.04,
+    "recipe": "split_reveal:comic_arrows:left_rail:h124:z129:x04:y24",
+    "id": "22c3a333543a727b"
   },
   "miniature_visual_check": {
     "visual_unique": true,
@@ -63,11 +63,11 @@
     "maximum_similarity": 0.9,
     "closest_prior": {
       "episode_id": "ep08_time_bank",
-      "score": 0.820981,
-      "layout_similarity": 0.859375,
-      "luminance_similarity": 0.773438,
-      "difference_similarity": 0.578125,
-      "colour_similarity": 0.885376,
+      "score": 0.847392,
+      "layout_similarity": 0.886719,
+      "luminance_similarity": 0.832031,
+      "difference_similarity": 0.570312,
+      "colour_similarity": 0.897508,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S01E11_ep11_grocery_surge_20261202_123720/S01E11_ep11_grocery_surge_social.mp4",
+        "video": "build/youtube_4h/S01E12_ep12_speed_walk_20261202_171834/S01E12_ep12_speed_walk_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 76.23,
-        "size_bytes": 40060329,
+        "duration_seconds": 70.3,
+        "size_bytes": 33250189,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 76.23,
+            "value": 70.3,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S01E11_ep11_grocery_surge_20261202_123720/S01E11_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S01E12_ep12_speed_walk_20261202_171834/S01E12_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 161670,
+        "thumbnail_size_bytes": 153947,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 1829,
-  "duration_seconds": 76.226,
+  "frames": 1687,
+  "duration_seconds": 70.295,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 75.417,
-  "completed_at_utc": "2026-12-02T12:42:04.679220+00:00"
+  "renderer_duration_seconds": 69.5,
+  "completed_at_utc": "2026-12-02T17:22:26.499303+00:00"
 }

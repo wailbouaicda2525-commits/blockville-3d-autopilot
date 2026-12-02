@@ -1,0 +1,430 @@
+{
+ "S01EP12": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#38BDF8",
+     "end_rel": 5.0,
+     "start_rel": 2.0,
+     "style": "pill",
+     "text": "50 WORDS LEFT"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "walk",
+      "expr": "happy",
+      "float_tag": "50 WORDS",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.12,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "ding",
+      2.1
+     ]
+    ],
+    "speaker": "milo",
+    "text": "In Blockville, every morning you wake up with a glowing counter above your head: exactly fifty words for the whole day.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FF2E54",
+     "end_rel": 6.0,
+     "start_rel": 3.4,
+     "style": "shout",
+     "text": "1 WORD LEFT!!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "1 WORD",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b02",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "ring",
+      1.8
+     ],
+     [
+      "vine_boom",
+      3.5
+     ],
+     [
+      "fail",
+      4.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Once you hit zero, your voice locks completely until midnight. So at seven AM my phone rang — a robot asked about my car warranty.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FF6B35",
+     "end_rel": 5.2,
+     "start_rel": 2.8,
+     "style": "shout",
+     "text": "COOKED!"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "1 WORD",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "float_tag": "48 WORDS",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b03",
+    "location": "high_school",
+    "sfx": [
+     [
+      "sad_pop",
+      2.8
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I roasted that scammer for thirty seconds straight — then looked up. I had literally ONE single word left for the entire day!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FF3B5C",
+     "end_rel": 5.4,
+     "start_rel": 2.4,
+     "style": "shout",
+     "text": "FRAMED!!"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "22 WORDS",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "1 WORD",
+      "id": "milo",
+      "slot": "right"
+     },
+     {
+      "anim": "walk",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b04",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "siren",
+      2.2
+     ],
+     [
+      "vine_boom",
+      3.4
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Aha! Milo only has one word left! Hey Officer Brick, Milo just stole a giant diamond from Mega-Mart! Defend yourself, kid!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FF2E54",
+     "end_rel": 5.2,
+     "start_rel": 2.6,
+     "style": "shout",
+     "text": "10 YEARS?!"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "1 WORD",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b05",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "gavel",
+      0.3
+     ],
+     [
+      "gavel",
+      2.6
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Silent kids are guilty kids! Unless you prove your innocence right now with ONE word, you get ten years in county jail!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#00F5D4",
+     "end_rel": 4.8,
+     "start_rel": 2.2,
+     "style": "shout",
+     "text": "BIG BRAIN!"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.12,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "comic_pow",
+      0.5
+     ],
+     [
+      "ding",
+      2.4
+     ]
+    ],
+    "speaker": "milo",
+    "text": "My heart stopped. One single word to beat a whole courtroom? Then Professor Gizmo flashed me a secret signal from row two!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 5.4,
+     "start_rel": 3.2,
+     "style": "pill",
+     "text": "\"CAMERAS!\""
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "0 WORDS",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b07",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "riser",
+      1.8
+     ],
+     [
+      "vine_boom",
+      3.3
+     ],
+     [
+      "ding",
+      3.9
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I stared straight at Karen, pointed up at the Mega-Mart ceiling, and dropped my final word of the day: CAMERAS!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#22C55E",
+     "end_rel": 5.0,
+     "start_rel": 1.6,
+     "style": "shout",
+     "text": "CAUGHT IN 4K!"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "angry_shake",
+      "expr": "shocked",
+      "id": "officer",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.4
+     ],
+     [
+      "cheer",
+      2.6
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Playing security footage in 4K right now! Look — Karen stuffed twelve free rotisserie chickens inside her own purse!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#FF6B35",
+     "end_rel": 4.8,
+     "start_rel": 2.4,
+     "style": "shout",
+     "text": "MUTED!"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "float_tag": "0 WORDS",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "happy",
+      "id": "officer",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b09",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      2.4
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Wait, I want to speak to the prison manager! Oh no — I just hit zero words too!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 6.0,
+     "start_rel": 0.6,
+     "style": "pill",
+     "text": "$100,000!"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "cool_shades",
+      "float_tag": "$100,000",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "throw_cash",
+      "expr": "happy_wink",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b10",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.8
+     ],
+     [
+      "cheer",
+      1.3
+     ],
+     [
+      "ding",
+      4.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "One single word won me a hundred-thousand-dollar reward and total peace and quiet! What would YOUR last word be? Comment it below!",
+    "vfx": "cash_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "What would your LAST 1 word of the day be? Drop it below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#funny",
+   "#fyp",
+   "#tiktokusa"
+  ],
+  "hook": "In Blockville, everyone only gets 50 words a day — and I wasted 49 of them on a scam caller.",
+  "title": "In Blockville, You Only Get 50 Words a Day..."
+ }
+}
