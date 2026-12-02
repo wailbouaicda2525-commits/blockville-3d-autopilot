@@ -1,9 +1,8 @@
 name: V30+ Sovereign Apex Engine — Daily A/B/C Watchdog, Winner-Clone & Search Sniper
 
 on:
-  schedule:
-    - cron: '35 9 * * *'
-    - cron: '35 21 * * *'
+  # No GitHub cron any more (owner, 2026-12-02): every schedule in this repo was
+  # fired by something other than GitHub. Run it by hand when you want it.
   workflow_dispatch:
     inputs:
       mode:

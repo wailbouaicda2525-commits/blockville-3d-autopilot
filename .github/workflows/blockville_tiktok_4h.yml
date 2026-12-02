@@ -4,13 +4,6 @@ name: WATCH BLOCK VILLE — TikTok Random 4–5h (Single-Frame Clean Cover)
 # after the previous one, starting at S1 EP01, each with its own clean-poster
 # cover baked as EXACTLY one frame at 0.000 s (1/30 s), thumbnailOffset = 0.
 #
-# Why an hourly cron: the exact publication minute is chosen at random inside the
-# open 4h–5h window by blockville_cadence.py, so the grid never shows a machine
-# pattern, and runs that are not due exit in a few seconds without installing
-# anything. 2026-12-01: GitHub silently dropped the previous */30 pair (zero
-# scheduled runs all day), so the wakeups are now plain hourly entries — much
-# less likely to be throttled — and a late wakeup still publishes immediately
-# through the 5h late-recovery rule.
 # ONE trigger path: cron-job.org (owned by sync_cronjob_org.py). GitHub's own
 # `schedule:` was removed on 2026-12-02 — it never fired for this workflow and a
 # second clock is exactly the thing the owner did not want.
