@@ -24,7 +24,8 @@ def test_every_job_posts_mode_live_without_forcing():
     for spec in cs.JOB_SPECS:
         body = json.loads(cs.job_body(spec))
         assert body["ref"] == "main"
-        assert body["inputs"].get("mode", "live") == "live"
+        allowed = tuple(spec.get("safe_modes") or ("live",))
+        assert body["inputs"].get("mode", "live") in (*allowed, "live")
         assert body["inputs"].get("force", "false") == "false"
 
 
@@ -55,12 +56,32 @@ def test_safe_guard_rejects_a_forcing_job():
         cs.assert_safe([{"title": "x", "workflow": "some_other.yml", "hours": [-1], "minutes": [0]}])
 
 
-def test_only_the_two_streams_are_registered():
-    assert [spec["workflow"] for spec in cs.JOB_SPECS] == [
+def test_the_streams_come_first_and_housekeeping_is_allowed():
+    assert [spec["workflow"] for spec in cs.JOB_SPECS[:2]] == [
         "blockville_tiktok_4h.yml",
         "blockville_youtube_4h.yml",
     ]
     assert all(spec["title"].startswith(cs.MANAGED_PREFIX) for spec in cs.JOB_SPECS)
+    assert {spec["workflow"] for spec in cs.JOB_SPECS[2:]} == cs.HOUSEKEEPING_WORKFLOWS
+
+
+def test_housekeeping_jobs_never_force_a_publish():
+    for spec in cs.JOB_SPECS[2:]:
+        assert (spec.get("inputs") or {}).get("force") in (None, "false")
+    cs.assert_safe()  # must not raise for the whole real list
+
+
+def test_a_housekeeping_job_cannot_smuggle_a_foreign_workflow():
+    bad = [{"title": "x", "workflow": "deploy_prod.yml", "hours": [1], "minutes": [1], "inputs": {}}]
+    with pytest.raises(RuntimeError):
+        cs.assert_safe(bad)
+
+
+def test_an_unknown_mode_is_refused():
+    bad = [{"title": "x", "workflow": "v30_apex_watchdog.yml", "hours": [1], "minutes": [1],
+            "inputs": {"mode": "retro_boost"}}]
+    with pytest.raises(RuntimeError):
+        cs.assert_safe(bad)
 
 
 def test_stale_managed_jobs_are_deleted(monkeypatch):
@@ -85,6 +106,8 @@ def test_stale_managed_jobs_are_deleted(monkeypatch):
     jobs = [
         {"jobId": 8991682, "title": "Blockville • TikTok 4-5h trigger", "enabled": True},
         {"jobId": 8991683, "title": "Blockville • YouTube Shorts 4-5h trigger", "enabled": True},
+        {"jobId": 8991684, "title": "Blockville • SEO localize (daily)", "enabled": True},
+        {"jobId": 8991685, "title": "Blockville • Apex watchdog", "enabled": True},
         {"jobId": 8991686, "title": "Blockville • Heartbeat reseed", "enabled": True},
         {"jobId": 77, "title": "Someone else job", "enabled": True},
     ]

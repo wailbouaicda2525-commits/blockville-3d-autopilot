@@ -70,7 +70,30 @@ JOB_SPECS: list[dict] = [
         "minutes": [5, 20, 35, 50],
         "inputs": dict(SAFE_INPUTS),
     },
+    {
+        # Housekeeping that used to live on a GitHub cron (now deleted): the daily
+        # SEO/localisation pass. It never publishes anything.
+        "title": "Blockville • SEO localize (daily)",
+        "workflow": "retroactive_multilang_seo.yml",
+        "hours": [9],
+        "minutes": [42],
+        "inputs": {"max_videos": "50", "force": "false"},
+    },
+    {
+        # Housekeeping: apex long-form watchdog, twice a day. Publishes nothing
+        # short-form; it only re-points long-form slots.
+        "title": "Blockville • Apex watchdog",
+        "workflow": "v30_apex_watchdog.yml",
+        "hours": [9, 21],
+        "minutes": [37],
+        "inputs": {"mode": "watchdog"},
+        "safe_modes": ["watchdog", "live"],
+    },
 ]
+
+# Workflows outside the publishing family that may still be pinged by cron-job.org.
+# They are housekeeping: they cannot upload a Short.
+HOUSEKEEPING_WORKFLOWS = {"retroactive_multilang_seo.yml", "v30_apex_watchdog.yml"}
 
 # Any cron-job.org job whose title starts with this and is not in JOB_SPECS is a
 # leftover from an older layout and gets deleted by the sync.
@@ -131,13 +154,17 @@ def job_payload(spec: dict, github_pat: str) -> dict:
 def assert_safe(specs: list[dict] | None = None) -> None:
     """Refuse to register anything that could publish without the cadence gate."""
     for spec in specs or JOB_SPECS:
-        if not spec["workflow"].startswith("blockville_"):
-            raise RuntimeError(f"unexpected workflow in cron spec: {spec['workflow']}")
+        workflow = spec["workflow"]
+        if not workflow.startswith("blockville_") and workflow not in HOUSEKEEPING_WORKFLOWS:
+            raise RuntimeError(f"unexpected workflow in cron spec: {workflow}")
         inputs = spec.get("inputs") or {}
         if inputs.get("force") not in (None, "false"):
             raise RuntimeError(f"cron job {spec['title']} must never force a publish")
-        if inputs.get("mode") not in (None, "live"):
-            raise RuntimeError(f"cron job {spec['title']} must dispatch mode=live")
+        allowed_modes = tuple(spec.get("safe_modes") or ("live",))
+        if inputs.get("mode") not in (None, *allowed_modes):
+            raise RuntimeError(
+                f"cron job {spec['title']} must dispatch one of {allowed_modes}"
+            )
 
 
 def plan_job_actions(specs: list[dict], current_jobs: list[dict]) -> list[dict]:
