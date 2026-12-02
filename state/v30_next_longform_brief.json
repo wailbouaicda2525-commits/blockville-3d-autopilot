@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-12-02T07:15:53Z",
+  "updated_utc": "2026-12-02T17:04:00Z",
   "source_short_id": "JtxFrZSDv3o",
   "source_short_title": "In Blockville, Your Credit Score Floats Over Your Head... #Shorts",
   "source_short_views": 1255,
-  "source_short_vpd": 316.5,
+  "source_short_vpd": 287.0,
   "consumed": false,
-  "wiki_or_topic_keyword": "Credit Score Visualization",
-  "expanded_angle": "Explore how visualizing credit scores as floating halos in a dystopian city reveals the psychological impact of financial status on social interaction, and examine Milo's loophole as a grassroots hack that challenges systemic inequality. We’ll interview economists, psychologists, and the creators to unpack the satire behind Blockville’s absurd monetary rules.",
-  "cold_open_12s_script": "Imagine walking down a street where everyone's credit rating glows above their heads—until yours flickers to NEGATIVE ONE MILLION. In Blockville, money isn’t just numbers; it’s a literal aura that decides your fate.",
+  "wiki_or_topic_keyword": "Social credit systems",
+  "expanded_angle": "This documentary exposes the chilling parallels between Blockville's floating score mechanic and real-world social credit pilots in China and corporate algorithmic bias. We analyze how gamified financial surveillance strips human agency, turning citizens into data points that can be instantly dehumanized by a single error.",
+  "cold_open_12s_script": "Imagine a world where your worth is literally visible to everyone. In Blockville, one bad transaction doesn't just hurt your wallet; it marks your soul with a permanent red flag that follows you forever.",
   "titles_abc": [
-    "When Credit Scores Float Over Your Head: Blockville Explained",
-    "Blockville's Credit Halo: The Dark Side of Money Visualization",
-    "Surviving a Negative One Million Credit Aura in Blockville"
+    "The Dark Reality of Social Credit Scores Explained",
+    "Why Your Credit Score Is A Prison Sentence",
+    "Blockville: The Algorithm That Replaced Justice"
   ],
-  "bridge_comment_for_short": "Want to know how Milo's loophole could save you from a floating credit nightmare? Watch the full deep‑dive here: {LONG_URL}"
+  "bridge_comment_for_short": "The full story of how Milo’s loophole exposed the terrifying truth behind these floating scores is live now at {LONG_URL}!"
 }
