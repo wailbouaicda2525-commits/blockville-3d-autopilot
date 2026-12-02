@@ -2,14 +2,14 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "earliest_utc": "2026-12-01T19:29:57.068704+00:00",
-    "last_publish_utc": "2026-12-01T15:29:57.068704+00:00",
-    "latest_utc": "2026-12-01T20:29:57.068704+00:00",
-    "now_utc": "2026-12-01T20:44:38.799071+00:00",
-    "planned_gap_hours": 5.245,
+    "earliest_utc": "2026-12-02T00:52:20.724029+00:00",
+    "last_publish_utc": "2026-12-01T20:52:20.724029+00:00",
+    "latest_utc": "2026-12-02T01:52:20.724029+00:00",
+    "now_utc": "2026-12-02T08:37:34.483436+00:00",
+    "planned_gap_hours": 11.754,
     "reason": "late recovery — the 5h ceiling already passed",
     "sleep_seconds": 0.0,
-    "target_utc": "2026-12-01T20:44:38.799071+00:00",
+    "target_utc": "2026-12-02T08:37:34.483436+00:00",
     "window_hours": [
       4.0,
       5.0
@@ -19,14 +19,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 3,
-  "episode_id": "ep03_mandatory_tip",
-  "title": "S1 EP03: 500% TIP LAW! Blockville's Crazy Cash Chaos",
-  "season_episode_label": "S1 · EP 03",
+  "ep_num": 4,
+  "episode_id": "ep04_sleep_tax",
+  "title": "S1 EP04: Sleep Tax Zombies: $50/hr Pillow Law Chaos!",
+  "season_episode_label": "S1 · EP 04",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:center:first:y32:h289:s65:z105:x30:y09:i45:t094:g62:n00",
-  "miniature_sha256": "b898a8fe26c94bad3428f86633fd78c34b05bedc7e2818c4a6a09f58315e571e",
+  "cover_recipe": "clean-poster-v2:rail:right:first:y31:h276:s73:z101:x24:y32:i58:t086:g63:n00",
+  "miniature_sha256": "cfa806a8518c811f8247ebd6d5467b5899287920d46a3bb0160070c696139479",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -34,69 +34,70 @@
       1080,
       1920
     ],
-    "layout_hash": "00000180000000003c9e7ffe3ffc0007c00fc00ff80ffc1ffc0ffc1ffffe7ffc",
-    "luminance_hash": "000003c000000000388c7ffe0f30148fc08fc08ffc8ffc9ffc1ffc9ffffe7ffc",
-    "difference_hash": "007f80fec3ee0df01c63269b0399d655e445e866be64c644c646664709bf017f",
-    "colour_grid": "2b263e2d2b453238564243624f446044374f322a402d253c2e395e2e3d6434446c4c4768534662473f5b353b5e2f385d31405a37426e353f6b363a6238395f32385d343f6b33416c4a465f73508f6e4b87643f726e437b6743766f4d8d4b4879424b546462787769867a6079765b747c627a6a58724851764144664f456a644463643d5b653d5e663e5f5b446a464d7c5d4c7944386f4f34626531516b365d652c55664a755e5078655579524474543b68632b466b365563294b6b50796a557b775d89785d8a7557825c36555f3c56623d607a5d8a7b608c634c76644d79654e7838284339273e4a36577b5e8d7a5d8b644974674d7a6a4f7b6b496e6d496d704e77765886684d796246706e517e7b5d8c8964878b637d7e5d8b6d517d563d66"
+    "layout_hash": "0000000000000004fffeffff7fff001fc01fe01ff83ff01f801fc0fc1ff81ff8",
+    "luminance_hash": "000000c04c00500ad09e7ffe3effd91fc11fc11ff93ff83f003fc7fc1ff81ff8",
+    "difference_hash": "007f187f47af594d5acb252b076f4cc3e0cbdc8d4c8d4c8c4c9d531f037f017f",
+    "colour_grid": "2c264d3030582d39663e406b51456b473b5b362f502d274a3b49883c52923a52924e4e7e564e784d4e7e364b873144803c5a823c559b39448a3f41853e407f3c4a8f4056a63852934a66736e63997e4f9e834c9f7e4d937557a0705fba4957944c61727f7691957493906c8c947290957b9d797dae4c6fad4d5a8e4f52886d4167794265763d61734c6d606192466aab685b9435378251295b773b5b64224a6a42736b5c8e635d8a7b64a06d57986c396f723661672c57764d857d62a07a639c795c9c745a975d43763a254c3d274f70548d7f63a17f63a0634a855b457e513a6c422a54452d586f548d775c98705690634883644b856c4f887753827a5585765994684e88523c72573c76634882725792825e81815f877257926147804b3369"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep03_mandatory_tip",
+    "episode_id": "ep04_sleep_tax",
     "season_num": 1,
-    "ep_num": 3,
-    "label": "S1 · EP 03",
+    "ep_num": 4,
+    "label": "S1 · EP 04",
     "nonce": 0,
-    "structure": "ghost",
-    "align": "center",
+    "structure": "rail",
+    "align": "right",
     "accent_line": "first",
-    "anchor_y": 0.3206,
-    "hue": 289,
+    "anchor_y": 0.3103,
+    "hue": 276,
     "accent_rgb": [
-      224,
-      89,
+      181,
+      69,
       255
     ],
     "glow_rgb": [
-      241,
-      56,
-      245
+      164,
+      31,
+      204
     ],
     "tint_rgb": [
-      37,
-      12,
-      48
+      32,
+      10,
+      56
     ],
-    "hero_zoom": 1.053,
-    "hero_x_bias": 0.1025,
-    "hero_y_bias": -0.11,
-    "frame_inset": 45,
-    "type_scale": 0.9432,
-    "grade_strength": 0.6165,
-    "tilt": 6.78,
+    "hero_zoom": 1.0066,
+    "hero_x_bias": 0.0388,
+    "hero_y_bias": 0.1162,
+    "frame_inset": 58,
+    "type_scale": 0.8647,
+    "grade_strength": 0.6284,
+    "tilt": -5.69,
     "decoration": [
-      "grain"
+      "brackets",
+      "streak"
     ],
-    "recipe": "clean-poster-v2:ghost:center:first:y32:h289:s65:z105:x30:y09:i45:t094:g62:n00",
-    "id": "49a8e1caa6db5c16"
+    "recipe": "clean-poster-v2:rail:right:first:y31:h276:s73:z101:x24:y32:i58:t086:g63:n00",
+    "id": "4a438b9fed7aac1c"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep02_gravity_tax",
-      "score": 0.642852,
-      "layout_similarity": 0.5625,
-      "luminance_similarity": 0.566406,
-      "difference_similarity": 0.652344,
-      "colour_similarity": 0.915822,
+      "episode_id": "ep03_mandatory_tip",
+      "score": 0.809008,
+      "layout_similarity": 0.820312,
+      "luminance_similarity": 0.730469,
+      "difference_similarity": 0.632812,
+      "colour_similarity": 0.938399,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.643,
-    "closest_prior_episode": "ep02_gravity_tax",
+    "closest_prior_score": 0.809,
+    "closest_prior_episode": "ep03_mandatory_tip",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -105,15 +106,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 81.167,
-  "video_path": "build/tiktok_4h/S01E03_ep03_mandatory_tip_20261201_204532/S01E03_ep03_mandatory_tip_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E03_ep03_mandatory_tip_20261201_204532/S01E03_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e03_ep03_mandatory_tip.jpg",
+  "duration_seconds": 77.533,
+  "video_path": "build/tiktok_4h/S01E04_ep04_sleep_tax_20261202_083840/S01E04_ep04_sleep_tax_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E04_ep04_sleep_tax_20261202_083840/S01E04_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e04_ep04_sleep_tax.jpg",
   "status": "sent",
-  "buffer_post_id": "6b0f33180a0698b02eadc397",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7714440936041762087",
-  "published_at_utc": "2026-12-01T20:52:20.724029+00:00",
-  "planned_gap_hours": 5.245,
+  "buffer_post_id": "6b0fda44841a104dfb312238",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7714624748784749863",
+  "published_at_utc": "2026-12-02T08:45:36.608197+00:00",
+  "planned_gap_hours": 11.754,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7714624748784749863",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -121,30 +123,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 81.13,
-    "duration_after_seconds": 81.17
+    "duration_before_seconds": 77.5,
+    "duration_after_seconds": 77.53
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.0043,
-    "live_frame_delta": 0.28831,
+    "first_frame_delta": 0.00417,
+    "live_frame_delta": 0.31196,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 81.17
+    "duration_seconds": 77.53
   },
   "cover_audit": {
-    "episodes": 2,
-    "unique_covers": 2,
-    "unique_recipes": 2,
+    "episodes": 3,
+    "unique_covers": 3,
+    "unique_recipes": 3,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2435,
+  "frames": 2326,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -153,12 +155,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E03_ep03_mandatory_tip_20261201_204532/S01E03_ep03_mandatory_tip_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E04_ep04_sleep_tax_20261202_083840/S01E04_ep04_sleep_tax_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 81.17,
-        "size_bytes": 43176238,
+        "duration_seconds": 77.53,
+        "size_bytes": 42696002,
         "checks": {
           "width": {
             "value": 1080,
@@ -177,7 +179,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 81.17,
+            "value": 77.53,
             "expected": 3.0
           }
         },
@@ -186,16 +188,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E03_ep03_mandatory_tip_20261201_204532/S01E03_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E04_ep04_sleep_tax_20261202_083840/S01E04_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 412113,
+        "cover_size_bytes": 216029,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 252,
+        "caption_chars": 225,
         "problems": [],
         "ok": true
       },
@@ -203,7 +205,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 81.133,
-  "next_episode": "S1 EP04",
-  "completed_at_utc": "2026-12-01T20:52:20.725009+00:00"
+  "renderer_duration_seconds": 77.5,
+  "next_episode": "S1 EP05",
+  "completed_at_utc": "2026-12-02T08:45:36.609385+00:00"
 }
