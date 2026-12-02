@@ -61,6 +61,7 @@ from blockville_tiktok_episode import (
 from renderer_v1 import capture_clean_vertical_shot, render_episode
 from run_daily_blockville import _build_next_episode_teaser, send_telegram
 from blockville_social_policy import assert_episode_not_published
+from blockville_variety import assign as assign_variety
 from seasons_engine_v1 import advance_season_progress, get_next_season_episode
 from story_director_v1 import generate_season_short
 
@@ -282,9 +283,11 @@ def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
     ep_dir = work / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_{stamp}"
     ep_dir.mkdir(parents=True, exist_ok=True)
 
+    variety = assign_variety(f"S{season['season_num']}EP{slot['ep_num']:02d}")
+    print(f"[VARIETY] {episode_id}: {variety['voice_name']} + {variety['template_name']}", flush=True)
     timeline_path, audio_path, timeline = build_episode_audio(
         episode, str(ep_dir), fps=fps, aspect="9:16",
-        min_dur=SHARED_MIN_SECONDS, max_dur=SHARED_MAX_SECONDS,
+        min_dur=SHARED_MIN_SECONDS, max_dur=SHARED_MAX_SECONDS, variety=variety,
     )
     video = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_tiktok.mp4"
     raw_cover = ep_dir / "raw_cover.jpg"

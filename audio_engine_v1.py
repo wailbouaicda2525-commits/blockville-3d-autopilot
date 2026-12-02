@@ -24,9 +24,10 @@ CHAR_VOICES = {
 }
 
 
-async def _synth_beat(idx, beat, out_dir, rate_override=None):
+async def _synth_beat(idx, beat, out_dir, rate_override=None, voice_map=None):
     spk = beat.get("speaker", "milo")
-    voice, rate, pitch = CHAR_VOICES.get(spk, CHAR_VOICES["milo"])
+    cast = voice_map or CHAR_VOICES
+    voice, rate, pitch = cast.get(spk) or CHAR_VOICES.get(spk, CHAR_VOICES["milo"])
     if rate_override:
         rate = rate_override
     mp3_path = os.path.join(out_dir, f"beat_{idx:02d}_{beat['id']}.mp3")
@@ -182,21 +183,37 @@ def make_bgm(total_dur, style="pizzicato"):
     return bgm
 
 
-async def _synthesize_all(episode, out_dir, rate_override=None, concurrency=6):
+async def _synthesize_all(episode, out_dir, rate_override=None, concurrency=6, voice_map=None):
     sem = asyncio.Semaphore(max(1, int(concurrency)))
     async def _guarded(i, b):
         async with sem:
-            return await _synth_beat(i, b, out_dir, rate_override)
+            return await _synth_beat(i, b, out_dir, rate_override, voice_map)
     tasks = [_guarded(i, b) for i, b in enumerate(episode["beats"])]
     res = await asyncio.gather(*tasks)
     res.sort(key=lambda x: x[0])
     return res
 
 
-def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5, max_dur=None):
-    """Synthesizes multi-voice episode + SFX + BGM for Shorts (>62s) OR 12-15m 16:9 Long-Form Sagas."""
+def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5, max_dur=None,
+                        variety=None):
+    """Synthesizes multi-voice episode + SFX + BGM for Shorts (>62s) OR 12-15m 16:9 Long-Form Sagas.
+
+    ``variety`` (optional) is one assignment from ``blockville_variety.assign()``:
+    it swaps the cast voices and the montage template for this episode only, so
+    two episodes never sound and cut the same way.
+    """
     os.makedirs(out_dir, exist_ok=True)
-    synth_res = asyncio.run(_synthesize_all(episode, out_dir, concurrency=6))
+    voice_map = None
+    if variety:
+        from blockville_variety import TEMPLATE_BY_ID, apply_template, voice_cast
+
+        voice_map = voice_cast(str(variety.get("voice") or "")) or None
+        template = TEMPLATE_BY_ID.get(str(variety.get("template") or ""))
+        if template:
+            episode = {**episode, "beats": apply_template(episode["beats"], template)}
+            print(f"[VARIETY] {episode['episode_id']}: voice={variety.get('voice')} "
+                  f"template={variety.get('template')} ({variety.get('template_name')})", flush=True)
+    synth_res = asyncio.run(_synthesize_all(episode, out_dir, concurrency=6, voice_map=voice_map))
 
     # Measure raw duration; if under 61.5s, gracefully add cinematic beat breaths so Creator Rewards (>60s) ALWAYS qualifies!
     decoded = []
@@ -339,6 +356,8 @@ def build_episode_audio(episode, out_dir, fps=24, aspect="9:16", min_dur=62.5, m
 
     timeline = {
         "episode_id": episode["episode_id"],
+        "voice_pack": (variety or {}).get("voice"),
+        "montage_template": (variety or {}).get("template"),
         "title": episode["title"],
         "aspect": aspect,
         "world_theme": episode.get("world_theme"),
