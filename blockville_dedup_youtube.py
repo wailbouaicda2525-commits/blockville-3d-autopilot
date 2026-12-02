@@ -154,6 +154,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--apply", action="store_true", help="actually delete (default: dry-run)")
     parser.add_argument("--limit", type=int, default=40, help="how many recent uploads to inspect")
     parser.add_argument("--ledger", type=Path, default=LEDGER)
+    parser.add_argument(
+        "--only",
+        action="append",
+        default=[],
+        metavar="S1EP11",
+        help="limit the cleanup to these episode keys (repeatable)",
+    )
     args = parser.parse_args(argv)
 
     ledger = json.loads(args.ledger.read_text(encoding="utf-8"))
@@ -161,6 +168,10 @@ def main(argv: list[str] | None = None) -> int:
     service = build_service()
     videos = recent_uploads(service, uploads_playlist_id(service), args.limit)
     keep, delete = plan_duplicates(videos, titles)
+    if args.only:
+        wanted = {key.upper() for key in args.only}
+        delete = [item for item in delete if item["episode"].upper() in wanted]
+        keep = [item for item in keep if item["episode"].upper() in wanted]
 
     print(f"[DEDUP] inspected {len(videos)} uploads · {len(keep)} episodes · {len(delete)} duplicate(s)")
     for item in delete:
@@ -172,7 +183,10 @@ def main(argv: list[str] | None = None) -> int:
         )
         # A notice is visible in the Actions UI *and* readable through the API,
         # which is how the owner checks the result without opening the log.
-        print(f"::notice title=DEDUP {action_word}::{item['video_id']} · {item['title']}")
+        print(
+            f"::notice title=DEDUP {action_word}::"
+            f"{item['video_id']} · {item['title']} · keeping {item['kept']}"
+        )
     print(f"::notice title=DEDUP summary::{len(delete)} duplicate(s) of {len(keep)} episodes"
           f" · {'applied' if args.apply else 'dry-run'}")
     if not delete:
