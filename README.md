@@ -116,6 +116,20 @@ so the triggers are versioned in git. Every job dispatches `mode=live,
 force=false`, which the workflow re-checks against the 4 h–5 h window.
 Setup, secrets and the run command: [`docs/cronjob-org-setup.md`](docs/cronjob-org-setup.md).
 
+## One episode, one publication, one script
+Three independent defences keep a single episode from reaching the channel twice:
+
+1. **Fresh ledger** — each stream run re-syncs `state/` to `origin/main` before planning
+   (`actions/checkout` otherwise hands a queued run the commit of the ping that queued it).
+2. **Episode identity** — `blockville_social_policy.assert_episode_not_published()` refuses to
+   render `S1 EP11` when a *published* row for `S1 EP11` already exists. The old guard compared
+   `social_slot`, which is a new timestamp on every run, so it could never match.
+3. **Script cache** — `state/blockville_story_cache.json` stores the LLM script per episode, so
+   EP11 is always the same story. Without it, two runs invented two different scripts under the
+   same episode number.
+
+Partial rows (a render that died before the upload) still resume, so a crash never freezes the stream.
+
 ## Scheduling authority
 **cron-job.org is the first and main trigger.** `sync_cronjob_org.py` +
 `.github/workflows/sync_cronjob_org.yml` own the two external jobs through the

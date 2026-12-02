@@ -31,7 +31,8 @@ from blockville_platform_specs import (
 )
 from blockville_shorts_only import assert_facebook_enabled
 from blockville_social_policy import (
-    APPROVAL, assert_unique_miniature, expected_cap, initial_history,
+    APPROVAL, assert_episode_not_published, assert_unique_miniature, expected_cap,
+    initial_history,
 )
 from blockville_tiktok_episode import (
     build_caption,
@@ -459,6 +460,13 @@ def main() -> int:
     )
 
     if pending is None:
+        # Episode identity is the only durable guard: two runs of the same
+        # 4h-5h window both plan S1 EP11 and both upload it, one of them with a
+        # freshly LLM-written script. Refuse before rendering anything.
+        preview_season, preview_slot = get_next_season_episode(history, mode="short")
+        assert_episode_not_published(
+            history, preview_season["season_num"], preview_slot["ep_num"]
+        )
         today_rows = [r for r in history.get("episodes") or [] if r.get("date") == date_key]
         if any(r.get("social_slot") == slot_name for r in today_rows):
             raise RuntimeError(f"Duplicate Watch Block Ville social slot blocked: {date_key}/{slot_name}")

@@ -10,6 +10,7 @@ from blockville_miniature_uniqueness import (
     visual_similarity,
 )
 
+PUBLISHED_STATUSES = {"sent", "published", "complete", "completed", "success", "uploaded"}
 APPROVAL = "OWNER-APPROVED-BLOCKVILLE-UNIFIED-SOCIAL-3-THEN-4-2026-12-02"
 START_DATE = dt.date(2026, 12, 2)
 
@@ -123,3 +124,47 @@ def assert_unique_miniature(
         "maximum_similarity": MAX_VISUAL_SCORE,
         "closest_prior": closest,
     }
+
+
+def published_episode(history: dict, season_num: int, ep_num: int) -> dict | None:
+    """The ledger row for this exact episode, if the stream already published it.
+
+    The slot guard (`social_slot`) is useless against a repeat: every run invents
+    a new slot name, so `stream-20261202T1150` and `stream-20261202T1235` never
+    collide even when both upload S1 EP11. Episode identity is the only stable
+    key, and on 2026-12-02 its absence put two different "S1 EP11" videos on the
+    channel.
+    """
+    for row in history.get("episodes") or []:
+        try:
+            row_season = int(row.get("season_num", 1) or 1)
+            row_ep = int(row.get("ep_num", 0) or 0)
+        except (TypeError, ValueError):
+            continue
+        if row_season != int(season_num) or row_ep != int(ep_num):
+            continue
+        # Only a *published* row blocks a retry. A staged/partial row (a render
+        # that died before the upload) must stay resumable, otherwise one crashed
+        # run would freeze the stream for good.
+        if row.get("published_at_utc") or row.get("completed_at_utc"):
+            return row
+        if str(row.get("status") or "").lower() in PUBLISHED_STATUSES:
+            return row
+    return None
+
+
+def assert_episode_not_published(history: dict, season_num: int, ep_num: int) -> None:
+    """Fail closed when the episode is already in the ledger."""
+    row = published_episode(history, season_num, ep_num)
+    if row is None:
+        return
+    stamp = (
+        row.get("published_at_utc")
+        or row.get("completed_at_utc")
+        or row.get("created_at_utc")
+        or "unknown time"
+    )
+    raise RuntimeError(
+        f"S{int(season_num)} EP{int(ep_num):02d} is already published ({stamp}) — "
+        "refusing to publish the same episode twice"
+    )
