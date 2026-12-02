@@ -1,14 +1,44 @@
 {
-  "synced_at_utc": "2026-12-02T09:38:05.755858+00:00",
+  "synced_at_utc": "2026-12-02T10:09:10.935367+00:00",
   "provider": "cron-job.org",
   "github_trigger_mode": "workflow_dispatch",
   "repository": "wailbouaicda2525-commits/blockville-3d-autopilot",
   "secrets_used": [
     "CRONJOB_API_KEY",
-    "GH_MONITOR_PAT"
+    "GH_DISPATCH_PAT"
   ],
   "secrets_persisted_in_receipt": false,
-  "jobs": [],
-  "status": "error",
-  "error": "CRONJOB_API_KEY is not configured (add it in Settings → Secrets and variables → Actions)"
+  "jobs": [
+    {
+      "job_id": 8991682,
+      "action": "create",
+      "title": "Blockville • TikTok 4-5h trigger",
+      "workflow": "blockville_tiktok_4h.yml",
+      "enabled": true,
+      "schedule_utc": "hours=[-1] minutes=[2, 17, 32, 47]",
+      "next_execution": 1796206620,
+      "last_status": 0
+    },
+    {
+      "job_id": 8991683,
+      "action": "create",
+      "title": "Blockville • YouTube Shorts 4-5h trigger",
+      "workflow": "blockville_youtube_4h.yml",
+      "enabled": true,
+      "schedule_utc": "hours=[-1] minutes=[5, 20, 35, 50]",
+      "next_execution": 1796206800,
+      "last_status": 0
+    },
+    {
+      "job_id": 8991686,
+      "action": "create",
+      "title": "Blockville • Heartbeat reseed",
+      "workflow": "blockville_reseed.yml",
+      "enabled": true,
+      "schedule_utc": "hours=[-1] minutes=[8, 38]",
+      "next_execution": 1796207880,
+      "last_status": 0
+    }
+  ],
+  "status": "ok"
 }
