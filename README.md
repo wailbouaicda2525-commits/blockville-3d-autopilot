@@ -109,6 +109,15 @@ by any workflow) can bypass it.
 5. `GEMINI_API_KEY` (optional backup)
 6. `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (optional status reports)
 
+## Publish watchdog (safety net)
+`.github/workflows/blockville_publish_watchdog.yml` runs hourly (minute 29) and
+calls `blockville_watchdog.py`: it reads both ledgers and, for any stream whose
+last published episode is older than the **5 h ceiling**, dispatches that
+stream's own workflow with `mode=live`. The stream still applies its randomized
+4 h–5 h planner, so the watchdog can unstick a starved stream but can never
+publish faster than the 4 h floor. It is a backstop for GitHub's scheduler, not
+the primary clock.
+
 ## Scheduling authority (and its one known weakness)
 
 GitHub Actions is the only publisher. Both streams are self-gating: each run asks
