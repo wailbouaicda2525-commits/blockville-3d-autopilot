@@ -229,18 +229,41 @@ def _check(resp, label: str) -> dict:
     return body
 
 
+RETRY_BUDGET_SECONDS = float(os.environ.get("CRON_RETRY_BUDGET", "240"))
+
+
 def cron_request(requests_mod, method: str, path: str, headers: dict, label: str,
                  json_body: dict | None = None) -> dict:
-    """cron-job.org API call with 429/5xx backoff so the free tier stays happy."""
+    """cron-job.org API call with 429/5xx backoff so the free tier stays happy.
+
+    The free tier answers 429 for *minutes* when the quota bursts, so the backoff
+    keeps trying inside a budget (default 4 min) instead of giving up after a few
+    seconds and losing the whole sync.
+    """
     url = f"{CRON_API}{path}"
-    for attempt in range(1, 6):
+    deadline = time.monotonic() + RETRY_BUDGET_SECONDS
+    attempt = 0
+    while True:
+        attempt += 1
         resp = requests_mod.request(method, url, headers=headers, json=json_body, timeout=30)
-        if resp.status_code in (429, 500, 502, 503, 504) and attempt < 5:
-            retry_after = float(resp.headers.get("Retry-After") or (2.5 * attempt))
-            time.sleep(max(2.0, min(20.0, retry_after)))
+        if resp.status_code in (429, 500, 502, 503, 504):
+            if time.monotonic() >= deadline:
+                break
+            try:
+                retry_after = float(resp.headers.get("Retry-After") or 0)
+            except (TypeError, ValueError):
+                retry_after = 0.0
+            wait = retry_after or min(45.0, 5.0 * attempt)
+            wait = max(3.0, min(60.0, wait))
+            print(f"[CRON SYNC] {label}: HTTP {resp.status_code}, retry {attempt} in {wait:.0f}s",
+                  flush=True)
+            time.sleep(wait)
             continue
         return _check(resp, label)
-    raise RuntimeError(f"{label} failed after retries")
+    raise RuntimeError(
+        f"{label} failed (cron-job.org rate limit / outage) after "
+        f"{int(RETRY_BUDGET_SECONDS)}s of retries"
+    )
 
 
 def list_jobs(requests_mod, headers: dict) -> list[dict]:
