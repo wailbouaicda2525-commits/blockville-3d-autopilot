@@ -109,6 +109,14 @@ by any workflow) can bypass it.
 5. `GEMINI_API_KEY` (optional backup)
 6. `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (optional status reports)
 
+## Heartbeat (the 24/7 clock)
+`.github/workflows/blockville_heartbeat.yml` + `blockville_heartbeat.py` keep one
+link alive at all times: every ~15 minutes the link re-fetches `origin/main`,
+runs `blockville_watchdog.py`, and — when it is ~5 h old — dispatches a fresh
+link. Nothing depends on GitHub's scheduler except a `41 */5 * * *` re-seed.
+Stop it with the repository variable `BLOCKVILLE_HEARTBEAT=off`.
+Details: [`docs/heartbeat.md`](docs/heartbeat.md).
+
 ## Publish watchdog (safety net)
 `.github/workflows/blockville_publish_watchdog.yml` runs hourly (minute 29) and
 calls `blockville_watchdog.py`: it reads both ledgers and, for any stream whose

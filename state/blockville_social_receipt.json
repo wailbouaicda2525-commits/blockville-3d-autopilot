@@ -1,27 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-01:bridge-night:ep07_word_limit",
-  "episode_id": "ep07_word_limit",
+  "content_key": "2026-12-02:stream-20261202T0746:ep10_parking_walk",
+  "episode_id": "ep10_parking_walk",
   "season": 1,
-  "episode": 7,
-  "date": "2026-12-01",
-  "slot": "bridge-night",
+  "episode": 10,
+  "date": "2026-12-02",
+  "slot": "stream-20261202T0746",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "Fl4Uz7IzYTs",
-      "url": "https://www.youtube.com/shorts/Fl4Uz7IzYTs",
+      "video_id": "rooDMLCf7Wk",
+      "url": "https://www.youtube.com/shorts/rooDMLCf7Wk",
       "playlist_id": "PLJNK62xzYtVQ",
-      "thumbnail_set": true
-    },
-    "facebook": {
-      "status": "sent",
-      "reel_id": "2117506992214645",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "dedb8ec2bd6c10dba3039677b678503ad94f907982434a1ba07e3cc44a478621",
+  "miniature_sha256": "82f0dde5f8b982771199dc1752cf3e51c980bb763fcb343e4058a5b5fddb43ff",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -29,64 +24,116 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000fffffffffe00fe06fe0ffe00c300c7f007f8fffcbffc07f000000000",
-    "luminance_hash": "00000000bffffffffc00fccffc0ff92fc300b3f883fcbffcbffc87e000000000",
-    "difference_hash": "6e4f8e4e92b3f6ded6aed661eeb3edb2e1be9a2c925ea36f933be2fe633d9d4b",
-    "colour_grid": "084c5c0c4b5c0c50590a4b5c0d50591862431559520e4b5b22706f506d3f3e7a4738794f3d7d4f3f8744647c2e7474308f8b38aa7a169d811d668343558250568450657c386b762ea49c4eb88b3ca28745276f82096d8e076a92176067484934a09f5db08d4e9b8858227381177378146a902d7c766969455a8889656d845c68841776961568991b639b307271735d433581873e5e863e5b762a78782d64812e58791b4247242d382e64724a4f644e53636d777b797d83757d7f3c595020263652558c993da19e57a1af75aab476acac7ca78f73924d3255495a716a4d72795e7aa2639caa60a29b5e978f518b5d2f5a3e5452314840514e577d567d7e557d5d5064444a5045444c262d33272b32292d34282d342a2d34292d34272d33292d33"
+    "layout_hash": "0000000f000f03ff0fff3fff7fff3fff2f9f079f07df03ff001f000300000000",
+    "luminance_hash": "000047ff000f09ff0fff7fff7fff4fff64070f9f039f07ef011f000f00000000",
+    "difference_hash": "fbbe65f164616486659b659c1b0e64e875e865a665e660e665846cc95dcfb9cd",
+    "colour_grid": "1566871663831665871666861865831866851c688a1c6c8e2e475b2f435c2c4c6d2b4d6a2b4b68324a64566984687a9119384b1e2c3f35495c5751465f5848636456648e9d7389a7243b4c3437426c747aa58e6aa28c6cb19569a7997981929f7a4b4da56d6cb0827fbf897dc38578c68b7dc47d6e778da04f516663637b76778a877c81887a7f877b80807e8a5f99b72c59892c5c9039648b4363844251783f50773f6fa05c91b11c2e4b212a40635053956e6896374a8d3750777f946d859e1e293d1f203066384faf6463b151549045537b7c896c7d941c28391d283c363b50504d534f454c514c5a59647558687a2032481e334d122945182e46132840213751374e683e5065171e2b161c270a0f1a0d131e0a0f1a141923202631222731"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "ep07_word_limit",
-    "layout": "asymmetric_stack",
-    "motif": "signal_bars",
-    "composition_phase": 0,
-    "phase_treatment": "open_cinema",
+    "episode_id": "ep10_parking_walk",
+    "layout": "mid_billboards",
+    "motif": "portal_frame",
+    "composition_phase": 1,
+    "phase_treatment": "left_rail",
     "primary_rgb": [
       46,
-      255,
-      174
+      152,
+      255
     ],
     "secondary_rgb": [
       245,
-      54,
-      208
+      67,
+      54
     ],
     "tint_rgb": [
       11,
-      41,
-      37
+      19,
+      41
     ],
-    "hero_zoom": 1.2,
-    "hero_x_shift": -0.16,
-    "hero_y_shift": -0.1,
-    "recipe": "asymmetric_stack:signal_bars:open_cinema:h156:z120:x04:y10",
-    "id": "eb4cf9779749c2f4"
+    "hero_zoom": 1.1,
+    "hero_x_shift": 0.13,
+    "hero_y_shift": -0.03,
+    "recipe": "mid_billboards:portal_frame:left_rail:h209:z110:x33:y17",
+    "id": "e852b8aef9184a25"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep04_sleep_tax",
-      "score": 0.730891,
-      "layout_similarity": 0.714844,
-      "luminance_similarity": 0.757812,
-      "difference_similarity": 0.550781,
-      "colour_similarity": 0.83844,
+      "episode_id": "ep09_sunlight_paywall",
+      "score": 0.814605,
+      "layout_similarity": 0.839844,
+      "luminance_similarity": 0.761719,
+      "difference_similarity": 0.617188,
+      "colour_similarity": 0.895289,
       "near_duplicate": false
     }
   },
   "miniature_unique": true,
   "miniature_visual_unique": true,
   "same_episode_crossposted": true,
+  "platform_specs": {
+    "youtube": {
+      "platform": "youtube_shorts",
+      "video": {
+        "platform": "youtube_shorts",
+        "label": "YouTube Shorts",
+        "video": "build/youtube_4h/S01E10_ep10_parking_walk_20261202_074728/S01E10_ep10_parking_walk_social.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": 24.0,
+        "duration_seconds": 74.14,
+        "size_bytes": 29715184,
+        "checks": {
+          "width": {
+            "value": 1080,
+            "expected": 1080
+          },
+          "height": {
+            "value": 1920,
+            "expected": 1920
+          },
+          "min_width": {
+            "value": 1080,
+            "expected": 1080
+          },
+          "min_height": {
+            "value": 1920,
+            "expected": 1920
+          },
+          "min_duration": {
+            "value": 74.14,
+            "expected": 60.0
+          }
+        },
+        "problems": [],
+        "ok": true
+      },
+      "thumbnail": {
+        "platform": "youtube_shorts",
+        "thumbnail": "build/youtube_4h/S01E10_ep10_parking_walk_20261202_074728/S01E10_miniature_youtube.jpg",
+        "thumbnail_width": 1280,
+        "thumbnail_height": 720,
+        "thumbnail_size_bytes": 168821,
+        "problems": [],
+        "ok": true
+      },
+      "problems": [],
+      "ok": true
+    }
+  },
+  "tiktok_owner": "blockville_tiktok_stream.py (4h cadence)",
+  "facebook_owner": "disabled by owner policy (2026-12-01)",
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2064,
-  "duration_seconds": 86.018,
+  "frames": 1779,
+  "duration_seconds": 74.135,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 85.208,
-  "completed_at_utc": "2026-12-01T10:19:10.597178+00:00"
+  "renderer_duration_seconds": 73.333,
+  "completed_at_utc": "2026-12-02T07:50:44.237757+00:00"
 }

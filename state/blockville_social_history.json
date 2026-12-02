@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 8,
+    "short_ep_index": 11,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -32,7 +32,10 @@
     "ep04_sleep_tax",
     "ep05_wifi_currency",
     "ep06_rent_auction",
-    "ep07_word_limit"
+    "ep07_word_limit",
+    "ep08_time_bank",
+    "ep09_sunlight_paywall",
+    "ep10_parking_walk"
   ],
   "episodes": [
     {
@@ -118,6 +121,243 @@
       },
       "created_at_utc": "2026-12-01T10:17:57.884751+00:00",
       "completed_at_utc": "2026-12-01T10:19:10.597178+00:00"
+    },
+    {
+      "content_key": "2026-12-01:stream-20261201T1629:ep08_time_bank",
+      "date": "2026-12-01",
+      "social_slot": "stream-20261201T1629",
+      "season_num": 1,
+      "ep_num": 8,
+      "episode_id": "ep08_time_bank",
+      "title": "S1 EP08: Chad Broke By Friday! 💸⏰",
+      "miniature_sha256": "f376c0f3f34fd230db7a27b53b94752e243df37a446d375c98684d0f4789d15b",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000707ff0fff0fff0fff0fff3fff3ff70fff0fff000303c103e000000000",
+        "luminance_hash": "800060010fff0fff0fff0fbf0fff6fff60e30feb1eff000303c107e700000000",
+        "difference_hash": "bf7a7f8c0720267127700183238f2678347803648a64253ca33060710d69ed39",
+        "colour_grid": "25648630547933426327445b313f5d2c455d2d485c314f672e445341435e6c3e706741656c416a754b6d6b67525c835d1724373826549c4e889a6872a87076a56c7ca68d6699ab772f243d4a2652a95d87b17f7fa97672a98079ba8879b9a1702e1f3648224aac5b89bd8476a46862b77c73bd8873a9826a4d345e6e3a74ae477ec15963c07c7fbd6a69b25a60a27a7b4c4465684d779f266bb23046b47583ad345ba21d47987086201d38524760805c717f625c85727a845a6883526a7e6789271b3540224c5b28615e265c56315b5f2c615a2c5a6e5c7b1f172c2f163d583458705e5c6f635e5e3d584f2c505f4f6c3921484223514e32565341505c4951472e4b472753543c621c1c2b1d1e2c1816260e0b1b14121f0f0d1c131121232130"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep08_time_bank",
+        "layout": "impact_bottom",
+        "motif": "diagonal_speed",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          235,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          152,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          36
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": 0.04,
+        "recipe": "impact_bottom:diagonal_speed:left_rail:h294:z129:x14:y24",
+        "id": "d0b8acbf16b7eccb"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep01_credit_score",
+          "score": 0.764645,
+          "layout_similarity": 0.789062,
+          "luminance_similarity": 0.703125,
+          "difference_similarity": 0.527344,
+          "colour_similarity": 0.875177,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "G0qXs3MRhjY",
+          "url": "https://www.youtube.com/shorts/G0qXs3MRhjY",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-01T16:34:53.778893+00:00",
+      "completed_at_utc": "2026-12-01T16:35:42.512739+00:00"
+    },
+    {
+      "content_key": "2026-12-01:stream-20261201T2055:ep09_sunlight_paywall",
+      "date": "2026-12-01",
+      "social_slot": "stream-20261201T2055",
+      "season_num": 1,
+      "ep_num": 9,
+      "episode_id": "ep09_sunlight_paywall",
+      "title": "S1 EP09: Sunlight Subscription Canceled? 🌧️💸",
+      "miniature_sha256": "7d444197f4aba3439721e2435668951e01f494142b3fea5d3737803ee2e751c6",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00001f8f1e071fff0fff0ff71fffffffffdf1fdf0f9f060f001f003e00000000",
+        "luminance_hash": "90040fff08073fff0f0309334fff7fdfff8f0f8f0d8f0d9f08090fff00000000",
+        "difference_hash": "df7326e366c2936485b8959c672824c426c6a6e7aee5a6c4eece4c8d7cc5f32f",
+        "colour_grid": "1a747e1d757c2676732c7069326e62286e7022767e1b7888305e50366252457c593372682865781d5b82266ead247ac43c592b5b69546e775c646b5e575d63555d6a4e6b8d327dcd3b55224c5a345f683c626b435a63435b6244555e49437eae455a244f5c2268733b636e615e69646368545968583d90b363783b738237a08a419e7f8b8e6c978f58777b8c9554a4c460714b6e7e49a68f28ad85659656769235617f8aa77098a93c4b2848552895722a9863618a4d6b87315a787c9d7286a7394325414c257567366f5761674f656848626a72906b7a932f39203a462158672d4e5a384c583952614659666e56627538432a3f4b2c4955294854284854294d592e525e454d584d1e23291b20291d1e25201e231f1d2420202624282d23272f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep09_sunlight_paywall",
+        "layout": "headline_top",
+        "motif": "split_light",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          214,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          96,
+          245
+        ],
+        "tint_rgb": [
+          28,
+          41,
+          11
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": 0.12,
+        "recipe": "headline_top:split_light:left_rail:h072:z100:x20:y32",
+        "id": "34810c33200fd416"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep08_time_bank",
+          "score": 0.778811,
+          "layout_similarity": 0.8125,
+          "luminance_similarity": 0.710938,
+          "difference_similarity": 0.539062,
+          "colour_similarity": 0.872181,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "MF5OMYTMlb8",
+          "url": "https://www.youtube.com/shorts/MF5OMYTMlb8",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-01T20:59:47.560291+00:00",
+      "completed_at_utc": "2026-12-01T21:00:39.472050+00:00"
+    },
+    {
+      "content_key": "2026-12-02:stream-20261202T0746:ep10_parking_walk",
+      "date": "2026-12-02",
+      "social_slot": "stream-20261202T0746",
+      "season_num": 1,
+      "ep_num": 10,
+      "episode_id": "ep10_parking_walk",
+      "title": "S1 EP10: Sidewalk Meter Madness: $5/Second Chaos!",
+      "miniature_sha256": "82f0dde5f8b982771199dc1752cf3e51c980bb763fcb343e4058a5b5fddb43ff",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000f000f03ff0fff3fff7fff3fff2f9f079f07df03ff001f000300000000",
+        "luminance_hash": "000047ff000f09ff0fff7fff7fff4fff64070f9f039f07ef011f000f00000000",
+        "difference_hash": "fbbe65f164616486659b659c1b0e64e875e865a665e660e665846cc95dcfb9cd",
+        "colour_grid": "1566871663831665871666861865831866851c688a1c6c8e2e475b2f435c2c4c6d2b4d6a2b4b68324a64566984687a9119384b1e2c3f35495c5751465f5848636456648e9d7389a7243b4c3437426c747aa58e6aa28c6cb19569a7997981929f7a4b4da56d6cb0827fbf897dc38578c68b7dc47d6e778da04f516663637b76778a877c81887a7f877b80807e8a5f99b72c59892c5c9039648b4363844251783f50773f6fa05c91b11c2e4b212a40635053956e6896374a8d3750777f946d859e1e293d1f203066384faf6463b151549045537b7c896c7d941c28391d283c363b50504d534f454c514c5a59647558687a2032481e334d122945182e46132840213751374e683e5065171e2b161c270a0f1a0d131e0a0f1a141923202631222731"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep10_parking_walk",
+        "layout": "mid_billboards",
+        "motif": "portal_frame",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          46,
+          152,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          67,
+          54
+        ],
+        "tint_rgb": [
+          11,
+          19,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": -0.03,
+        "recipe": "mid_billboards:portal_frame:left_rail:h209:z110:x33:y17",
+        "id": "e852b8aef9184a25"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep09_sunlight_paywall",
+          "score": 0.814605,
+          "layout_similarity": 0.839844,
+          "luminance_similarity": 0.761719,
+          "difference_similarity": 0.617188,
+          "colour_similarity": 0.895289,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "rooDMLCf7Wk",
+          "url": "https://www.youtube.com/shorts/rooDMLCf7Wk",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-02T07:49:42.838237+00:00",
+      "completed_at_utc": "2026-12-02T07:50:44.237757+00:00"
     }
   ],
   "custom_seasons": {},
