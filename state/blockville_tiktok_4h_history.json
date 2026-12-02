@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 7,
+    "short_ep_index": 8,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -24,7 +24,8 @@
     "ep03_mandatory_tip",
     "ep04_sleep_tax",
     "ep05_wifi_currency",
-    "ep06_rent_auction"
+    "ep06_rent_auction",
+    "ep07_word_limit"
   ],
   "episodes": [
     {
@@ -611,6 +612,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7714766386555276577",
       "published_at_utc": "2026-12-02T17:55:16.139751+00:00",
       "planned_gap_hours": 4.919
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 7,
+      "episode_id": "ep07_word_limit",
+      "title": "S1 EP07: TALKING IS $100 NOW! 😱 Blockville Law Satire",
+      "season_episode_label": "S1 · EP 07",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:right:last:y67:h282:s63:z105:x22:y28:i66:t100:g59:n00",
+      "miniature_sha256": "82a6fe1f79169c79089069e73e853b40ec15d1c3265a71a8943ed99388ae0299",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00001ff0fffefffefffef81f781f601ff03fffffffff80ff0038000000000000",
+        "luminance_hash": "00c03ff0ffff7ffefdded81e7c1f601fc00ffffffdbf80bf00b8000000000000",
+        "difference_hash": "407f187f0ffd013f4ec34ec30f0d77c36862991b6e9fd69b764f434f41bf40fd",
+        "colour_grid": "2f304a343a573743644d4964594d664a435839384f31304938507b415d8c435e8d525b7d565c7b4a5c82395683354e783760723b67963d6da63f6fa7406fa73e6da53b679d35597a3a685c3d6d7f3a659a344b79384c7535588c3d6da432596a335b5638677c3c608f36293938232c3a4a6e3f71aa3b6991455d78385a8e354b7f3d29393e242f414968496b98486f9767617c55578545447750446f57496d605372726a8366657b6b607e8170927562856e6083786a8b9685a09a88a4786a87564869524465524164513b606b4c7b8866998a689b6a547c493c59483b58463a574430525a38676542795e407248375a382e473b30493f344e42364b45374841354f3a30493229402d243a2f263d342b42372e44372e43342b422f263d2d233a"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep07_word_limit",
+        "season_num": 1,
+        "ep_num": 7,
+        "label": "S1 · EP 07",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "right",
+        "accent_line": "last",
+        "anchor_y": 0.6713,
+        "hue": 282,
+        "accent_rgb": [
+          207,
+          95,
+          255
+        ],
+        "glow_rgb": [
+          221,
+          62,
+          245
+        ],
+        "tint_rgb": [
+          26,
+          10,
+          37
+        ],
+        "hero_zoom": 1.0492,
+        "hero_x_bias": 0.0175,
+        "hero_y_bias": 0.0812,
+        "frame_inset": 66,
+        "type_scale": 1.0018,
+        "grade_strength": 0.5886,
+        "tilt": -3.34,
+        "decoration": [
+          "grain",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:frame:right:last:y67:h282:s63:z105:x22:y28:i66:t100:g59:n00",
+        "id": "289a3b054f3b24b4"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep01_credit_score",
+          "score": 0.7712,
+          "layout_similarity": 0.75,
+          "luminance_similarity": 0.769531,
+          "difference_similarity": 0.613281,
+          "colour_similarity": 0.906781,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.771,
+        "closest_prior_episode": "ep01_credit_score",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 74.433,
+      "video_path": "build/tiktok_4h/S01E07_ep07_word_limit_20261202_223821/S01E07_ep07_word_limit_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E07_ep07_word_limit_20261202_223821/S01E07_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e07_ep07_word_limit.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b109eca6842936700aa9d5a",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7714840797555821857",
+      "published_at_utc": "2026-12-02T22:44:06.147466+00:00",
+      "planned_gap_hours": 4.822
     }
   ],
   "custom_seasons": {},

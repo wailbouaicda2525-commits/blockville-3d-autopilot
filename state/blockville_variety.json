@@ -1,5 +1,12 @@
 {
  "assignments": {
+  "S1EP07": {
+   "episode_key": "S1EP07",
+   "template": "mt07_pingpong",
+   "template_name": "Ping Pong",
+   "voice": "vp07_ca_friendly",
+   "voice_name": "Canadian Friendly"
+  },
   "S1EP13": {
    "episode_key": "S1EP13",
    "template": "mt01_snap",
@@ -8,8 +15,8 @@
    "voice_name": "Rapid US"
   }
  },
- "last_template": "mt01_snap",
- "last_voice": "vp10_us_rapid",
+ "last_template": "mt07_pingpong",
+ "last_voice": "vp07_ca_friendly",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -28,8 +35,7 @@
   "mt03_zoom",
   "mt02_steady",
   "mt15_vault",
-  "mt18_comedy",
-  "mt07_pingpong"
+  "mt18_comedy"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -49,7 +55,6 @@
   "vp03_crisp_us",
   "vp17_us_theatrical",
   "vp08_ie_lilt",
-  "vp09_us_deep",
-  "vp07_ca_friendly"
+  "vp09_us_deep"
  ]
 }
