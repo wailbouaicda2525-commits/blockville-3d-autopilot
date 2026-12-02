@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-02T10:09:10.935367+00:00",
+  "synced_at_utc": "2026-12-02T10:19:05.951922+00:00",
   "provider": "cron-job.org",
   "github_trigger_mode": "workflow_dispatch",
   "repository": "wailbouaicda2525-commits/blockville-3d-autopilot",
@@ -11,32 +11,22 @@
   "jobs": [
     {
       "job_id": 8991682,
-      "action": "create",
+      "action": "update",
       "title": "Blockville • TikTok 4-5h trigger",
       "workflow": "blockville_tiktok_4h.yml",
       "enabled": true,
       "schedule_utc": "hours=[-1] minutes=[2, 17, 32, 47]",
-      "next_execution": 1796206620,
-      "last_status": 0
+      "next_execution": 1796207520,
+      "last_status": 1
     },
     {
       "job_id": 8991683,
-      "action": "create",
+      "action": "update",
       "title": "Blockville • YouTube Shorts 4-5h trigger",
       "workflow": "blockville_youtube_4h.yml",
       "enabled": true,
       "schedule_utc": "hours=[-1] minutes=[5, 20, 35, 50]",
       "next_execution": 1796206800,
-      "last_status": 0
-    },
-    {
-      "job_id": 8991686,
-      "action": "create",
-      "title": "Blockville • Heartbeat reseed",
-      "workflow": "blockville_reseed.yml",
-      "enabled": true,
-      "schedule_utc": "hours=[-1] minutes=[8, 38]",
-      "next_execution": 1796207880,
       "last_status": 0
     }
   ],
