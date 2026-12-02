@@ -57,3 +57,29 @@ def test_a_clean_channel_deletes_nothing():
     ]
     keep, delete = dd.plan_duplicates(videos, dd.ledger_titles(LEDGER))
     assert len(keep) == 2 and delete == []
+
+
+def test_a_clean_channel_reports_no_duplicates(capsys, monkeypatch):
+    import json as _json
+    from pathlib import Path as _Path
+
+    monkeypatch.setattr(dd, "build_service", lambda: None)
+    monkeypatch.setattr(dd, "uploads_playlist_id", lambda service: "UU123")
+    monkeypatch.setattr(
+        dd,
+        "recent_uploads",
+        lambda service, playlist_id, limit: [
+            _video(
+                "x",
+                "S1 EP11: Mega Mart’s $4,200 Milk Law Crashes Blockville! #Shorts",
+                "2026-12-02T12:42:04Z",
+            )
+        ],
+    )
+    ledger = _Path("build/t_dedup_ledger.json")
+    ledger.parent.mkdir(exist_ok=True)
+    ledger.write_text(_json.dumps(LEDGER))
+    assert dd.main(["--ledger", str(ledger)]) == 0
+    out = capsys.readouterr().out
+    assert "channel is clean" in out
+    assert "::notice title=DEDUP summary::0 duplicate(s)" in out

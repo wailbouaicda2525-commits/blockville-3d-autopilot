@@ -164,11 +164,17 @@ def main(argv: list[str] | None = None) -> int:
 
     print(f"[DEDUP] inspected {len(videos)} uploads · {len(keep)} episodes · {len(delete)} duplicate(s)")
     for item in delete:
+        action_word = "DELETE" if args.apply else "would delete"
         print(
-            f"[DEDUP] {'DELETE' if args.apply else 'would delete'} "
+            f"[DEDUP] {action_word} "
             f"{item['video_id']} · {item['title']} · published {item['published_at']} "
             f"(keeping {item['kept']})"
         )
+        # A notice is visible in the Actions UI *and* readable through the API,
+        # which is how the owner checks the result without opening the log.
+        print(f"::notice title=DEDUP {action_word}::{item['video_id']} · {item['title']}")
+    print(f"::notice title=DEDUP summary::{len(delete)} duplicate(s) of {len(keep)} episodes"
+          f" · {'applied' if args.apply else 'dry-run'}")
     if not delete:
         print("[DEDUP] channel is clean")
         return 0
