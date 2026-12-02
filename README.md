@@ -109,6 +109,13 @@ by any workflow) can bypass it.
 5. `GEMINI_API_KEY` (optional backup)
 6. `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (optional status reports)
 
+## cron-job.org triggers, owned from the repo
+`sync_cronjob_org.py` + `.github/workflows/sync_cronjob_org.yml` upsert the
+external cron jobs through the cron-job.org API (the owner's proven pattern),
+so the triggers are versioned in git. Every job dispatches `mode=live,
+force=false`, which the workflow re-checks against the 4 h–5 h window.
+Setup, secrets and the run command: [`docs/cronjob-org-setup.md`](docs/cronjob-org-setup.md).
+
 ## Heartbeat (the 24/7 clock)
 `.github/workflows/blockville_heartbeat.yml` + `blockville_heartbeat.py` keep one
 link alive at all times: every ~15 minutes the link re-fetches `origin/main`,
