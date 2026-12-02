@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 5,
+    "short_ep_index": 6,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -22,7 +22,8 @@
     "ep01_credit_score",
     "ep02_gravity_tax",
     "ep03_mandatory_tip",
-    "ep04_sleep_tax"
+    "ep04_sleep_tax",
+    "ep05_wifi_currency"
   ],
   "episodes": [
     {
@@ -407,6 +408,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7714624748784749863",
       "published_at_utc": "2026-12-02T08:45:36.608197+00:00",
       "planned_gap_hours": 11.754
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 5,
+      "episode_id": "ep05_wifi_currency",
+      "title": "S1 EP05: BLOCKVILLE BANS DOLLARS! 📶💸 Wifi Is Money Now!",
+      "season_episode_label": "S1 · EP 05",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:center:last:y37:h256:s59:z104:x19:y31:i51:t103:g41:n00",
+      "miniature_sha256": "658511c228b616607a5a5dd5a47f5b5d6a325b90df685ec762de5e0b9837b3c2",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000001c007c03cff7fff3fff1fff1fff000fc00ff81ff81f001f001f1ff81ff8",
+        "luminance_hash": "000003c00fe0100b7dff3fff0fff7fffc19fc11ff99ff81f081f001f1ff81ff8",
+        "difference_hash": "007f00fd03fd1b642ccf14b505346e446cc9f8cc8ccccccd8ecccecd015f017f",
+        "colour_grid": "29354d2a3d562d4d6b3f5977535b72494c5e343b4e2d344b27588227618e2d6b994f6d8b5b697e4e627a335e85305a872a6f7b3176a130729f316d97366e933471993377a83774a943806c70929e7480976e73897f849a7c8ea76893ba4983b22969515369667e6e87907f9d9786a37580a53f80b13a84bb3469794c6884765e907d5c917d5c9076608d5f75914184b55a6e873952845841617a4c57713d53694c5e6670816278926d77905a628f6545667a44526c354b6e4e6a76769776799a7576977676986f5e7c60445c5d445b71607e7c7b9d7f7ca2585a7b595b7c4a4c6928283e2a2a405c5b7975739674729759587a5a5a7c5d58776051696152686b65846867895a587c555175605e806e6b8d7d727f7f72796f6d8e5f5d7f484769"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep05_wifi_currency",
+        "season_num": 1,
+        "ep_num": 5,
+        "label": "S1 · EP 05",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "center",
+        "accent_line": "last",
+        "anchor_y": 0.3653,
+        "hue": 256,
+        "accent_rgb": [
+          145,
+          104,
+          255
+        ],
+        "glow_rgb": [
+          146,
+          70,
+          243
+        ],
+        "tint_rgb": [
+          22,
+          17,
+          54
+        ],
+        "hero_zoom": 1.0384,
+        "hero_x_bias": -0.0075,
+        "hero_y_bias": 0.105,
+        "frame_inset": 51,
+        "type_scale": 1.0299,
+        "grade_strength": 0.4093,
+        "tilt": 5.41,
+        "decoration": [
+          "brackets",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:rail:center:last:y37:h256:s59:z104:x19:y31:i51:t103:g41:n00",
+        "id": "dffc849c697e690a"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep04_sleep_tax",
+          "score": 0.83071,
+          "layout_similarity": 0.8125,
+          "luminance_similarity": 0.820312,
+          "difference_similarity": 0.71875,
+          "colour_similarity": 0.943396,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.831,
+        "closest_prior_episode": "ep04_sleep_tax",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S01E05_ep05_wifi_currency_20261202_125505/S01E05_ep05_wifi_currency_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E05_ep05_wifi_currency_20261202_125505/S01E05_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e05_ep05_wifi_currency.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b10169a05e4acf013c785a9",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7714691127068118311",
+      "published_at_utc": "2026-12-02T13:03:04.434856+00:00",
+      "planned_gap_hours": 4.278
     }
   ],
   "custom_seasons": {},
