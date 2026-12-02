@@ -15,9 +15,6 @@ on:
         required: false
         default: "false"
 
-permissions:
-  contents: read
-  actions: write
 
 jobs:
   localize:
@@ -44,11 +41,3 @@ jobs:
           fi
           python3 yt_multilang_seo.py $ARGS
 
-      # Backstop: if the self-chaining heartbeat ever dies, start it again from a
-      # scheduler that does fire on this repository.
-      - name: Re-seed the heartbeat chain if it is gone
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-          BLOCKVILLE_HEARTBEAT: ${{ vars.BLOCKVILLE_HEARTBEAT }}
-        run: python3 blockville_ensure_chain.py

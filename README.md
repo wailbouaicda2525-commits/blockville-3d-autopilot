@@ -116,62 +116,14 @@ so the triggers are versioned in git. Every job dispatches `mode=live,
 force=false`, which the workflow re-checks against the 4 h–5 h window.
 Setup, secrets and the run command: [`docs/cronjob-org-setup.md`](docs/cronjob-org-setup.md).
 
-## Heartbeat (the 24/7 clock)
-`.github/workflows/blockville_heartbeat.yml` + `blockville_heartbeat.py` keep one
-link alive at all times: every ~15 minutes the link re-fetches `origin/main`,
-runs `blockville_watchdog.py`, and — when it is ~5 h old — dispatches a fresh
-link. Nothing depends on GitHub's scheduler except a `41 */5 * * *` re-seed.
-Stop it with the repository variable `BLOCKVILLE_HEARTBEAT=off`.
-Details: [`docs/heartbeat.md`](docs/heartbeat.md).
+## Scheduling authority
+**cron-job.org is the first and main trigger.** `sync_cronjob_org.py` +
+`.github/workflows/sync_cronjob_org.yml` own the two external jobs through the
+cron-job.org API (they dispatch `blockville_tiktok_4h.yml` and
+`blockville_youtube_4h.yml` every 15 minutes with `mode=live, force=false`), so
+the stream workflows decide with `blockville_cadence.py` whether their 4 h–5 h
+window is open. An off-window ping renders nothing and exits in ~20 s.
 
-## Publish watchdog (safety net)
-`.github/workflows/blockville_publish_watchdog.yml` runs hourly (minute 29) and
-calls `blockville_watchdog.py`: it reads both ledgers and, for any stream whose
-last published episode is older than the **5 h ceiling**, dispatches that
-stream's own workflow with `mode=live`. The stream still applies its randomized
-4 h–5 h planner, so the watchdog can unstick a starved stream but can never
-publish faster than the 4 h floor. It is a backstop for GitHub's scheduler, not
-the primary clock.
+GitHub's own `schedule:` entries stay as a harmless backup, but they have never
+fired on this repository. Setup: [`docs/cronjob-org-setup.md`](docs/cronjob-org-setup.md).
 
-## Scheduling authority (and its one known weakness)
-
-GitHub Actions is the only publisher. Both streams are self-gating: each run asks
-`blockville_cadence.py` whether **its own** window is open, and runs that are not
-due exit in seconds without installing anything. The published minute stays
-random inside the 4 h–5 h window; a wakeup that arrives after the 5 h ceiling
-publishes immediately (late recovery) instead of silently stopping.
-
-**Measured on 2026-12-01:** GitHub silently dropped the old `*/30` cron pair —
-zero scheduled runs all day, only manual dispatches — while the daily crons fired
-with 30 min–3 h delay. That is why the two streams now use plain **hourly** crons
-(`13 * * * *` for TikTok, `17 * * * *` for YouTube, plus two extra windows each),
-and why both workflows print a `::warning::` when a stream is overdue.
-
-If GitHub starves the schedule again, the window is only ever missed until the
-next tick; nothing drifts permanently, because the ledger timestamp is the only
-input to the cadence. For a hard guarantee, point an external trigger
-(**cron-job.org** — the owner's choice — or UptimeRobot) at the two workflows. A
-15-minute heartbeat is safe: `mode=live` is re-checked inside the workflow, so a
-ping outside the 4 h–5 h window renders nothing, publishes nothing and exits in
-about 20 seconds. Full step-by-step recipe:
-[`docs/external-trigger-cron-job-org.md`](docs/external-trigger-cron-job-org.md).
-
-```bash
-# TikTok — publish only if the 4-5h window is open (recommended every 30 min)
-curl -X POST -H "Authorization: Bearer $GH_PAT" \
-  -H "Accept: application/vnd.github+json" \
-  https://api.github.com/repos/OWNER/REPO/actions/workflows/blockville_tiktok_4h.yml/dispatches \
-  -d '{"ref":"main","inputs":{"mode":"live"}}'
-
-# YouTube — same idea
-curl -X POST -H "Authorization: Bearer $GH_PAT" \
-  -H "Accept: application/vnd.github+json" \
-  https://api.github.com/repos/OWNER/REPO/actions/workflows/blockville_youtube_4h.yml/dispatches \
-  -d '{"ref":"main","inputs":{"mode":"live"}}'
-```
-
-`mode=live` honours the 4 h floor: the workflow re-runs `blockville_cadence.py`
-and a dispatch that lands too early exits without publishing (verified
-2026-12-01: a `mode=live, force=false` ping outside the window finishes in ~25 s
-with zero uploads). To publish this second, send `"force":"true"`; `mode=dry-run`
-renders and proves the spec but never uploads.
