@@ -11,12 +11,10 @@ name: WATCH BLOCK VILLE — TikTok Random 4–5h (Single-Frame Clean Cover)
 # scheduled runs all day), so the wakeups are now plain hourly entries — much
 # less likely to be throttled — and a late wakeup still publishes immediately
 # through the 5h late-recovery rule.
+# ONE trigger path: cron-job.org (owned by sync_cronjob_org.py). GitHub's own
+# `schedule:` was removed on 2026-12-02 — it never fired for this workflow and a
+# second clock is exactly the thing the owner did not want.
 on:
-  schedule:
-    # Hourly + two extra windows. The plan step makes the extra wakeups free
-    # (they exit in seconds), and a dropped wakeup is caught by the next one.
-    - cron: '13 * * * *'
-    - cron: '43 3,11,19 * * *'
   workflow_dispatch:
     inputs:
       mode:
