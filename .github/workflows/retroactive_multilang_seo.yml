@@ -1,9 +1,8 @@
 name: Global 7-Language SEO Retroactive Localization
 
 on:
-  schedule:
-    # Daily post-quota-reset catchup (09:40 UTC = 10:40 DZ) — skips already-localized videos cleanly!
-    - cron: '40 9 * * *'
+  # No GitHub cron any more (owner, 2026-12-02): every schedule in this repo was
+  # fired by something other than GitHub. Run it by hand when you want it.
   workflow_dispatch:
     inputs:
       max_videos:
