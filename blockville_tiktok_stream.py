@@ -60,6 +60,7 @@ from blockville_tiktok_episode import (
 )
 from renderer_v1 import capture_clean_vertical_shot, render_episode
 from run_daily_blockville import _build_next_episode_teaser, send_telegram
+from blockville_social_policy import assert_episode_not_published
 from seasons_engine_v1 import advance_season_progress, get_next_season_episode
 from story_director_v1 import generate_season_short
 
@@ -269,6 +270,9 @@ def render_unique_cover(
 
 def render_episode_bundle(history: dict, work: Path, fps: int = FPS) -> dict:
     season, slot = get_next_season_episode(history, mode="short")
+    # Same guard as the YouTube stream: an episode is published once. A queued
+    # run that planned the same episode must stop before rendering it.
+    assert_episode_not_published(history, season["season_num"], slot["ep_num"])
     episode = generate_season_short(season, slot)
     episode["next_ep_teaser"] = _build_next_episode_teaser(
         history, "short", season["season_num"], slot["ep_num"]

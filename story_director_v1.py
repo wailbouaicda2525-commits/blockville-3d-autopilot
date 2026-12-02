@@ -699,6 +699,46 @@ def build_tiktok_caption(ep):
 
 
 
+
+# --------------------------------------------------------------------------- #
+# Per-episode script cache
+# --------------------------------------------------------------------------- #
+# The script (title + beats) is written by an LLM, so two runs of the same
+# episode used to produce two *different* stories under the same "S1 EP11" label.
+# Caching by episode key makes one episode == one script forever, which is what
+# "the same episode" has to mean for a channel.
+STORY_CACHE_ENV = "BLOCKVILLE_STORY_CACHE"
+STORY_CACHE_DEFAULT = "state/blockville_story_cache.json"
+
+
+def story_cache_path():
+    from pathlib import Path as _Path
+
+    return _Path(os.environ.get(STORY_CACHE_ENV) or STORY_CACHE_DEFAULT)
+
+
+def load_story_cache() -> dict:
+    path = story_cache_path()
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def save_story_cache(cache: dict) -> None:
+    path = story_cache_path()
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    except OSError:
+        pass  # a read-only checkout must never break a publication
+
+
+def episode_cache_key(season_num: int, ep_num: int) -> str:
+    return f"S{int(season_num):02d}EP{int(ep_num):02d}"
+
+
 def generate_season_short(season: dict, slot: dict) -> dict:
     """
     Generates a fast-paced 65-85s 3D YouTube Short paired to Season N • EP k (1..28),
@@ -715,13 +755,23 @@ def generate_season_short(season: dict, slot: dict) -> dict:
         f"STORY: {slot['premise']}.{finale_note}"
     )
 
-    ep = None
-    if os.environ.get("GROQ_API_KEY"):
-        ep = _call_groq_story(slot["ep_slug"], rich_premise)
-    if not ep and os.environ.get("GEMINI_API_KEY"):
-        ep = _call_gemini_story(slot["ep_slug"], rich_premise)
-    if not ep:
-        ep = dict(HANDCRAFTED_VAULT[(ep_num - 1) % len(HANDCRAFTED_VAULT)])
+    cache_key = episode_cache_key(s_num, ep_num)
+    cache = load_story_cache()
+    cached = cache.get(cache_key)
+    if isinstance(cached, dict) and cached.get("beats"):
+        ep = dict(cached)
+        print(f"[STORY] reusing the cached script for {cache_key}", flush=True)
+    else:
+        ep = None
+        if os.environ.get("GROQ_API_KEY"):
+            ep = _call_groq_story(slot["ep_slug"], rich_premise)
+        if not ep and os.environ.get("GEMINI_API_KEY"):
+            ep = _call_gemini_story(slot["ep_slug"], rich_premise)
+        if not ep:
+            ep = dict(HANDCRAFTED_VAULT[(ep_num - 1) % len(HANDCRAFTED_VAULT)])
+        if isinstance(ep, dict) and ep.get("beats"):
+            cache[cache_key] = {k: ep.get(k) for k in ("title", "hash_hook", "hook", "beats", "bgm_style", "debate_question", "hashtags") if k in ep}
+            save_story_cache(cache)
 
     ep["episode_id"] = slot["ep_slug"]
     ep["season_num"] = s_num
