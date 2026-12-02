@@ -1,0 +1,57 @@
+name: WATCH BLOCK VILLE — Publish Watchdog (5h ceiling)
+
+# Safety net for GitHub's unreliable scheduler.
+#
+# On 2026-12-01 the two streams got ZERO scheduled runs, and on 2026-12-02 the
+# TikTok stream sat idle for 11.7 h (S1 EP04 wait) until a human dispatched it.
+# This watchdog reads the two ledgers and, for any stream whose last published
+# episode is older than the 5 h ceiling, dispatches that stream's own workflow
+# with mode=live. The stream keeps its randomized 4 h–5 h planner, so the
+# watchdog can only unstick a starved stream — it can never publish faster than
+# the 4 h floor.
+#
+# It is a backstop, not the primary clock: the primary trigger is the external
+# pinger described in docs/external-trigger-cron-job-org.md.
+
+on:
+  schedule:
+    # Off-minute hourly check; GitHub throttles crowded top-of-the-hour slots.
+    - cron: '29 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Report overdue streams without dispatching anything'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: blockville-publish-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout ledgers
+        uses: actions/checkout@v4
+
+      - name: Dispatch every stream that passed its 5 h ceiling
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          set -euo pipefail
+          FLAGS=""
+          if [ "$DRY_RUN" = "true" ]; then FLAGS="--dry-run"; fi
+          python3 blockville_watchdog.py $FLAGS
+
+      - name: Summarize
+        if: always()
+        run: |
+          python3 blockville_watchdog.py --dry-run | tee -a "$GITHUB_STEP_SUMMARY"
