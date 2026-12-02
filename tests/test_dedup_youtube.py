@@ -83,3 +83,28 @@ def test_a_clean_channel_reports_no_duplicates(capsys, monkeypatch):
     out = capsys.readouterr().out
     assert "channel is clean" in out
     assert "::notice title=DEDUP summary::0 duplicate(s)" in out
+
+
+def test_only_filter_targets_one_episode(capsys, monkeypatch):
+    import json as _json
+    from pathlib import Path as _Path
+
+    monkeypatch.setattr(dd, "build_service", lambda: None)
+    monkeypatch.setattr(dd, "uploads_playlist_id", lambda service: "UU123")
+    monkeypatch.setattr(
+        dd,
+        "recent_uploads",
+        lambda service, playlist_id, limit: [
+            _video("ep2a", "S1 EP02: Gravity HOA Gone Wild #Shorts", "2026-11-28T10:00:00Z"),
+            _video("ep2b", "S1 EP02: Blockville Chaos: Gravity HOA Gone Wild! #Shorts", "2026-11-29T10:00:00Z"),
+            _video("keep11", "S1 EP11: Mega Mart’s $4,200 Milk Law Crashes Blockville! #Shorts", "2026-12-02T12:42:04Z"),
+            _video("dup11", "S1 EP11: In Blockville, Every Lie Makes Your Head Bigger #Shorts", "2026-12-02T12:42:02Z"),
+        ],
+    )
+    ledger = _Path("build/t_dedup_ledger2.json")
+    ledger.parent.mkdir(exist_ok=True)
+    ledger.write_text(_json.dumps(LEDGER))
+    assert dd.main(["--ledger", str(ledger), "--only", "S1EP11"]) == 0
+    out = capsys.readouterr().out
+    assert "dup11" in out and "ep2b" not in out
+    assert "1 duplicate(s) of 1 episodes" in out

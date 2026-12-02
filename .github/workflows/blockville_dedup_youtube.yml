@@ -16,6 +16,11 @@ on:
         required: true
         type: boolean
         default: false
+      only:
+        description: 'optional episode filter, e.g. S1EP11 (empty = every duplicate)'
+        required: false
+        default: ''
+        type: string
 
 permissions:
   contents: read
@@ -59,6 +64,7 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           APPLY: ${{ github.event.inputs.apply }}
+          ONLY: ${{ github.event.inputs.only }}
         run: |
           set -euo pipefail
           for name in YOUTUBE_CLIENT_ID YOUTUBE_CLIENT_SECRET YOUTUBE_REFRESH_TOKEN; do
@@ -67,8 +73,11 @@ jobs:
               exit 1
             fi
           done
-          if [ "$APPLY" = "true" ]; then
-            python3 blockville_dedup_youtube.py --apply
-          else
-            python3 blockville_dedup_youtube.py
+          ARGS=()
+          if [ -n "${ONLY:-}" ]; then
+            ARGS+=(--only "$ONLY")
           fi
+          if [ "$APPLY" = "true" ]; then
+            ARGS+=(--apply)
+          fi
+          python3 blockville_dedup_youtube.py "${ARGS[@]}"
