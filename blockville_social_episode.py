@@ -30,6 +30,7 @@ from blockville_platform_specs import (
     SHARED_MAX_SECONDS, SHARED_MIN_SECONDS, assert_platform_media,
 )
 from blockville_shorts_only import assert_facebook_enabled
+from blockville_variety import assign as assign_variety
 from blockville_social_policy import (
     APPROVAL, assert_episode_not_published, assert_unique_miniature, expected_cap,
     initial_history,
@@ -230,9 +231,11 @@ def render_and_stage(history: dict, work: Path, platforms: tuple[str, ...]) -> d
     ep_dir = work / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_{stamp}"
     ep_dir.mkdir(parents=True, exist_ok=True)
 
+    variety = assign_variety(f"S{season['season_num']}EP{slot['ep_num']:02d}")
+    print(f"[VARIETY] {episode_id}: {variety['voice_name']} + {variety['template_name']}", flush=True)
     timeline_path, audio_path, timeline = build_episode_audio(
         episode, str(ep_dir), fps=24, aspect="9:16",
-        min_dur=SHARED_MIN_SECONDS, max_dur=SHARED_MAX_SECONDS,
+        min_dur=SHARED_MIN_SECONDS, max_dur=SHARED_MAX_SECONDS, variety=variety,
     )
     video = ep_dir / f"S{season['season_num']:02d}E{slot['ep_num']:02d}_{episode_id}_social.mp4"
     raw_cover = ep_dir / "raw_cover.jpg"

@@ -40,7 +40,7 @@ def _beat(idx: int) -> dict:
 def _fake_synthesizer(seconds: float):
     """Stand-in for the hub TTS call: every beat is ``seconds`` long."""
 
-    async def _synth(episode, out_dir, concurrency=6):  # noqa: ARG001
+    async def _synth(episode, out_dir, rate_override=None, concurrency=6, voice_map=None):  # noqa: ARG001
         import os
 
         os.makedirs(out_dir, exist_ok=True)

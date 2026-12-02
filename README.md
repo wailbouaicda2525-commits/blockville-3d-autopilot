@@ -116,6 +116,16 @@ so the triggers are versioned in git. Every job dispatches `mode=live,
 force=false`, which the workflow re-checks against the 4 h–5 h window.
 Setup, secrets and the run command: [`docs/cronjob-org-setup.md`](docs/cronjob-org-setup.md).
 
+## 20 voices + 20 montage templates
+`blockville_variety.py` ships **20 voice packs** (a complete cast each: milo, chad, mayor, officer, ceo,
+gizmo, karen, grandma) and **20 montage templates** (shot rhythm, VFX accents, badge style, pacing).
+
+They are dealt like a shuffled deck: all 20 are used once before anything repeats, a new deck never
+starts with the pack that just played, and the voice and the edit rotate independently — 400 possible
+combinations before a repeat. The assignment for an episode is stored in `state/blockville_variety.json`,
+so the same episode keeps its voice and its edit (a retry never re-rolls them), and both platforms render
+the same look for the same episode.
+
 ## One episode, one publication, one script
 Three independent defences keep a single episode from reaching the channel twice:
 
