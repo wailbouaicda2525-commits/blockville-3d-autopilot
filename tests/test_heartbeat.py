@@ -103,3 +103,15 @@ def test_watchdog_failure_does_not_break_the_chain(monkeypatch):
     monkeypatch.setattr(hb, "run_watchdog", lambda dry_run=False: 1)
     assert hb.main(["--hours", "1.0", "--interval-minutes", "15"]) == 0
     assert calls["handoff"] == 1
+
+
+def test_other_links_running_filters_status(monkeypatch):
+    payload = ('[{"databaseId": 5, "status": "in_progress"}, '
+               '{"databaseId": 6, "status": "queued"}, '
+               '{"databaseId": 7, "status": "completed"}]')
+    monkeypatch.setattr(
+        hb.subprocess, "run",
+        lambda *a, **k: type("R", (), {"returncode": 0, "stdout": payload, "stderr": ""})(),
+    )
+    assert hb.other_links_running(current_run_id="5") == [6]
+    assert hb.other_links_running() == [5, 6]

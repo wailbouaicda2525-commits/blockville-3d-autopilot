@@ -43,6 +43,22 @@ tests:
 | **Kill switch** | `BLOCKVILLE_HEARTBEAT=off` stops the running link and the next one |
 | **`--no-handoff` / `--checks N`** | bounded manual tests |
 
+## Re-seeding when the chain dies
+`blockville_ensure_chain.py` runs as the **last step** of the two workflows whose
+daily crons do fire on this repository
+(`retroactive_multilang_seo.yml` at 09:40 and `v30_apex_watchdog.yml` at
+09:35/21:35). If **no** heartbeat link is `in_progress` or `queued`, it dispatches
+one. The kill switch still wins: with `BLOCKVILLE_HEARTBEAT=off` nothing is
+re-seeded.
+
+That gives three independent layers:
+
+| Layer | Clock | Role |
+|---|---|---|
+| Stream workflow | `13 * * * *` / `17 * * * *` (+2 windows) | publish when due (rarely fires today) |
+| Heartbeat chain | self-dispatch, 5 h links, 15 min checks | the real 24/7 clock |
+| Re-seed step | daily crons of SEO/V30 workflows | resurrects a dead chain |
+
 ## Stopping it
 Set the repository variable `BLOCKVILLE_HEARTBEAT=off`
 (Settings → Secrets and variables → Actions → **Variables**). The next link
