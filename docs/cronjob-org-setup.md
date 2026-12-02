@@ -10,7 +10,6 @@ so the trigger setup is versioned in git instead of living in a browser tab.
 |---|---|---|
 | `Blockville • TikTok 4-5h trigger` | `blockville_tiktok_4h.yml` | every 15 min at `:02 :17 :32 :47` |
 | `Blockville • YouTube Shorts 4-5h trigger` | `blockville_youtube_4h.yml` | every 15 min at `:05 :20 :35 :50` |
-| `Blockville • Heartbeat reseed` | `blockville_reseed.yml` | every 30 min at `:08 :38` |
 
 Every job POSTs the same body:
 
@@ -19,7 +18,7 @@ Every job POSTs the same body:
 ```
 
 `mode=live` is re-checked **inside** the workflow with `blockville_cadence.py`, so
-a 15-minute heartbeat can never publish faster than the owner's 4 h floor — an
+a 15-minute ping can never publish faster than the owner's 4 h floor — an
 off-window ping finishes in about 20 seconds and publishes nothing. `force` is
 never sent; `assert_safe()` in the sync script refuses to register a job that
 would.
@@ -61,17 +60,3 @@ idempotent), deletes duplicate titles, verifies that exactly one *enabled* job
 exists per trigger, and writes a sanitized receipt to
 `state/cronjob_org_sync_receipt.json` — it contains no token, ever.
 
-## Failure notifications
-
-Each job is created with `onFailure: true` and `onFailureCount: 3`, so
-cron-job.org emails the owner when three dispatches in a row fail (for example an
-expired PAT).
-
-## Why three jobs and not one
-
-* the two stream triggers are the primary clock (15-minute granularity);
-* the reseed job only calls `blockville_ensure_chain.py`, which starts a heartbeat
-  link **if none is alive** — it cannot publish anything by itself.
-
-Together with the in-repo heartbeat chain this gives four independent layers, so
-no single scheduler failure can stop the streams.

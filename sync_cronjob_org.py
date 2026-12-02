@@ -13,7 +13,6 @@ cron-job.org job             dispatches                        schedule (UTC)
 ===========================  ===============================  =====================
 Blockville • TikTok …        blockville_tiktok_4h.yml          every 15 min (:02,:17,:32,:47)
 Blockville • YouTube …       blockville_youtube_4h.yml         every 15 min (:05,:20,:35,:50)
-Blockville • Heartbeat reseed  blockville_reseed.yml           every 30 min (:08,:38)
 ===========================  ===============================  =====================
 
 Every job posts the *same* safe body — ``mode=live``, ``force=false`` — so the
@@ -71,14 +70,11 @@ JOB_SPECS: list[dict] = [
         "minutes": [5, 20, 35, 50],
         "inputs": dict(SAFE_INPUTS),
     },
-    {
-        "title": "Blockville • Heartbeat reseed",
-        "workflow": "blockville_reseed.yml",
-        "hours": [-1],
-        "minutes": [8, 38],
-        "inputs": {},
-    },
 ]
+
+# Any cron-job.org job whose title starts with this and is not in JOB_SPECS is a
+# leftover from an older layout and gets deleted by the sync.
+MANAGED_PREFIX = "Blockville • "
 
 
 # --------------------------------------------------------------------------- #
@@ -230,6 +226,16 @@ def sync(requests_mod, cron_key: str, github_pat: str,
     headers = {"Authorization": f"Bearer {cron_key}", "Content-Type": "application/json"}
     current = list_jobs(requests_mod, headers)
     print(f"[CRON SYNC] provider has {len(current)} job(s) before sync", flush=True)
+
+    wanted = {spec["title"] for spec in JOB_SPECS}
+    for job in current:
+        title = str(job.get("title") or "").strip()
+        if title.startswith(MANAGED_PREFIX) and title not in wanted:
+            job_id = int(job["jobId"])
+            time.sleep(1.1)
+            cron_request(requests_mod, "DELETE", f"/jobs/{job_id}", headers,
+                         f"delete stale job {job_id}")
+            print(f"[CRON SYNC] deleted stale jobId={job_id} title={title}", flush=True)
 
     entries: list[dict] = []
     for step in plan_job_actions(JOB_SPECS, current):
