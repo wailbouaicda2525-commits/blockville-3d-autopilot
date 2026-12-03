@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 18,
+    "short_ep_index": 19,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -42,7 +42,8 @@
     "ep14_grade_stocks",
     "ep15_noise_fine",
     "ep16_luck_meter",
-    "ep17_hidden_fees"
+    "ep17_hidden_fees",
+    "ep18_vip_ropes"
   ],
   "episodes": [
     {
@@ -918,6 +919,85 @@
       },
       "created_at_utc": "2026-12-03T16:20:32.485117+00:00",
       "completed_at_utc": "2026-12-03T16:21:13.110753+00:00"
+    },
+    {
+      "content_key": "2026-12-03:stream-20261203T2035:ep18_vip_ropes",
+      "date": "2026-12-03",
+      "social_slot": "stream-20261203T2035",
+      "season_num": 1,
+      "ep_num": 18,
+      "episode_id": "ep18_vip_ropes",
+      "title": "S1 EP18: VIP Ropes: $50,000 FINE For Walking!",
+      "miniature_sha256": "4c2d1ca12880f42bba404ef402169f655f0486cac55051ced2fbc413c2e76285",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000003000000000ffe0fffffffefff8ffc0ffc0fc0cf00003c007e000000000",
+        "luminance_hash": "a2017fff000000007fc0fffefffe9ff80b80fdb0fc8ee000078007e000000000",
+        "difference_hash": "b39c5b9d4b9dbc393ffb4aabc33fc6ccc8ccecdbfed3ff4772fdf27f1f0bb739",
+        "colour_grid": "1665891764891862891964881a628718658a186289166489234a68274a6a2c48772c48792c487a2d4b7f284a6e224963143e401a3f5b163a5d12335311345a0e30560d2d4d102e4e726548a4795b90796b876a567865606957526348404736354f9ab584908eaf8e70b58763ad8971b38b6bb8784a8453361575cf3370b3867b72a7715f9e6c64896f645758623b34552257be2458b755538a9d5654a54457652e651837991e378b7689b26d82b7716294833f647845765e437f3750bd2c46ae576dc53e57c6303e872b33742834742b3a832e44ab26388839498533448842497965586f6558704146731f2c6217245b313d68313e6b3d446a5851655b52603f456a2d396727335d20253222273122273122252c2526262227312025321f242f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep18_vip_ropes",
+        "layout": "diagonal_cards",
+        "motif": "checker_blocks",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          46,
+          83,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          131,
+          54
+        ],
+        "tint_rgb": [
+          13,
+          11,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": -0.03,
+        "recipe": "diagonal_cards:checker_blocks:top_window:h229:z110:x14:y17",
+        "id": "46a71e24b36caeed"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep15_noise_fine",
+          "score": 0.786876,
+          "layout_similarity": 0.800781,
+          "luminance_similarity": 0.734375,
+          "difference_similarity": 0.546875,
+          "colour_similarity": 0.917974,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "I6jS0_Hd5hE",
+          "url": "https://www.youtube.com/shorts/I6jS0_Hd5hE",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-03T21:06:49.420880+00:00",
+      "completed_at_utc": "2026-12-03T21:07:49.025135+00:00"
     }
   ],
   "custom_seasons": {},

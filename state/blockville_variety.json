@@ -62,10 +62,17 @@
    "template_name": "Epic Finale",
    "voice": "vp15_us_mixed_b",
    "voice_name": "Mixed Cast B"
+  },
+  "S1EP18": {
+   "episode_key": "S1EP18",
+   "template": "mt13_giant",
+   "template_name": "Giant Gag",
+   "voice": "vp20_us_calm",
+   "voice_name": "Calm US"
   }
  },
- "last_template": "mt09_rapid",
- "last_voice": "vp11_us_slow",
+ "last_template": "mt13_giant",
+ "last_voice": "vp20_us_calm",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -76,8 +83,7 @@
   "mt04_slow",
   "mt10_drama",
   "mt17_storm",
-  "mt06_low",
-  "mt13_giant"
+  "mt06_low"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -89,7 +95,6 @@
   "vp04_gb_news",
   "vp02_warm_us",
   "vp06_au_lift",
-  "vp14_us_mixed_a",
-  "vp20_us_calm"
+  "vp14_us_mixed_a"
  ]
 }

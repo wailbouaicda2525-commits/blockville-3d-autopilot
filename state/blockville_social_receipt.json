@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-03:stream-20261203T1550:ep17_hidden_fees",
-  "episode_id": "ep17_hidden_fees",
+  "content_key": "2026-12-03:stream-20261203T2035:ep18_vip_ropes",
+  "episode_id": "ep18_vip_ropes",
   "season": 1,
-  "episode": 17,
+  "episode": 18,
   "date": "2026-12-03",
-  "slot": "stream-20261203T1550",
+  "slot": "stream-20261203T2035",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "ACMc_sWHNUk",
-      "url": "https://www.youtube.com/shorts/ACMc_sWHNUk",
+      "video_id": "I6jS0_Hd5hE",
+      "url": "https://www.youtube.com/shorts/I6jS0_Hd5hE",
       "playlist_id": "PLJNK62xzYtVQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "5154532c883421289fa45880bc2975a4ad1651c19a6e935f8d8846131b2ac866",
+  "miniature_sha256": "4c2d1ca12880f42bba404ef402169f655f0486cac55051ced2fbc413c2e76285",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000000000000fffffffffffffffffffffffffffffc1fc00000000000",
-    "luminance_hash": "28c50000c0028000c000fffbbffffffffeffc38ffdfffffffc1f800800000000",
-    "difference_hash": "2e72cce565e1ebd9fe25da4d99c64b996b99f0c1ccc59ecfcecdeecffcc7ffed",
-    "colour_grid": "1272791372761573741372781673741373781573731372782f684e245a49265c3f275e40265b3e225740255c482859593e693223392d15302b0f302d0f2f2d0f2d2d193534284b465070403d3c3b2b2f3d1f243e21263f24293f2c3547324f5c5979a56b64bd7066bc7971b4756cb57369bd6f69bf53689b599e7f739080818c78838f73818a72808c78748f7f6c897362b85d599a4657823b6787336278375d75355b9342749a5b51996e3e7a835a6466956046976d5b7c5b47538462678f617fad687f9f797c8d78746c877373886d795b678f57638e5a66904a5d7d4e55734938563236533144633955754a53715341563e3b4c3c3646372e3c2a2e3a2a3745344354413f4d46272c30262a3125282f25252a26252b27282e282d31272b32"
+    "layout_hash": "0000003000000000ffe0fffffffefff8ffc0ffc0fc0cf00003c007e000000000",
+    "luminance_hash": "a2017fff000000007fc0fffefffe9ff80b80fdb0fc8ee000078007e000000000",
+    "difference_hash": "b39c5b9d4b9dbc393ffb4aabc33fc6ccc8ccecdbfed3ff4772fdf27f1f0bb739",
+    "colour_grid": "1665891764891862891964881a628718658a186289166489234a68274a6a2c48772c48792c487a2d4b7f284a6e224963143e401a3f5b163a5d12335311345a0e30560d2d4d102e4e726548a4795b90796b876a567865606957526348404736354f9ab584908eaf8e70b58763ad8971b38b6bb8784a8453361575cf3370b3867b72a7715f9e6c64896f645758623b34552257be2458b755538a9d5654a54457652e651837991e378b7689b26d82b7716294833f647845765e437f3750bd2c46ae576dc53e57c6303e872b33742834742b3a832e44ab26388839498533448842497965586f6558704146731f2c6217245b313d68313e6b3d446a5851655b52603f456a2d396727335d20253222273122273122252c2526262227312025321f242f"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "ep17_hidden_fees",
-    "layout": "mid_billboards",
-    "motif": "portal_frame",
+    "episode_id": "ep18_vip_ropes",
+    "layout": "diagonal_cards",
+    "motif": "checker_blocks",
     "composition_phase": 2,
     "phase_treatment": "top_window",
     "primary_rgb": [
-      144,
-      255,
-      46
+      46,
+      83,
+      255
     ],
     "secondary_rgb": [
-      75,
-      54,
-      245
+      245,
+      131,
+      54
     ],
     "tint_rgb": [
-      18,
-      41,
-      11
+      13,
+      11,
+      41
     ],
-    "hero_zoom": 1.0,
-    "hero_x_shift": -0.16,
-    "hero_y_shift": 0.12,
-    "recipe": "mid_billboards:portal_frame:top_window:h092:z100:x04:y32",
-    "id": "79ed84ba6d3700e8"
+    "hero_zoom": 1.1,
+    "hero_x_shift": -0.06,
+    "hero_y_shift": -0.03,
+    "recipe": "diagonal_cards:checker_blocks:top_window:h229:z110:x14:y17",
+    "id": "46a71e24b36caeed"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep16_luck_meter",
-      "score": 0.799417,
-      "layout_similarity": 0.855469,
-      "luminance_similarity": 0.730469,
-      "difference_similarity": 0.519531,
-      "colour_similarity": 0.855678,
+      "episode_id": "ep15_noise_fine",
+      "score": 0.786876,
+      "layout_similarity": 0.800781,
+      "luminance_similarity": 0.734375,
+      "difference_similarity": 0.546875,
+      "colour_similarity": 0.917974,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S01E17_ep17_hidden_fees_20261203_161638/S01E17_ep17_hidden_fees_social.mp4",
+        "video": "build/youtube_4h/S01E18_ep18_vip_ropes_20261203_210152/S01E18_ep18_vip_ropes_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
         "duration_seconds": 88.79,
-        "size_bytes": 49711477,
+        "size_bytes": 37554662,
         "checks": {
           "width": {
             "value": 1080,
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S01E17_ep17_hidden_fees_20261203_161638/S01E17_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S01E18_ep18_vip_ropes_20261203_210152/S01E18_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 144627,
+        "thumbnail_size_bytes": 165727,
         "problems": [],
         "ok": true
       },
@@ -135,5 +135,5 @@
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
   "renderer_duration_seconds": 88.0,
-  "completed_at_utc": "2026-12-03T16:21:13.110753+00:00"
+  "completed_at_utc": "2026-12-03T21:07:49.025135+00:00"
 }
