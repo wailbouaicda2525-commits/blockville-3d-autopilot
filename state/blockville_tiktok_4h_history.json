@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 8,
+    "short_ep_index": 9,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -25,7 +25,8 @@
     "ep04_sleep_tax",
     "ep05_wifi_currency",
     "ep06_rent_auction",
-    "ep07_word_limit"
+    "ep07_word_limit",
+    "ep08_time_bank"
   ],
   "episodes": [
     {
@@ -713,6 +714,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7714840797555821857",
       "published_at_utc": "2026-12-02T22:44:06.147466+00:00",
       "planned_gap_hours": 4.822
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 8,
+      "episode_id": "ep08_time_bank",
+      "title": "S1 EP08: Bank Balance = Weekend Hours? Chaos!",
+      "season_episode_label": "S1 · EP 08",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:right:none:y70:h223:s72:z109:x23:y16:i70:t094:g51:n00",
+      "miniature_sha256": "825b9702adfca721ee55c6e1ecd99cfbdf147f55180a3556ddffd89ad2d6edd2",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000001ff81c0c000c0c1f077f000fe01fffffffffffff7ff81ff80ff0",
+        "luminance_hash": "000000004c000ff85ffe080e1e3f6f67409fc09ffeffffff7c3e7ff81ff80ff0",
+        "difference_hash": "007f087f4fff40ff4def46474f0d67b366c3fecf0b47271b274f54ef01bf01ff",
+        "colour_grid": "172e421b39511b4461324a62424f62364454233849192e401c577f2065901f689233627d3b627731617d1b5d831553781b6b7b17729d1778ac1a7bae1b7aac1877aa1672a315668d1e735f1a79801778a713699212668e146f9c177aad1568821a665516707120749a314b5937464e355f75217cac18769f2665781c6d96466c84616165605b5e5c6367337594217ca54b6d84224c812f4570584354614355584f634d6e83456f7f5c799461759b69769f73627d785e7979708e7b89a662779366789a7c88a68e97b57c809a6e71878a91ab8d97b36e7c9c5466885b6b8b5f6e8f5b617d5d5e746a75936574944f5f7e4959795163845b6d8f64718c6a70765d6d8e4d5e7e3848643a4a6548587656688961718f647080576888485876374762"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep08_time_bank",
+        "season_num": 1,
+        "ep_num": 8,
+        "label": "S1 · EP 08",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.6953,
+        "hue": 223,
+        "accent_rgb": [
+          72,
+          125,
+          255
+        ],
+        "glow_rgb": [
+          41,
+          68,
+          255
+        ],
+        "tint_rgb": [
+          7,
+          19,
+          37
+        ],
+        "hero_zoom": 1.0867,
+        "hero_x_bias": 0.0338,
+        "hero_y_bias": -0.0363,
+        "frame_inset": 70,
+        "type_scale": 0.9362,
+        "grade_strength": 0.5116,
+        "tilt": -5.41,
+        "decoration": [
+          "double_frame",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:rail:right:none:y70:h223:s72:z109:x23:y16:i70:t094:g51:n00",
+        "id": "a7ef1c0cff07e4d6"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep06_rent_auction",
+          "score": 0.734244,
+          "layout_similarity": 0.6875,
+          "luminance_similarity": 0.714844,
+          "difference_similarity": 0.644531,
+          "colour_similarity": 0.918096,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.734,
+        "closest_prior_episode": "ep06_rent_auction",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S01E08_ep08_time_bank_20261203_084757/S01E08_ep08_time_bank_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E08_ep08_time_bank_20261203_084757/S01E08_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e08_ep08_time_bank.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b112d81b0294ced79809329",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7714997730694761767",
+      "published_at_utc": "2026-12-03T08:53:01.824489+00:00",
+      "planned_gap_hours": 10.055
     }
   ],
   "custom_seasons": {},
