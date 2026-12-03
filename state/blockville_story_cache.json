@@ -2683,5 +2683,424 @@
   ],
   "hook": "Coughing costs five hundred dollars in Blockville!",
   "title": "Sneezing Just Cost Me A Mortgage! 😱"
+ },
+ "S01EP16": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "LUCK: -999!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "-999",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "sad_pop",
+      2.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Negative nine ninety-nine luck: fine is your house! My toaster just exploded into a pigeon!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "+500",
+      "id": "mayor",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "-999",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "gavel",
+      1.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Code violation! You are stealing positive vibes, Milo. Pay up or I seize your lucky socks!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "+100",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "siren",
+      0.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Milo, you dropped gum! It’s a hazard! I’m reporting you to the HOA for bad fortune pollution!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "fail",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I just bought a pencil! It rolled off the shelf and hit my foot! Why is this happening to me?",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "-999",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "ring",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Citizen, your luck is below zero. That is a Class A curse. Put your hands up!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "LUCK STOLEN!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "riser",
+      1.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "System update! Mayor Sterling has encrypted the town’s good luck in his private bank vault!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "I built a Luck Leech! It sucks negative vibes and converts them into pure chaotic energy!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "grandma",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "chaching",
+      1.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Sweetheart, just plug it into the Mayor’s vault. His greed is the perfect conductor for chaos!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "+500",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "chaching",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Hey, Mayor! You want my bad luck? Here, take this leech! It’s hungry for your gold!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "sad_closed",
+      "float_tag": "-999",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "+1000",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "vine_boom",
+      0.5
+     ],
+     [
+      "sad_pop",
+      2.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "NO! My luck! It’s all going to Milo! I’m a total disaster now! Help me!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "-50",
+      "id": "chad",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "+1000",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "fail",
+      1.0
+     ],
+     [
+      "cheer",
+      2.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Wait, Milo is lucky now? I dropped my phone! It flew into the fountain! This is a nightmare!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "KARMA!"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "float_tag": "-999",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "+1000",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ],
+     [
+      "cheer",
+      1.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Mayor Sterling, you are under arrest for luck hoarding. Milo, here is your refund and a pie!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Negative nine ninety-nine luck: fine is your house!",
+  "title": "Milo's Luck is -999! Mayor Steals It!"
  }
 }

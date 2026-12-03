@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 16,
+    "short_ep_index": 17,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -40,7 +40,8 @@
     "ep12_speed_walk",
     "ep13_subscription_house",
     "ep14_grade_stocks",
-    "ep15_noise_fine"
+    "ep15_noise_fine",
+    "ep16_luck_meter"
   ],
   "episodes": [
     {
@@ -758,6 +759,85 @@
       },
       "created_at_utc": "2026-12-03T06:50:05.840445+00:00",
       "completed_at_utc": "2026-12-03T06:51:26.051325+00:00"
+    },
+    {
+      "content_key": "2026-12-03:stream-20261203T1105:ep16_luck_meter",
+      "date": "2026-12-03",
+      "social_slot": "stream-20261203T1105",
+      "season_num": 1,
+      "ep_num": 16,
+      "episode_id": "ep16_luck_meter",
+      "title": "S1 EP16: Milo's Luck is -999! Mayor Steals It!",
+      "miniature_sha256": "ebd81d3ed8aa95276b14544a83e8ced7667de42fab417704ab37f236d9998d59",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000001ffc0001c003ffffffffffffffffdfffdfff87ff000000000000",
+        "luminance_hash": "000f000980819efd8001c003ffff8fffbf3fbebf8fffdebf8fff800100000000",
+        "difference_hash": "ad45c2c4d2d4c316da36ea5ce2f8c309934e930ac30ed3cee332c39af39dd39d",
+        "colour_grid": "20162421111f24122121131f2415201d2d38245c792164816121504e1c3d511f40512640433b343545362e56522a6156752d6265485f7561726552625659565b645c5563592f61417c38625d2e5462325d65305e61345b5c365750384e2e6942b15a778734597e4160755e62735f5e695558565a573aab84c53a79c42451bf667ca68c6e8f713e85976073b0735fc596ad307bc85344c86e7fb367679d3e2a948b6e81b78a79b87ca72977b62949b65a79a3626198433b8c766e888d88849181a9347ea023639f467a8e5466874150855d6d826d7b8074768832787228627e356e763f66753d6279446c695165635f5f48274c2b1231391a36391b36351a394c314f473a4c43424a181925080b160d0f180e0f190a0e191e222c242430232630"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep16_luck_meter",
+        "layout": "headline_top",
+        "motif": "split_light",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          255,
+          46,
+          205
+        ],
+        "secondary_rgb": [
+          88,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          27
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.04,
+        "recipe": "headline_top:split_light:top_window:h314:z129:x38:y24",
+        "id": "014a072020392f82"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep03_mandatory_tip",
+          "score": 0.731263,
+          "layout_similarity": 0.753906,
+          "luminance_similarity": 0.640625,
+          "difference_similarity": 0.457031,
+          "colour_similarity": 0.891081,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "xYdGeRo0Z8I",
+          "url": "https://www.youtube.com/shorts/xYdGeRo0Z8I",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-03T11:47:17.727643+00:00",
+      "completed_at_utc": "2026-12-03T11:48:12.995953+00:00"
     }
   ],
   "custom_seasons": {},
