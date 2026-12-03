@@ -27,10 +27,17 @@
    "template_name": "Comedy Beat",
    "voice": "vp09_us_deep",
    "voice_name": "Deep US"
+  },
+  "S1EP15": {
+   "episode_key": "S1EP15",
+   "template": "mt02_steady",
+   "template_name": "Steady Doc",
+   "voice": "vp17_us_theatrical",
+   "voice_name": "Theatrical US"
   }
  },
- "last_template": "mt15_vault",
- "last_voice": "vp08_ie_lilt",
+ "last_template": "mt02_steady",
+ "last_voice": "vp17_us_theatrical",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -46,8 +53,7 @@
   "mt09_rapid",
   "mt19_epic",
   "mt08_wide",
-  "mt03_zoom",
-  "mt02_steady"
+  "mt03_zoom"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -64,7 +70,6 @@
   "vp11_us_slow",
   "vp15_us_mixed_b",
   "vp01_bright_us",
-  "vp03_crisp_us",
-  "vp17_us_theatrical"
+  "vp03_crisp_us"
  ]
 }

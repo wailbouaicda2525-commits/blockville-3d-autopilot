@@ -2231,5 +2231,457 @@
   ],
   "hook": "Grade points plummet, stock market crashes, mayor loses his gold!",
   "title": "Homework Crash! Mayor's Hedge Fund Goes Down"
+ },
+ "S01EP15": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "COUGH = BANKRUPT!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "$500 FINE!",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "float_tag": "NOISE LIMIT",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "sad_pop",
+      1.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Coughing costs five hundred dollars in Blockville! Wait, what? A single sneeze just destroyed my entire savings account!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "COMMISSIONER",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "BROKE",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "gavel",
+      0.5
+     ],
+     [
+      "ding",
+      2.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Silence is golden, Milo! I am the new Noise Commissioner. Any whisper above forty decibels is a federal offense. Stay quiet or pay up!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "NO LAUGHING",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "float_tag": "SHERIFF",
+      "id": "officer",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "high_school",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ],
+     [
+      "fail",
+      1.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Officer Brick here. Your laugh exceeded legal limits. That snort? One thousand dollars. Your giggle? Two grand. Shut your mouth, citizen. Immediately.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "float_tag": "GOLD KING",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "RICH KID",
+      "id": "chad",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "DEBT",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ],
+     [
+      "riser",
+      2.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Gold loves silence, people! The mayor is thrilled. Every sneeze you suppress fills my pockets. Keep those lips sealed tight, citizens. No exceptions!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "GADGET",
+      "id": "gizmo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "float_tag": "HOPE",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Milo, panic stops! I built a Sonic Muffle 3000. It converts your screams into helium bubbles. Enjoy your free noise, you genius teenager!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 2.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "AIR IS PAID!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "BOSS",
+      "id": "ceo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "TRAPPED",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "whoosh",
+      1.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Halt! CEO Viktor has purchased the airwaves. All sound is now private property. You are fined for breathing on my patented oxygen servers!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "happy_wink",
+      "float_tag": "BOSS LADY",
+      "id": "grandma",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "float_tag": "WAIT WHAT",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Shh, sweetie. I am the quietest billionaire alive. Look, my breath is pure silence. I am legally allowed to inhale without paying a dime!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "WINNER",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "EXPOSED",
+      "id": "karen",
+      "slot": "right"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "CONFUSED",
+      "id": "officer",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ],
+     [
+      "riser",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Karen! You fined me for a hiccup! But Grandma’s silence is technically a marketing trick. Her ‘silent wealth’ is loud money! It’s a loophole!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "BANKRUPT",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "float_tag": "JAILER",
+      "id": "officer",
+      "slot": "right"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "Fired",
+      "id": "karen",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "No! The silence is mine! I can’t sell quiet air if it’s free! Get this noisy teenager out of my precious silent town immediately, Officer!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "FREE",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "GENIUS",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "RICH",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Freedom! I can scream, giggle, and dance without losing my house! The mayor is stuck in a silent cell. Karma is a beautiful sound!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "COMMENT NOW",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "SAD",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b11",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Who was the real noise maker? The mayor or the HOA boss? Drop your vote in the comments! Team Milo or Team Mayor? Let’s hear your scream!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Who deserves the fine: Milo or Karen? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts",
+   "#cartooncomedy"
+  ],
+  "hook": "Coughing costs five hundred dollars in Blockville!",
+  "title": "Sneezing Just Cost Me A Mortgage! 😱"
  }
 }

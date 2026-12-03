@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 15,
+    "short_ep_index": 16,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -39,7 +39,8 @@
     "ep11_grocery_surge",
     "ep12_speed_walk",
     "ep13_subscription_house",
-    "ep14_grade_stocks"
+    "ep14_grade_stocks",
+    "ep15_noise_fine"
   ],
   "episodes": [
     {
@@ -678,6 +679,85 @@
       },
       "created_at_utc": "2026-12-03T02:33:53.199572+00:00",
       "completed_at_utc": "2026-12-03T02:35:27.339165+00:00"
+    },
+    {
+      "content_key": "2026-12-03:stream-20261203T0635:ep15_noise_fine",
+      "date": "2026-12-03",
+      "social_slot": "stream-20261203T0635",
+      "season_num": 1,
+      "ep_num": 15,
+      "episode_id": "ep15_noise_fine",
+      "title": "S1 EP15: Sneezing Just Cost Me A Mortgage! 😱",
+      "miniature_sha256": "393bde4d5a5041ab7107ba28cb6d186ade1031a234a9a23b7ae687a49159511a",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00001ff8002000000000ffffffff7fff7ffffffffdffc00383c107e000000000",
+        "luminance_hash": "00004ff808e000000000ffffffff3fff1e3bfbffdcfbc20182c1fffe00000000",
+        "difference_hash": "8e73639f4e3d071c39870c7016ec19304b0cd924de34d9b4d2fc707d1e8ff7f7",
+        "colour_grid": "15718c18738c19758d18738e19748c18748e18738c177185235c7329647a2f70822f6e812f72842f768829657a2357620b47580e5260115a6410515c105560125e690e505d0d4b4b265972275a6e2d414c35464f344a4f3b4e4d3e565638514b369cd356a5be8c9182928272978b728988749284729593681877ca6499a09d866ba0816b888871739f7e759e7979ae72276cba4171a78f68619a68666457561b8e751c8f74559a7972909c697a847761686e63686b6d704e77724278734598904f7e8432656a275d612665672b666a276064245f62368182336c71235f64355f6960657b60667c365f691f575b2b696d2f61662d63683c626956646b5466753b626b285e6426585f1f29321f29321f293120292d1f29311e2a321d29321c262f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep15_noise_fine",
+        "layout": "impact_bottom",
+        "motif": "diagonal_speed",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          46,
+          255,
+          244
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          144
+        ],
+        "tint_rgb": [
+          11,
+          35,
+          41
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": -0.1,
+        "recipe": "impact_bottom:diagonal_speed:top_window:h176:z120:x33:y10",
+        "id": "e2f7810a809d018b"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep08_time_bank",
+          "score": 0.715009,
+          "layout_similarity": 0.722656,
+          "luminance_similarity": 0.648438,
+          "difference_similarity": 0.539062,
+          "colour_similarity": 0.843015,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "hT-zIUlLBF4",
+          "url": "https://www.youtube.com/shorts/hT-zIUlLBF4",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-03T06:50:05.840445+00:00",
+      "completed_at_utc": "2026-12-03T06:51:26.051325+00:00"
     }
   ],
   "custom_seasons": {},
