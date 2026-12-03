@@ -21,6 +21,13 @@
    "voice": "vp01_bright_us",
    "voice_name": "Bright US"
   },
+  "S1EP10": {
+   "episode_key": "S1EP10",
+   "template": "mt09_rapid",
+   "template_name": "Rapid Fire",
+   "voice": "vp11_us_slow",
+   "voice_name": "Slow Burn US"
+  },
   "S1EP13": {
    "episode_key": "S1EP13",
    "template": "mt01_snap",
@@ -57,8 +64,8 @@
    "voice_name": "Mixed Cast B"
   }
  },
- "last_template": "mt19_epic",
- "last_voice": "vp15_us_mixed_b",
+ "last_template": "mt09_rapid",
+ "last_voice": "vp11_us_slow",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -70,8 +77,7 @@
   "mt10_drama",
   "mt17_storm",
   "mt06_low",
-  "mt13_giant",
-  "mt09_rapid"
+  "mt13_giant"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -84,7 +90,6 @@
   "vp02_warm_us",
   "vp06_au_lift",
   "vp14_us_mixed_a",
-  "vp20_us_calm",
-  "vp11_us_slow"
+  "vp20_us_calm"
  ]
 }

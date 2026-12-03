@@ -2,14 +2,14 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "earliest_utc": "2026-12-03T12:53:01.824489+00:00",
-    "last_publish_utc": "2026-12-03T08:53:01.824489+00:00",
-    "latest_utc": "2026-12-03T13:53:01.824489+00:00",
-    "now_utc": "2026-12-03T13:02:29.368570+00:00",
-    "planned_gap_hours": 4.399,
+    "earliest_utc": "2026-12-03T17:14:32.538317+00:00",
+    "last_publish_utc": "2026-12-03T13:14:32.538317+00:00",
+    "latest_utc": "2026-12-03T18:14:32.538317+00:00",
+    "now_utc": "2026-12-03T17:17:24.149500+00:00",
+    "planned_gap_hours": 4.595,
     "reason": "randomized slot inside the 4h–5h window",
-    "sleep_seconds": 389.698,
-    "target_utc": "2026-12-03T13:16:59.066134+00:00",
+    "sleep_seconds": 1491.105,
+    "target_utc": "2026-12-03T17:50:15.254426+00:00",
     "window_hours": [
       4.0,
       5.0
@@ -19,14 +19,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 9,
-  "episode_id": "ep09_sunlight_paywall",
-  "title": "S1 EP09: Sunlight is $50/mo? 🌞💸 #Blockville",
-  "season_episode_label": "S1 · EP 09",
+  "ep_num": 10,
+  "episode_id": "ep10_parking_walk",
+  "title": "S1 EP10: Park Your Feet? $5/Sec! 😱 #Shorts",
+  "season_episode_label": "S1 · EP 10",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:right:none:y32:h259:s75:z107:x21:y08:i60:t104:g44:n00",
-  "miniature_sha256": "3d32f8980baded089fa2f3f399e5cc1b6fac42535e8b2e3df13151b4602eee7e",
+  "cover_recipe": "clean-poster-v2:ghost:center:first:y31:h270:s67:z107:x22:y26:i44:t089:g73:n00",
+  "miniature_sha256": "e462c6df79e12209db2cd1088a1968225c1c21f0f585943a9535867e98222cac",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -34,51 +34,52 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000001001ffc3ffc1ffc00000000f81efc1ffe7ffffcfffe7ffe1ffc",
-    "luminance_hash": "00000000000000000ffc7ffe081800004000fe3efe3ffe3ffff8fffe3ffe1ff8",
-    "difference_hash": "407f1a7f1b7d05db64d72d8b2e4f712672cef24f7b176f9f05bf01ff00ff00ff",
-    "colour_grid": "1b1f392028431f2f4d30354e3b394f2e304422283f1b213a1a365e21426e20416b2c3e5c303f5c254063183b6417355b143b51174167244a79294d7c264c7a244c782349721a3b541c3e3c3250606674967780a4717b9f707b9e6975942f434a2a424751667b586c906567856b657e666d8b546a8d2c475b273554203f6b243a71433a5d4e385342415c334b76294a6e4c4871383c733433744e315d562a544f3e684c497846496d56597b57557c58537d4d3b5d442a465a4e755f5a83575074605c8458557c56547b4c4566483c56605a815b5880545177605b8466608a6b669170688e7467806c659057547d48466d544d775f58836b6591736c98736c966b65915e5782504a73463e69544d77645e896e68946e6894645e89544d77463f69"
+    "layout_hash": "0000018000000f007ffe7ffe3c3e00070007c00fc01fc01ffe3ffffefffe3ffc",
+    "luminance_hash": "000003c0000004007ffc77fe0010400d500dd00fc01fc23ffe3ffffcfffe3ffc",
+    "difference_hash": "407d807ecbec35bf318b120b164d7f065b36ce03634b634f8f4f01bf01ff00ff",
+    "colour_grid": "25223927263e2f33503c3d5e453e5d36304829253b26223927315427355c2f3b63454063484161393a5a2a34582731543039613d3c79413f7f443f7e423e793f3e7b3c3d792e38614544646c54986850997055a06a549a7159a26d569e413f6145455463566d5d516b5d516962566b6765835b62883f4a654c395a54395c4c345636253c36233c3937613b467c384776563d64583255472853281e4a2e23503a2d594c436f4e4971584a6f492f4e412b4c28224c201d484538615e4e7b5d507b53456f3c2e4e403153352b4a241d3456477469578a64538461507f66528369558854456c4b3b57645283604f8051436f5a49776351836e5a91755f93765f896e5a90604e7f4f416b4e3e695a4977685689715d94715d936856895a49774e3e69"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep09_sunlight_paywall",
+    "episode_id": "ep10_parking_walk",
     "season_num": 1,
-    "ep_num": 9,
-    "label": "S1 · EP 09",
+    "ep_num": 10,
+    "label": "S1 · EP 10",
     "nonce": 0,
     "structure": "ghost",
-    "align": "right",
-    "accent_line": "none",
-    "anchor_y": 0.3189,
-    "hue": 259,
+    "align": "center",
+    "accent_line": "first",
+    "anchor_y": 0.3052,
+    "hue": 270,
     "accent_rgb": [
-      125,
-      64,
+      169,
+      84,
       255
     ],
     "glow_rgb": [
-      139,
-      33,
-      251
+      185,
+      53,
+      252
     ],
     "tint_rgb": [
-      13,
-      6,
-      41
+      17,
+      8,
+      34
     ],
-    "hero_zoom": 1.0717,
-    "hero_x_bias": 0.01,
-    "hero_y_bias": -0.1237,
-    "frame_inset": 60,
-    "type_scale": 1.0381,
-    "grade_strength": 0.4412,
-    "tilt": -3.28,
+    "hero_zoom": 1.0736,
+    "hero_x_bias": 0.0237,
+    "hero_y_bias": 0.065,
+    "frame_inset": 44,
+    "type_scale": 0.8858,
+    "grade_strength": 0.7347,
+    "tilt": 3.5,
     "decoration": [
       "double_frame",
+      "grain",
       "corner_blocks"
     ],
-    "recipe": "clean-poster-v2:ghost:right:none:y32:h259:s75:z107:x21:y08:i60:t104:g44:n00",
-    "id": "998ad1fb4cd3a350"
+    "recipe": "clean-poster-v2:ghost:center:first:y31:h270:s67:z107:x22:y26:i44:t089:g73:n00",
+    "id": "b02e5de80fbdca00"
   },
   "miniature_visual_check": {
     "visual_unique": true,
@@ -86,17 +87,17 @@
     "maximum_similarity": 0.9,
     "closest_prior": {
       "episode_id": "ep03_mandatory_tip",
-      "score": 0.80165,
-      "layout_similarity": 0.8125,
-      "luminance_similarity": 0.75,
-      "difference_similarity": 0.578125,
-      "colour_similarity": 0.931686,
+      "score": 0.846207,
+      "layout_similarity": 0.863281,
+      "luminance_similarity": 0.816406,
+      "difference_similarity": 0.621094,
+      "colour_similarity": 0.94119,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.802,
+    "closest_prior_score": 0.846,
     "closest_prior_episode": "ep03_mandatory_tip",
     "house_margin": 0.88,
     "regenerated": []
@@ -106,16 +107,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 83.4,
-  "video_path": "build/tiktok_4h/S01E09_ep09_sunlight_paywall_20261203_130936/S01E09_ep09_sunlight_paywall_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E09_ep09_sunlight_paywall_20261203_130936/S01E09_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e09_ep09_sunlight_paywall.jpg",
+  "duration_seconds": 88.033,
+  "video_path": "build/tiktok_4h/S01E10_ep10_parking_walk_20261203_174326/S01E10_ep10_parking_walk_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E10_ep10_parking_walk_20261203_174326/S01E10_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e10_ep10_parking_walk.jpg",
   "status": "sent",
-  "buffer_post_id": "6b116acc0486f6e453f19fa6",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7715065131985603873",
-  "published_at_utc": "2026-12-03T13:14:32.538317+00:00",
-  "planned_gap_hours": 4.399,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7715065131985603873",
+  "buffer_post_id": "6b11abbbc3d57107e1f5944d",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7715136538845170977",
+  "published_at_utc": "2026-12-03T17:51:36.020651+00:00",
+  "planned_gap_hours": 4.595,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7715136538845170977",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -123,30 +124,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 83.37,
-    "duration_after_seconds": 83.4
+    "duration_before_seconds": 88.0,
+    "duration_after_seconds": 88.03
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00454,
-    "live_frame_delta": 0.35848,
+    "first_frame_delta": 0.00427,
+    "live_frame_delta": 0.35313,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 83.4
+    "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 8,
-    "unique_covers": 8,
-    "unique_recipes": 8,
+    "episodes": 9,
+    "unique_covers": 9,
+    "unique_recipes": 9,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2502,
+  "frames": 2641,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -155,12 +156,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E09_ep09_sunlight_paywall_20261203_130936/S01E09_ep09_sunlight_paywall_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E10_ep10_parking_walk_20261203_174326/S01E10_ep10_parking_walk_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 83.4,
-        "size_bytes": 48002344,
+        "duration_seconds": 88.03,
+        "size_bytes": 50913834,
         "checks": {
           "width": {
             "value": 1080,
@@ -179,7 +180,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 83.4,
+            "value": 88.03,
             "expected": 3.0
           }
         },
@@ -188,16 +189,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E09_ep09_sunlight_paywall_20261203_130936/S01E09_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E10_ep10_parking_walk_20261203_174326/S01E10_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 211081,
+        "cover_size_bytes": 411444,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 207,
+        "caption_chars": 222,
         "problems": [],
         "ok": true
       },
@@ -205,7 +206,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 83.367,
-  "next_episode": "S1 EP10",
-  "completed_at_utc": "2026-12-03T13:14:32.539439+00:00"
+  "renderer_duration_seconds": 88.0,
+  "next_episode": "S1 EP11",
+  "completed_at_utc": "2026-12-03T17:51:36.022462+00:00"
 }
