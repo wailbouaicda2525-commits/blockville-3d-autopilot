@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 14,
+    "short_ep_index": 15,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -38,7 +38,8 @@
     "ep10_parking_walk",
     "ep11_grocery_surge",
     "ep12_speed_walk",
-    "ep13_subscription_house"
+    "ep13_subscription_house",
+    "ep14_grade_stocks"
   ],
   "episodes": [
     {
@@ -598,6 +599,85 @@
       },
       "created_at_utc": "2026-12-02T21:54:24.615810+00:00",
       "completed_at_utc": "2026-12-02T21:55:38.289579+00:00"
+    },
+    {
+      "content_key": "2026-12-03:stream-20261203T0205:ep14_grade_stocks",
+      "date": "2026-12-03",
+      "social_slot": "stream-20261203T0205",
+      "season_num": 1,
+      "ep_num": 14,
+      "episode_id": "ep14_grade_stocks",
+      "title": "S1 EP14: Homework Crash! Mayor's Hedge Fund Goes Down",
+      "miniature_sha256": "515dc23a1775c910815145e597034d5891232533118e17e03a74cdac25319000",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007ff007f001f07ff0fff0fff0fff071f000307ff3fff0fff03e000000000",
+        "luminance_hash": "00000fff0fff081f0fff0fff0fff09bfef1f8001013f7fff0fff07e000000000",
+        "difference_hash": "3f6be636c782ecc4a480e716a727a4c320cc9b6ca48c2c9ba48be0f63377ff4f",
+        "colour_grid": "1e6f78216f7528777a217a84257a80207b85267a82217c872a473f224241557256487d6c4d7f6b4d8777309cad24a4c22d3b2a1d3030565935364d3b3b523f37797523bbe029c1e92d3a2d262e2a90753e8f794f94805573a08e2cc6e523c9f4363e31313227a48145ab8755a68c5fa0a37c7db9a52ec7e55a523b4a493d9b613ebe734ba96252967e659ca77772b9a7655b455356597c5d4092693f78424467575b63695e69897d443d2d3a4146565754575854595859616468585a5a718186435d583d879e5c909b58909d5b8a986c96a3769aa37497a138433b2c54634e70774e8699508ca1578c9e548b9f5581922e2e2e24282f3e494e4c6f784d717b44576240474e36414d23262d22262f22273026272725272723273023262d1e222b"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep14_grade_stocks",
+        "layout": "asymmetric_stack",
+        "motif": "signal_bars",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          255,
+          183,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          199,
+          245
+        ],
+        "tint_rgb": [
+          41,
+          38,
+          11
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": -0.03,
+        "recipe": "asymmetric_stack:signal_bars:left_rail:h039:z110:x20:y17",
+        "id": "fda66e7843184655"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep13_subscription_house",
+          "score": 0.872731,
+          "layout_similarity": 0.921875,
+          "luminance_similarity": 0.863281,
+          "difference_similarity": 0.5625,
+          "colour_similarity": 0.908578,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "lZ7E0il1o6Y",
+          "url": "https://www.youtube.com/shorts/lZ7E0il1o6Y",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-03T02:33:53.199572+00:00",
+      "completed_at_utc": "2026-12-03T02:35:27.339165+00:00"
     }
   ],
   "custom_seasons": {},
