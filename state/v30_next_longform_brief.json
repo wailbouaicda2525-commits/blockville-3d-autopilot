@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-12-02T17:04:00Z",
+  "updated_utc": "2026-12-03T09:37:41Z",
   "source_short_id": "JtxFrZSDv3o",
   "source_short_title": "In Blockville, Your Credit Score Floats Over Your Head... #Shorts",
-  "source_short_views": 1255,
-  "source_short_vpd": 287.0,
+  "source_short_views": 1257,
+  "source_short_vpd": 248.2,
   "consumed": false,
-  "wiki_or_topic_keyword": "Social credit systems",
-  "expanded_angle": "This documentary exposes the chilling parallels between Blockville's floating score mechanic and real-world social credit pilots in China and corporate algorithmic bias. We analyze how gamified financial surveillance strips human agency, turning citizens into data points that can be instantly dehumanized by a single error.",
-  "cold_open_12s_script": "Imagine a world where your worth is literally visible to everyone. In Blockville, one bad transaction doesn't just hurt your wallet; it marks your soul with a permanent red flag that follows you forever.",
+  "wiki_or_topic_keyword": "Credit Score Visualisation",
+  "expanded_angle": "Explore how Blockville's literal floating credit scores reflect societal pressure and algorithmic bias, tracing the psychological impact of visible financial status on community dynamics and personal identity. Dive into Milo's loophole, its legal gray area, and the mayor's countermeasures, revealing the hidden economics of a dystopian 3D world.",
+  "cold_open_12s_script": "Imagine your credit score hovering like a neon halo—until it crashes to negative one million, and the whole city watches. In Blockville, that nightmare is reality, and Milo claims he can hack the system.",
   "titles_abc": [
-    "The Dark Reality of Social Credit Scores Explained",
-    "Why Your Credit Score Is A Prison Sentence",
-    "Blockville: The Algorithm That Replaced Justice"
+    "When Credit Scores Float: Blockville's Dystopian Reality",
+    "Surviving Negative One Million: Milo's Loophole Exposed",
+    "Floating Scores & Hidden Rules: Inside Blockville's Economy"
   ],
-  "bridge_comment_for_short": "The full story of how Milo’s loophole exposed the terrifying truth behind these floating scores is live now at {LONG_URL}!"
+  "bridge_comment_for_short": "Want to see how Milo pulls off the impossible and whether the mayor can stop him? Watch the full deep‑dive here: {LONG_URL}"
 }
