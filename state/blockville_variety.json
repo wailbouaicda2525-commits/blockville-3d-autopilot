@@ -48,10 +48,17 @@
    "template_name": "Zoom Punch",
    "voice": "vp03_crisp_us",
    "voice_name": "Crisp US"
+  },
+  "S1EP17": {
+   "episode_key": "S1EP17",
+   "template": "mt19_epic",
+   "template_name": "Epic Finale",
+   "voice": "vp15_us_mixed_b",
+   "voice_name": "Mixed Cast B"
   }
  },
- "last_template": "mt08_wide",
- "last_voice": "vp01_bright_us",
+ "last_template": "mt19_epic",
+ "last_voice": "vp15_us_mixed_b",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -64,8 +71,7 @@
   "mt17_storm",
   "mt06_low",
   "mt13_giant",
-  "mt09_rapid",
-  "mt19_epic"
+  "mt09_rapid"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -79,7 +85,6 @@
   "vp06_au_lift",
   "vp14_us_mixed_a",
   "vp20_us_calm",
-  "vp11_us_slow",
-  "vp15_us_mixed_b"
+  "vp11_us_slow"
  ]
 }

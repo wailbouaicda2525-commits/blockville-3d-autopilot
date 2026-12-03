@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 17,
+    "short_ep_index": 18,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -41,7 +41,8 @@
     "ep13_subscription_house",
     "ep14_grade_stocks",
     "ep15_noise_fine",
-    "ep16_luck_meter"
+    "ep16_luck_meter",
+    "ep17_hidden_fees"
   ],
   "episodes": [
     {
@@ -838,6 +839,85 @@
       },
       "created_at_utc": "2026-12-03T11:47:17.727643+00:00",
       "completed_at_utc": "2026-12-03T11:48:12.995953+00:00"
+    },
+    {
+      "content_key": "2026-12-03:stream-20261203T1550:ep17_hidden_fees",
+      "date": "2026-12-03",
+      "social_slot": "stream-20261203T1550",
+      "season_num": 1,
+      "ep_num": 17,
+      "episode_id": "ep17_hidden_fees",
+      "title": "S1 EP17: Mega Mart Charges You $47 To Breathe!",
+      "miniature_sha256": "5154532c883421289fa45880bc2975a4ad1651c19a6e935f8d8846131b2ac866",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000000fffffffffffffffffffffffffffffc1fc00000000000",
+        "luminance_hash": "28c50000c0028000c000fffbbffffffffeffc38ffdfffffffc1f800800000000",
+        "difference_hash": "2e72cce565e1ebd9fe25da4d99c64b996b99f0c1ccc59ecfcecdeecffcc7ffed",
+        "colour_grid": "1272791372761573741372781673741373781573731372782f684e245a49265c3f275e40265b3e225740255c482859593e693223392d15302b0f302d0f2f2d0f2d2d193534284b465070403d3c3b2b2f3d1f243e21263f24293f2c3547324f5c5979a56b64bd7066bc7971b4756cb57369bd6f69bf53689b599e7f739080818c78838f73818a72808c78748f7f6c897362b85d599a4657823b6787336278375d75355b9342749a5b51996e3e7a835a6466956046976d5b7c5b47538462678f617fad687f9f797c8d78746c877373886d795b678f57638e5a66904a5d7d4e55734938563236533144633955754a53715341563e3b4c3c3646372e3c2a2e3a2a3745344354413f4d46272c30262a3125282f25252a26252b27282e282d31272b32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep17_hidden_fees",
+        "layout": "mid_billboards",
+        "motif": "portal_frame",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          144,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          75,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          18,
+          41,
+          11
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": 0.12,
+        "recipe": "mid_billboards:portal_frame:top_window:h092:z100:x04:y32",
+        "id": "79ed84ba6d3700e8"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep16_luck_meter",
+          "score": 0.799417,
+          "layout_similarity": 0.855469,
+          "luminance_similarity": 0.730469,
+          "difference_similarity": 0.519531,
+          "colour_similarity": 0.855678,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "ACMc_sWHNUk",
+          "url": "https://www.youtube.com/shorts/ACMc_sWHNUk",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-03T16:20:32.485117+00:00",
+      "completed_at_utc": "2026-12-03T16:21:13.110753+00:00"
     }
   ],
   "custom_seasons": {},
