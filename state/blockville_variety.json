@@ -14,6 +14,13 @@
    "voice": "vp08_ie_lilt",
    "voice_name": "Irish Lilt"
   },
+  "S1EP09": {
+   "episode_key": "S1EP09",
+   "template": "mt08_wide",
+   "template_name": "Wide Epic",
+   "voice": "vp01_bright_us",
+   "voice_name": "Bright US"
+  },
   "S1EP13": {
    "episode_key": "S1EP13",
    "template": "mt01_snap",
@@ -43,8 +50,8 @@
    "voice_name": "Crisp US"
   }
  },
- "last_template": "mt03_zoom",
- "last_voice": "vp03_crisp_us",
+ "last_template": "mt08_wide",
+ "last_voice": "vp01_bright_us",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -58,8 +65,7 @@
   "mt06_low",
   "mt13_giant",
   "mt09_rapid",
-  "mt19_epic",
-  "mt08_wide"
+  "mt19_epic"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -74,7 +80,6 @@
   "vp14_us_mixed_a",
   "vp20_us_calm",
   "vp11_us_slow",
-  "vp15_us_mixed_b",
-  "vp01_bright_us"
+  "vp15_us_mixed_b"
  ]
 }
