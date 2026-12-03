@@ -1,51 +1,51 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-02T03:19:02Z",
+  "updated_utc": "2026-12-03T06:31:22Z",
   "outliers": [
     {
       "channel": "Nutshell Animations",
       "video_id": "yJ2hgJHv_hA",
       "title": "Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
-      "views": 6481155,
-      "median": 1115383,
-      "multiplier": 5.81
+      "views": 7187367,
+      "median": 1202538,
+      "multiplier": 5.98
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "mdRzyiweZY0",
       "title": "Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 4034082,
-      "median": 1115383,
-      "multiplier": 3.62
+      "views": 4127480,
+      "median": 1202538,
+      "multiplier": 3.43
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "vKKifNxhLVA",
       "title": "Splitting The Tab",
-      "views": 3086891,
-      "median": 1178178,
-      "multiplier": 2.62
+      "views": 3105066,
+      "median": 1201756,
+      "multiplier": 2.58
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "lqkq_FlzQn4",
       "title": "Ouch 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 2515224,
-      "median": 1115383,
-      "multiplier": 2.26
+      "views": 3101654,
+      "median": 1202538,
+      "multiplier": 2.58
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "KMbECbqswCs",
       "title": "Pumpkin Spice Boggo Returns!",
-      "views": 2603623,
-      "median": 1178178,
-      "multiplier": 2.21
+      "views": 2663637,
+      "median": 1201756,
+      "multiplier": 2.22
     }
   ],
   "top_outlier_patterns": [
-    "(5.81x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
-    "(3.62x) Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts",
-    "(2.62x) Splitting The Tab"
+    "(5.98x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
+    "(3.43x) Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts",
+    "(2.58x) Splitting The Tab"
   ]
 }
