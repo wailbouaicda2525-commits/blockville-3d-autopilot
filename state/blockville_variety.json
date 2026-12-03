@@ -7,6 +7,13 @@
    "voice": "vp07_ca_friendly",
    "voice_name": "Canadian Friendly"
   },
+  "S1EP08": {
+   "episode_key": "S1EP08",
+   "template": "mt15_vault",
+   "template_name": "Vault Heist",
+   "voice": "vp08_ie_lilt",
+   "voice_name": "Irish Lilt"
+  },
   "S1EP13": {
    "episode_key": "S1EP13",
    "template": "mt01_snap",
@@ -22,8 +29,8 @@
    "voice_name": "Deep US"
   }
  },
- "last_template": "mt18_comedy",
- "last_voice": "vp09_us_deep",
+ "last_template": "mt15_vault",
+ "last_voice": "vp08_ie_lilt",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -40,8 +47,7 @@
   "mt19_epic",
   "mt08_wide",
   "mt03_zoom",
-  "mt02_steady",
-  "mt15_vault"
+  "mt02_steady"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -59,7 +65,6 @@
   "vp15_us_mixed_b",
   "vp01_bright_us",
   "vp03_crisp_us",
-  "vp17_us_theatrical",
-  "vp08_ie_lilt"
+  "vp17_us_theatrical"
  ]
 }

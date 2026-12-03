@@ -700,6 +700,472 @@
   "hook": "Stop talking! Every extra word costs you one hundred dollars cash, immediately!",
   "title": "TALKING IS $100 NOW! 😱 Blockville Law Satire"
  },
+ "S01EP08": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF3333",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "ZERO HOURS!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "ZERO HOURS",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Chad just spent his entire weekend on gold! His balance is literally zero hours left!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#BFC9CA",
+     "end_rel": 6.0,
+     "start_rel": 3.5,
+     "style": "shout",
+     "text": "FRIDAY LAW"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ],
+     [
+      "fail",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Citizen! You are out of time. Arrested for zero-balance loitering. Friday is official law.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FF5733",
+     "end_rel": 8.5,
+     "start_rel": 6.0,
+     "style": "shout",
+     "text": "HOA RAGE"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ],
+     [
+      "sad_pop",
+      1.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Karen here. Chad violated Code 99. No weekend hours means no parking privileges. Move it.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 11.0,
+     "start_rel": 8.5,
+     "style": "shout",
+     "text": "2 HOURS"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "bounce",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait! I only have two hours left. I need to buy snacks before I get arrested too!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 14.0,
+     "start_rel": 11.0,
+     "style": "shout",
+     "text": "GOLD SCAM"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "riser",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Milo, my boy! Buy my gold tax. It doubles your hours. Trust me, I'm a genius.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 17.5,
+     "start_rel": 14.0,
+     "style": "shout",
+     "text": "SYSTEM FREEZE"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "comic_pow",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "System update! All weekend hours frozen! Viktor here. Enjoy eternal Monday. LOL. Goodbye.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#9370DB",
+     "end_rel": 20.5,
+     "start_rel": 17.5,
+     "style": "shout",
+     "text": "TIME LOOP"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ],
+     [
+      "whoosh",
+      1.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Wait! Time is relative! If you sleep back into Saturday, you reverse the clock. Genius!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#32CD32",
+     "end_rel": 24.0,
+     "start_rel": 20.5,
+     "style": "shout",
+     "text": "COUPON HACK"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "grandma",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "id": "gizmo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ],
+     [
+      "bounce",
+      1.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Sweetie, just pay in vintage coupons. They count as infinite hours. I have a box.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#32CD32",
+     "end_rel": 27.5,
+     "start_rel": 24.0,
+     "style": "shout",
+     "text": "COUPON WIN"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "vine_boom",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Chad! Use Grandma's coupons! Mayor can't touch vintage currency. It's against the bank charter!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": {
+     "color": "#FF3333",
+     "end_rel": 31.0,
+     "start_rel": 27.5,
+     "style": "shout",
+     "text": "ARRESTED!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Mayor Sterling! You defrauded the town of time. Maximum sentence: One (1) hour in jail.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 35.0,
+     "start_rel": 31.0,
+     "style": "shout",
+     "text": "WEEKEND SAVED"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "chad",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ],
+     [
+      "bounce",
+      1.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "I'm back! Weekend restored! Thanks Milo. And Grandma. You're the best. Okay, bye.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": {
+     "color": "#FF5733",
+     "end_rel": 38.0,
+     "start_rel": 35.0,
+     "style": "shout",
+     "text": "VOTE NOW"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ],
+     [
+      "pop",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Who should run the time bank next time? Team Milo or Team Mayor? Comment below!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Chad just bought gold with his weekend!",
+  "title": "Bank Balance = Weekend Hours? Chaos!"
+ },
  "S01EP12": {
   "beats": [
    {
