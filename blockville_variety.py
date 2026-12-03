@@ -21,6 +21,7 @@ from __future__ import annotations
 import json
 import os
 import random
+import re
 from copy import deepcopy
 from pathlib import Path
 
@@ -249,9 +250,33 @@ def assign(key: str, rng: random.Random | None = None) -> dict:
     return assignment
 
 
+PITCH_RE = re.compile(r"^[+-]\d+Hz$")
+
+
+def normalise_pitch(pitch: str) -> str:
+    """edge-tts accepts only ``^[+-]\d+Hz$``.
+
+    A bare "0Hz" — which shipped once — makes every TTS call raise
+    ``ValueError: Invalid pitch '0Hz'`` and the whole publication dies minutes
+    into the render. Anything that is not already valid gets a sign.
+    """
+    text = str(pitch or "").strip()
+    if PITCH_RE.match(text):
+        return text
+    digits = re.sub(r"[^0-9-]", "", text)
+    if digits in {"", "-"}:
+        return "+0Hz"
+    return f"+{digits}Hz" if not digits.startswith("-") else f"{digits}Hz"
+
+
 def voice_cast(pack_id: str) -> dict:
     pack = VOICE_BY_ID.get(pack_id)
-    return dict(pack["cast"]) if pack else {}
+    if not pack:
+        return {}
+    return {
+        speaker: (voice, rate, normalise_pitch(pitch))
+        for speaker, (voice, rate, pitch) in pack["cast"].items()
+    }
 
 
 def apply_template(beats: list[dict], template: dict) -> list[dict]:

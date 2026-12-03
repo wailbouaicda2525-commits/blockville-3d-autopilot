@@ -99,3 +99,29 @@ def test_a_missing_state_file_is_not_fatal(tmp_path, monkeypatch):
     assignment = bv.assign("S1EP99")
     assert assignment["voice"] in bv.VOICE_BY_ID
     assert (tmp_path / "nope" / "variety.json").exists()
+
+
+def test_every_pitch_is_accepted_by_edge_tts():
+    import re
+
+    pattern = re.compile(r"^[+-]\d+Hz$")
+    for pack in bv.VOICE_PACKS:
+        for speaker, (_voice, _rate, pitch) in pack["cast"].items():
+            assert pattern.match(pitch), f"{pack['id']}/{speaker}: {pitch!r}"
+
+
+def test_a_bare_zero_pitch_is_repaired_instead_of_killing_the_render():
+    assert bv.normalise_pitch("0Hz") == "+0Hz"
+    assert bv.normalise_pitch("+0Hz") == "+0Hz"
+    assert bv.normalise_pitch("-4Hz") == "-4Hz"
+    assert bv.normalise_pitch("") == "+0Hz"
+
+
+def test_voice_cast_always_returns_valid_pitches(monkeypatch):
+    broken = {"id": "vpXX", "name": "Broken", "cast": {c: ("en-US-AvaNeural", "+1%", "0Hz") for c in bv.CAST}}
+    monkeypatch.setitem(bv.VOICE_BY_ID, "vpXX", broken)
+    cast = bv.voice_cast("vpXX")
+    import re
+
+    pattern = re.compile(r"^[+-]\d+Hz$")
+    assert all(pattern.match(pitch) for _v, _r, pitch in cast.values())
