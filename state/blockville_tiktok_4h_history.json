@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 11,
+    "short_ep_index": 12,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -28,7 +28,8 @@
     "ep07_word_limit",
     "ep08_time_bank",
     "ep09_sunlight_paywall",
-    "ep10_parking_walk"
+    "ep10_parking_walk",
+    "ep11_grocery_surge"
   ],
   "episodes": [
     {
@@ -1020,6 +1021,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715136538845170977",
       "published_at_utc": "2026-12-03T17:51:36.020651+00:00",
       "planned_gap_hours": 4.595
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 11,
+      "episode_id": "ep11_grocery_surge",
+      "title": "S1 EP11: Milk Costs $4,200?! AI Surge Priced Me Bankrupt",
+      "season_episode_label": "S1 · EP 11",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:right:none:y53:h324:s59:z106:x20:y23:i59:t107:g66:n00",
+      "miniature_sha256": "b7e03fc1ffdb73dc66c45773272c448fa6e9f4bbaa6273f1ecad0f29bff9f177",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000003c0000000000000fff8ffffc3ff81fff8fffc1ffc3ffffefffe3ffc",
+        "luminance_hash": "000000005ff0000000000808cff0fffec1fec0fefcbefc3ffc3ffffcfffe3ffc",
+        "difference_hash": "00ff18ff41ff42fd45ddce4662be229b64db784b7ecf56dd46cf4ecf017f00ff",
+        "colour_grid": "32344d373d59374462394a693c4d6c3a4865363e5931354d4e53764e5b80495f8648638c4a658d485f8644567a414e704c547a41527941567e425a82425a8241577e3f51783f4f744244683c405b424356333d55333d563e4256434257353d5e6857755d515e7f59516a4b536b4b537555526753534b4a61886a807e7284957780a7828ba38088a3898f867b896d616e825b72514b685f496089545ea47f8a99838f8c81907864717f5e7a6153725a46657e415194637383687b7f7286755d70a47995a47b969a718c633e52603e51845f7784647f7e5f799068848c67828a657f583c4f55394c8c667e906a847a5973845e788a637e926a84966a83996c859d718c90688275546c7451688660799b718ba77c97a77c979b718c866079714f66"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep11_grocery_surge",
+        "season_num": 1,
+        "ep_num": 11,
+        "label": "S1 · EP 11",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.5269,
+        "hue": 324,
+        "accent_rgb": [
+          255,
+          106,
+          196
+        ],
+        "glow_rgb": [
+          205,
+          60,
+          124
+        ],
+        "tint_rgb": [
+          37,
+          12,
+          31
+        ],
+        "hero_zoom": 1.0619,
+        "hero_x_bias": 0.0013,
+        "hero_y_bias": 0.0325,
+        "frame_inset": 59,
+        "type_scale": 1.0698,
+        "grade_strength": 0.655,
+        "tilt": -1.09,
+        "decoration": [
+          "streak",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:rail:right:none:y53:h324:s59:z106:x20:y23:i59:t107:g66:n00",
+        "id": "f45578a58472a12a"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep03_mandatory_tip",
+          "score": 0.755239,
+          "layout_similarity": 0.726562,
+          "luminance_similarity": 0.734375,
+          "difference_similarity": 0.640625,
+          "colour_similarity": 0.905882,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.755,
+        "closest_prior_episode": "ep03_mandatory_tip",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 74.567,
+      "video_path": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_ep11_grocery_surge_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e11_ep11_grocery_surge.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b11f0baf80adeaeb7cf4c55",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7715212360243301671",
+      "published_at_utc": "2026-12-03T22:45:58.437908+00:00",
+      "planned_gap_hours": 4.8
     }
   ],
   "custom_seasons": {},

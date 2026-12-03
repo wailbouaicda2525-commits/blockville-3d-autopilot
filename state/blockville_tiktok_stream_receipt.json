@@ -2,14 +2,14 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "earliest_utc": "2026-12-03T17:14:32.538317+00:00",
-    "last_publish_utc": "2026-12-03T13:14:32.538317+00:00",
-    "latest_utc": "2026-12-03T18:14:32.538317+00:00",
-    "now_utc": "2026-12-03T17:17:24.149500+00:00",
-    "planned_gap_hours": 4.595,
+    "earliest_utc": "2026-12-03T21:51:36.020651+00:00",
+    "last_publish_utc": "2026-12-03T17:51:36.020651+00:00",
+    "latest_utc": "2026-12-03T22:51:36.020651+00:00",
+    "now_utc": "2026-12-03T22:02:28.760949+00:00",
+    "planned_gap_hours": 4.8,
     "reason": "randomized slot inside the 4h–5h window",
-    "sleep_seconds": 1491.105,
-    "target_utc": "2026-12-03T17:50:15.254426+00:00",
+    "sleep_seconds": 1747.256,
+    "target_utc": "2026-12-03T22:39:36.017338+00:00",
     "window_hours": [
       4.0,
       5.0
@@ -19,14 +19,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 10,
-  "episode_id": "ep10_parking_walk",
-  "title": "S1 EP10: Park Your Feet? $5/Sec! 😱 #Shorts",
-  "season_episode_label": "S1 · EP 10",
+  "ep_num": 11,
+  "episode_id": "ep11_grocery_surge",
+  "title": "S1 EP11: Milk Costs $4,200?! AI Surge Priced Me Bankrupt",
+  "season_episode_label": "S1 · EP 11",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:center:first:y31:h270:s67:z107:x22:y26:i44:t089:g73:n00",
-  "miniature_sha256": "e462c6df79e12209db2cd1088a1968225c1c21f0f585943a9535867e98222cac",
+  "cover_recipe": "clean-poster-v2:rail:right:none:y53:h324:s59:z106:x20:y23:i59:t107:g66:n00",
+  "miniature_sha256": "b7e03fc1ffdb73dc66c45773272c448fa6e9f4bbaa6273f1ecad0f29bff9f177",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -34,52 +34,51 @@
       1080,
       1920
     ],
-    "layout_hash": "0000018000000f007ffe7ffe3c3e00070007c00fc01fc01ffe3ffffefffe3ffc",
-    "luminance_hash": "000003c0000004007ffc77fe0010400d500dd00fc01fc23ffe3ffffcfffe3ffc",
-    "difference_hash": "407d807ecbec35bf318b120b164d7f065b36ce03634b634f8f4f01bf01ff00ff",
-    "colour_grid": "25223927263e2f33503c3d5e453e5d36304829253b26223927315427355c2f3b63454063484161393a5a2a34582731543039613d3c79413f7f443f7e423e793f3e7b3c3d792e38614544646c54986850997055a06a549a7159a26d569e413f6145455463566d5d516b5d516962566b6765835b62883f4a654c395a54395c4c345636253c36233c3937613b467c384776563d64583255472853281e4a2e23503a2d594c436f4e4971584a6f492f4e412b4c28224c201d484538615e4e7b5d507b53456f3c2e4e403153352b4a241d3456477469578a64538461507f66528369558854456c4b3b57645283604f8051436f5a49776351836e5a91755f93765f896e5a90604e7f4f416b4e3e695a4977685689715d94715d936856895a49774e3e69"
+    "layout_hash": "0000000003c0000000000000fff8ffffc3ff81fff8fffc1ffc3ffffefffe3ffc",
+    "luminance_hash": "000000005ff0000000000808cff0fffec1fec0fefcbefc3ffc3ffffcfffe3ffc",
+    "difference_hash": "00ff18ff41ff42fd45ddce4662be229b64db784b7ecf56dd46cf4ecf017f00ff",
+    "colour_grid": "32344d373d59374462394a693c4d6c3a4865363e5931354d4e53764e5b80495f8648638c4a658d485f8644567a414e704c547a41527941567e425a82425a8241577e3f51783f4f744244683c405b424356333d55333d563e4256434257353d5e6857755d515e7f59516a4b536b4b537555526753534b4a61886a807e7284957780a7828ba38088a3898f867b896d616e825b72514b685f496089545ea47f8a99838f8c81907864717f5e7a6153725a46657e415194637383687b7f7286755d70a47995a47b969a718c633e52603e51845f7784647f7e5f799068848c67828a657f583c4f55394c8c667e906a847a5973845e788a637e926a84966a83996c859d718c90688275546c7451688660799b718ba77c97a77c979b718c866079714f66"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep10_parking_walk",
+    "episode_id": "ep11_grocery_surge",
     "season_num": 1,
-    "ep_num": 10,
-    "label": "S1 · EP 10",
+    "ep_num": 11,
+    "label": "S1 · EP 11",
     "nonce": 0,
-    "structure": "ghost",
-    "align": "center",
-    "accent_line": "first",
-    "anchor_y": 0.3052,
-    "hue": 270,
+    "structure": "rail",
+    "align": "right",
+    "accent_line": "none",
+    "anchor_y": 0.5269,
+    "hue": 324,
     "accent_rgb": [
-      169,
-      84,
-      255
+      255,
+      106,
+      196
     ],
     "glow_rgb": [
-      185,
-      53,
-      252
+      205,
+      60,
+      124
     ],
     "tint_rgb": [
-      17,
-      8,
-      34
+      37,
+      12,
+      31
     ],
-    "hero_zoom": 1.0736,
-    "hero_x_bias": 0.0237,
-    "hero_y_bias": 0.065,
-    "frame_inset": 44,
-    "type_scale": 0.8858,
-    "grade_strength": 0.7347,
-    "tilt": 3.5,
+    "hero_zoom": 1.0619,
+    "hero_x_bias": 0.0013,
+    "hero_y_bias": 0.0325,
+    "frame_inset": 59,
+    "type_scale": 1.0698,
+    "grade_strength": 0.655,
+    "tilt": -1.09,
     "decoration": [
-      "double_frame",
-      "grain",
-      "corner_blocks"
+      "streak",
+      "grain"
     ],
-    "recipe": "clean-poster-v2:ghost:center:first:y31:h270:s67:z107:x22:y26:i44:t089:g73:n00",
-    "id": "b02e5de80fbdca00"
+    "recipe": "clean-poster-v2:rail:right:none:y53:h324:s59:z106:x20:y23:i59:t107:g66:n00",
+    "id": "f45578a58472a12a"
   },
   "miniature_visual_check": {
     "visual_unique": true,
@@ -87,17 +86,17 @@
     "maximum_similarity": 0.9,
     "closest_prior": {
       "episode_id": "ep03_mandatory_tip",
-      "score": 0.846207,
-      "layout_similarity": 0.863281,
-      "luminance_similarity": 0.816406,
-      "difference_similarity": 0.621094,
-      "colour_similarity": 0.94119,
+      "score": 0.755239,
+      "layout_similarity": 0.726562,
+      "luminance_similarity": 0.734375,
+      "difference_similarity": 0.640625,
+      "colour_similarity": 0.905882,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.846,
+    "closest_prior_score": 0.755,
     "closest_prior_episode": "ep03_mandatory_tip",
     "house_margin": 0.88,
     "regenerated": []
@@ -107,16 +106,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S01E10_ep10_parking_walk_20261203_174326/S01E10_ep10_parking_walk_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E10_ep10_parking_walk_20261203_174326/S01E10_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e10_ep10_parking_walk.jpg",
+  "duration_seconds": 74.567,
+  "video_path": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_ep11_grocery_surge_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e11_ep11_grocery_surge.jpg",
   "status": "sent",
-  "buffer_post_id": "6b11abbbc3d57107e1f5944d",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7715136538845170977",
-  "published_at_utc": "2026-12-03T17:51:36.020651+00:00",
-  "planned_gap_hours": 4.595,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7715136538845170977",
+  "buffer_post_id": "6b11f0baf80adeaeb7cf4c55",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7715212360243301671",
+  "published_at_utc": "2026-12-03T22:45:58.437908+00:00",
+  "planned_gap_hours": 4.8,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7715212360243301671",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -124,30 +123,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 88.0,
-    "duration_after_seconds": 88.03
+    "duration_before_seconds": 74.53,
+    "duration_after_seconds": 74.57
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00427,
-    "live_frame_delta": 0.35313,
+    "first_frame_delta": 0.00482,
+    "live_frame_delta": 0.29492,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 88.03
+    "duration_seconds": 74.57
   },
   "cover_audit": {
-    "episodes": 9,
-    "unique_covers": 9,
-    "unique_recipes": 9,
+    "episodes": 10,
+    "unique_covers": 10,
+    "unique_recipes": 10,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2641,
+  "frames": 2237,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -156,12 +155,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E10_ep10_parking_walk_20261203_174326/S01E10_ep10_parking_walk_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_ep11_grocery_surge_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 88.03,
-        "size_bytes": 50913834,
+        "duration_seconds": 74.57,
+        "size_bytes": 36449182,
         "checks": {
           "width": {
             "value": 1080,
@@ -180,7 +179,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 88.03,
+            "value": 74.57,
             "expected": 3.0
           }
         },
@@ -189,16 +188,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E10_ep10_parking_walk_20261203_174326/S01E10_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 411444,
+        "cover_size_bytes": 410693,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 222,
+        "caption_chars": 214,
         "problems": [],
         "ok": true
       },
@@ -206,7 +205,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 88.0,
-  "next_episode": "S1 EP11",
-  "completed_at_utc": "2026-12-03T17:51:36.022462+00:00"
+  "renderer_duration_seconds": 74.533,
+  "next_episode": "S1 EP12",
+  "completed_at_utc": "2026-12-03T22:45:58.439223+00:00"
 }

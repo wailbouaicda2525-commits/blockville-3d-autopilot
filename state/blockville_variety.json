@@ -28,6 +28,13 @@
    "voice": "vp11_us_slow",
    "voice_name": "Slow Burn US"
   },
+  "S1EP11": {
+   "episode_key": "S1EP11",
+   "template": "mt06_low",
+   "template_name": "Low Hero",
+   "voice": "vp14_us_mixed_a",
+   "voice_name": "Mixed Cast A"
+  },
   "S1EP13": {
    "episode_key": "S1EP13",
    "template": "mt01_snap",
@@ -71,8 +78,8 @@
    "voice_name": "Calm US"
   }
  },
- "last_template": "mt13_giant",
- "last_voice": "vp20_us_calm",
+ "last_template": "mt06_low",
+ "last_voice": "vp14_us_mixed_a",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -82,8 +89,7 @@
   "mt14_lab",
   "mt04_slow",
   "mt10_drama",
-  "mt17_storm",
-  "mt06_low"
+  "mt17_storm"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -94,7 +100,6 @@
   "vp18_us_anchor",
   "vp04_gb_news",
   "vp02_warm_us",
-  "vp06_au_lift",
-  "vp14_us_mixed_a"
+  "vp06_au_lift"
  ]
 }

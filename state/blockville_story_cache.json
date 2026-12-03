@@ -2039,6 +2039,386 @@
   "hook": "Standing still on the sidewalk now costs five dollars a second.",
   "title": "Park Your Feet? $5/Sec! 😱 #Shorts"
  },
+ "S01EP11": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF3333",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "MILK: $4,200"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "$4,200",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, why does my hungry face cost four thousand dollars?! The AI just scanned my pupils!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Move it, Milo! CEO Viktor’s algorithm detects 'need' instantly. You’re legally hungry, so pay up or jaywalk!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "ring",
+      0.0
+     ],
+     [
+      "riser",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I only have two dollars! My stomach is growling, and the scanner is beeping like a bomb!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "officer",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Stop! You are committing 'Gastronomic Theft' by looking at dairy without funds. Hands behind your back!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "sad_pop",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I’m in jail because I wanted a smoothie! This is the most expensive thirst trap in history!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 3.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SURGE PRICING"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "comic_pow",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Surge pricing is democracy! If you can’t afford milk, you don’t deserve to be hydrated, citizen!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Milo! The AI only tracks 'visual hunger.' If you wear sunglasses, your pupils are invisible to the scanner!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "grandma",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "bounce",
+      0.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "And let’s make them opaque! Grandma’s 'Sun-Blocker 3000' blocks even the techiest of tech sensors!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "cool_shades",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "fail",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Watch this AI glitch! I am legally invisible to the hunger sensor, baby! Who’s paying for my milk now?!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ],
+     [
+      "gavel",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Sir, your 'hunger' has been reclassified as 'fashion.' Please pay the luxury tax for looking too cool!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "cheer",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "The AI just flagged ME for 'excessive greed'! I’m in the tank! The people want their cheap dairy back!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ],
+     [
+      "ding",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Never let an algorithm see your soul! Team Milo or Team Mayor? Comment below and smash that like!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Your eyeballs cost four thousand dollars!",
+  "title": "Milk Costs $4,200?! AI Surge Priced Me Bankrupt"
+ },
  "S01EP12": {
   "beats": [
    {
