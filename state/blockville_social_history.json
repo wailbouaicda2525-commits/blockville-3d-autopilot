@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 20,
+    "short_ep_index": 21,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -44,7 +44,8 @@
     "ep16_luck_meter",
     "ep17_hidden_fees",
     "ep18_vip_ropes",
-    "ep19_late_fee"
+    "ep19_late_fee",
+    "ep20_battery_life"
   ],
   "episodes": [
     {
@@ -1078,6 +1079,85 @@
       },
       "created_at_utc": "2026-12-04T01:58:48.475484+00:00",
       "completed_at_utc": "2026-12-04T01:59:35.992754+00:00"
+    },
+    {
+      "content_key": "2026-12-04:stream-20261204T0605:ep20_battery_life",
+      "date": "2026-12-04",
+      "social_slot": "stream-20261204T0605",
+      "season_num": 1,
+      "ep_num": 20,
+      "episode_id": "ep20_battery_life",
+      "title": "S1 EP20: Paying $199/Min For 1% Battery?! 😱",
+      "miniature_sha256": "00923ea1e2d7638b4be0beb469d012ebac1d4ca6d6551018ff70c2695c3d1ef5",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000000fffffffffffffeffffffffffcff38ff103e000000000",
+        "luminance_hash": "00000000800080000000fdfffffff67fee7ff6fff7ffcfd38ff387e000000000",
+        "difference_hash": "2f7bcfc4d664939ee318ecc93c3bf323b323b331f23dcb4ce37cf2b24f5dbf7e",
+        "colour_grid": "0c72840e7183107182116f831270811070840e72800d718314646216525d1b5d581c5f581b5c561a595717555c1c5065195857174b401c533e205e441f59421d6347165044243b5a305c723e3a584e324c473544483647403e5f2f40673c40796ba29a9f828da9706ea36e67a07b73678e8a49989754929e70b196927e77b16650ad5b4d83747163a79b73a9987ba19d6cacab857585b2544fb0425087617a7f9eb4a8b0bbb9b3c887aca19376889251659a5f729c7c8d959ca78aa0a191a9ab5c847b52455f856a8c9e7fa38a7293877192504c6160777c3b7e61415c586f697b926c9c8a689667687b47625f526f6c35594c36504a4450555a52685c536a45515736524a3d5050222a30242932252932232a30242932242932232a30242931"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep20_battery_life",
+        "layout": "portal_poster",
+        "motif": "target_rings",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          46,
+          255,
+          131
+        ],
+        "secondary_rgb": [
+          243,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          11,
+          41,
+          30
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": 0.04,
+        "recipe": "portal_poster:target_rings:top_window:h144:z129:x33:y24",
+        "id": "e9c196055e0fd062"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep17_hidden_fees",
+          "score": 0.851322,
+          "layout_similarity": 0.910156,
+          "luminance_similarity": 0.808594,
+          "difference_similarity": 0.523438,
+          "colour_similarity": 0.900749,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "ybuei5Vp0zg",
+          "url": "https://www.youtube.com/shorts/ybuei5Vp0zg",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-04T06:10:05.483649+00:00",
+      "completed_at_utc": "2026-12-04T06:11:01.166866+00:00"
     }
   ],
   "custom_seasons": {},

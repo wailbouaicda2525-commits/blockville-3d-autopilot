@@ -5636,5 +5636,333 @@
   ],
   "hook": "Three seconds late. Eighty-four million dollars owed.",
   "title": "Library Book Late Fee: $84 Million?"
+ },
+ "S01EP20": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "MONOPOLY!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "1%",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "sad_pop",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "One percent battery costs one hundred ninety-nine dollars per minute! I am literally dying!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "float_tag": "100%",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Welcome to Blockville! Energy is expensive, but my gold coins are forever! Enjoy the burn, citizens!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "0%",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Stop whining, Milo! You are dying on my lawn. That violates HOA Rule 4, Section B!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "gavel",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Arrested for low energy! Fine is fifty dollars! Please stop moving, your battery is critical!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Look at you, broke! I have infinite chargers. Your poverty is actually kind of hilarious, actually.",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.5
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Silence! I am buying all the electricity in the city! Shareholders, prepare for maximum profit!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      1.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Wait! Energy laws don't apply to biological batteries! Look at my shiny new invention!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "happy",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Honey, just eat my secret recipe zucchini cake. It is worth ten million dollars!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Here is the zucchini! Transfer all your gold coins to my account right now!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "fail",
+      1.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "You cheat! I want my money back! This cake tastes like pure victory!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Mayor Sterling, you are under arrest for financial crimes! Get behind me, buddy!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Blockville is free again! Who wants zucchini cake? Team Milo or Team Mayor? Comment below!",
+    "vfx": "cash_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "One percent battery costs one hundred ninety-nine dollars per minute!",
+  "title": "Paying $199/Min For 1% Battery?! 😱"
  }
 }

@@ -90,18 +90,24 @@
    "template_name": "Storm Cut",
    "voice": "vp06_au_lift",
    "voice_name": "Australian Lift"
+  },
+  "S1EP20": {
+   "episode_key": "S1EP20",
+   "template": "mt04_slow",
+   "template_name": "Slow Burn",
+   "voice": "vp04_gb_news",
+   "voice_name": "British News"
   }
  },
- "last_template": "mt10_drama",
- "last_voice": "vp02_warm_us",
+ "last_template": "mt04_slow",
+ "last_voice": "vp04_gb_news",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
   "mt20_minimal",
   "mt12_court",
   "mt05_money",
-  "mt14_lab",
-  "mt04_slow"
+  "mt14_lab"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -109,7 +115,6 @@
   "vp19_us_hype",
   "vp16_us_deadpan",
   "vp13_us_male_lead",
-  "vp18_us_anchor",
-  "vp04_gb_news"
+  "vp18_us_anchor"
  ]
 }
