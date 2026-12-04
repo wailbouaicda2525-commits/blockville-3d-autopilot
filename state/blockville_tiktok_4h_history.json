@@ -4,17 +4,17 @@
     "channel": "Watch Block Ville",
     "series": "tiktok_4h_stream",
     "start": "Season 1 Episode 01",
-    "cadence": "one video randomly between 4 and 5 hours after the previous one",
+    "cadence": "three videos a day at 08:00, 12:30 and 19:00 US Eastern time",
     "fps": 30,
     "cover_style": "clean-poster-v1",
     "frame_zero": "single frame @ 0.000s (1/30s)",
     "thumbnail_offset_ms": 0,
     "independent_from_youtube_and_facebook": true,
-    "cadence_mode": "randomized_4h_5h"
+    "cadence_mode": "us_daily_slots"
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 15,
+    "short_ep_index": 16,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -32,7 +32,8 @@
     "ep11_grocery_surge",
     "ep12_speed_walk",
     "ep13_subscription_house",
-    "ep14_grade_stocks"
+    "ep14_grade_stocks",
+    "ep15_noise_fine"
   ],
   "episodes": [
     {
@@ -1428,6 +1429,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715436479333305633",
       "published_at_utc": "2026-12-04T13:15:30.718692+00:00",
       "planned_gap_hours": 4.805
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 15,
+      "episode_id": "ep15_noise_fine",
+      "title": "S1 EP15: Sneezing Just Cost Me A Mortgage! 😱",
+      "season_episode_label": "S1 · EP 15",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:right:none:y33:h222:s80:z111:x31:y05:i45:t110:g57:n00",
+      "miniature_sha256": "f9a1631a2c352882d604af9da64bf7842e049a6e546d72a8285ba8f3e1c3e02a",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000fe07fe0ffe3ffe1ffe0000e000fc01fe01fffcfffe7ffe3ffc",
+        "luminance_hash": "00000000000000fe07fe07fe3ffe17fa0000e001fe01e801fff8fffe3ffc1ff8",
+        "difference_hash": "007f187fc7fccd33933352d395db132d3048ed5c135cef1c86af01ff01ff00ff",
+        "colour_grid": "202c3e2533462138502a3f57384459313b4c273344202d3e1d426020496a1e486a2c455e32475c2b475f1d43611a3f5d18465c174768184a711d4c724a6a895b7896587693375a7316413e1843513459795572927286a2788aa57689a2435c651a3e3c395a61516d8673849c737f957180956f8094475d661f3a443b60784563845b667c6162736266755b5f6d435964364b6529486c1f396b383e60463c583240592a475a355267476380445b8143578241496e3c38542d435c1841543754705065864a5c7e485a7c3f4c6a353c52384b642842553f5470516487526689566a8f586a8d5c697f56698b465a7b3d506f475a7a4e6184576c915c72985d7294576c914c60834255753c4e6c46597a53688c5b71975b719753688c475a7b3c4e6c"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep15_noise_fine",
+        "season_num": 1,
+        "ep_num": 15,
+        "label": "S1 · EP 15",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.3258,
+        "hue": 222,
+        "accent_rgb": [
+          50,
+          112,
+          255
+        ],
+        "glow_rgb": [
+          17,
+          44,
+          222
+        ],
+        "tint_rgb": [
+          4,
+          20,
+          41
+        ],
+        "hero_zoom": 1.1097,
+        "hero_x_bias": 0.1075,
+        "hero_y_bias": -0.145,
+        "frame_inset": 45,
+        "type_scale": 1.1038,
+        "grade_strength": 0.5713,
+        "tilt": -4.65,
+        "decoration": [
+          "grain",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:ghost:right:none:y33:h222:s80:z111:x31:y05:i45:t110:g57:n00",
+        "id": "e2cf169648d2f2c4"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep09_sunlight_paywall",
+          "score": 0.825388,
+          "layout_similarity": 0.824219,
+          "luminance_similarity": 0.773438,
+          "difference_similarity": 0.683594,
+          "colour_similarity": 0.946078,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.825,
+        "closest_prior_episode": "ep09_sunlight_paywall",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S01E15_ep15_noise_fine_20261204_173314/S01E15_ep15_noise_fine_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E15_ep15_noise_fine_20261204_173314/S01E15_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e15_ep15_noise_fine.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b12fab2806128bcd441f9c7",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7715504826276220199",
+      "published_at_utc": "2026-12-04T17:40:47.478569+00:00",
+      "planned_gap_hours": 4.283
     }
   ],
   "custom_seasons": {},
