@@ -5198,5 +5198,443 @@
   ],
   "hook": "Walking on cardboard? Get fined fifty grand!",
   "title": "VIP Ropes: $50,000 FINE For Walking!"
+ },
+ "S01EP19": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "FINANCE MELTDOWN"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "NONE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Three seconds late! My twenty-five cent fine just became eighty-four million dollars due to compound interest!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FF5733",
+     "end_rel": 3.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "CRAZY LAW"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "NONE",
+      "id": "mayor",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "NONE",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Blockville Law Nineteen: Micro-fines compound hourly. Pay up, kid, or I sell your house to CEO Viktor!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FF6B6B",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "HOA TERROR"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "NONE",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "NONE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Milo, your late book violates HOA Bylaw Twelve. I am seizing your bicycle for non-compliance immediately.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#4ECDC4",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "RULE ZERO"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "float_tag": "NONE",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "siren",
+      0.3
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Officer Brick is on duty. Rule Zero: Rules are absolute. You are hereby fined for breathing too loudly.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "RICH RIVAL"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "NONE",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "sad_pop",
+      0.4
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Lol, desperate. I bought the library with my allowance. You’re broke, Milo. Enjoy the poverty!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFFFFF",
+     "end_rel": 3.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SKY POW!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "NONE",
+      "id": "mayor",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "NONE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.1
+     ],
+     [
+      "riser",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Suddenly, a massive golden coin the size of a house crashes through the sky, shattering the town square!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 2.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "GENIUS LOOPOLE"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "NONE",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "My micro-time-machine can reverse the clock by one second! Just plug it into the fine printer, quick!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#FF69B4",
+     "end_rel": 2.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SNEAKY RICH"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "float_tag": "NONE",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "chaching",
+      0.3
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Sweetheart, I own the bank. I already reversed the interest rate to negative! You owe me nothing!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "KARMA TIME"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "NONE",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "NONE",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ],
+     [
+      "cheer",
+      1.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Grandma’s negative interest rate cancels the fine! Mayor Sterling is now in debt to the town, not me!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "INSTANT JAIL"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "NONE",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      0.4
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Wait, I owe eighty-four million dollars?! But I’m the mayor! This is an outrage, I demand a refund!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "VICTORY!"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "NONE",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "NONE",
+      "id": "grandma",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Justice is served in Blockville! Grandma Bess is the real boss, and I’m back to being debt-free and awesome!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": {
+     "color": "#00BFFF",
+     "end_rel": 3.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "COMMENT WAR"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "NONE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      0.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Would you fight a tiny fine or a huge boss? Team Milo or Team Mayor? Comment below for next episode!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Three seconds late. Eighty-four million dollars owed.",
+  "title": "Library Book Late Fee: $84 Million?"
  }
 }

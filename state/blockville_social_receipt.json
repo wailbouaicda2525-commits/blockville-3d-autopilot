@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-03:stream-20261203T2035:ep18_vip_ropes",
-  "episode_id": "ep18_vip_ropes",
+  "content_key": "2026-12-04:stream-20261204T0120:ep19_late_fee",
+  "episode_id": "ep19_late_fee",
   "season": 1,
-  "episode": 18,
-  "date": "2026-12-03",
-  "slot": "stream-20261203T2035",
+  "episode": 19,
+  "date": "2026-12-04",
+  "slot": "stream-20261204T0120",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "I6jS0_Hd5hE",
-      "url": "https://www.youtube.com/shorts/I6jS0_Hd5hE",
+      "video_id": "ouQKAHygoCY",
+      "url": "https://www.youtube.com/shorts/ouQKAHygoCY",
       "playlist_id": "PLJNK62xzYtVQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "4c2d1ca12880f42bba404ef402169f655f0486cac55051ced2fbc413c2e76285",
+  "miniature_sha256": "28094529e116cc7ba8c9ed7f551911484570456a92d2aa33b6d96e88caa27217",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "0000003000000000ffe0fffffffefff8ffc0ffc0fc0cf00003c007e000000000",
-    "luminance_hash": "a2017fff000000007fc0fffefffe9ff80b80fdb0fc8ee000078007e000000000",
-    "difference_hash": "b39c5b9d4b9dbc393ffb4aabc33fc6ccc8ccecdbfed3ff4772fdf27f1f0bb739",
-    "colour_grid": "1665891764891862891964881a628718658a186289166489234a68274a6a2c48772c48792c487a2d4b7f284a6e224963143e401a3f5b163a5d12335311345a0e30560d2d4d102e4e726548a4795b90796b876a567865606957526348404736354f9ab584908eaf8e70b58763ad8971b38b6bb8784a8453361575cf3370b3867b72a7715f9e6c64896f645758623b34552257be2458b755538a9d5654a54457652e651837991e378b7689b26d82b7716294833f647845765e437f3750bd2c46ae576dc53e57c6303e872b33742834742b3a832e44ab26388839498533448842497965586f6558704146731f2c6217245b313d68313e6b3d446a5851655b52603f456a2d396727335d20253222273122273122252c2526262227312025321f242f"
+    "layout_hash": "00000000000000003f3cffffffff1fff1fffffffffffffff07f0000000000000",
+    "luminance_hash": "00005ff8000000003f2cffffffff0fff059ffd9ff9cfffff07e0000000000000",
+    "difference_hash": "b39a4b1d4e3c19d719177a09c12f26c136cfe6c96ce126c7f2f77f1f177fbf3d",
+    "colour_grid": "1e6d7e216c7c256a79216d7d266a79216e7e256a78206c7c2153572a565b4952524a52524e52514e54542f565a21555d15403c3352593c4e543a4b5034444a3c4c5131505816404d1d64604e8481597f7655766c4c6c62507770447b791c656b1ba5cf2da3be7596718c9365878e6483a27d51b6af2abdc31360c4236cb878857eab7755a7765899825f82ac8874b396345faf3b62ab757292b26246a5534e9262658d9d9d849c94998a93a06566a95d5bb64c45ae4e48a75552b8706ab885838a6c6e915e5793635a8b685a896759916158a1645c9c64606d45466c43446a57536d7a6b6e7b6c735b56754c4c7047485c3b3d5e3c3e5d3c3f603b35603c355e3c3f5d393c52343824252d23262f23272f26252825262723262f24242d20232d"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "ep18_vip_ropes",
-    "layout": "diagonal_cards",
-    "motif": "checker_blocks",
+    "episode_id": "ep19_late_fee",
+    "layout": "split_reveal",
+    "motif": "comic_arrows",
     "composition_phase": 2,
     "phase_treatment": "top_window",
     "primary_rgb": [
-      46,
-      83,
-      255
+      255,
+      70,
+      46
     ],
     "secondary_rgb": [
+      54,
       245,
-      131,
-      54
+      187
     ],
     "tint_rgb": [
-      13,
-      11,
-      41
+      41,
+      22,
+      11
     ],
-    "hero_zoom": 1.1,
-    "hero_x_shift": -0.06,
-    "hero_y_shift": -0.03,
-    "recipe": "diagonal_cards:checker_blocks:top_window:h229:z110:x14:y17",
-    "id": "46a71e24b36caeed"
+    "hero_zoom": 1.2,
+    "hero_x_shift": 0.0,
+    "hero_y_shift": -0.1,
+    "recipe": "split_reveal:comic_arrows:top_window:h007:z120:x20:y10",
+    "id": "92e55b5107f9e471"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep15_noise_fine",
-      "score": 0.786876,
-      "layout_similarity": 0.800781,
-      "luminance_similarity": 0.734375,
-      "difference_similarity": 0.546875,
-      "colour_similarity": 0.917974,
+      "episode_id": "ep17_hidden_fees",
+      "score": 0.816152,
+      "layout_similarity": 0.875,
+      "luminance_similarity": 0.714844,
+      "difference_similarity": 0.550781,
+      "colour_similarity": 0.88701,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S01E18_ep18_vip_ropes_20261203_210152/S01E18_ep18_vip_ropes_social.mp4",
+        "video": "build/youtube_4h/S01E19_ep19_late_fee_20261204_015600/S01E19_ep19_late_fee_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 88.79,
-        "size_bytes": 37554662,
+        "duration_seconds": 83.27,
+        "size_bytes": 35995200,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 88.79,
+            "value": 83.27,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S01E18_ep18_vip_ropes_20261203_210152/S01E18_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S01E19_ep19_late_fee_20261204_015600/S01E19_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 165727,
+        "thumbnail_size_bytes": 162114,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2131,
-  "duration_seconds": 88.792,
+  "frames": 1998,
+  "duration_seconds": 83.266,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 88.0,
-  "completed_at_utc": "2026-12-03T21:07:49.025135+00:00"
+  "renderer_duration_seconds": 82.458,
+  "completed_at_utc": "2026-12-04T01:59:35.992754+00:00"
 }

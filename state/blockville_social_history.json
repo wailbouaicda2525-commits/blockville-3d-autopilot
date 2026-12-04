@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 19,
+    "short_ep_index": 20,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -43,7 +43,8 @@
     "ep15_noise_fine",
     "ep16_luck_meter",
     "ep17_hidden_fees",
-    "ep18_vip_ropes"
+    "ep18_vip_ropes",
+    "ep19_late_fee"
   ],
   "episodes": [
     {
@@ -998,6 +999,85 @@
       },
       "created_at_utc": "2026-12-03T21:06:49.420880+00:00",
       "completed_at_utc": "2026-12-03T21:07:49.025135+00:00"
+    },
+    {
+      "content_key": "2026-12-04:stream-20261204T0120:ep19_late_fee",
+      "date": "2026-12-04",
+      "social_slot": "stream-20261204T0120",
+      "season_num": 1,
+      "ep_num": 19,
+      "episode_id": "ep19_late_fee",
+      "title": "S1 EP19: Library Book Late Fee: $84 Million?",
+      "miniature_sha256": "28094529e116cc7ba8c9ed7f551911484570456a92d2aa33b6d96e88caa27217",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000003f3cffffffff1fff1fffffffffffffff07f0000000000000",
+        "luminance_hash": "00005ff8000000003f2cffffffff0fff059ffd9ff9cfffff07e0000000000000",
+        "difference_hash": "b39a4b1d4e3c19d719177a09c12f26c136cfe6c96ce126c7f2f77f1f177fbf3d",
+        "colour_grid": "1e6d7e216c7c256a79216d7d266a79216e7e256a78206c7c2153572a565b4952524a52524e52514e54542f565a21555d15403c3352593c4e543a4b5034444a3c4c5131505816404d1d64604e8481597f7655766c4c6c62507770447b791c656b1ba5cf2da3be7596718c9365878e6483a27d51b6af2abdc31360c4236cb878857eab7755a7765899825f82ac8874b396345faf3b62ab757292b26246a5534e9262658d9d9d849c94998a93a06566a95d5bb64c45ae4e48a75552b8706ab885838a6c6e915e5793635a8b685a896759916158a1645c9c64606d45466c43446a57536d7a6b6e7b6c735b56754c4c7047485c3b3d5e3c3e5d3c3f603b35603c355e3c3f5d393c52343824252d23262f23272f26252825262723262f24242d20232d"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep19_late_fee",
+        "layout": "split_reveal",
+        "motif": "comic_arrows",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          255,
+          70,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          187
+        ],
+        "tint_rgb": [
+          41,
+          22,
+          11
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": -0.1,
+        "recipe": "split_reveal:comic_arrows:top_window:h007:z120:x20:y10",
+        "id": "92e55b5107f9e471"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep17_hidden_fees",
+          "score": 0.816152,
+          "layout_similarity": 0.875,
+          "luminance_similarity": 0.714844,
+          "difference_similarity": 0.550781,
+          "colour_similarity": 0.88701,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "ouQKAHygoCY",
+          "url": "https://www.youtube.com/shorts/ouQKAHygoCY",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-04T01:58:48.475484+00:00",
+      "completed_at_utc": "2026-12-04T01:59:35.992754+00:00"
     }
   ],
   "custom_seasons": {},

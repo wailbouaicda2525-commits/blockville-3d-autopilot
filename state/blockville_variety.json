@@ -76,10 +76,17 @@
    "template_name": "Giant Gag",
    "voice": "vp20_us_calm",
    "voice_name": "Calm US"
+  },
+  "S1EP19": {
+   "episode_key": "S1EP19",
+   "template": "mt17_storm",
+   "template_name": "Storm Cut",
+   "voice": "vp06_au_lift",
+   "voice_name": "Australian Lift"
   }
  },
- "last_template": "mt06_low",
- "last_voice": "vp14_us_mixed_a",
+ "last_template": "mt17_storm",
+ "last_voice": "vp06_au_lift",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -88,8 +95,7 @@
   "mt05_money",
   "mt14_lab",
   "mt04_slow",
-  "mt10_drama",
-  "mt17_storm"
+  "mt10_drama"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -99,7 +105,6 @@
   "vp13_us_male_lead",
   "vp18_us_anchor",
   "vp04_gb_news",
-  "vp02_warm_us",
-  "vp06_au_lift"
+  "vp02_warm_us"
  ]
 }
