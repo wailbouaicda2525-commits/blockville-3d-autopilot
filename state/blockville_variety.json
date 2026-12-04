@@ -104,22 +104,27 @@
    "template_name": "Lab Chaos",
    "voice": "vp18_us_anchor",
    "voice_name": "News Anchor US"
+  },
+  "S1EP22": {
+   "episode_key": "S1EP22",
+   "template": "mt05_money",
+   "template_name": "Cash Rain",
+   "voice": "vp13_us_male_lead",
+   "voice_name": "US Male Lead"
   }
  },
- "last_template": "mt14_lab",
- "last_voice": "vp18_us_anchor",
+ "last_template": "mt05_money",
+ "last_voice": "vp13_us_male_lead",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
   "mt20_minimal",
-  "mt12_court",
-  "mt05_money"
+  "mt12_court"
  ],
  "voice_bag": [
   "vp05_gb_stage",
   "vp12_us_female_lead",
   "vp19_us_hype",
-  "vp16_us_deadpan",
-  "vp13_us_male_lead"
+  "vp16_us_deadpan"
  ]
 }

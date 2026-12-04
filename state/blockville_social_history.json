@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 22,
+    "short_ep_index": 23,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -46,7 +46,8 @@
     "ep18_vip_ropes",
     "ep19_late_fee",
     "ep20_battery_life",
-    "ep21_blink_ads"
+    "ep21_blink_ads",
+    "ep22_smile_permit"
   ],
   "episodes": [
     {
@@ -1238,6 +1239,85 @@
       },
       "created_at_utc": "2026-12-04T10:34:10.282047+00:00",
       "completed_at_utc": "2026-12-04T10:35:08.209338+00:00"
+    },
+    {
+      "content_key": "2026-12-04:stream-20261204T1335:ep22_smile_permit",
+      "date": "2026-12-04",
+      "social_slot": "stream-20261204T1335",
+      "season_num": 1,
+      "ep_num": 22,
+      "episode_id": "ep22_smile_permit",
+      "title": "S1 EP22: Smiling Costs $250? Blockville's New Robo-Law",
+      "miniature_sha256": "44a7192cd4a63b88a81f30f0b339466b44718a40883248486a16b28b444d95aa",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00ff07ff07ff07ff003f3c1ffe1ffc1ff00ff83efff080000000000000000000",
+        "luminance_hash": "380084ff8bff86ff881fbc0ffc0ffc0fe027f30cdf78a000804083c000000000",
+        "difference_hash": "0e73e65689338341e4438e2137c37e61b391b1a3cbbcb6d2903ee3f63dc3eb3e",
+        "colour_grid": "2174752b756a31786729787139816a3482713482713683703c643f335a435270415884576c9c5f7ca85876b3696db57a3b56282a493448715748827f62916f83a96792d27792da84495324445436526b51534d2a64531c68673f8fcc8199e18b706b33958c588c8a4d69511764450e70632a71c5a984dba4c09f53b090517e714b5e513b624f336359416aab9a83cba5be9450ae7556614253324b7f324b7e475b76657e94748c808677697e706d74676f636b7b5b6579666f835e6565434d45596b564d553f53563b55573756583356583745482d2b3433505d4e3f473f45524c5166685165633e47372b2e1f242d2e444d473943493a485742535f3f4a4d2e363b2b2f2c242b2f24282d24282d24282c25282927272024282b24282b23262b"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep22_smile_permit",
+        "layout": "impact_bottom",
+        "motif": "diagonal_speed",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          255,
+          253,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          136,
+          245
+        ],
+        "tint_rgb": [
+          34,
+          41,
+          11
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.03,
+        "recipe": "impact_bottom:diagonal_speed:diamond_cut:h059:z110:x04:y17",
+        "id": "8daae6d70976dc4f"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep05_wifi_currency",
+          "score": 0.726318,
+          "layout_similarity": 0.710938,
+          "luminance_similarity": 0.714844,
+          "difference_similarity": 0.566406,
+          "colour_similarity": 0.85659,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "FRZOyoLgpfU",
+          "url": "https://www.youtube.com/shorts/FRZOyoLgpfU",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-04T13:41:17.345324+00:00",
+      "completed_at_utc": "2026-12-04T13:42:07.670523+00:00"
     }
   ],
   "custom_seasons": {},
