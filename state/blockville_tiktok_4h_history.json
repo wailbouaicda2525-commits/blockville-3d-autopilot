@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 13,
+    "short_ep_index": 14,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -30,7 +30,8 @@
     "ep09_sunlight_paywall",
     "ep10_parking_walk",
     "ep11_grocery_surge",
-    "ep12_speed_walk"
+    "ep12_speed_walk",
+    "ep13_subscription_house"
   ],
   "episodes": [
     {
@@ -1224,6 +1225,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715288009997815073",
       "published_at_utc": "2026-12-04T03:39:52.857417+00:00",
       "planned_gap_hours": 4.897
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 13,
+      "episode_id": "ep13_subscription_house",
+      "title": "S1 EP13: Fridge Fees & Stair Taxes: Blockville's Crazy Subscription Law",
+      "season_episode_label": "S1 · EP 13",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:right:first:y43:h201:s63:z109:x15:y13:i67:t114:g54:n00",
+      "miniature_sha256": "d3dd548f8cd9e2717f9fc9fc67d9f6bc9207c940a35544549e83ae921c5322c9",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000000000001ffe0ffe07fe00fe801ef81ff81ff81ffffffffcfffe",
+        "luminance_hash": "000010800200000000003bfc0ffe0ffe00fec090fc9ffc1f041ffffefffc7ffe",
+        "difference_hash": "401f18df0bfd46fd2da53aa321ab0523360f7ccf8ecde6cdf6cd198f413f017f",
+        "colour_grid": "1a394620404d1d46571f4f643552613b4f5a2c424b1e38441a586f21637d1a648122637b355d69355a632957671a556c145a56155f6f16638017638019627d19617b17607d185f7c1757461f65651b596d1c526b1c516a1d59742068891c607f184a452763703a697d507790537c96547d954c819f2863801a313423475155636c6a6f78788089838d96788f9c39667b34434b28465926354c3f373f645f6b717381677a8845626e496d793e5f753a4f6a4843524d47584d4f624d63764a61734d70844d6d824a687d2e40502b3c4b455a6b536e80546e80425f71425f71415c6e324351303f4c496172557284506d7f49697a4f70815675875f77816277785c798a4f6f813c5c6d4266764f72835e80926c88876e877f5e80924d7181385c6b"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep13_subscription_house",
+        "season_num": 1,
+        "ep_num": 13,
+        "label": "S1 · EP 13",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "right",
+        "accent_line": "first",
+        "anchor_y": 0.4323,
+        "hue": 201,
+        "accent_rgb": [
+          93,
+          198,
+          255
+        ],
+        "glow_rgb": [
+          52,
+          129,
+          213
+        ],
+        "tint_rgb": [
+          16,
+          51,
+          61
+        ],
+        "hero_zoom": 1.0863,
+        "hero_x_bias": -0.0488,
+        "hero_y_bias": -0.07,
+        "frame_inset": 67,
+        "type_scale": 1.1412,
+        "grade_strength": 0.5381,
+        "tilt": 2.46,
+        "decoration": [
+          "brackets",
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:ghost:right:first:y43:h201:s63:z109:x15:y13:i67:t114:g54:n00",
+        "id": "b70f5977ab56ab3c"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep11_grocery_surge",
+          "score": 0.815701,
+          "layout_similarity": 0.808594,
+          "luminance_similarity": 0.804688,
+          "difference_similarity": 0.710938,
+          "colour_similarity": 0.896473,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.816,
+        "closest_prior_episode": "ep11_grocery_surge",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 86.4,
+      "video_path": "build/tiktok_4h/S01E13_ep13_subscription_house_20261204_082233/S01E13_ep13_subscription_house_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E13_ep13_subscription_house_20261204_082233/S01E13_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e13_ep13_subscription_house.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b127982d3e9383dde601c61",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7715362777556077863",
+      "published_at_utc": "2026-12-04T08:29:34.872960+00:00",
+      "planned_gap_hours": 4.831
     }
   ],
   "custom_seasons": {},
