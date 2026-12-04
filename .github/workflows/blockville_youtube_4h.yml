@@ -1,11 +1,11 @@
-name: WATCH BLOCK VILLE — YouTube Shorts Random 4–5h (Independent)
+name: WATCH BLOCK VILLE — YouTube Shorts 3x/day (US slots)
 
 # Owner policy (2026-12-01):
-#   * YouTube Shorts runs **on its own**, one video randomly between 4 h and 5 h
-#     after its previous upload (hard 4 h floor, hard 5 h ceiling);
+#   * YouTube Shorts runs **on its own**, three videos a day on US Eastern time
+#     (08:00 · 12:30 · 19:00 America/New_York);
 #   * it never waits for TikTok and TikTok never waits for it — the phase
 #     difference between the two streams is irrelevant;
-#   * TikTok keeps its own 4–5 h stream (blockville_tiktok_4h.yml);
+#   * TikTok keeps its own three-a-day stream (blockville_tiktok_4h.yml);
 #   * Facebook is disabled, so nothing here touches Facebook;
 #   * every episode still gets a brand-new 9:16 miniature (fail closed) plus the
 #     official 1280x720 YouTube thumbnail, and is validated against YouTube's
@@ -30,7 +30,7 @@ on:
           - dry-run
           - live
       force:
-        description: 'Ignore the 4h–5h cadence (owner override, publishes immediately)'
+        description: 'Ignore the daily slots (owner override, publishes immediately)'
         required: false
         default: false
         type: boolean
@@ -64,7 +64,7 @@ jobs:
           git reset --hard --quiet origin/main
           echo "planning against ledger $(git rev-parse --short HEAD)"
 
-      - name: Plan the randomized 4–5 hour YouTube slot
+      - name: Plan the next US-Eastern YouTube slot
         id: plan
         shell: bash
         env:
@@ -82,9 +82,8 @@ jobs:
 
           plan = json.load(open("build/youtube_cadence_plan.json"))
           gap = plan.get("planned_gap_hours")
-          if gap and gap > 5.0:
-              print(f"::warning::YouTube stream is overdue: last upload was {gap:.1f}h ago "
-                    f"(GitHub dropped the scheduled wakeups). Publishing immediately.")
+          if gap and gap > 26.0:
+              print(f"::warning::YouTube stream missed more than a day ({gap:.1f}h) — publishing now.")
           scheduled = os.environ.get("EVENT_NAME") == "schedule"
           force = os.environ.get("FORCE_INPUT") == "true"
           mode = "live" if scheduled or os.environ.get("MODE_INPUT") == "live" else "dry-run"
@@ -94,7 +93,7 @@ jobs:
               due, wait = True, 0.0            # validation run, publishes nothing
           else:
               # Live from any source (GitHub schedule or an external pinger such
-              # as cron-job.org) still obeys the randomized 4h–5h window.
+              # as cron-job.org) still obeys the daily US-Eastern slots.
               due, wait = bool(plan["due"]), float(plan["sleep_seconds"])
           # Unique per-run slot: the YouTube stream publishes several times a day,
           # unlike the legacy named peak windows.
@@ -111,12 +110,12 @@ jobs:
               out.write(f"target_utc={plan['target_utc']}\n")
               out.write(f"slot={slot}\n")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
-              summary.write("### Watch Block Ville — YouTube Shorts random 4–5h slot\n")
+              summary.write("### Watch Block Ville — YouTube daily slots (US Eastern)\n")
               summary.write(f"- **Mode:** `{mode}` · **Due:** `{due}`\n")
-              summary.write(f"- **Randomized target:** `{plan['target_utc']}` "
-                            f"(wait {wait/60:.1f} min, planned gap {plan['planned_gap_hours']} h)\n")
-              summary.write(f"- **Why:** {plan['reason']}\n")
-              summary.write("- **Independence:** YouTube runs alone here; TikTok keeps its own 4–5h stream\n")
+              summary.write(f"- **Slot:** {plan['reason']} · target `{plan['target_utc']}` "
+                            f"(planned gap {plan['planned_gap_hours']} h)\n")
+              summary.write(f"- **Slots (ET):** {', '.join(plan.get('slots_et') or [])}\n")
+              summary.write("- **Independence:** YouTube runs alone here; TikTok keeps its own 3x/day stream\n")
               summary.write("- **Facebook:** disabled by owner policy\n")
               summary.write("- **Spec gate:** 1080x1920 · 60–180 s · thumbnail 1280x720 ≤2 MB\n")
           PY
@@ -150,7 +149,7 @@ jobs:
                 f"{len(set(digests))} unique miniatures — OK")
           PY
 
-      - name: Wait for the randomized publication minute
+      - name: Wait for the publication minute
         if: steps.plan.outputs.due == 'true' && steps.plan.outputs.wait_seconds != '0.0'
         run: |
           python3 - <<'PY'
@@ -214,7 +213,7 @@ jobs:
             echo "No YouTube ledger change to persist."
             exit 0
           fi
-          git commit -m "chore(blockville): log YouTube random-4-5h Short [skip ci]"
+          git commit -m "chore(blockville): log YouTube daily-slot Short [skip ci]"
           for attempt in 1 2 3 4; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               exit 0

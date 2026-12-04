@@ -5,9 +5,9 @@ name: WATCH BLOCK VILLE — Unified Shorts (RETIRED 2026-12-01)
 #
 # What replaced it:
 #   * YouTube Shorts  → .github/workflows/blockville_youtube_4h.yml
-#     (independent random 4–5 h cadence, own ledger, official spec gate)
+#     (independent three-a-day US slots, own ledger, official spec gate)
 #   * TikTok          → .github/workflows/blockville_tiktok_4h.yml
-#     (independent random 4–5 h cadence, single-frame clean cover)
+#     (independent three-a-day US slots, single-frame clean cover)
 #   * Facebook        → disabled for good (blockville_shorts_only.assert_facebook_enabled)
 #
 # Manual runs fail closed on purpose: they only explain the retirement instead of
@@ -27,8 +27,8 @@ jobs:
         run: |
           cat >&2 <<'MSG'
           [RETIRED] The unified 3-then-4 daily cross-post no longer exists.
-            • YouTube Shorts : blockville_youtube_4h.yml (random 4–5 h, independent)
-            • TikTok         : blockville_tiktok_4h.yml (random 4–5 h, independent)
+            • YouTube Shorts : blockville_youtube_4h.yml (3x/day US slots, independent)
+            • TikTok         : blockville_tiktok_4h.yml (3x/day US slots, independent)
             • Facebook       : disabled by owner policy
           Nothing was published.
           MSG

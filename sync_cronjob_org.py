@@ -57,14 +57,14 @@ PAT_NAMES = ("GH_DISPATCH_PAT", "GH_MONITOR_PAT", "DISPATCH_PAT", "GH_PAT")
 
 JOB_SPECS: list[dict] = [
     {
-        "title": "Blockville • TikTok 4-5h trigger",
+        "title": "Blockville • TikTok 3x/day",
         "workflow": "blockville_tiktok_4h.yml",
         "hours": [-1],
         "minutes": [2, 17, 32, 47],
         "inputs": dict(SAFE_INPUTS),
     },
     {
-        "title": "Blockville • YouTube Shorts 4-5h trigger",
+        "title": "Blockville • YouTube Shorts 3x/day",
         "workflow": "blockville_youtube_4h.yml",
         "hours": [-1],
         "minutes": [5, 20, 35, 50],

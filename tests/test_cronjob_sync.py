@@ -104,8 +104,8 @@ def test_stale_managed_jobs_are_deleted(monkeypatch):
             return Resp()
 
     jobs = [
-        {"jobId": 8991682, "title": "Blockville • TikTok 4-5h trigger", "enabled": True},
-        {"jobId": 8991683, "title": "Blockville • YouTube Shorts 4-5h trigger", "enabled": True},
+        {"jobId": 8991682, "title": "Blockville • TikTok 3x/day", "enabled": True},
+        {"jobId": 8991683, "title": "Blockville • YouTube Shorts 3x/day", "enabled": True},
         {"jobId": 8991684, "title": "Blockville • SEO localize (daily)", "enabled": True},
         {"jobId": 8991685, "title": "Blockville • Apex watchdog", "enabled": True},
         {"jobId": 8991686, "title": "Blockville • Heartbeat reseed", "enabled": True},

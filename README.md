@@ -2,16 +2,20 @@
 
 Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing engine for **Watch Block Ville**.
 
-## Permanent publication policy (owner, 2026-12-01)
-- **Two independent streams, both on a random 4 h–5 h cadence:**
+## Permanent publication policy (owner, 2026-12-03)
+- **Three videos a day per platform, on US Eastern time: 08:00 · 12:30 · 19:00 ET.**
+  That is the morning, the lunch break and the dinner window of the American
+  audience; daylight saving is handled automatically (`America/New_York`).
+  → 13:00 · 17:30 · 00:00 UTC in winter.
+- **Two independent streams, each on those three slots:**
   **YouTube Shorts** and **TikTok**. Each owns its own ledger, its own episode
   pointer and its own clock — the phase difference between them is irrelevant,
   and neither ever waits for the other.
 - **TikTok never stops:** `blockville_tiktok_4h.yml` keeps publishing its own
-  sequence (S1 EP01, EP02, …) every 4–5 hours.
+  sequence (S1 EP01, EP02, …) three times a day at 08:00, 12:30 and 19:00 US Eastern time.
 - **YouTube runs alone:** `blockville_youtube_4h.yml` continues from the next
   unpublished episode in its own ledger (the Dec 1 bridge left it at S1 EP07, so
-  EP08 is next) and then keeps going at the same 4–5 hour rhythm.
+  EP08 is next) and then keeps going on the same three-a-day rhythm.
 - **Facebook is disabled** for good: every Facebook entry point fails closed
   (`blockville_shorts_only.assert_facebook_enabled`, override only via
   `BLOCKVILLE_FACEBOOK_ENABLED=1`, never set by any workflow), and the old
@@ -22,11 +26,12 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
   professional miniature (9:16 cover + 1280x720 YouTube thumbnail).
 - Story progression continues across seasons, so neither stream has a finite end date.
 
-## YouTube Shorts: its own independent 4–5 hour stream
-- **Cadence:** `.github/workflows/blockville_youtube_4h.yml` wakes every 30
-  minutes and `blockville_cadence.py` publishes **one YouTube Short randomly
-  between 4 h and 5 h after the previous upload** (hard 4 h floor, hard 5 h
-  ceiling, honest late recovery when a run is missed).
+## YouTube Shorts: its own independent three-a-day stream (US Eastern slots)
+- **Cadence:** `.github/workflows/blockville_youtube_4h.yml` is pinged every 15
+  minutes by cron-job.org and `blockville_cadence.py` publishes **one Short per
+  slot — 08:00, 12:30 and 19:00 ET**. A ping between slots exits in ~10 seconds.
+  A missed slot is caught up once (never two at the same time: a 3 h minimum gap
+  is enforced).
 - **Independent ledger:** the planner anchors on the real YouTube publication
   history in `state/blockville_social_history.json`, so YouTube continues from
   its own next unpublished episode and never borrows TikTok's counter.
@@ -39,15 +44,12 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
   YouTube credentials at all):
   `gh workflow run blockville_youtube_4h.yml -f mode=dry-run`.
 
-## TikTok: one episode every 4–5 hours, at a random minute (single-frame clean cover)
-- **Cadence:** `.github/workflows/blockville_tiktok_4h.yml` wakes every 30 minutes
-  and `blockville_cadence.py` publishes **one TikTok episode randomly between 4 h
-  and 5 h after the previous one** — never faster than 4 h, never slower than the
-  5 h ceiling (a missed run books an honest late recovery instead of stopping).
-  The stream restarts at **S1 EP01**. Ledger: `state/blockville_tiktok_4h_history.json`.
-- **Why 30-minute wakeups:** runs inside the 4 h floor exit in seconds without
-  installing anything; the run that opens the 4 h–5 h window sleeps a random
-  amount and lands the post inside it, so the grid never shows a machine pattern.
+## TikTok: three episodes a day on US Eastern slots (single-frame clean cover)
+- **Cadence:** `.github/workflows/blockville_tiktok_4h.yml` is pinged every 15
+  minutes and publishes **one TikTok episode per slot — 08:00, 12:30 and 19:00 ET**.
+  Ledger: `state/blockville_tiktok_4h_history.json`.
+- **Why 15-minute pings:** the post lands a few minutes after its slot, and a ping
+  that arrives between slots costs ~10 seconds and uploads nothing.
 - **Cover — generated, never a rotating template:** `blockville_cover_clean.py`
   builds each poster from a continuous genome (structure, title position,
   alignment, accent line, hue, grading, zoom, framing, inset, type scale,
@@ -65,7 +67,7 @@ Automated end-to-end 3D voxel-cartoon production and direct YouTube publishing e
   `verify_single_frame_cover()` decodes the finished MP4 and fails closed if the
   poster holds more than one frame.
 - **Isolation:** since 2026-12-01 TikTok is published only by this stream, and
-  YouTube has its own separate 4–5 hourly stream; covers are fingerprint-checked
+  YouTube has its own separate three-a-day stream; covers are fingerprint-checked
   against every ledger of every platform.
 - Manual dry run: `gh workflow run blockville_tiktok_4h.yml -f mode=dry-run`
   (renders, bakes and verifies, posts nothing).
