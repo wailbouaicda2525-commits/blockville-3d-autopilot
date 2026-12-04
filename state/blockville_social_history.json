@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 21,
+    "short_ep_index": 22,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -45,7 +45,8 @@
     "ep17_hidden_fees",
     "ep18_vip_ropes",
     "ep19_late_fee",
-    "ep20_battery_life"
+    "ep20_battery_life",
+    "ep21_blink_ads"
   ],
   "episodes": [
     {
@@ -1158,6 +1159,85 @@
       },
       "created_at_utc": "2026-12-04T06:10:05.483649+00:00",
       "completed_at_utc": "2026-12-04T06:11:01.166866+00:00"
+    },
+    {
+      "content_key": "2026-12-04:stream-20261204T1020:ep21_blink_ads",
+      "date": "2026-12-04",
+      "social_slot": "stream-20261204T1020",
+      "season_num": 1,
+      "ep_num": 21,
+      "episode_id": "ep21_blink_ads",
+      "title": "S1 EP21: Blinking Costs $50 in Blockville! 📉",
+      "miniature_sha256": "141c33c600756ed801310635cc72eaba546da34faa4a3c12d0ae9820c1f93b66",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000000fffffffffffff187f313ffffffffffff03fc00000000",
+        "luminance_hash": "0000701f000000000000ffffffffffe7e183b3b9f81fffff7ffe03e000000000",
+        "difference_hash": "be4c5e4d4a9defd27773dc9dde38ecb3fcc099ccd98c3f4b3443d8f3ccc9c77c",
+        "colour_grid": "20688923648523354e1e1e2e221f3221445c266388226689294f61364f5e4b36584a2c4d4f2f514f3f663550682951620e364b1d29312a1e28291c272a1c28232034102f470e364d1f5655274f453b432e3e402941422a374737274d5327544c33bac24fb09a808b5e897f569c925a85a4795aa2ad37b7c52dc1b231ae9b6a775c8f6c6d978064757e5e747a6646b1948a9b985c6e6c393d3b67586155504d4748484e4a5a67848379746d676764585555645b6b544a5c6c5e75644e767b5e88939482a2b95d919c5f888c65878a629490769c908b9475896954727a716a7972698687638d93608d8d638e8f697e6f765036655235654e385c5b4b595b4c58574161573c6b543d6926263026272d22252f20212c1f212b232630262733262933"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep21_blink_ads",
+        "layout": "asymmetric_stack",
+        "motif": "signal_bars",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          192,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          191,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          39,
+          11,
+          41
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.12,
+        "recipe": "asymmetric_stack:signal_bars:top_window:h281:z100:x38:y32",
+        "id": "4417362b934ea483"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep20_battery_life",
+          "score": 0.835921,
+          "layout_similarity": 0.890625,
+          "luminance_similarity": 0.792969,
+          "difference_similarity": 0.523438,
+          "colour_similarity": 0.888589,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "YGiOorX-DaM",
+          "url": "https://www.youtube.com/shorts/YGiOorX-DaM",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-04T10:34:10.282047+00:00",
+      "completed_at_utc": "2026-12-04T10:35:08.209338+00:00"
     }
   ],
   "custom_seasons": {},
