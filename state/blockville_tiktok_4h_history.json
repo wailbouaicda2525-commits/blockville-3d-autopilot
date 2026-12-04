@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 14,
+    "short_ep_index": 15,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -31,7 +31,8 @@
     "ep10_parking_walk",
     "ep11_grocery_surge",
     "ep12_speed_walk",
-    "ep13_subscription_house"
+    "ep13_subscription_house",
+    "ep14_grade_stocks"
   ],
   "episodes": [
     {
@@ -1326,6 +1327,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715362777556077863",
       "published_at_utc": "2026-12-04T08:29:34.872960+00:00",
       "planned_gap_hours": 4.831
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 14,
+      "episode_id": "ep14_grade_stocks",
+      "title": "S1 EP14: Homework Crash! Mayor's Hedge Fund Goes Down",
+      "season_episode_label": "S1 · EP 14",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:left:last:y67:h288:s63:z104:x10:y20:i71:t086:g60:n00",
+      "miniature_sha256": "2a54eea9df2a2df77e767c77adfafd36ad8720777db91b8b0133db348315cdef",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007f07ffefffefe7c7c3e7fffefffc1bfffffff7ffe0c0400000000000000",
+        "luminance_hash": "00000ffcfffe7ffefc1c1c3e7fffefffc19ffffffe3f3e1a0300000000000000",
+        "difference_hash": "00ff02cf456f00ff0f4f4e8b1b3d66c7e4cc15973f97269d319d433f41fd61fb",
+        "colour_grid": "312b4e35375b3b41685246665744624639563a3252312a4d3a4b813c5690465c93575a835859814f5b8e485a943c4c813b5e7b4067a2416caf426eaf436eaf416caf4066a73753763e6460406c894066a1374b78384b773e629c406cab32516236585d3f66876360886d4a626f4c645c66964572b43c638f4a5e843e569561507b804b65804a647a5b7a5d6c9c4d6e9a695c804743804f3d78773f6074395b745177726285685f7b7865889681a3967ca1815f80755474896e938c7599746085684b798c5e9a905d9e6c3c774929525c456d634c755f4870513a615c3f6d5f3f705f3d68553959513d614736593e2f503929483b2b4b3f304f43324d4532483f2f4f3829483123402b1d392e203c31243f34274235274131253f2e203c2b1c38"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep14_grade_stocks",
+        "season_num": 1,
+        "ep_num": 14,
+        "label": "S1 · EP 14",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "left",
+        "accent_line": "last",
+        "anchor_y": 0.6713,
+        "hue": 288,
+        "accent_rgb": [
+          224,
+          95,
+          255
+        ],
+        "glow_rgb": [
+          233,
+          60,
+          237
+        ],
+        "tint_rgb": [
+          47,
+          17,
+          61
+        ],
+        "hero_zoom": 1.038,
+        "hero_x_bias": -0.1,
+        "hero_y_bias": 0.0,
+        "frame_inset": 71,
+        "type_scale": 0.8647,
+        "grade_strength": 0.5966,
+        "tilt": -4.43,
+        "decoration": [
+          "double_frame",
+          "brackets"
+        ],
+        "recipe": "clean-poster-v2:frame:left:last:y67:h288:s63:z104:x10:y20:i71:t086:g60:n00",
+        "id": "52e4edafbaa95741"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep12_speed_walk",
+          "score": 0.840769,
+          "layout_similarity": 0.871094,
+          "luminance_similarity": 0.820312,
+          "difference_similarity": 0.597656,
+          "colour_similarity": 0.901893,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.841,
+        "closest_prior_episode": "ep12_speed_walk",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 65.533,
+      "video_path": "build/tiktok_4h/S01E14_ep14_grade_stocks_20261204_131035/S01E14_ep14_grade_stocks_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E14_ep14_grade_stocks_20261204_131035/S01E14_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e14_ep14_grade_stocks.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b12bc86b8335b08b4014830",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7715436479333305633",
+      "published_at_utc": "2026-12-04T13:15:30.718692+00:00",
+      "planned_gap_hours": 4.805
     }
   ],
   "custom_seasons": {},
