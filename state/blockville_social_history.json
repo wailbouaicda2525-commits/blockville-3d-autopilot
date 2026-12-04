@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 23,
+    "short_ep_index": 24,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -47,7 +47,8 @@
     "ep19_late_fee",
     "ep20_battery_life",
     "ep21_blink_ads",
-    "ep22_smile_permit"
+    "ep22_smile_permit",
+    "ep23_shrinkflation"
   ],
   "episodes": [
     {
@@ -1318,6 +1319,85 @@
       },
       "created_at_utc": "2026-12-04T13:41:17.345324+00:00",
       "completed_at_utc": "2026-12-04T13:42:07.670523+00:00"
+    },
+    {
+      "content_key": "2026-12-04:stream-20261204T1735:ep23_shrinkflation",
+      "date": "2026-12-04",
+      "social_slot": "stream-20261204T1735",
+      "season_num": 1,
+      "ep_num": 23,
+      "episode_id": "ep23_shrinkflation",
+      "title": "S1 EP23: Coin-Sized $90 Pizza? Mega Mart's Insane Law",
+      "miniature_sha256": "9912d66ac3c8f16ef9c9b358c1bd0056f0269e5d48198be047287576f24017a8",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000ff03ff1fff0eff0fe77fffffffffe0ffe0ffe0fe00fc001e0000000000",
+        "luminance_hash": "000000fc03ff3eff00311e236ffffffeffc2fec0fef8fc009c007ff000000000",
+        "difference_hash": "cf734cc738d98e7ac69cd55422bb6767e9639e670e6de64ce76e4d9d5fc1b77c",
+        "colour_grid": "0e3c5e103d5f103f60113f601543651341631544651342642640563342503444524f5f616e6f6d63696f666a6e686b6d1b4558495a6056676c526a6b6f78776d787c6e7575727c7813445d245168326278375a693e5d6c3e5f6f3954665963701553721e607d3f697c5e5d71615c6f595a635d5b5c6d646a2983af2283ae608897b3646dc66266b14a4c986a6081575c4e88b1328eba3d83aaa2645cb85b5994213c5d3b754e35698f869d89a1b586a4b59f5461a2545b933345573256361a38816f827f75887c86945c4a555b4049593b453e222e2d12215a526556566b4d6279374c6134485d2c3f542922302414214050603e546636586d31556a2d54682f56692e46562d3b48262d35292d34282c34252b34272b33282c34262c35282c34"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep23_shrinkflation",
+        "layout": "headline_top",
+        "motif": "split_light",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          46,
+          196,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          80
+        ],
+        "tint_rgb": [
+          11,
+          25,
+          41
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": -0.1,
+        "recipe": "headline_top:split_light:diamond_cut:h196:z120:x14:y10",
+        "id": "9265c2ed53eb9f81"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep05_wifi_currency",
+          "score": 0.744105,
+          "layout_similarity": 0.753906,
+          "luminance_similarity": 0.683594,
+          "difference_similarity": 0.558594,
+          "colour_similarity": 0.865836,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "KQzqd7Ykcog",
+          "url": "https://www.youtube.com/shorts/KQzqd7Ykcog",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-04T17:42:35.298460+00:00",
+      "completed_at_utc": "2026-12-04T17:43:33.089092+00:00"
     }
   ],
   "custom_seasons": {},

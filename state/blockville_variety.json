@@ -111,20 +111,25 @@
    "template_name": "Cash Rain",
    "voice": "vp13_us_male_lead",
    "voice_name": "US Male Lead"
+  },
+  "S1EP23": {
+   "episode_key": "S1EP23",
+   "template": "mt12_court",
+   "template_name": "Courtroom",
+   "voice": "vp16_us_deadpan",
+   "voice_name": "Deadpan US"
   }
  },
- "last_template": "mt05_money",
- "last_voice": "vp13_us_male_lead",
+ "last_template": "mt12_court",
+ "last_voice": "vp16_us_deadpan",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
-  "mt20_minimal",
-  "mt12_court"
+  "mt20_minimal"
  ],
  "voice_bag": [
   "vp05_gb_stage",
   "vp12_us_female_lead",
-  "vp19_us_hype",
-  "vp16_us_deadpan"
+  "vp19_us_hype"
  ]
 }
