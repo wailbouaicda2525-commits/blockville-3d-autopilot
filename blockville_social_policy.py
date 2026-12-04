@@ -30,7 +30,7 @@ def initial_history() -> dict:
             "brand": "Watch Block Ville",
             "platforms": ["youtube_shorts"],
             "cadence": "one YouTube Short randomly between 4h and 5h after the previous upload",
-            "independence": "YouTube and TikTok each run their own 4-5h stream; the phase difference is irrelevant",
+            "independence": "YouTube and TikTok each run their own 3x/day US-Eastern stream; the phase difference is irrelevant",
             "facebook": "disabled by owner policy (2026-12-01)",
             "unified_start": "next unpublished public YouTube episode",
             "start_date_utc": START_DATE.isoformat(),

@@ -8,8 +8,8 @@ so the trigger setup is versioned in git instead of living in a browser tab.
 
 | cron-job.org job | Dispatches | Schedule (UTC) |
 |---|---|---|
-| `Blockville • TikTok 4-5h trigger` | `blockville_tiktok_4h.yml` | every 15 min at `:02 :17 :32 :47` |
-| `Blockville • YouTube Shorts 4-5h trigger` | `blockville_youtube_4h.yml` | every 15 min at `:05 :20 :35 :50` |
+| `Blockville • TikTok 3x/day` | `blockville_tiktok_4h.yml` | every 15 min at `:02 :17 :32 :47` |
+| `Blockville • YouTube Shorts 3x/day` | `blockville_youtube_4h.yml` | every 15 min at `:05 :20 :35 :50` |
 | `Blockville • SEO localize (daily)` | `retroactive_multilang_seo.yml` | daily at `09:42` |
 | `Blockville • Apex watchdog` | `v30_apex_watchdog.yml` | daily at `09:37` and `21:37` |
 

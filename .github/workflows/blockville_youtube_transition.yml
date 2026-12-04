@@ -3,7 +3,7 @@ name: WATCH BLOCK VILLE — Dec 1 YouTube Bridge (RETIRED 2026-12-01)
 # RETIRED by the owner on 2026-12-01: the one-day Dec 1 bridge (YouTube + Facebook
 # peak-window slots) is over. Its schedule is gone, so it cannot publish.
 #
-# YouTube Shorts now runs on its own randomized 4–5 h cadence from
+# YouTube Shorts now runs on its own three-a-day US-Eastern slots from
 # .github/workflows/blockville_youtube_4h.yml, continuing from the next
 # unpublished episode in the same ledger, and Facebook is disabled.
 
@@ -21,8 +21,8 @@ jobs:
         run: |
           cat >&2 <<'MSG'
           [RETIRED] The single-day Dec 1 YouTube + Facebook bridge is closed.
-            • YouTube Shorts : blockville_youtube_4h.yml (random 4–5 h, independent)
-            • TikTok         : blockville_tiktok_4h.yml (random 4–5 h, independent)
+            • YouTube Shorts : blockville_youtube_4h.yml (3x/day US slots, independent)
+            • TikTok         : blockville_tiktok_4h.yml (3x/day US slots, independent)
             • Facebook       : disabled by owner policy
           Nothing was published.
           MSG

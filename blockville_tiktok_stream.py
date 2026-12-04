@@ -69,7 +69,7 @@ UTC = dt.timezone.utc
 STREAM_APPROVAL = "OWNER-APPROVED-BLOCKVILLE-TIKTOK-4H-STREAM-2026-12-01"
 STREAM_CONFIRM = "PUBLISH_BLOCKVILLE_TIKTOK_4H_STREAM"
 CADENCE_HOURS = 4
-CADENCE_WINDOW = "randomized 4–5 hours"
+CADENCE_WINDOW = "three daily US-Eastern slots (08:00 · 12:30 · 19:00 ET)"
 FPS = 30
 import time as _time
 
@@ -92,8 +92,8 @@ def initial_history() -> dict:
             "channel": "Watch Block Ville",
             "series": "tiktok_4h_stream",
             "start": "Season 1 Episode 01",
-            "cadence": "one video randomly between 4 and 5 hours after the previous one",
-            "cadence_mode": "randomized_4h_5h",
+            "cadence": "three videos a day at 08:00, 12:30 and 19:00 US Eastern time",
+            "cadence_mode": "us_daily_slots",
             "fps": FPS,
             "cover_style": "clean-poster-v1",
             "frame_zero": "single frame @ 0.000s (1/30s)",
@@ -378,8 +378,8 @@ def main() -> int:
 
     live = args.publish_now and not args.dry_run
 
-    # Randomized 4–5 hour cadence: never faster than 4 h, never slower than 5 h
-    # unless a run was genuinely missed (late recovery).
+    # Three daily US-Eastern slots (08:00 · 12:30 · 19:00 ET). A missed slot is
+    # caught up once; the planner enforces the minimum gap between two posts.
     plan = load_json(Path(args.plan_json), None) if args.plan_json else None
     decided_by_caller = plan is not None
     if not plan:

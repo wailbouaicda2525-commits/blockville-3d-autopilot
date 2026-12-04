@@ -2,9 +2,9 @@
 """Watch Block Ville Shorts publisher (YouTube Shorts, historically + Reels/TikTok).
 
 Policy (owner, 2026-12-01):
-  * **YouTube Shorts** runs on its own randomized 4-5 h cadence
+  * **YouTube Shorts** runs on its own three-a-day US-Eastern slots
     (``.github/workflows/blockville_youtube_4h.yml``) against its own ledger
-    counter, independent of TikTok, which keeps its own 4-5 h stream;
+    counter, independent of TikTok, which keeps its own 3x/day stream;
   * **Facebook is disabled** — every Facebook entry point fails closed unless
     ``BLOCKVILLE_FACEBOOK_ENABLED=1`` (see :mod:`blockville_shorts_only`);
   * legacy bridge/ramp modes are kept only for the historical 2026-12-01 ledger;
@@ -383,7 +383,7 @@ def resolve_platform_cap(
     """
     if youtube_stream:
         # Owner policy (2026-12-01): YouTube Shorts runs on its own randomized
-        # 4-5 h cadence (blockville_youtube_4h.yml) and never waits for TikTok,
+        # three-a-day US slots (blockville_youtube_4h.yml), never waits for TikTok,
         # which keeps its own 4-5 h stream. The phase difference is irrelevant.
         if set(targets) != {"youtube"}:
             raise RuntimeError(
@@ -392,7 +392,7 @@ def resolve_platform_cap(
         if bridge or tiktok_handoff:
             raise RuntimeError("YouTube stream cannot be combined with bridge/handoff modes")
         print(
-            "[YOUTUBE STREAM] independent 4-5h cadence; the daily ramp cap does not apply.",
+            "[YOUTUBE STREAM] independent three-a-day US slots; the daily ramp cap does not apply.",
             flush=True,
         )
         return YOUTUBE_STREAM_CAP
