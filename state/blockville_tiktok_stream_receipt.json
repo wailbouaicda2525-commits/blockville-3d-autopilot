@@ -2,14 +2,14 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "earliest_utc": "2026-12-03T21:51:36.020651+00:00",
-    "last_publish_utc": "2026-12-03T17:51:36.020651+00:00",
-    "latest_utc": "2026-12-03T22:51:36.020651+00:00",
-    "now_utc": "2026-12-03T22:02:28.760949+00:00",
-    "planned_gap_hours": 4.8,
+    "earliest_utc": "2026-12-04T02:45:58.437908+00:00",
+    "last_publish_utc": "2026-12-03T22:45:58.437908+00:00",
+    "latest_utc": "2026-12-04T03:45:58.437908+00:00",
+    "now_utc": "2026-12-04T02:47:22.127592+00:00",
+    "planned_gap_hours": 4.897,
     "reason": "randomized slot inside the 4h–5h window",
-    "sleep_seconds": 1747.256,
-    "target_utc": "2026-12-03T22:39:36.017338+00:00",
+    "sleep_seconds": 2666.578,
+    "target_utc": "2026-12-04T03:39:48.705418+00:00",
     "window_hours": [
       4.0,
       5.0
@@ -19,14 +19,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 11,
-  "episode_id": "ep11_grocery_surge",
-  "title": "S1 EP11: Milk Costs $4,200?! AI Surge Priced Me Bankrupt",
-  "season_episode_label": "S1 · EP 11",
+  "ep_num": 12,
+  "episode_id": "ep12_speed_walk",
+  "title": "S1 EP12: In Blockville, You Only Get 50 Words a Day...",
+  "season_episode_label": "S1 · EP 12",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:rail:right:none:y53:h324:s59:z106:x20:y23:i59:t107:g66:n00",
-  "miniature_sha256": "b7e03fc1ffdb73dc66c45773272c448fa6e9f4bbaa6273f1ecad0f29bff9f177",
+  "cover_recipe": "clean-poster-v2:split:center:none:y61:h210:s61:z109:x04:y31:i32:t110:g72:n00",
+  "miniature_sha256": "b976a9a64a80cc48b869646eac24431e1c68ef0a0b8a1c36dae94de431cfdff8",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -34,70 +34,70 @@
       1080,
       1920
     ],
-    "layout_hash": "0000000003c0000000000000fff8ffffc3ff81fff8fffc1ffc3ffffefffe3ffc",
-    "luminance_hash": "000000005ff0000000000808cff0fffec1fec0fefcbefc3ffc3ffffcfffe3ffc",
-    "difference_hash": "00ff18ff41ff42fd45ddce4662be229b64db784b7ecf56dd46cf4ecf017f00ff",
-    "colour_grid": "32344d373d59374462394a693c4d6c3a4865363e5931354d4e53764e5b80495f8648638c4a658d485f8644567a414e704c547a41527941567e425a82425a8241577e3f51783f4f744244683c405b424356333d55333d563e4256434257353d5e6857755d515e7f59516a4b536b4b537555526753534b4a61886a807e7284957780a7828ba38088a3898f867b896d616e825b72514b685f496089545ea47f8a99838f8c81907864717f5e7a6153725a46657e415194637383687b7f7286755d70a47995a47b969a718c633e52603e51845f7784647f7e5f799068848c67828a657f583c4f55394c8c667e906a847a5973845e788a637e926a84966a83996c859d718c90688275546c7451688660799b718ba77c97a77c979b718c866079714f66"
+    "layout_hash": "000007f0fffffffffe3f7c1f1fff3fff7ffffffcfffc7ff80000000000000000",
+    "luminance_hash": "002007f0ffffbfff7d1f781f0fff3fff6fffeff0fffe7fbe0000000000000000",
+    "difference_hash": "001f80ff81fe80fe0de62646825a313c34dee6de169b128fe748efcec37ec37e",
+    "colour_grid": "1831401c384824485c2d57713d586d3c4f5e283b471b303e1a56721a5d7e1e698e2e71923f6a7d395f6f2b596e1d55711968651c71852079a2217ca5247aa124769c207399206f951a6b502076671e6f8318577018566d1b627f217aa3237ba5185e461a6856296b743c50564150533a6374247da72580ab224543226b7f3873905f6f76616c705378882b80a72981a84559623968845e7995878d988a8b987784944f7b914272845c808d5b7a917e8da0858a977d818f6b727f4053612e4250435864606f7c65727e5c6673545e6a5a65714f5c6836445017273214252f18283315242e14222c17263217283418283415263013242e14253115253016242e15253013242f13232e14252f15252f17273318283219283117273214252f13232d"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep11_grocery_surge",
+    "episode_id": "ep12_speed_walk",
     "season_num": 1,
-    "ep_num": 11,
-    "label": "S1 · EP 11",
+    "ep_num": 12,
+    "label": "S1 · EP 12",
     "nonce": 0,
-    "structure": "rail",
-    "align": "right",
+    "structure": "split",
+    "align": "center",
     "accent_line": "none",
-    "anchor_y": 0.5269,
-    "hue": 324,
+    "anchor_y": 0.6094,
+    "hue": 210,
     "accent_rgb": [
-      255,
-      106,
-      196
+      99,
+      178,
+      255
     ],
     "glow_rgb": [
-      205,
-      60,
-      124
+      58,
+      112,
+      218
     ],
     "tint_rgb": [
-      37,
-      12,
-      31
+      10,
+      25,
+      34
     ],
-    "hero_zoom": 1.0619,
-    "hero_x_bias": 0.0013,
-    "hero_y_bias": 0.0325,
-    "frame_inset": 59,
-    "type_scale": 1.0698,
-    "grade_strength": 0.655,
-    "tilt": -1.09,
+    "hero_zoom": 1.0867,
+    "hero_x_bias": -0.1562,
+    "hero_y_bias": 0.1112,
+    "frame_inset": 32,
+    "type_scale": 1.0955,
+    "grade_strength": 0.7161,
+    "tilt": -4.98,
     "decoration": [
       "streak",
-      "grain"
+      "tick_rail"
     ],
-    "recipe": "clean-poster-v2:rail:right:none:y53:h324:s59:z106:x20:y23:i59:t107:g66:n00",
-    "id": "f45578a58472a12a"
+    "recipe": "clean-poster-v2:split:center:none:y61:h210:s61:z109:x04:y31:i32:t110:g72:n00",
+    "id": "867c662b0035ee23"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep03_mandatory_tip",
-      "score": 0.755239,
-      "layout_similarity": 0.726562,
-      "luminance_similarity": 0.734375,
-      "difference_similarity": 0.640625,
-      "colour_similarity": 0.905882,
+      "episode_id": "ep01_credit_score",
+      "score": 0.827137,
+      "layout_similarity": 0.84375,
+      "luminance_similarity": 0.800781,
+      "difference_similarity": 0.617188,
+      "colour_similarity": 0.912636,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.755,
-    "closest_prior_episode": "ep03_mandatory_tip",
+    "closest_prior_score": 0.827,
+    "closest_prior_episode": "ep01_credit_score",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -106,16 +106,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 74.567,
-  "video_path": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_ep11_grocery_surge_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e11_ep11_grocery_surge.jpg",
+  "duration_seconds": 70.6,
+  "video_path": "build/tiktok_4h/S01E12_ep12_speed_walk_20261204_033243/S01E12_ep12_speed_walk_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E12_ep12_speed_walk_20261204_033243/S01E12_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e12_ep12_speed_walk.jpg",
   "status": "sent",
-  "buffer_post_id": "6b11f0baf80adeaeb7cf4c55",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7715212360243301671",
-  "published_at_utc": "2026-12-03T22:45:58.437908+00:00",
-  "planned_gap_hours": 4.8,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7715212360243301671",
+  "buffer_post_id": "6b12359c5d26d3b54cfea090",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7715288009997815073",
+  "published_at_utc": "2026-12-04T03:39:52.857417+00:00",
+  "planned_gap_hours": 4.897,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7715288009997815073",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -123,30 +123,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 74.53,
-    "duration_after_seconds": 74.57
+    "duration_before_seconds": 70.57,
+    "duration_after_seconds": 70.6
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00482,
-    "live_frame_delta": 0.29492,
+    "first_frame_delta": 0.00473,
+    "live_frame_delta": 0.37072,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 74.57
+    "duration_seconds": 70.6
   },
   "cover_audit": {
-    "episodes": 10,
-    "unique_covers": 10,
-    "unique_recipes": 10,
+    "episodes": 11,
+    "unique_covers": 11,
+    "unique_recipes": 11,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2237,
+  "frames": 2118,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -155,12 +155,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_ep11_grocery_surge_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E12_ep12_speed_walk_20261204_033243/S01E12_ep12_speed_walk_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 74.57,
-        "size_bytes": 36449182,
+        "duration_seconds": 70.6,
+        "size_bytes": 49290476,
         "checks": {
           "width": {
             "value": 1080,
@@ -179,7 +179,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 74.57,
+            "value": 70.6,
             "expected": 3.0
           }
         },
@@ -188,16 +188,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E11_ep11_grocery_surge_20261203_224120/S01E11_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E12_ep12_speed_walk_20261204_033243/S01E12_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 410693,
+        "cover_size_bytes": 202616,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 214,
+        "caption_chars": 281,
         "problems": [],
         "ok": true
       },
@@ -205,7 +205,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 74.533,
-  "next_episode": "S1 EP12",
-  "completed_at_utc": "2026-12-03T22:45:58.439223+00:00"
+  "renderer_duration_seconds": 70.567,
+  "next_episode": "S1 EP13",
+  "completed_at_utc": "2026-12-04T03:39:52.859230+00:00"
 }

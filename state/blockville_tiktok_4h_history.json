@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 12,
+    "short_ep_index": 13,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -29,7 +29,8 @@
     "ep08_time_bank",
     "ep09_sunlight_paywall",
     "ep10_parking_walk",
-    "ep11_grocery_surge"
+    "ep11_grocery_surge",
+    "ep12_speed_walk"
   ],
   "episodes": [
     {
@@ -1122,6 +1123,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715212360243301671",
       "published_at_utc": "2026-12-03T22:45:58.437908+00:00",
       "planned_gap_hours": 4.8
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 12,
+      "episode_id": "ep12_speed_walk",
+      "title": "S1 EP12: In Blockville, You Only Get 50 Words a Day...",
+      "season_episode_label": "S1 · EP 12",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:center:none:y61:h210:s61:z109:x04:y31:i32:t110:g72:n00",
+      "miniature_sha256": "b976a9a64a80cc48b869646eac24431e1c68ef0a0b8a1c36dae94de431cfdff8",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007f0fffffffffe3f7c1f1fff3fff7ffffffcfffc7ff80000000000000000",
+        "luminance_hash": "002007f0ffffbfff7d1f781f0fff3fff6fffeff0fffe7fbe0000000000000000",
+        "difference_hash": "001f80ff81fe80fe0de62646825a313c34dee6de169b128fe748efcec37ec37e",
+        "colour_grid": "1831401c384824485c2d57713d586d3c4f5e283b471b303e1a56721a5d7e1e698e2e71923f6a7d395f6f2b596e1d55711968651c71852079a2217ca5247aa124769c207399206f951a6b502076671e6f8318577018566d1b627f217aa3237ba5185e461a6856296b743c50564150533a6374247da72580ab224543226b7f3873905f6f76616c705378882b80a72981a84559623968845e7995878d988a8b987784944f7b914272845c808d5b7a917e8da0858a977d818f6b727f4053612e4250435864606f7c65727e5c6673545e6a5a65714f5c6836445017273214252f18283315242e14222c17263217283418283415263013242e14253115253016242e15253013242f13232e14252f15252f17273318283219283117273214252f13232d"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep12_speed_walk",
+        "season_num": 1,
+        "ep_num": 12,
+        "label": "S1 · EP 12",
+        "nonce": 0,
+        "structure": "split",
+        "align": "center",
+        "accent_line": "none",
+        "anchor_y": 0.6094,
+        "hue": 210,
+        "accent_rgb": [
+          99,
+          178,
+          255
+        ],
+        "glow_rgb": [
+          58,
+          112,
+          218
+        ],
+        "tint_rgb": [
+          10,
+          25,
+          34
+        ],
+        "hero_zoom": 1.0867,
+        "hero_x_bias": -0.1562,
+        "hero_y_bias": 0.1112,
+        "frame_inset": 32,
+        "type_scale": 1.0955,
+        "grade_strength": 0.7161,
+        "tilt": -4.98,
+        "decoration": [
+          "streak",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:split:center:none:y61:h210:s61:z109:x04:y31:i32:t110:g72:n00",
+        "id": "867c662b0035ee23"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep01_credit_score",
+          "score": 0.827137,
+          "layout_similarity": 0.84375,
+          "luminance_similarity": 0.800781,
+          "difference_similarity": 0.617188,
+          "colour_similarity": 0.912636,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.827,
+        "closest_prior_episode": "ep01_credit_score",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 70.6,
+      "video_path": "build/tiktok_4h/S01E12_ep12_speed_walk_20261204_033243/S01E12_ep12_speed_walk_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E12_ep12_speed_walk_20261204_033243/S01E12_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e12_ep12_speed_walk.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b12359c5d26d3b54cfea090",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7715288009997815073",
+      "published_at_utc": "2026-12-04T03:39:52.857417+00:00",
+      "planned_gap_hours": 4.897
     }
   ],
   "custom_seasons": {},

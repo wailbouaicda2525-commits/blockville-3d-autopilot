@@ -35,6 +35,13 @@
    "voice": "vp14_us_mixed_a",
    "voice_name": "Mixed Cast A"
   },
+  "S1EP12": {
+   "episode_key": "S1EP12",
+   "template": "mt10_drama",
+   "template_name": "Drama Build",
+   "voice": "vp02_warm_us",
+   "voice_name": "Warm US"
+  },
   "S1EP13": {
    "episode_key": "S1EP13",
    "template": "mt01_snap",
@@ -85,8 +92,8 @@
    "voice_name": "Australian Lift"
   }
  },
- "last_template": "mt17_storm",
- "last_voice": "vp06_au_lift",
+ "last_template": "mt10_drama",
+ "last_voice": "vp02_warm_us",
  "template_bag": [
   "mt11_chill",
   "mt16_street",
@@ -94,8 +101,7 @@
   "mt12_court",
   "mt05_money",
   "mt14_lab",
-  "mt04_slow",
-  "mt10_drama"
+  "mt04_slow"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -104,7 +110,6 @@
   "vp16_us_deadpan",
   "vp13_us_male_lead",
   "vp18_us_anchor",
-  "vp04_gb_news",
-  "vp02_warm_us"
+  "vp04_gb_news"
  ]
 }
