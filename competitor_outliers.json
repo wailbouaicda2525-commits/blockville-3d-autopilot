@@ -1,51 +1,43 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-03T06:31:22Z",
+  "updated_utc": "2026-12-04T06:31:19Z",
   "outliers": [
     {
       "channel": "Nutshell Animations",
       "video_id": "yJ2hgJHv_hA",
       "title": "Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
-      "views": 7187367,
-      "median": 1202538,
-      "multiplier": 5.98
+      "views": 8028895,
+      "median": 1239769,
+      "multiplier": 6.48
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "mdRzyiweZY0",
       "title": "Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 4127480,
-      "median": 1202538,
+      "views": 4255629,
+      "median": 1239769,
       "multiplier": 3.43
-    },
-    {
-      "channel": "The Land Of Boggs",
-      "video_id": "vKKifNxhLVA",
-      "title": "Splitting The Tab",
-      "views": 3105066,
-      "median": 1201756,
-      "multiplier": 2.58
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "lqkq_FlzQn4",
       "title": "Ouch 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 3101654,
-      "median": 1202538,
-      "multiplier": 2.58
+      "views": 3661323,
+      "median": 1239769,
+      "multiplier": 2.95
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "KMbECbqswCs",
       "title": "Pumpkin Spice Boggo Returns!",
-      "views": 2663637,
-      "median": 1201756,
-      "multiplier": 2.22
+      "views": 2713062,
+      "median": 1061195,
+      "multiplier": 2.56
     }
   ],
   "top_outlier_patterns": [
-    "(5.98x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
+    "(6.48x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
     "(3.43x) Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts",
-    "(2.58x) Splitting The Tab"
+    "(2.95x) Ouch 😅 (Animation Meme) Anim: Mansurella #shorts"
   ]
 }
