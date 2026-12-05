@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-05:stream-20261205T1305:ep25_reverse_prices",
-  "episode_id": "ep25_reverse_prices",
+  "content_key": "2026-12-05:stream-20261205T1735:ep26_truth_siren",
+  "episode_id": "ep26_truth_siren",
   "season": 1,
-  "episode": 25,
+  "episode": 26,
   "date": "2026-12-05",
-  "slot": "stream-20261205T1305",
+  "slot": "stream-20261205T1735",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "ITKwDfOn3mE",
-      "url": "https://www.youtube.com/shorts/ITKwDfOn3mE",
+      "video_id": "fbYFIK6t3SE",
+      "url": "https://www.youtube.com/shorts/fbYFIK6t3SE",
       "playlist_id": "PLJNK62xzYtVQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "63d0cc61a154f644504ee8d1e0d3b5f5db276df5c17feb3139c5f03280056a7e",
+  "miniature_sha256": "00cc290a2616a49e40f2a319d231f8bac9e43affaaf591e95d0b471b5462480e",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,38 +24,38 @@
       1080,
       1920
     ],
-    "layout_hash": "000000ff00ff007f1fff3fff7ffffffff7bfffbefffef8000000010000000000",
-    "luminance_hash": "000000ff03ff003f3dff3fff7fffffffc39ff99cfffee204000003c000000000",
-    "difference_hash": "bb4b66566122120716011324276c5cc9f0cb9cc74ccb6b0b38bc50f17fcfb77f",
-    "colour_grid": "11718013727f14737c17727c1f75731e76771a7b7b157c84194f4d1c4e582867562d7962318c6933986830a67e2dac89123d2718413625513e2767512c795337aa6230d98031df7f474871745ea67b679e77628e81728d7d90a75db4af46ce9939637c7c819895818e95779294799b9678a78b76b756a3a940a09d6598899a7e54aa7d54a0754d937f5382a37c66c59e5b87a83d70a179534da577449642388a6a598bac956b897e777aa876989281724e8a6f43736b3c7285566eaf6f3f6f4464a170489a453f81373a7b32346f30347231378333305e32495467425c58485662585b7453586e2f3b401b2e251a2d24394e4a38514840504c5057584d5453354a3e29473124412e20282d22272f22262e24262224262722272e1f272c1b212a"
+    "layout_hash": "00000007000f00ff3fff3fff7fffffffff7fff3ee018ffe0f7c0000000000000",
+    "luminance_hash": "000000070007017f3dff3dff7ffff33f4f3fe33cc004f760f7e0000000000000",
+    "difference_hash": "739de4c0eb02ad260cac9e8e31937991219b7193768339ba3134ddcae69bbe7f",
+    "colour_grid": "146189145f87155d8814618a18619216659618639718669713365e0f2f4d1c2d68223574293e8f2b48ac295fc5316cc4233249313539413c484f475058505e5662974d6fb54774ce373649726a5a887b68796c5b8f836f868f866580944b77c54248639a886bb1875fa37c58af895daf9d7371adbe4194ea5c73aa8f6f71b65441b57361a4433c9a8b6980b39e70b9b64c64b6675184af5d3ca86967932b3d99899398a1aa79878280759a604c8f653c786247895c377d6455a66858cf4b466885758074676e5b515f61576962586e60577f42397539354463585e62593f5e53317b6e4b6c63473a3934181c242525253c3a453c39353f352d3b32332a262e2226302125312529301f23301f232d21222a21202621232c22252f1f23301b202b"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "ep25_reverse_prices",
-    "layout": "diagonal_cards",
-    "motif": "checker_blocks",
+    "episode_id": "ep26_truth_siren",
+    "layout": "split_reveal",
+    "motif": "comic_arrows",
     "composition_phase": 3,
     "phase_treatment": "diamond_cut",
     "primary_rgb": [
-      74,
-      255,
-      46
+      79,
+      46,
+      255
     ],
     "secondary_rgb": [
-      139,
-      54,
-      245
+      245,
+      195,
+      54
     ],
     "tint_rgb": [
+      23,
       11,
-      41,
-      15
+      41
     ],
-    "hero_zoom": 1.0,
-    "hero_x_shift": 0.13,
-    "hero_y_shift": 0.12,
-    "recipe": "diagonal_cards:checker_blocks:diamond_cut:h112:z100:x33:y32",
-    "id": "4480cd73534ac509"
+    "hero_zoom": 1.1,
+    "hero_x_shift": 0.18,
+    "hero_y_shift": -0.03,
+    "recipe": "split_reveal:comic_arrows:diamond_cut:h249:z110:x38:y17",
+    "id": "a151ee75f547dfad"
   },
   "miniature_visual_check": {
     "visual_unique": true,
@@ -63,11 +63,11 @@
     "maximum_similarity": 0.9,
     "closest_prior": {
       "episode_id": "ep24_zero_cash",
-      "score": 0.812536,
-      "layout_similarity": 0.835938,
-      "luminance_similarity": 0.777344,
-      "difference_similarity": 0.613281,
-      "colour_similarity": 0.882993,
+      "score": 0.834876,
+      "layout_similarity": 0.871094,
+      "luminance_similarity": 0.835938,
+      "difference_similarity": 0.519531,
+      "colour_similarity": 0.897426,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S01E25_ep25_reverse_prices_20261205_130630/S01E25_ep25_reverse_prices_social.mp4",
+        "video": "build/youtube_4h/S01E26_ep26_truth_siren_20261205_173626/S01E26_ep26_truth_siren_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
         "duration_seconds": 88.79,
-        "size_bytes": 36598214,
+        "size_bytes": 37734075,
         "checks": {
           "width": {
             "value": 1080,
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S01E25_ep25_reverse_prices_20261205_130630/S01E25_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S01E26_ep26_truth_siren_20261205_173626/S01E26_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 181487,
+        "thumbnail_size_bytes": 166767,
         "problems": [],
         "ok": true
       },
@@ -135,5 +135,5 @@
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
   "renderer_duration_seconds": 88.0,
-  "completed_at_utc": "2026-12-05T13:11:08.055126+00:00"
+  "completed_at_utc": "2026-12-05T17:39:57.899096+00:00"
 }

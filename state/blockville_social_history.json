@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 26,
+    "short_ep_index": 27,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -50,7 +50,8 @@
     "ep22_smile_permit",
     "ep23_shrinkflation",
     "ep24_zero_cash",
-    "ep25_reverse_prices"
+    "ep25_reverse_prices",
+    "ep26_truth_siren"
   ],
   "episodes": [
     {
@@ -1558,6 +1559,85 @@
       },
       "created_at_utc": "2026-12-05T13:10:10.455089+00:00",
       "completed_at_utc": "2026-12-05T13:11:08.055126+00:00"
+    },
+    {
+      "content_key": "2026-12-05:stream-20261205T1735:ep26_truth_siren",
+      "date": "2026-12-05",
+      "social_slot": "stream-20261205T1735",
+      "season_num": 1,
+      "ep_num": 26,
+      "episode_id": "ep26_truth_siren",
+      "title": "S1 EP26: Lie? HEAD EXPLODES! Blockville's Siren Law",
+      "miniature_sha256": "00cc290a2616a49e40f2a319d231f8bac9e43affaaf591e95d0b471b5462480e",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000007000f00ff3fff3fff7fffffffff7fff3ee018ffe0f7c0000000000000",
+        "luminance_hash": "000000070007017f3dff3dff7ffff33f4f3fe33cc004f760f7e0000000000000",
+        "difference_hash": "739de4c0eb02ad260cac9e8e31937991219b7193768339ba3134ddcae69bbe7f",
+        "colour_grid": "146189145f87155d8814618a18619216659618639718669713365e0f2f4d1c2d68223574293e8f2b48ac295fc5316cc4233249313539413c484f475058505e5662974d6fb54774ce373649726a5a887b68796c5b8f836f868f866580944b77c54248639a886bb1875fa37c58af895daf9d7371adbe4194ea5c73aa8f6f71b65441b57361a4433c9a8b6980b39e70b9b64c64b6675184af5d3ca86967932b3d99899398a1aa79878280759a604c8f653c786247895c377d6455a66858cf4b466885758074676e5b515f61576962586e60577f42397539354463585e62593f5e53317b6e4b6c63473a3934181c242525253c3a453c39353f352d3b32332a262e2226302125312529301f23301f232d21222a21202621232c22252f1f23301b202b"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep26_truth_siren",
+        "layout": "split_reveal",
+        "motif": "comic_arrows",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          79,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          195,
+          54
+        ],
+        "tint_rgb": [
+          23,
+          11,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": -0.03,
+        "recipe": "split_reveal:comic_arrows:diamond_cut:h249:z110:x38:y17",
+        "id": "a151ee75f547dfad"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep24_zero_cash",
+          "score": 0.834876,
+          "layout_similarity": 0.871094,
+          "luminance_similarity": 0.835938,
+          "difference_similarity": 0.519531,
+          "colour_similarity": 0.897426,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "fbYFIK6t3SE",
+          "url": "https://www.youtube.com/shorts/fbYFIK6t3SE",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-05T17:39:09.631618+00:00",
+      "completed_at_utc": "2026-12-05T17:39:57.899096+00:00"
     }
   ],
   "custom_seasons": {},

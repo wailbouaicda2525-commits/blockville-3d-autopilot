@@ -132,14 +132,17 @@
    "template_name": "Street Level",
    "voice": "vp12_us_female_lead",
    "voice_name": "US Female Lead"
+  },
+  "S1EP26": {
+   "episode_key": "S1EP26",
+   "template": "mt11_chill",
+   "template_name": "Chill",
+   "voice": "vp05_gb_stage",
+   "voice_name": "British Stage"
   }
  },
- "last_template": "mt16_street",
- "last_voice": "vp12_us_female_lead",
- "template_bag": [
-  "mt11_chill"
- ],
- "voice_bag": [
-  "vp05_gb_stage"
- ]
+ "last_template": "mt11_chill",
+ "last_voice": "vp05_gb_stage",
+ "template_bag": [],
+ "voice_bag": []
 }
