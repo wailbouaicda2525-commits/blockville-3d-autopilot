@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-04T13:15:30.718692+00:00",
-    "next_slot_utc": "2026-12-05T00:00:00+00:00",
-    "now_utc": "2026-12-04T17:32:28.105473+00:00",
-    "planned_gap_hours": 4.283,
-    "reason": "وقت 12:30 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-04T17:40:47.478569+00:00",
+    "next_slot_utc": null,
+    "now_utc": "2026-12-05T00:02:26.381954+00:00",
+    "planned_gap_hours": 6.361,
+    "reason": "وقت 19:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-04T17:30:00+00:00",
+    "slot_utc": "2026-12-05T00:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-04T17:32:28.105473+00:00",
+    "target_utc": "2026-12-05T00:02:26.381954+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 15,
-  "episode_id": "ep15_noise_fine",
-  "title": "S1 EP15: Sneezing Just Cost Me A Mortgage! 😱",
-  "season_episode_label": "S1 · EP 15",
+  "ep_num": 16,
+  "episode_id": "ep16_luck_meter",
+  "title": "S1 EP16: Milo's Luck is -999! Mayor Steals It!",
+  "season_episode_label": "S1 · EP 16",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:right:none:y33:h222:s80:z111:x31:y05:i45:t110:g57:n00",
-  "miniature_sha256": "f9a1631a2c352882d604af9da64bf7842e049a6e546d72a8285ba8f3e1c3e02a",
+  "cover_recipe": "clean-poster-v2:frame:left:first:y35:h261:s83:z107:x19:y16:i62:t105:g56:n00",
+  "miniature_sha256": "e6ea6db746a5cbcc39cf5456e40b64e40e57a07c437b60cf3424956ff79b013e",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,70 +40,71 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000000fe07fe0ffe3ffe1ffe0000e000fc01fe01fffcfffe7ffe3ffc",
-    "luminance_hash": "00000000000000fe07fe07fe3ffe17fa0000e001fe01e801fff8fffe3ffc1ff8",
-    "difference_hash": "007f187fc7fccd33933352d395db132d3048ed5c135cef1c86af01ff01ff00ff",
-    "colour_grid": "202c3e2533462138502a3f57384459313b4c273344202d3e1d426020496a1e486a2c455e32475c2b475f1d43611a3f5d18465c174768184a711d4c724a6a895b7896587693375a7316413e1843513459795572927286a2788aa57689a2435c651a3e3c395a61516d8673849c737f957180956f8094475d661f3a443b60784563845b667c6162736266755b5f6d435964364b6529486c1f396b383e60463c583240592a475a355267476380445b8143578241496e3c38542d435c1841543754705065864a5c7e485a7c3f4c6a353c52384b642842553f5470516487526689566a8f586a8d5c697f56698b465a7b3d506f475a7a4e6184576c915c72985d7294576c914c60834255753c4e6c46597a53688c5b71975b719753688c475a7b3c4e6c"
+    "layout_hash": "01c03ffcfffffe0ffc0fffffffff7fff00078007c00700030000000000000000",
+    "luminance_hash": "01e07ffefffff80ff807ffff7fff7fffc08fc08fd88ffc0b0000000000000000",
+    "difference_hash": "003f05a743e70df34e20225622d632686665e865ce655665c645466549ad41bf",
+    "colour_grid": "22254e273059263b6a30427241416c3e385f2f2c5224224a214385224c902654993f50864b4b77484a79384d8a2644851f537e23569e224e9820417e233e75203f77214e952455a02752644042a24833aa3f237b3f2379442687463ba52f52a6365761696c948474ab8b73a28b71a2876d9e7764963957962c496846547a61516d6b4d6c694d6c63476450496a2e5087363f681e2d652c2554461f3b4d284b45173c423b613a466f3d3b6228295d2a215340173747234641133841345f3f3a633d375f3d345f3c315a321c3d33203f331d3f3e335d4037612b24482a23482b244816102b150f25191430312a4f332c51211b3c201a3b211b3a211834211833221936262041251f401e1837201a39221d3a261f39271e36241d3a201b391c1635"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep15_noise_fine",
+    "episode_id": "ep16_luck_meter",
     "season_num": 1,
-    "ep_num": 15,
-    "label": "S1 · EP 15",
+    "ep_num": 16,
+    "label": "S1 · EP 16",
     "nonce": 0,
-    "structure": "ghost",
-    "align": "right",
-    "accent_line": "none",
-    "anchor_y": 0.3258,
-    "hue": 222,
+    "structure": "frame",
+    "align": "left",
+    "accent_line": "first",
+    "anchor_y": 0.3498,
+    "hue": 261,
     "accent_rgb": [
-      50,
-      112,
+      118,
+      42,
       255
     ],
     "glow_rgb": [
-      17,
-      44,
-      222
+      121,
+      10,
+      223
     ],
     "tint_rgb": [
+      18,
       4,
-      20,
-      41
+      64
     ],
-    "hero_zoom": 1.1097,
-    "hero_x_bias": 0.1075,
-    "hero_y_bias": -0.145,
-    "frame_inset": 45,
-    "type_scale": 1.1038,
-    "grade_strength": 0.5713,
-    "tilt": -4.65,
+    "hero_zoom": 1.0722,
+    "hero_x_bias": -0.01,
+    "hero_y_bias": -0.0425,
+    "frame_inset": 62,
+    "type_scale": 1.0522,
+    "grade_strength": 0.5594,
+    "tilt": 1.91,
     "decoration": [
-      "grain",
+      "brackets",
+      "streak",
       "tick_rail"
     ],
-    "recipe": "clean-poster-v2:ghost:right:none:y33:h222:s80:z111:x31:y05:i45:t110:g57:n00",
-    "id": "e2cf169648d2f2c4"
+    "recipe": "clean-poster-v2:frame:left:first:y35:h261:s83:z107:x19:y16:i62:t105:g56:n00",
+    "id": "7c618fae19bb8a07"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep09_sunlight_paywall",
-      "score": 0.825388,
-      "layout_similarity": 0.824219,
-      "luminance_similarity": 0.773438,
-      "difference_similarity": 0.683594,
-      "colour_similarity": 0.946078,
+      "episode_id": "ep01_credit_score",
+      "score": 0.830463,
+      "layout_similarity": 0.800781,
+      "luminance_similarity": 0.875,
+      "difference_similarity": 0.703125,
+      "colour_similarity": 0.931223,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.825,
-    "closest_prior_episode": "ep09_sunlight_paywall",
+    "closest_prior_score": 0.83,
+    "closest_prior_episode": "ep01_credit_score",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -112,16 +113,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S01E15_ep15_noise_fine_20261204_173314/S01E15_ep15_noise_fine_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E15_ep15_noise_fine_20261204_173314/S01E15_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e15_ep15_noise_fine.jpg",
+  "duration_seconds": 76.367,
+  "video_path": "build/tiktok_4h/S01E16_ep16_luck_meter_20261205_000306/S01E16_ep16_luck_meter_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E16_ep16_luck_meter_20261205_000306/S01E16_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e16_ep16_luck_meter.jpg",
   "status": "sent",
-  "buffer_post_id": "6b12fab2806128bcd441f9c7",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7715504826276220199",
-  "published_at_utc": "2026-12-04T17:40:47.478569+00:00",
-  "planned_gap_hours": 4.283,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7715504826276220199",
+  "buffer_post_id": "6b1355aa440ea314294496a8",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7715604828965162273",
+  "published_at_utc": "2026-12-05T00:08:54.324412+00:00",
+  "planned_gap_hours": 6.361,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7715604828965162273",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -129,30 +130,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 88.0,
-    "duration_after_seconds": 88.03
+    "duration_before_seconds": 76.33,
+    "duration_after_seconds": 76.37
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00493,
-    "live_frame_delta": 0.12166,
+    "first_frame_delta": 0.00422,
+    "live_frame_delta": 0.39995,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 88.03
+    "duration_seconds": 76.37
   },
   "cover_audit": {
-    "episodes": 14,
-    "unique_covers": 14,
-    "unique_recipes": 14,
+    "episodes": 15,
+    "unique_covers": 15,
+    "unique_recipes": 15,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2641,
+  "frames": 2291,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -161,12 +162,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E15_ep15_noise_fine_20261204_173314/S01E15_ep15_noise_fine_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E16_ep16_luck_meter_20261205_000306/S01E16_ep16_luck_meter_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 88.03,
-        "size_bytes": 53160907,
+        "duration_seconds": 76.37,
+        "size_bytes": 41196009,
         "checks": {
           "width": {
             "value": 1080,
@@ -185,7 +186,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 88.03,
+            "value": 76.37,
             "expected": 3.0
           }
         },
@@ -194,16 +195,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E15_ep15_noise_fine_20261204_173314/S01E15_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E16_ep16_luck_meter_20261205_000306/S01E16_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 415646,
+        "cover_size_bytes": 207092,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 224,
+        "caption_chars": 214,
         "problems": [],
         "ok": true
       },
@@ -211,7 +212,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 88.0,
-  "next_episode": "S1 EP16",
-  "completed_at_utc": "2026-12-04T17:40:47.483434+00:00"
+  "renderer_duration_seconds": 76.333,
+  "next_episode": "S1 EP17",
+  "completed_at_utc": "2026-12-05T00:08:54.326332+00:00"
 }
