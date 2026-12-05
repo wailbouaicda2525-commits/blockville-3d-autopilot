@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 18,
+    "short_ep_index": 19,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -35,7 +35,8 @@
     "ep14_grade_stocks",
     "ep15_noise_fine",
     "ep16_luck_meter",
-    "ep17_hidden_fees"
+    "ep17_hidden_fees",
+    "ep18_vip_ropes"
   ],
   "episodes": [
     {
@@ -1735,6 +1736,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715806061181111591",
       "published_at_utc": "2026-12-05T13:09:50.824834+00:00",
       "planned_gap_hours": 12.892
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 18,
+      "episode_id": "ep18_vip_ropes",
+      "title": "S1 EP18: VIP Ropes: $50,000 FINE For Walking!",
+      "season_episode_label": "S1 · EP 18",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:band:center:last:y69:h245:s80:z111:x34:y11:i51:t100:g46:n00",
+      "miniature_sha256": "e81cbed60ec1c241a1317c95cbcb102a6d6efc621fa69c6b172cbdc3173936a2",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00800ff0fffffffffffeffc03f007ff0000038f03ffc0000000000007ffc7ffc",
+        "luminance_hash": "00c00ff0fffffffffffefe041e007ff0400004007dfe000000000000fffe3ffc",
+        "difference_hash": "007f007f47ee03fd08ef67f3875a139c734c56db249b9c9694bec37f01ff00ff",
+        "colour_grid": "1c2546202e4d244066324e77434f73373c59242c491d254516498115528c1f5d97455e874f5d813e567d1e4f8417497f14628e1568a9186fb41f6fb0226dab1d6cad1668ad1662a0136a5d17718d1873b71672b61671b4166eb31769ad135a8414614f15696b1971ab1c507c1e42651d3c631f2e4e19254418546515669531689f5a57705c4d615a4d5e342532301d28223a62193b7724336c40335b46335a3a3258221f48201a453538625e5e865f5f884a47706963886763894d4d752b2c592123563934843b3490332c8a3f3793413a93322d7a18184c191b4f1d1c6324217327227828227424207118175e1213473a3c714043784c4e845354865853744c4e813e41763134673e3f774b4d845b5e9465689e6668995c5e944b4d843d3f76"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep18_vip_ropes",
+        "season_num": 1,
+        "ep_num": 18,
+        "label": "S1 · EP 18",
+        "nonce": 0,
+        "structure": "band",
+        "align": "center",
+        "accent_line": "last",
+        "anchor_y": 0.6936,
+        "hue": 245,
+        "accent_rgb": [
+          67,
+          50,
+          255
+        ],
+        "glow_rgb": [
+          65,
+          16,
+          212
+        ],
+        "tint_rgb": [
+          6,
+          8,
+          58
+        ],
+        "hero_zoom": 1.1073,
+        "hero_x_bias": 0.145,
+        "hero_y_bias": -0.0925,
+        "frame_inset": 51,
+        "type_scale": 0.9983,
+        "grade_strength": 0.4558,
+        "tilt": 4.65,
+        "decoration": [
+          "brackets",
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:band:center:last:y69:h245:s80:z111:x34:y11:i51:t100:g46:n00",
+        "id": "9dee8dd6d5e1303b"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep02_gravity_tax",
+          "score": 0.72562,
+          "layout_similarity": 0.691406,
+          "luminance_similarity": 0.671875,
+          "difference_similarity": 0.664062,
+          "colour_similarity": 0.893723,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.726,
+        "closest_prior_episode": "ep02_gravity_tax",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S01E18_ep18_vip_ropes_20261205_173309/S01E18_ep18_vip_ropes_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E18_ep18_vip_ropes_20261205_173309/S01E18_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e18_ep18_vip_ropes.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b144c34917a597feb40e5d7",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7715875925186841889",
+      "published_at_utc": "2026-12-05T17:40:48.995437+00:00",
+      "planned_gap_hours": 4.377
     }
   ],
   "custom_seasons": {},

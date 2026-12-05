@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-05T00:08:54.324412+00:00",
-    "next_slot_utc": "2026-12-05T17:30:00+00:00",
-    "now_utc": "2026-12-05T13:02:26.690865+00:00",
-    "planned_gap_hours": 12.892,
-    "reason": "وقت 08:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-05T13:09:50.824834+00:00",
+    "next_slot_utc": "2026-12-06T00:00:00+00:00",
+    "now_utc": "2026-12-05T17:32:26.710851+00:00",
+    "planned_gap_hours": 4.377,
+    "reason": "وقت 12:30 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-05T13:00:00+00:00",
+    "slot_utc": "2026-12-05T17:30:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-05T13:02:26.690865+00:00",
+    "target_utc": "2026-12-05T17:32:26.710851+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 17,
-  "episode_id": "ep17_hidden_fees",
-  "title": "S1 EP17: Mega Mart Charges You $47 To Breathe!",
-  "season_episode_label": "S1 · EP 17",
+  "ep_num": 18,
+  "episode_id": "ep18_vip_ropes",
+  "title": "S1 EP18: VIP Ropes: $50,000 FINE For Walking!",
+  "season_episode_label": "S1 · EP 18",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:right:first:y53:h243:s63:z104:x16:y27:i31:t092:g54:n00",
-  "miniature_sha256": "45d1d718e912f2c619d811bac7cf4d27796f883276a6fb70373fd33e85e7ab8e",
+  "cover_recipe": "clean-poster-v2:band:center:last:y69:h245:s80:z111:x34:y11:i51:t100:g46:n00",
+  "miniature_sha256": "e81cbed60ec1c241a1317c95cbcb102a6d6efc621fa69c6b172cbdc3173936a2",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,70 +40,70 @@
       1080,
       1920
     ],
-    "layout_hash": "000003e01ff8000000000000000000807ffefffefc0cfc0ffc1fffffffffffff",
-    "luminance_hash": "000033f0bffd000000000000000003007ffe7ffe9400fe1ffc1ffffeffffffff",
-    "difference_hash": "007f187f81fec2fe9dee964cc95c93a32d636c77d642e64eb64e1ecf80ff00ff",
-    "colour_grid": "21395f2442681f466e204c74265078254b72234267213a5e26507d285787235b8d246092256092245c8d225382224d7a1e46731d48761d4c7b1e4f7e1e4f7f1e4e7d1d4a781f48761b355b273951283a511936561735571b36561a35591b355c2a3b58303947363a453032453031443737462a37502d3756333c5e2d3771363a6f49417b4a417a47406b3e3f753a3a684a4c694d547e5d5d81665b8771659368608662618b514e724f516e4b5472505473574460624d68574c685054704448645b5b895a5b825a5a82413a623932564541644b4d7a494b7650527d52547c54557e3e3c613532524e4d705557824a4d7653557b5a5d8362648a6663886662866564895c5e844c4e7450527a5c5e856b6d9575779e75779e6c6d955c5e854f5179"
+    "layout_hash": "00800ff0fffffffffffeffc03f007ff0000038f03ffc0000000000007ffc7ffc",
+    "luminance_hash": "00c00ff0fffffffffffefe041e007ff0400004007dfe000000000000fffe3ffc",
+    "difference_hash": "007f007f47ee03fd08ef67f3875a139c734c56db249b9c9694bec37f01ff00ff",
+    "colour_grid": "1c2546202e4d244066324e77434f73373c59242c491d254516498115528c1f5d97455e874f5d813e567d1e4f8417497f14628e1568a9186fb41f6fb0226dab1d6cad1668ad1662a0136a5d17718d1873b71672b61671b4166eb31769ad135a8414614f15696b1971ab1c507c1e42651d3c631f2e4e19254418546515669531689f5a57705c4d615a4d5e342532301d28223a62193b7724336c40335b46335a3a3258221f48201a453538625e5e865f5f884a47706963886763894d4d752b2c592123563934843b3490332c8a3f3793413a93322d7a18184c191b4f1d1c6324217327227828227424207118175e1213473a3c714043784c4e845354865853744c4e813e41763134673e3f774b4d845b5e9465689e6668995c5e944b4d843d3f76"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep17_hidden_fees",
+    "episode_id": "ep18_vip_ropes",
     "season_num": 1,
-    "ep_num": 17,
-    "label": "S1 · EP 17",
+    "ep_num": 18,
+    "label": "S1 · EP 18",
     "nonce": 0,
-    "structure": "ghost",
-    "align": "right",
-    "accent_line": "first",
-    "anchor_y": 0.5303,
-    "hue": 243,
+    "structure": "band",
+    "align": "center",
+    "accent_line": "last",
+    "anchor_y": 0.6936,
+    "hue": 245,
     "accent_rgb": [
-      104,
-      95,
+      67,
+      50,
       255
     ],
     "glow_rgb": [
-      87,
-      53,
-      207
+      65,
+      16,
+      212
     ],
     "tint_rgb": [
-      17,
-      21,
-      63
+      6,
+      8,
+      58
     ],
-    "hero_zoom": 1.038,
-    "hero_x_bias": -0.035,
-    "hero_y_bias": 0.0675,
-    "frame_inset": 31,
-    "type_scale": 0.9151,
-    "grade_strength": 0.5421,
-    "tilt": -0.22,
+    "hero_zoom": 1.1073,
+    "hero_x_bias": 0.145,
+    "hero_y_bias": -0.0925,
+    "frame_inset": 51,
+    "type_scale": 0.9983,
+    "grade_strength": 0.4558,
+    "tilt": 4.65,
     "decoration": [
       "brackets",
-      "grain"
+      "streak"
     ],
-    "recipe": "clean-poster-v2:ghost:right:first:y53:h243:s63:z104:x16:y27:i31:t092:g54:n00",
-    "id": "017444d40e4cd582"
+    "recipe": "clean-poster-v2:band:center:last:y69:h245:s80:z111:x34:y11:i51:t100:g46:n00",
+    "id": "9dee8dd6d5e1303b"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep11_grocery_surge",
-      "score": 0.766673,
-      "layout_similarity": 0.738281,
-      "luminance_similarity": 0.726562,
-      "difference_similarity": 0.707031,
-      "colour_similarity": 0.906413,
+      "episode_id": "ep02_gravity_tax",
+      "score": 0.72562,
+      "layout_similarity": 0.691406,
+      "luminance_similarity": 0.671875,
+      "difference_similarity": 0.664062,
+      "colour_similarity": 0.893723,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.767,
-    "closest_prior_episode": "ep11_grocery_surge",
+    "closest_prior_score": 0.726,
+    "closest_prior_episode": "ep02_gravity_tax",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,15 +113,15 @@
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
   "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S01E17_ep17_hidden_fees_20261205_130322/S01E17_ep17_hidden_fees_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E17_ep17_hidden_fees_20261205_130322/S01E17_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e17_ep17_hidden_fees.jpg",
+  "video_path": "build/tiktok_4h/S01E18_ep18_vip_ropes_20261205_173309/S01E18_ep18_vip_ropes_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E18_ep18_vip_ropes_20261205_173309/S01E18_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e18_ep18_vip_ropes.jpg",
   "status": "sent",
-  "buffer_post_id": "6b140cb213cbf22499ed5e33",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7715806061181111591",
-  "published_at_utc": "2026-12-05T13:09:50.824834+00:00",
-  "planned_gap_hours": 12.892,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7715806061181111591",
+  "buffer_post_id": "6b144c34917a597feb40e5d7",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7715875925186841889",
+  "published_at_utc": "2026-12-05T17:40:48.995437+00:00",
+  "planned_gap_hours": 4.377,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7715875925186841889",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -137,16 +137,16 @@
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.0043,
-    "live_frame_delta": 0.14591,
+    "first_frame_delta": 0.00458,
+    "live_frame_delta": 0.38485,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
     "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 16,
-    "unique_covers": 16,
-    "unique_recipes": 16,
+    "episodes": 17,
+    "unique_covers": 17,
+    "unique_recipes": 17,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
@@ -161,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E17_ep17_hidden_fees_20261205_130322/S01E17_ep17_hidden_fees_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E18_ep18_vip_ropes_20261205_173309/S01E18_ep18_vip_ropes_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
         "duration_seconds": 88.03,
-        "size_bytes": 58384421,
+        "size_bytes": 43984562,
         "checks": {
           "width": {
             "value": 1080,
@@ -194,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E17_ep17_hidden_fees_20261205_130322/S01E17_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E18_ep18_vip_ropes_20261205_173309/S01E18_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 408405,
+        "cover_size_bytes": 191976,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 209,
+        "caption_chars": 206,
         "problems": [],
         "ok": true
       },
@@ -212,6 +212,6 @@
     }
   },
   "renderer_duration_seconds": 88.0,
-  "next_episode": "S1 EP18",
-  "completed_at_utc": "2026-12-05T13:09:50.826906+00:00"
+  "next_episode": "S1 EP19",
+  "completed_at_utc": "2026-12-05T17:40:48.997929+00:00"
 }
