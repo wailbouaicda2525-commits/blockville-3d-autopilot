@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 17,
+    "short_ep_index": 18,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -34,7 +34,8 @@
     "ep13_subscription_house",
     "ep14_grade_stocks",
     "ep15_noise_fine",
-    "ep16_luck_meter"
+    "ep16_luck_meter",
+    "ep17_hidden_fees"
   ],
   "episodes": [
     {
@@ -1633,6 +1634,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715604828965162273",
       "published_at_utc": "2026-12-05T00:08:54.324412+00:00",
       "planned_gap_hours": 6.361
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 17,
+      "episode_id": "ep17_hidden_fees",
+      "title": "S1 EP17: Mega Mart Charges You $47 To Breathe!",
+      "season_episode_label": "S1 · EP 17",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:right:first:y53:h243:s63:z104:x16:y27:i31:t092:g54:n00",
+      "miniature_sha256": "45d1d718e912f2c619d811bac7cf4d27796f883276a6fb70373fd33e85e7ab8e",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000003e01ff8000000000000000000807ffefffefc0cfc0ffc1fffffffffffff",
+        "luminance_hash": "000033f0bffd000000000000000003007ffe7ffe9400fe1ffc1ffffeffffffff",
+        "difference_hash": "007f187f81fec2fe9dee964cc95c93a32d636c77d642e64eb64e1ecf80ff00ff",
+        "colour_grid": "21395f2442681f466e204c74265078254b72234267213a5e26507d285787235b8d246092256092245c8d225382224d7a1e46731d48761d4c7b1e4f7e1e4f7f1e4e7d1d4a781f48761b355b273951283a511936561735571b36561a35591b355c2a3b58303947363a453032453031443737462a37502d3756333c5e2d3771363a6f49417b4a417a47406b3e3f753a3a684a4c694d547e5d5d81665b8771659368608662618b514e724f516e4b5472505473574460624d68574c685054704448645b5b895a5b825a5a82413a623932564541644b4d7a494b7650527d52547c54557e3e3c613532524e4d705557824a4d7653557b5a5d8362648a6663886662866564895c5e844c4e7450527a5c5e856b6d9575779e75779e6c6d955c5e854f5179"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep17_hidden_fees",
+        "season_num": 1,
+        "ep_num": 17,
+        "label": "S1 · EP 17",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "right",
+        "accent_line": "first",
+        "anchor_y": 0.5303,
+        "hue": 243,
+        "accent_rgb": [
+          104,
+          95,
+          255
+        ],
+        "glow_rgb": [
+          87,
+          53,
+          207
+        ],
+        "tint_rgb": [
+          17,
+          21,
+          63
+        ],
+        "hero_zoom": 1.038,
+        "hero_x_bias": -0.035,
+        "hero_y_bias": 0.0675,
+        "frame_inset": 31,
+        "type_scale": 0.9151,
+        "grade_strength": 0.5421,
+        "tilt": -0.22,
+        "decoration": [
+          "brackets",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:ghost:right:first:y53:h243:s63:z104:x16:y27:i31:t092:g54:n00",
+        "id": "017444d40e4cd582"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep11_grocery_surge",
+          "score": 0.766673,
+          "layout_similarity": 0.738281,
+          "luminance_similarity": 0.726562,
+          "difference_similarity": 0.707031,
+          "colour_similarity": 0.906413,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.767,
+        "closest_prior_episode": "ep11_grocery_surge",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S01E17_ep17_hidden_fees_20261205_130322/S01E17_ep17_hidden_fees_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E17_ep17_hidden_fees_20261205_130322/S01E17_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e17_ep17_hidden_fees.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b140cb213cbf22499ed5e33",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7715806061181111591",
+      "published_at_utc": "2026-12-05T13:09:50.824834+00:00",
+      "planned_gap_hours": 12.892
     }
   ],
   "custom_seasons": {},
