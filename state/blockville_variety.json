@@ -125,16 +125,21 @@
    "template_name": "Minimal",
    "voice": "vp19_us_hype",
    "voice_name": "Hype US"
+  },
+  "S1EP25": {
+   "episode_key": "S1EP25",
+   "template": "mt16_street",
+   "template_name": "Street Level",
+   "voice": "vp12_us_female_lead",
+   "voice_name": "US Female Lead"
   }
  },
- "last_template": "mt20_minimal",
- "last_voice": "vp19_us_hype",
+ "last_template": "mt16_street",
+ "last_voice": "vp12_us_female_lead",
  "template_bag": [
-  "mt11_chill",
-  "mt16_street"
+  "mt11_chill"
  ],
  "voice_bag": [
-  "vp05_gb_stage",
-  "vp12_us_female_lead"
+  "vp05_gb_stage"
  ]
 }
