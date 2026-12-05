@@ -7216,5 +7216,357 @@
   ],
   "hook": "Mega Mart just shrunk your lunch by 90% and doubled the price!",
   "title": "Coin-Sized $90 Pizza? Mega Mart's Insane Law"
+ },
+ "S01EP24": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "40% TAX!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "40% TAX",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Cash is banned, Mayor Sterling just slapped a forty percent tax on every digital tap you make.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "GOLD",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "ACCOMPICE",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "It is in the town charter, citizen. Tap your wrist, forty percent goes straight into my gold vault.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "HOA",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "BROKE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Milo, your driveway is unpainted. I just tapped my watch and you owe me five hundred dollars immediately.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "TRAP",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "sad_pop",
+      0.3
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I can’t afford the tap fee to pay the tap fee! This is a digital debt trap, Karen!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "float_tag": "SHERIFF",
+      "id": "officer",
+      "slot": "center"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "float_tag": "ARRESTED",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Officer Brick is here. You are suspected of resisting digital extraction. Put your wrists up, now.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SKY POW!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "PENNIES",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "comic_pow",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait! Grandma Bess is dropping a massive pile of copper coins right onto the City Hall roof!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "GIZMO",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "The law says digital taps tax forty percent, but physical pennies are exempt because they are too ugly to scan.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "float_tag": "800K PENNIES",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "I just paid my entire tax bill using eight hundred thousand pennies. It is technically legal, you greedy fools.",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "CLOGGED",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "FIRE ME",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "fail",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "No! The pennies are clogging my gold scanners! My infinite wealth plan is ruined by cheap copper!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "stern",
+      "float_tag": "GUILTY",
+      "id": "officer",
+      "slot": "center"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "FREE",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Case closed. Mayor Sterling is jailed for financial obstruction. The pennies remain as his prison sentence.",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "HERO",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "RICH",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Grandma Bess saved the town with pennies. Who is your favorite Blockville hero? Team Milo or Team Mayor?",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Cash is illegal, so Grandma Bess dumped 800,000 pennies at City Hall just to pay her taxes.",
+  "title": "800,000 Pennies Crash City Hall! 💸"
  }
 }

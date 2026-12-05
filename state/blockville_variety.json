@@ -118,18 +118,23 @@
    "template_name": "Courtroom",
    "voice": "vp16_us_deadpan",
    "voice_name": "Deadpan US"
+  },
+  "S1EP24": {
+   "episode_key": "S1EP24",
+   "template": "mt20_minimal",
+   "template_name": "Minimal",
+   "voice": "vp19_us_hype",
+   "voice_name": "Hype US"
   }
  },
- "last_template": "mt12_court",
- "last_voice": "vp16_us_deadpan",
+ "last_template": "mt20_minimal",
+ "last_voice": "vp19_us_hype",
  "template_bag": [
   "mt11_chill",
-  "mt16_street",
-  "mt20_minimal"
+  "mt16_street"
  ],
  "voice_bag": [
   "vp05_gb_stage",
-  "vp12_us_female_lead",
-  "vp19_us_hype"
+  "vp12_us_female_lead"
  ]
 }

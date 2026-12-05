@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 24,
+    "short_ep_index": 25,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -48,7 +48,8 @@
     "ep20_battery_life",
     "ep21_blink_ads",
     "ep22_smile_permit",
-    "ep23_shrinkflation"
+    "ep23_shrinkflation",
+    "ep24_zero_cash"
   ],
   "episodes": [
     {
@@ -1398,6 +1399,85 @@
       },
       "created_at_utc": "2026-12-04T17:42:35.298460+00:00",
       "completed_at_utc": "2026-12-04T17:43:33.089092+00:00"
+    },
+    {
+      "content_key": "2026-12-05:stream-20261205T0005:ep24_zero_cash",
+      "date": "2026-12-05",
+      "social_slot": "stream-20261205T0005",
+      "season_num": 1,
+      "ep_num": 24,
+      "episode_id": "ep24_zero_cash",
+      "title": "S1 EP24: 800,000 Pennies Crash City Hall! 💸",
+      "miniature_sha256": "772cd5bed237ae9d8f1e6f67af868aeda7ebbcf1cf48a0043288d8aa71f37f92",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000007001f07ff1fff7ffffffffffff81ef98cffc0ffe0f000000000000000",
+        "luminance_hash": "0000400f000f07ff0fff7fff7ffff99ff81ef18cf188ffe0f000000000000000",
+        "difference_hash": "f9ba6651796170b3475c0b2f369b58c5df4bdce798edb2b9dee17cc19cc5ff64",
+        "colour_grid": "1d677d206072235a6a1f5d6c275b6d235f6f2b6278276a842e545a384c4e433e454e464c594c535c4a566c667c6e7a9832364b2b313856433f8a6a5598715cb2666bb1678aa86aa23a404c4a5e4e99906b9c8f649d9268b69c75bf7c73b56b90498b5260c86a8ac08277b7737bbf778ac4826acc6c7f98887f8e709c87779a64658d6e668c6e659865649587767e8c7cb5868fd54c85aa325d823351853052ac2e60d04985814f6f7c99788383769d333f9b4f509b4a509b2a3e6f5863463241668b68618f66737157759368769469655249312d34362633516a564f6a523957403e43423c3c4028232c2c232e322432483e464c3a463d2a363d23333a1c313a1b314b2c4146304221212c1e212b1b1b241c18211a18211c1b2426252f262831"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep24_zero_cash",
+        "layout": "mid_billboards",
+        "motif": "portal_frame",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          255,
+          46,
+          135
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          84
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          17
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": 0.04,
+        "recipe": "mid_billboards:portal_frame:diamond_cut:h334:z129:x20:y24",
+        "id": "0e977592abc31eb8"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep23_shrinkflation",
+          "score": 0.781308,
+          "layout_similarity": 0.816406,
+          "luminance_similarity": 0.679688,
+          "difference_similarity": 0.578125,
+          "colour_similarity": 0.883102,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "4fv28GSA5AY",
+          "url": "https://www.youtube.com/shorts/4fv28GSA5AY",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-05T00:10:12.470055+00:00",
+      "completed_at_utc": "2026-12-05T00:11:08.617409+00:00"
     }
   ],
   "custom_seasons": {},
