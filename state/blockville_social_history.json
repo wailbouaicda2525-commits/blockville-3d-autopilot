@@ -20,8 +20,8 @@
     "daily_cap": "replaced by the randomized 4-5h cadence (2026-12-01)"
   },
   "season_progress": {
-    "short_season": 1,
-    "short_ep_index": 28,
+    "short_season": 2,
+    "short_ep_index": 1,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -52,7 +52,8 @@
     "ep24_zero_cash",
     "ep25_reverse_prices",
     "ep26_truth_siren",
-    "ep27_mayor_bankrupt"
+    "ep27_mayor_bankrupt",
+    "ep28_season1_finale"
   ],
   "episodes": [
     {
@@ -1718,6 +1719,85 @@
       },
       "created_at_utc": "2026-12-06T00:09:36.979508+00:00",
       "completed_at_utc": "2026-12-06T00:10:31.581266+00:00"
+    },
+    {
+      "content_key": "2026-12-06:stream-20261206T1305:ep28_season1_finale",
+      "date": "2026-12-06",
+      "social_slot": "stream-20261206T1305",
+      "season_num": 1,
+      "ep_num": 28,
+      "episode_id": "ep28_season1_finale",
+      "title": "S1 EP28 FINALE: Mayor Sterling's Final Rigged Law vs Milo's Grandma!",
+      "miniature_sha256": "4e2d5c82c2ec6dd041722415c0ea5c214cba09cd77b665dea8bd4ef58d540379",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000800fe01ff07ff1fff3fff7fff7fff3fc007e003f03ff81ff803c000000000",
+        "luminance_hash": "000400fc007f07ff0fff1fff7fff79ee478237f801907ffc07fc07e000000000",
+        "difference_hash": "ccf344734914229c44cf0b2733233cf162d193ad8ccf24df0133617960e7e71b",
+        "colour_grid": "45281a3d3227353c35404d354c6a3d4f6a3b586a33544622361d22312e3830575d3865673e7b773b89814c84705a71581e141222201d4c5647777c5d858e6a73ad8555a57950976a27211d564f3da99a73aa9b71aa9b72b5b38586bf8a65b17f46413198946cc3a973ae9566b18e67c1a177a5c08b80be85726a519a987dbd645cb2836ebe8076b053548a997582936c5d494e62514e8f48429176618d636c772d414c4c46383a33632d4e5e495965485377646a8068727b53623c3c410f1217862562ae3e87ab4f82af5789b3568aa74e7b744a68371e3568204d8434688c4c7a9358879851868c4a7d7b3d6b44213d3a2a343c2e374841504c53614b4e5d3b414e2c2f302b26271e0d131e0a111b141c181a2218182019161e220e15250a11"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep28_season1_finale",
+        "layout": "asymmetric_stack",
+        "motif": "signal_bars",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          46,
+          255,
+          201
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          183
+        ],
+        "tint_rgb": [
+          11,
+          41,
+          40
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": 0.04,
+        "recipe": "asymmetric_stack:signal_bars:diamond_cut:h164:z129:x14:y24",
+        "id": "c0dc434eea419908"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep27_mayor_bankrupt",
+          "score": 0.794372,
+          "layout_similarity": 0.8125,
+          "luminance_similarity": 0.765625,
+          "difference_similarity": 0.605469,
+          "colour_similarity": 0.867565,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "5k_9BVvv51o",
+          "url": "https://www.youtube.com/shorts/5k_9BVvv51o",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-06T13:10:26.161599+00:00",
+      "completed_at_utc": "2026-12-06T13:11:20.818011+00:00"
     }
   ],
   "custom_seasons": {},

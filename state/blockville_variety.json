@@ -146,10 +146,17 @@
    "template_name": "Ping Pong",
    "voice": "vp20_us_calm",
    "voice_name": "Calm US"
+  },
+  "S1EP28": {
+   "episode_key": "S1EP28",
+   "template": "mt20_minimal",
+   "template_name": "Minimal",
+   "voice": "vp09_us_deep",
+   "voice_name": "Deep US"
   }
  },
- "last_template": "mt07_pingpong",
- "last_voice": "vp20_us_calm",
+ "last_template": "mt20_minimal",
+ "last_voice": "vp09_us_deep",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -168,8 +175,7 @@
   "mt11_chill",
   "mt04_slow",
   "mt19_epic",
-  "mt16_street",
-  "mt20_minimal"
+  "mt16_street"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -189,7 +195,6 @@
   "vp08_ie_lilt",
   "vp13_us_male_lead",
   "vp17_us_theatrical",
-  "vp19_us_hype",
-  "vp09_us_deep"
+  "vp19_us_hype"
  ]
 }
