@@ -1,43 +1,35 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-05T06:31:20Z",
+  "updated_utc": "2026-12-06T06:31:16Z",
   "outliers": [
     {
       "channel": "Nutshell Animations",
       "video_id": "yJ2hgJHv_hA",
       "title": "Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
-      "views": 9608981,
-      "median": 1283111,
-      "multiplier": 7.49
+      "views": 11488940,
+      "median": 1341674,
+      "multiplier": 8.56
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "lqkq_FlzQn4",
       "title": "Ouch 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 4459834,
-      "median": 1283111,
-      "multiplier": 3.48
+      "views": 5397189,
+      "median": 1341674,
+      "multiplier": 4.02
     },
     {
       "channel": "Nutshell Animations",
-      "video_id": "mdRzyiweZY0",
-      "title": "Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 4339267,
-      "median": 1283111,
-      "multiplier": 3.38
-    },
-    {
-      "channel": "The Land Of Boggs",
-      "video_id": "KMbECbqswCs",
-      "title": "Pumpkin Spice Boggo Returns!",
-      "views": 2780911,
-      "median": 1095994,
-      "multiplier": 2.54
+      "video_id": "sNcRBg6qbM0",
+      "title": "I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
+      "views": 3451484,
+      "median": 1341674,
+      "multiplier": 2.57
     }
   ],
   "top_outlier_patterns": [
-    "(7.49x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
-    "(3.48x) Ouch 😅 (Animation Meme) Anim: Mansurella #shorts",
-    "(3.38x) Did You Know… 😂 (Animation Meme) Anim: RedFlowerCrown #shorts"
+    "(8.56x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
+    "(4.02x) Ouch 😅 (Animation Meme) Anim: Mansurella #shorts",
+    "(2.57x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts"
   ]
 }
