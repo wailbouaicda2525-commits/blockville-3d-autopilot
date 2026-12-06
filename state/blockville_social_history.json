@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 1,
+    "short_ep_index": 2,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -53,7 +53,8 @@
     "ep25_reverse_prices",
     "ep26_truth_siren",
     "ep27_mayor_bankrupt",
-    "ep28_season1_finale"
+    "ep28_season1_finale",
+    "s2ep01_ai_takeover"
   ],
   "episodes": [
     {
@@ -1798,11 +1799,91 @@
       },
       "created_at_utc": "2026-12-06T13:10:26.161599+00:00",
       "completed_at_utc": "2026-12-06T13:11:20.818011+00:00"
+    },
+    {
+      "content_key": "2026-12-06:stream-20261206T1735:s2ep01_ai_takeover",
+      "date": "2026-12-06",
+      "social_slot": "stream-20261206T1735",
+      "season_num": 2,
+      "ep_num": 1,
+      "episode_id": "s2ep01_ai_takeover",
+      "title": "S2 EP01: AI Charges Rent On Your Memories! 😱",
+      "miniature_sha256": "b725bccd13f163c7419913bf3e04df1a35acdf3bc3262ab8db324bddc658d26e",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000000000f80ffc1ffcffffffffffffff1fff040007e0ffff00000000",
+        "luminance_hash": "0000000000008000f81ffe1ff8ffffdff7ffffff9fbb000083c0ffff00000000",
+        "difference_hash": "79fbc6dcc69cdd441fca5b699e6699e1f3738299cd9c873ad37ae278bd87fbfd",
+        "colour_grid": "0d103f0d0f3c10103d11103c11103c10103c0e0f3c100f3c161d5a1714481c23571b24581a23561c235618144824134238395a392b412c224c1e17511e17501e25591b305f27335da19159b08f3d664f482518501f134d274567287a883a7a82a18b79b48c6467595f262657524753615650887d5a977d55ad6d7cbf6a65626a592480623c7d5350543e8a815897845dae347abe266088586f4aa5a845a0a649838a608b685d887f87316f80436072697168747a5f6b7260747a4e686a516e6f312c61293c64324f75324d722e496d2f4a6e2337582e293d3a496833455b464c6265536465536346475c34394c423440444c59454a51504d53635255645355514d5245485047464f262a32262a32262a32262a32262a32262a32262a32262a32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep01_ai_takeover",
+        "layout": "impact_bottom",
+        "motif": "target_rings",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          46,
+          138,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          80,
+          54
+        ],
+        "tint_rgb": [
+          11,
+          17,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": -0.03,
+        "recipe": "impact_bottom:target_rings:open_cinema:h213:z110:x20:y17",
+        "id": "9d53d8156c1b7546"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep20_battery_life",
+          "score": 0.795067,
+          "layout_similarity": 0.820312,
+          "luminance_similarity": 0.765625,
+          "difference_similarity": 0.582031,
+          "colour_similarity": 0.862446,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "lm75-GwFdZ4",
+          "url": "https://www.youtube.com/shorts/lm75-GwFdZ4",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-06T17:39:57.366721+00:00",
+      "completed_at_utc": "2026-12-06T17:40:46.353940+00:00"
     }
   ],
   "custom_seasons": {},
   "season_playlists": {
-    "s1_short": "PLJNK62xzYtVQ"
+    "s1_short": "PLJNK62xzYtVQ",
+    "s2_short": "PLLG8jP3gNQiM"
   },
   "pre_unified_miniatures": [
     {

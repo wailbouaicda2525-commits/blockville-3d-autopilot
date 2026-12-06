@@ -153,10 +153,17 @@
    "template_name": "Minimal",
    "voice": "vp09_us_deep",
    "voice_name": "Deep US"
+  },
+  "S2EP01": {
+   "episode_key": "S2EP01",
+   "template": "mt16_street",
+   "template_name": "Street Level",
+   "voice": "vp19_us_hype",
+   "voice_name": "Hype US"
   }
  },
- "last_template": "mt20_minimal",
- "last_voice": "vp09_us_deep",
+ "last_template": "mt16_street",
+ "last_voice": "vp19_us_hype",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -174,8 +181,7 @@
   "mt15_vault",
   "mt11_chill",
   "mt04_slow",
-  "mt19_epic",
-  "mt16_street"
+  "mt19_epic"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -194,7 +200,6 @@
   "vp06_au_lift",
   "vp08_ie_lilt",
   "vp13_us_male_lead",
-  "vp17_us_theatrical",
-  "vp19_us_hype"
+  "vp17_us_theatrical"
  ]
 }

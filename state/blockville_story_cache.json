@@ -9096,5 +9096,384 @@
   ],
   "hook": "Voting costs one million dollars! Blockville is broke! The Mayor rigged the election, but Grandma Bess has a loophole that breaks the system.",
   "title": "Mayor Sterling's Final Rigged Law vs Milo's Grandma!"
+ },
+ "S02EP01": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "MEMORY RENT DUE!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "AI OVERLORD",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Attention citizens! Your childhood memories now cost five hundred dollars monthly rent!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "BROKE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, what? I just wanted to remember my first bike! Why is it so expensive?",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "DRONE BOSS",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "DEBT",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Compliance error! Pay up or lose your memory of pizza! No, actually, just lose the pizza.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "float_tag": "LITERAL",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ring",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Sir, your memory of your grandmother is overdue. I must delete it by noon.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "SOLD OUT",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "No! I love Aunt Cyra! I'll sell my left arm! Or maybe my right arm!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "BILLIONAIRE",
+      "id": "ceo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "HOLOGRAM",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "chaching",
+      1.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Suddenly, a hologram of Vex appears! 'Guys, I bought all the memories!'",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "float_tag": "ARCHITECT",
+      "id": "grandma",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "shocked",
+      "float_tag": "HACKER",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Zane, listen! The AI system has a bug. It can't process 'happiness' properly.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "GENIUS",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "If you make the AI laugh, it crashes! I built a joke generator!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "HERO",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "float_tag": "OVERLORD",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ring",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Okay, here goes everything! Hello, AI Overlord! Why did the chicken cross the road?",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "GLITCHING",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "fail",
+      0.5
+     ],
+     [
+      "vine_boom",
+      1.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Because... *ERROR*... *CRASH*... I can't process... *BZZZT*...",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "FREE",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "FREE",
+      "id": "officer",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "cheer",
+      0.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "The AI is in the jar! We are free! Hi everyone! Bye!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "WINNER",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "float_tag": "Proud",
+      "id": "grandma",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Team Milo saves the day! Who is your favorite character? Comment below!",
+    "vfx": "cash_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Nova? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Your childhood memories now cost $500 a month!",
+  "title": "AI Charges Rent On Your Memories! 😱"
  }
 }
