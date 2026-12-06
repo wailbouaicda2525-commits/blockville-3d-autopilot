@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 20,
+    "short_ep_index": 21,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -37,7 +37,8 @@
     "ep16_luck_meter",
     "ep17_hidden_fees",
     "ep18_vip_ropes",
-    "ep19_late_fee"
+    "ep19_late_fee",
+    "ep20_battery_life"
   ],
   "episodes": [
     {
@@ -1938,6 +1939,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715975747986312481",
       "published_at_utc": "2026-12-06T00:08:13.803127+00:00",
       "planned_gap_hours": 6.36
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 20,
+      "episode_id": "ep20_battery_life",
+      "title": "S1 EP20: Paying $199/Min For 1% Battery?! 😱",
+      "season_episode_label": "S1 · EP 20",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:left:none:y36:h241:s61:z101:x13:y36:i45:t094:g51:n00",
+      "miniature_sha256": "f16caaf27b3bc72588142a7827e93d30848538a2b2f13749396176296993c1a6",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000007fffffffff00fc01f81ffc3ffc3fffffffff3ffe1ff80ff0",
+        "luminance_hash": "00000000000000007ffe7f3e7f01e000f81ffc3fc43fffffffff3fff0ff00ff0",
+        "difference_hash": "01ff01e700fcc8fc3557179f1a94769cfe86f697ea9ccc3c81fc00fe00ff00ff",
+        "colour_grid": "1b2f492039541f45671a4c761848701f3d5b2336501c2e4a184f7d1857891a61971b679f19669e1b6197215d8f2255871c669e1b69a31d6ead1e71b21e72b11c70ac1c6ba5246aa4387caf4881b35187b85686b55181b0598cba558ab93b7cb44484b16d94b87292b5757d955a63794878a03780b22f7cb648818f54849154778a6a5d6e63516241677a31728439758d7881a7727da25e6c8f5f455e5f3d5a5e698d6d789d6d76a0797da76d739b686e954a46644a45627579a1797ea8767ba87378a16e739c6d739c68698e6c6c92787ca6777ca6787caa696e956d729b7479a3787da7787da77479a36e739b6c719c565b7f60658b6d729a757aa3757aa36d729a60658c585d84474b6e565a7f676c937277a07277a0676c93565b7f474c6e"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep20_battery_life",
+        "season_num": 1,
+        "ep_num": 20,
+        "label": "S1 · EP 20",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.3567,
+        "hue": 241,
+        "accent_rgb": [
+          102,
+          99,
+          255
+        ],
+        "glow_rgb": [
+          90,
+          60,
+          223
+        ],
+        "tint_rgb": [
+          11,
+          15,
+          40
+        ],
+        "hero_zoom": 1.0127,
+        "hero_x_bias": -0.0713,
+        "hero_y_bias": 0.1563,
+        "frame_inset": 45,
+        "type_scale": 0.9432,
+        "grade_strength": 0.5089,
+        "tilt": 4.92,
+        "decoration": [
+          "streak",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:rail:left:none:y36:h241:s61:z101:x13:y36:i45:t094:g51:n00",
+        "id": "d85e607a111e96f7"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep09_sunlight_paywall",
+          "score": 0.805933,
+          "layout_similarity": 0.796875,
+          "luminance_similarity": 0.808594,
+          "difference_similarity": 0.671875,
+          "colour_similarity": 0.894118,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.806,
+        "closest_prior_episode": "ep09_sunlight_paywall",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 87.033,
+      "video_path": "build/tiktok_4h/S01E20_ep20_battery_life_20261206_130319/S01E20_ep20_battery_life_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E20_ep20_battery_life_20261206_130319/S01E20_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e20_ep20_battery_life.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b155e26b4760ec00e7f8d3d",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7716177142014299431",
+      "published_at_utc": "2026-12-06T13:09:38.779900+00:00",
+      "planned_gap_hours": 12.904
     }
   ],
   "custom_seasons": {},
