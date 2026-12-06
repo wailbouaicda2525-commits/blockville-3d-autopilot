@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 21,
+    "short_ep_index": 22,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -38,7 +38,8 @@
     "ep17_hidden_fees",
     "ep18_vip_ropes",
     "ep19_late_fee",
-    "ep20_battery_life"
+    "ep20_battery_life",
+    "ep21_blink_ads"
   ],
   "episodes": [
     {
@@ -2040,6 +2041,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7716177142014299431",
       "published_at_utc": "2026-12-06T13:09:38.779900+00:00",
       "planned_gap_hours": 12.904
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 21,
+      "episode_id": "ep21_blink_ads",
+      "title": "S1 EP21: Blinking Costs $50 in Blockville! 📉",
+      "season_episode_label": "S1 · EP 21",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:right:first:y65:h224:s62:z110:x19:y22:i34:t094:g62:n00",
+      "miniature_sha256": "357484bc71eb032d86729d616899454ee0e681fb19d4d3226ffb9401cab844a9",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000018e0fc1ff81ff81ffc1ffffffffffffff9fff8fff0ff001f000000000000",
+        "luminance_hash": "000077f0fc1ffc1ffc1ffa07fefffefffde7f8dff8fffcff001f000000000000",
+        "difference_hash": "027f1a7f87cec606d622d9f2e65cfe1a66f3ec65ee47964fc647f74e86ce80fe",
+        "colour_grid": "1c354b273c4d214158294451244f6b1f4a691f3e561d34491f587e23628b1e638e24526a1d54751a5a821b5d861b557b346b8422719e1e67910d25351a272c244c5d1f6f9e1f6e9c2778a52477a4355c6a2c33313438302f4b54206e9b2279ab237db0227bac3066854a505a50515944596b25709a2c7aa32278a42277a1346c894b526156586551647733718f2779a2376f7e356c83335e873c4b734a57833c4a6a4058763869835868824f5e7639466a2c36565f698a646c88737fa0606f8b49547046526d3f4960303547676a7a777b898a8fa2696f7d323a523038512e364f1a1e2f272a383e414a4d5367444c64292f44292f442b30441b1f31161a2b22273a2c32482a30451e2235212538262b3e282d42282d41252a3e2126391e2235"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep21_blink_ads",
+        "season_num": 1,
+        "ep_num": 21,
+        "label": "S1 · EP 21",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "right",
+        "accent_line": "first",
+        "anchor_y": 0.6472,
+        "hue": 224,
+        "accent_rgb": [
+          97,
+          140,
+          255
+        ],
+        "glow_rgb": [
+          53,
+          69,
+          205
+        ],
+        "tint_rgb": [
+          12,
+          24,
+          42
+        ],
+        "hero_zoom": 1.0998,
+        "hero_x_bias": -0.0125,
+        "hero_y_bias": 0.0175,
+        "frame_inset": 34,
+        "type_scale": 0.9397,
+        "grade_strength": 0.6191,
+        "tilt": -1.04,
+        "decoration": [
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:frame:right:first:y65:h224:s62:z110:x19:y22:i34:t094:g62:n00",
+        "id": "5e27917cad90e62f"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep01_credit_score",
+          "score": 0.818557,
+          "layout_similarity": 0.832031,
+          "luminance_similarity": 0.804688,
+          "difference_similarity": 0.589844,
+          "colour_similarity": 0.910362,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.819,
+        "closest_prior_episode": "ep01_credit_score",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 74.567,
+      "video_path": "build/tiktok_4h/S01E21_ep21_blink_ads_20261206_173314/S01E21_ep21_blink_ads_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E21_ep21_blink_ads_20261206_173314/S01E21_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e21_ep21_blink_ads.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b159d41584d9bf481e1af4c",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7716246506797370657",
+      "published_at_utc": "2026-12-06T17:38:54.021467+00:00",
+      "planned_gap_hours": 4.38
     }
   ],
   "custom_seasons": {},
