@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 19,
+    "short_ep_index": 20,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -36,7 +36,8 @@
     "ep15_noise_fine",
     "ep16_luck_meter",
     "ep17_hidden_fees",
-    "ep18_vip_ropes"
+    "ep18_vip_ropes",
+    "ep19_late_fee"
   ],
   "episodes": [
     {
@@ -1837,6 +1838,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7715875925186841889",
       "published_at_utc": "2026-12-05T17:40:48.995437+00:00",
       "planned_gap_hours": 4.377
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 19,
+      "episode_id": "ep19_late_fee",
+      "title": "S1 EP19: Library Book Late Fee: $84 Million?",
+      "season_episode_label": "S1 · EP 19",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:center:first:y53:h297:s59:z102:x25:y20:i40:t105:g51:n00",
+      "miniature_sha256": "623de0a072c0a8f8f5924144cc7862d02f2ea26b868b6985d27b05c8541e00f9",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007e0fffcfffc7ffc3f7c3ffe7ffefffefffefffc00000000000000000000",
+        "luminance_hash": "01800ff0fffefffc7ff81c3c7ffe7ffecff7fffecfff00000000000000000000",
+        "difference_hash": "00ff80fe817f01fe05fec70e1b13315be61da7dbe35ad73ec1fec1fe80fe81ff",
+        "colour_grid": "2b2a412e334d3b44625a50695e4f65433e533131482a2b44314e793157863e608d57648758658940608d3256852f4d7532636d376c973a73ac3c76b03c76b13a73ad3567932b545731654c376f743a74aa376da2366b9e3973ab316584234a37344e4a465f7b50679f594d735446644d639949669d34505b5f44667f4fa08857a59c57949354868f5c998158975c4f7063576c584c738d7b9ca2819ba17d959079936455705e475a60536e604f6d806f898d788e877286816d876653715e435e56466352425f54456155435a58445a564663473955453753453751463852493b554b3c544c3c52483a543e324b392d4632263e342840392d463c30493d3048392d4634284032263d251c30291f342e243a32283c3327392e243a291f34251c30"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep19_late_fee",
+        "season_num": 1,
+        "ep_num": 19,
+        "label": "S1 · EP 19",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "center",
+        "accent_line": "first",
+        "anchor_y": 0.5269,
+        "hue": 297,
+        "accent_rgb": [
+          247,
+          105,
+          255
+        ],
+        "glow_rgb": [
+          219,
+          64,
+          201
+        ],
+        "tint_rgb": [
+          34,
+          12,
+          39
+        ],
+        "hero_zoom": 1.0192,
+        "hero_x_bias": 0.0463,
+        "hero_y_bias": 0.005,
+        "frame_inset": 40,
+        "type_scale": 1.0463,
+        "grade_strength": 0.5076,
+        "tilt": 3.06,
+        "decoration": [
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:frame:center:first:y53:h297:s59:z102:x25:y20:i40:t105:g51:n00",
+        "id": "5c3f5edd7adbc356"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep14_grade_stocks",
+          "score": 0.848089,
+          "layout_similarity": 0.851562,
+          "luminance_similarity": 0.84375,
+          "difference_similarity": 0.652344,
+          "colour_similarity": 0.940836,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.848,
+        "closest_prior_episode": "ep14_grade_stocks",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 82.5,
+      "video_path": "build/tiktok_4h/S01E19_ep19_late_fee_20261206_000312/S01E19_ep19_late_fee_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E19_ep19_late_fee_20261206_000312/S01E19_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e19_ep19_late_fee.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b14a7011c202fc1dc381018",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7715975747986312481",
+      "published_at_utc": "2026-12-06T00:08:13.803127+00:00",
+      "planned_gap_hours": 6.36
     }
   ],
   "custom_seasons": {},
