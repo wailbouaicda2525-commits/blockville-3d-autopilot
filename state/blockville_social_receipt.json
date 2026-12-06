@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-05:stream-20261205T1735:ep26_truth_siren",
-  "episode_id": "ep26_truth_siren",
+  "content_key": "2026-12-06:stream-20261206T0005:ep27_mayor_bankrupt",
+  "episode_id": "ep27_mayor_bankrupt",
   "season": 1,
-  "episode": 26,
-  "date": "2026-12-05",
-  "slot": "stream-20261205T1735",
+  "episode": 27,
+  "date": "2026-12-06",
+  "slot": "stream-20261206T0005",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "fbYFIK6t3SE",
-      "url": "https://www.youtube.com/shorts/fbYFIK6t3SE",
+      "video_id": "lStH68wJ5xw",
+      "url": "https://www.youtube.com/shorts/lStH68wJ5xw",
       "playlist_id": "PLJNK62xzYtVQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "00cc290a2616a49e40f2a319d231f8bac9e43affaaf591e95d0b471b5462480e",
+  "miniature_sha256": "8f51b3b606009b9bbad6e6aba27be8ba89cd89f8c14da83c8b3b5f3b2a292b4f",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "00000007000f00ff3fff3fff7fffffffff7fff3ee018ffe0f7c0000000000000",
-    "luminance_hash": "000000070007017f3dff3dff7ffff33f4f3fe33cc004f760f7e0000000000000",
-    "difference_hash": "739de4c0eb02ad260cac9e8e31937991219b7193768339ba3134ddcae69bbe7f",
-    "colour_grid": "146189145f87155d8814618a18619216659618639718669713365e0f2f4d1c2d68223574293e8f2b48ac295fc5316cc4233249313539413c484f475058505e5662974d6fb54774ce373649726a5a887b68796c5b8f836f868f866580944b77c54248639a886bb1875fa37c58af895daf9d7371adbe4194ea5c73aa8f6f71b65441b57361a4433c9a8b6980b39e70b9b64c64b6675184af5d3ca86967932b3d99899398a1aa79878280759a604c8f653c786247895c377d6455a66858cf4b466885758074676e5b515f61576962586e60577f42397539354463585e62593f5e53317b6e4b6c63473a3934181c242525253c3a453c39353f352d3b32332a262e2226302125312529301f23301f232d21222a21202621232c22252f1f23301b202b"
+    "layout_hash": "000001ff000f00070fff3fff7fffffffc1e7ffe0fff0fff8ffe007c000000000",
+    "luminance_hash": "00000fff000f00030fff1fff7fffce6fc1e7f664fe60fffc064007e000000000",
+    "difference_hash": "fb5f06630160935c47b819c530c34731e4b1b233cf2f961f933373f17dc19cfc",
+    "colour_grid": "1e717e21727d25727c2375802a777e2679832c787e28798218525124585d415d5649665d506e62506e615a85755f94871536293f392c5947335849355b4b356d50326c593c788d750c3734295c64778a748e7d558576538a82619b875d90a3851760783ba2bb849570b1935ca88456a78c5fb7a877c0a76e307cb62d7ec469898ca36451b76e53af6c569b7b629ba47c2c7cc52464bb2c60ab834d51ae734d994d508c555b6a7d7c4da0b45d91a964829c86505c9258568851576c4a542e3c4551959c6a9ba075999f70858c778e937993985e787e263b433d6e744371764d82865790925589893a585a29373c1f252c474c48484c474a545057635c575c54473e3742322c3e353324262d22262f21242d22232a24222524232824242b23272f"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "ep26_truth_siren",
-    "layout": "split_reveal",
-    "motif": "comic_arrows",
+    "episode_id": "ep27_mayor_bankrupt",
+    "layout": "portal_poster",
+    "motif": "target_rings",
     "composition_phase": 3,
     "phase_treatment": "diamond_cut",
     "primary_rgb": [
-      79,
-      46,
-      255
+      255,
+      140,
+      46
     ],
     "secondary_rgb": [
-      245,
-      195,
-      54
+      54,
+      239,
+      245
     ],
     "tint_rgb": [
-      23,
-      11,
-      41
+      41,
+      32,
+      11
     ],
-    "hero_zoom": 1.1,
-    "hero_x_shift": 0.18,
-    "hero_y_shift": -0.03,
-    "recipe": "split_reveal:comic_arrows:diamond_cut:h249:z110:x38:y17",
-    "id": "a151ee75f547dfad"
+    "hero_zoom": 1.2,
+    "hero_x_shift": -0.16,
+    "hero_y_shift": -0.1,
+    "recipe": "portal_poster:target_rings:diamond_cut:h027:z120:x04:y10",
+    "id": "08c8490fcd231d60"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep24_zero_cash",
-      "score": 0.834876,
-      "layout_similarity": 0.871094,
-      "luminance_similarity": 0.835938,
-      "difference_similarity": 0.519531,
-      "colour_similarity": 0.897426,
+      "episode_id": "ep25_reverse_prices",
+      "score": 0.799689,
+      "layout_similarity": 0.8125,
+      "luminance_similarity": 0.777344,
+      "difference_similarity": 0.574219,
+      "colour_similarity": 0.899224,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S01E26_ep26_truth_siren_20261205_173626/S01E26_ep26_truth_siren_social.mp4",
+        "video": "build/youtube_4h/S01E27_ep27_mayor_bankrupt_20261206_000703/S01E27_ep27_mayor_bankrupt_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 88.79,
-        "size_bytes": 37734075,
+        "duration_seconds": 70.94,
+        "size_bytes": 29718695,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 88.79,
+            "value": 70.94,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S01E26_ep26_truth_siren_20261205_173626/S01E26_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S01E27_ep27_mayor_bankrupt_20261206_000703/S01E27_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 166767,
+        "thumbnail_size_bytes": 179627,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2131,
-  "duration_seconds": 88.792,
+  "frames": 1702,
+  "duration_seconds": 70.935,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 88.0,
-  "completed_at_utc": "2026-12-05T17:39:57.899096+00:00"
+  "renderer_duration_seconds": 70.125,
+  "completed_at_utc": "2026-12-06T00:10:31.581266+00:00"
 }

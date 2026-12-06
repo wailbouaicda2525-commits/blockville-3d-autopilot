@@ -139,10 +139,57 @@
    "template_name": "Chill",
    "voice": "vp05_gb_stage",
    "voice_name": "British Stage"
+  },
+  "S1EP27": {
+   "episode_key": "S1EP27",
+   "template": "mt07_pingpong",
+   "template_name": "Ping Pong",
+   "voice": "vp20_us_calm",
+   "voice_name": "Calm US"
   }
  },
- "last_template": "mt11_chill",
- "last_voice": "vp05_gb_stage",
- "template_bag": [],
- "voice_bag": []
+ "last_template": "mt07_pingpong",
+ "last_voice": "vp20_us_calm",
+ "template_bag": [
+  "mt13_giant",
+  "mt10_drama",
+  "mt08_wide",
+  "mt14_lab",
+  "mt09_rapid",
+  "mt05_money",
+  "mt17_storm",
+  "mt18_comedy",
+  "mt06_low",
+  "mt12_court",
+  "mt03_zoom",
+  "mt01_snap",
+  "mt02_steady",
+  "mt15_vault",
+  "mt11_chill",
+  "mt04_slow",
+  "mt19_epic",
+  "mt16_street",
+  "mt20_minimal"
+ ],
+ "voice_bag": [
+  "vp10_us_rapid",
+  "vp14_us_mixed_a",
+  "vp18_us_anchor",
+  "vp01_bright_us",
+  "vp02_warm_us",
+  "vp05_gb_stage",
+  "vp04_gb_news",
+  "vp11_us_slow",
+  "vp15_us_mixed_b",
+  "vp03_crisp_us",
+  "vp16_us_deadpan",
+  "vp12_us_female_lead",
+  "vp07_ca_friendly",
+  "vp06_au_lift",
+  "vp08_ie_lilt",
+  "vp13_us_male_lead",
+  "vp17_us_theatrical",
+  "vp19_us_hype",
+  "vp09_us_deep"
+ ]
 }

@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 27,
+    "short_ep_index": 28,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -51,7 +51,8 @@
     "ep23_shrinkflation",
     "ep24_zero_cash",
     "ep25_reverse_prices",
-    "ep26_truth_siren"
+    "ep26_truth_siren",
+    "ep27_mayor_bankrupt"
   ],
   "episodes": [
     {
@@ -1638,6 +1639,85 @@
       },
       "created_at_utc": "2026-12-05T17:39:09.631618+00:00",
       "completed_at_utc": "2026-12-05T17:39:57.899096+00:00"
+    },
+    {
+      "content_key": "2026-12-06:stream-20261206T0005:ep27_mayor_bankrupt",
+      "date": "2026-12-06",
+      "social_slot": "stream-20261206T0005",
+      "season_num": 1,
+      "ep_num": 27,
+      "episode_id": "ep27_mayor_bankrupt",
+      "title": "S1 EP27: Mayor's Gold Vault Audit Triggers Townwide Chaos!",
+      "miniature_sha256": "8f51b3b606009b9bbad6e6aba27be8ba89cd89f8c14da83c8b3b5f3b2a292b4f",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000001ff000f00070fff3fff7fffffffc1e7ffe0fff0fff8ffe007c000000000",
+        "luminance_hash": "00000fff000f00030fff1fff7fffce6fc1e7f664fe60fffc064007e000000000",
+        "difference_hash": "fb5f06630160935c47b819c530c34731e4b1b233cf2f961f933373f17dc19cfc",
+        "colour_grid": "1e717e21727d25727c2375802a777e2679832c787e28798218525124585d415d5649665d506e62506e615a85755f94871536293f392c5947335849355b4b356d50326c593c788d750c3734295c64778a748e7d558576538a82619b875d90a3851760783ba2bb849570b1935ca88456a78c5fb7a877c0a76e307cb62d7ec469898ca36451b76e53af6c569b7b629ba47c2c7cc52464bb2c60ab834d51ae734d994d508c555b6a7d7c4da0b45d91a964829c86505c9258568851576c4a542e3c4551959c6a9ba075999f70858c778e937993985e787e263b433d6e744371764d82865790925589893a585a29373c1f252c474c48484c474a545057635c575c54473e3742322c3e353324262d22262f21242d22232a24222524232824242b23272f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "ep27_mayor_bankrupt",
+        "layout": "portal_poster",
+        "motif": "target_rings",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          255,
+          140,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          239,
+          245
+        ],
+        "tint_rgb": [
+          41,
+          32,
+          11
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.1,
+        "recipe": "portal_poster:target_rings:diamond_cut:h027:z120:x04:y10",
+        "id": "08c8490fcd231d60"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep25_reverse_prices",
+          "score": 0.799689,
+          "layout_similarity": 0.8125,
+          "luminance_similarity": 0.777344,
+          "difference_similarity": 0.574219,
+          "colour_similarity": 0.899224,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "lStH68wJ5xw",
+          "url": "https://www.youtube.com/shorts/lStH68wJ5xw",
+          "playlist_id": "PLJNK62xzYtVQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-06T00:09:36.979508+00:00",
+      "completed_at_utc": "2026-12-06T00:10:31.581266+00:00"
     }
   ],
   "custom_seasons": {},
