@@ -1,35 +1,43 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-06T06:31:16Z",
+  "updated_utc": "2026-12-07T06:31:13Z",
   "outliers": [
     {
       "channel": "Nutshell Animations",
       "video_id": "yJ2hgJHv_hA",
       "title": "Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
-      "views": 11488940,
-      "median": 1341674,
-      "multiplier": 8.56
+      "views": 12603924,
+      "median": 1365386,
+      "multiplier": 9.23
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "lqkq_FlzQn4",
       "title": "Ouch 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 5397189,
-      "median": 1341674,
-      "multiplier": 4.02
+      "views": 5989475,
+      "median": 1365386,
+      "multiplier": 4.39
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "sNcRBg6qbM0",
       "title": "I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 3451484,
-      "median": 1341674,
-      "multiplier": 2.57
+      "views": 5608419,
+      "median": 1365386,
+      "multiplier": 4.11
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "0csQw8F1ty4",
+      "title": "Dora Be Like 😅 (Animation Meme) Anim: RedFlowerCrown #shorts",
+      "views": 3133809,
+      "median": 1365386,
+      "multiplier": 2.3
     }
   ],
   "top_outlier_patterns": [
-    "(8.56x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
-    "(4.02x) Ouch 😅 (Animation Meme) Anim: Mansurella #shorts",
-    "(2.57x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts"
+    "(9.23x) Hello Mom ❤️ (Animation Meme) Anim: Mansurella #shorts",
+    "(4.39x) Ouch 😅 (Animation Meme) Anim: Mansurella #shorts",
+    "(4.11x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts"
   ]
 }
