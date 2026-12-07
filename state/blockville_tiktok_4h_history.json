@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 23,
+    "short_ep_index": 24,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -40,7 +40,8 @@
     "ep19_late_fee",
     "ep20_battery_life",
     "ep21_blink_ads",
-    "ep22_smile_permit"
+    "ep22_smile_permit",
+    "ep23_shrinkflation"
   ],
   "episodes": [
     {
@@ -2243,6 +2244,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7716347635786960161",
       "published_at_utc": "2026-12-07T00:11:26.313419+00:00",
       "planned_gap_hours": 6.393
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 23,
+      "episode_id": "ep23_shrinkflation",
+      "title": "S1 EP23: Coin-Sized $90 Pizza? Mega Mart's Insane Law",
+      "season_episode_label": "S1 · EP 23",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:band:left:none:y38:h208:s87:z106:x07:y12:i66:t103:g41:n00",
+      "miniature_sha256": "c655199c31ff526496efd18cf57d2c5bbaa1794fd0e59eaf02af6589e719c99c",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000003c003e007f803fc00000fe00fe00ff00fffffffffffffffe",
+        "luminance_hash": "00000fdc000000003e003e007f807fe00000fe80fe21fe21fff9fffffffe7ffe",
+        "difference_hash": "00ff00ef417f70fd2f6d2ae42cfc355833c91f746b5cfb5c1ebc00ff00ff00ff",
+        "colour_grid": "0d405a124b67135574135a7b0f58790e52710f4a670c3f5a0e5a7c0e62870f6b9310709a0e6f990f6c9416688d105c7e0c425f0e45640e47670a466507436207426007405d093f5d254456576e80607685314e5b0d303c0c2e390b2d39092d40334e5f687c8d6d80915e73822d4856102e3c0927340b293a344f5f6c8091697e8f6779886072813b52600d2a370d2a382d4e603b5b6e37596d3b4758343a4a192b45072747112c406a8da07599ac7699ad5d63754745542f3a54071f4627405c7596aa6b8da269899f4a62743747583a4e5e10202d324a5c6e8fa27091a57294a8708ea2718c9f6a88994f6b7c4663765b7c8f66889b7496a97c9fb27c9fb27596a96485994a6a7f496a7d5a7b8f6e8fa27a9bae7a9bae6e8fa25a7b8f45667a"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep23_shrinkflation",
+        "season_num": 1,
+        "ep_num": 23,
+        "label": "S1 · EP 23",
+        "nonce": 0,
+        "structure": "band",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.3808,
+        "hue": 208,
+        "accent_rgb": [
+          34,
+          153,
+          255
+        ],
+        "glow_rgb": [
+          3,
+          84,
+          222
+        ],
+        "tint_rgb": [
+          3,
+          37,
+          53
+        ],
+        "hero_zoom": 1.0628,
+        "hero_x_bias": -0.1288,
+        "hero_y_bias": -0.085,
+        "frame_inset": 66,
+        "type_scale": 1.0311,
+        "grade_strength": 0.412,
+        "tilt": -5.03,
+        "decoration": [
+          "brackets"
+        ],
+        "recipe": "clean-poster-v2:band:left:none:y38:h208:s87:z106:x07:y12:i66:t103:g41:n00",
+        "id": "3dcfc163eb131c17"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep15_noise_fine",
+          "score": 0.774712,
+          "layout_similarity": 0.773438,
+          "luminance_similarity": 0.722656,
+          "difference_similarity": 0.671875,
+          "colour_similarity": 0.876294,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.775,
+        "closest_prior_episode": "ep15_noise_fine",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 84.233,
+      "video_path": "build/tiktok_4h/S01E23_ep23_shrinkflation_20261207_130317/S01E23_ep23_shrinkflation_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E23_ep23_shrinkflation_20261207_130317/S01E23_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e23_ep23_shrinkflation.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b16afe623bc2c64ee9a320f",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7716548485192928551",
+      "published_at_utc": "2026-12-07T13:10:42.936577+00:00",
+      "planned_gap_hours": 12.851
     }
   ],
   "custom_seasons": {},
