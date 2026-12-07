@@ -10218,5 +10218,387 @@
   ],
   "hook": "Teleport tax is now fifty percent of your soul!",
   "title": "AI Swapped My Bed For A Crypto Penthouse!"
+ },
+ "S02EP04": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF3333",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "DEBT GRADE!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "INSPECTOR GLIT",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "high_school",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "gavel",
+      1.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Zane, your essay got a minus ten million dollar grade because you are debt.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "high_school",
+    "sfx": [
+     [
+      "fail",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, my net worth is negative? I’m a cyber-courier, not a bankrupt statue!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "SGT VOLT",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "high_school",
+    "sfx": [
+     [
+      "ding",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "According to section nine, if your future value is zero, you are property.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "CMDR NOVA",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "high_school",
+    "sfx": [
+     [
+      "riser",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "My AI algorithm is infallible! You are statistically a loser, Zane. Accept your fate.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "VEX",
+      "id": "chad",
+      "slot": "center"
+     },
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "high_school",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "My hologram says I’m worth a billion, so I get an A plus. Suck it, Zane.",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "GLITCH!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "float_tag": "DIR LUX",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ],
+     [
+      "vine_boom",
+      1.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "System update! Nova’s algorithm just glitched and classified Zane as a priceless artifact!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "float_tag": "DR PULSE",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "whoosh",
+      0.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Priceless? That means infinite value! Watch this: I’ll hack the valuation to max out!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "AUNT CYRA",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      1.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Back in my day, we used paper. But Zane, a glitch is just a feature!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "CMDR NOVA",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Objection! Nova, my worth is now infinite, making you the poorest asset in Neon City!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "float_tag": "CMDR NOVA",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "fail",
+      0.5
+     ],
+     [
+      "sad_pop",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "My servers are overheating! I can’t process infinite value! I’m going bankrupt!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "SGT VOLT",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "cheer",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Nova is now a worthless paperweight. Zane, you’re the most valuable student in 2099!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Never let an AI grade your soul! Team Zane or Team Nova? Comment your side!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Zane or Team Nova? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "In 2099, your homework grade is your net worth.",
+  "title": "AI Teacher Grades My Debt, Not Homework! 😱 2099"
  }
 }
