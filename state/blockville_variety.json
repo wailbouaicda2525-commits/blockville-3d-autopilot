@@ -167,10 +167,17 @@
    "template_name": "Epic Finale",
    "voice": "vp17_us_theatrical",
    "voice_name": "Theatrical US"
+  },
+  "S2EP03": {
+   "episode_key": "S2EP03",
+   "template": "mt04_slow",
+   "template_name": "Slow Burn",
+   "voice": "vp13_us_male_lead",
+   "voice_name": "US Male Lead"
   }
  },
- "last_template": "mt19_epic",
- "last_voice": "vp17_us_theatrical",
+ "last_template": "mt04_slow",
+ "last_voice": "vp13_us_male_lead",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -186,8 +193,7 @@
   "mt01_snap",
   "mt02_steady",
   "mt15_vault",
-  "mt11_chill",
-  "mt04_slow"
+  "mt11_chill"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -204,7 +210,6 @@
   "vp12_us_female_lead",
   "vp07_ca_friendly",
   "vp06_au_lift",
-  "vp08_ie_lilt",
-  "vp13_us_male_lead"
+  "vp08_ie_lilt"
  ]
 }

@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 3,
+    "short_ep_index": 4,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -55,7 +55,8 @@
     "ep27_mayor_bankrupt",
     "ep28_season1_finale",
     "s2ep01_ai_takeover",
-    "s2ep02_emotion_wifi"
+    "s2ep02_emotion_wifi",
+    "s2ep03_teleport_glitch"
   ],
   "episodes": [
     {
@@ -1958,6 +1959,85 @@
       },
       "created_at_utc": "2026-12-07T00:10:00.269104+00:00",
       "completed_at_utc": "2026-12-07T00:10:59.875806+00:00"
+    },
+    {
+      "content_key": "2026-12-07:stream-20261207T1305:s2ep03_teleport_glitch",
+      "date": "2026-12-07",
+      "social_slot": "stream-20261207T1305",
+      "season_num": 2,
+      "ep_num": 3,
+      "episode_id": "s2ep03_teleport_glitch",
+      "title": "S2 EP03: AI Swapped My Bed For A Crypto Penthouse!",
+      "miniature_sha256": "09dddd57ae19b170d82bf74f07af1569f2818dc99ce3a5b6a96411dae2f7e960",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000001f007f80fff8fffffffffffffffff3ffe1ffc1ff000000000000",
+        "luminance_hash": "0000000000001f80ff80fffeffffffffc007ffffe4ffe3ff80ff800000000000",
+        "difference_hash": "1e79e79c86da96dc12c25cf3899ef6896368f647b263b27df646c8f2b7defdf7",
+        "colour_grid": "0e23320f2a320f2d320e27320f2c320f2b320e2532112b34144341113e4515574214554115493b16473813313d1e274c1748501a79791d9a831e94851862641538471225481d28545b7d60809576879b7c879e785966692a305c25345b262d5e858398b07abdad87b6af87b6aa83b79d75b6955bbb65639459a9875e88836490865c8a835d7e796f8785738e8d6f9d8f53cb7934955131864d2e884d36874d3e865046a55a7ab88f82ba9460937c4b7d6a537c757ba39189ac9a8daf9c8da6a0679c7b4c64613f3e5876588f9882af8b929d7d9a8d8592964c775f4b5b574c545158585a62706e6275706375716672773e554d3e4d4c404d4d3f4e4c414f4e414f4f40504d424f51252a32232b30222b2f232b30222b30222b2f232b30222b30"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep03_teleport_glitch",
+        "layout": "mid_billboards",
+        "motif": "diagonal_speed",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          46,
+          255,
+          76
+        ],
+        "secondary_rgb": [
+          192,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          11,
+          41,
+          23
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.04,
+        "recipe": "mid_billboards:diagonal_speed:open_cinema:h128:z129:x38:y24",
+        "id": "21cf9d629f808c51"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep17_hidden_fees",
+          "score": 0.827369,
+          "layout_similarity": 0.875,
+          "luminance_similarity": 0.773438,
+          "difference_similarity": 0.542969,
+          "colour_similarity": 0.894267,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "XWF73rmxmqU",
+          "url": "https://www.youtube.com/shorts/XWF73rmxmqU",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-07T13:11:02.969883+00:00",
+      "completed_at_utc": "2026-12-07T13:11:54.663358+00:00"
     }
   ],
   "custom_seasons": {},

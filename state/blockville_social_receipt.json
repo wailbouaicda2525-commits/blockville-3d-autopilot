@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-07:stream-20261207T0005:s2ep02_emotion_wifi",
-  "episode_id": "s2ep02_emotion_wifi",
+  "content_key": "2026-12-07:stream-20261207T1305:s2ep03_teleport_glitch",
+  "episode_id": "s2ep03_teleport_glitch",
   "season": 2,
-  "episode": 2,
+  "episode": 3,
   "date": "2026-12-07",
-  "slot": "stream-20261207T0005",
+  "slot": "stream-20261207T1305",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "7vtO7Kpx-YM",
-      "url": "https://www.youtube.com/shorts/7vtO7Kpx-YM",
+      "video_id": "XWF73rmxmqU",
+      "url": "https://www.youtube.com/shorts/XWF73rmxmqU",
       "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "15882b7c55ae9ac9fc639d502593d66ed35e4667f8e2c21bf8513cb382b2bd73",
+  "miniature_sha256": "09dddd57ae19b170d82bf74f07af1569f2818dc99ce3a5b6a96411dae2f7e960",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,38 +24,38 @@
       1080,
       1920
     ],
-    "layout_hash": "000000001fe01ff00fe07fe03ff01fe01fe0fffcfffffffff83ff01f00000000",
-    "luminance_hash": "000000001ff03ffc0b20c0007ff81fe00fe05fecfffffffff03ff00f00100000",
-    "difference_hash": "ffe75ff98cd89b3e49be4eae427ec9b345b345b7b989f988b9813993198dddce",
-    "colour_grid": "1e14301d16311d17311d17311d17311d16311e15301d15301f234517495d14636d14626d14626d1653631a2a481b264518134a3352693b717e376e7b386e7b376070343656171349412e4d5f303d6e373d65383a69353a6a323d4e223a1b0f435f4c42704335785145625c4d675f506d493f5929301d1043271c28464c36699c7586a98664a68146674a3a1d291a0e4929183c1e3c484695647c9888258889134e562b193c19184b2480651c846d308d6d698c821e86871d847042715a34795c447e853b7a812b6f75567876327273437a797175777b878864696e605d644b303f4e303f472b3a6247526c6068706f7556454f583d4a471b2d491c2d44182a5a303f5f444f5d47521f222c1f212b1b19231c1a231b182224242d272933272933"
+    "layout_hash": "0000000000001f007f80fff8fffffffffffffffff3ffe1ffc1ff000000000000",
+    "luminance_hash": "0000000000001f80ff80fffeffffffffc007ffffe4ffe3ff80ff800000000000",
+    "difference_hash": "1e79e79c86da96dc12c25cf3899ef6896368f647b263b27df646c8f2b7defdf7",
+    "colour_grid": "0e23320f2a320f2d320e27320f2c320f2b320e2532112b34144341113e4515574214554115493b16473813313d1e274c1748501a79791d9a831e94851862641538471225481d28545b7d60809576879b7c879e785966692a305c25345b262d5e858398b07abdad87b6af87b6aa83b79d75b6955bbb65639459a9875e88836490865c8a835d7e796f8785738e8d6f9d8f53cb7934955131864d2e884d36874d3e865046a55a7ab88f82ba9460937c4b7d6a537c757ba39189ac9a8daf9c8da6a0679c7b4c64613f3e5876588f9882af8b929d7d9a8d8592964c775f4b5b574c545158585a62706e6275706375716672773e554d3e4d4c404d4d3f4e4c414f4e414f4f40504d424f51252a32232b30222b2f232b30222b30222b2f232b30222b30"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep02_emotion_wifi",
-    "layout": "headline_top",
-    "motif": "signal_bars",
+    "episode_id": "s2ep03_teleport_glitch",
+    "layout": "mid_billboards",
+    "motif": "diagonal_speed",
     "composition_phase": 0,
     "phase_treatment": "open_cinema",
     "primary_rgb": [
-      255,
       46,
-      77
+      255,
+      76
     ],
     "secondary_rgb": [
+      192,
       54,
-      245,
-      136
+      245
     ],
     "tint_rgb": [
+      11,
       41,
-      14,
-      11
+      23
     ],
-    "hero_zoom": 1.2,
-    "hero_x_shift": 0.13,
-    "hero_y_shift": -0.1,
-    "recipe": "headline_top:signal_bars:open_cinema:h350:z120:x33:y10",
-    "id": "5008b1403d2721cb"
+    "hero_zoom": 1.29,
+    "hero_x_shift": 0.18,
+    "hero_y_shift": 0.04,
+    "recipe": "mid_billboards:diagonal_speed:open_cinema:h128:z129:x38:y24",
+    "id": "21cf9d629f808c51"
   },
   "miniature_visual_check": {
     "visual_unique": true,
@@ -63,11 +63,11 @@
     "maximum_similarity": 0.9,
     "closest_prior": {
       "episode_id": "ep17_hidden_fees",
-      "score": 0.726935,
-      "layout_similarity": 0.753906,
-      "luminance_similarity": 0.640625,
-      "difference_similarity": 0.480469,
-      "colour_similarity": 0.857721,
+      "score": 0.827369,
+      "layout_similarity": 0.875,
+      "luminance_similarity": 0.773438,
+      "difference_similarity": 0.542969,
+      "colour_similarity": 0.894267,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E02_s2ep02_emotion_wifi_20261207_000656/S02E02_s2ep02_emotion_wifi_social.mp4",
+        "video": "build/youtube_4h/S02E03_s2ep03_teleport_glitch_20261207_130627/S02E03_s2ep03_teleport_glitch_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 88.39,
-        "size_bytes": 38228987,
+        "duration_seconds": 81.56,
+        "size_bytes": 25745680,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 88.39,
+            "value": 81.56,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E02_s2ep02_emotion_wifi_20261207_000656/S02E02_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E03_s2ep03_teleport_glitch_20261207_130627/S02E03_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 129324,
+        "thumbnail_size_bytes": 149815,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2121,
-  "duration_seconds": 88.386,
+  "frames": 1957,
+  "duration_seconds": 81.559,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 87.583,
-  "completed_at_utc": "2026-12-07T00:10:59.875806+00:00"
+  "renderer_duration_seconds": 80.75,
+  "completed_at_utc": "2026-12-07T13:11:54.663358+00:00"
 }
