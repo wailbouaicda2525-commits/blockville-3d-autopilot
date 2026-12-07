@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 24,
+    "short_ep_index": 25,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -41,7 +41,8 @@
     "ep20_battery_life",
     "ep21_blink_ads",
     "ep22_smile_permit",
-    "ep23_shrinkflation"
+    "ep23_shrinkflation",
+    "ep24_zero_cash"
   ],
   "episodes": [
     {
@@ -2344,6 +2345,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7716548485192928551",
       "published_at_utc": "2026-12-07T13:10:42.936577+00:00",
       "planned_gap_hours": 12.851
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 24,
+      "episode_id": "ep24_zero_cash",
+      "title": "S1 EP24: 800,000 Pennies Crash City Hall! 💸",
+      "season_episode_label": "S1 · EP 24",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:right:none:y62:h319:s76:z104:x11:y28:i43:t088:g47:n00",
+      "miniature_sha256": "54a7a3610b6c59c9c1b395ed5e2d66638d31a7f4f484fa1d1d8a8b100c7766f2",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000000600778077c07fffffffffffff87ff83fffff1ff80ff0",
+        "luminance_hash": "00000000000007e0c800c819fe678001fedeff7fffffcc3ff01fffff1ff80ff0",
+        "difference_hash": "007f187fc1fec0fe4d4e4ecc4b3256d42e4b2d8bdd5bd64b9ecfc1ff00ff00ff",
+        "colour_grid": "2b2a4434334b313a532d43642d4a702c44672e36502c2a3f3f4d793c5784355d8d346395356496345e8e31537f30497243619437669a376b9f376ca1376ca1376a9e366699376193466ba23a6ea5345d882b3e572e3e5635567b3a6ea43b6ea34770a83f72a75864846c474c71494b7159634a6d983d73aa4a7096516e88815d65894b52874c517a55594d6a833f73958d819599919aa582909d60709b5f719878868d8d967f7e89ab7fa1ac86a3a47793a36b80a2697ca88093ae92a6a5839e93698d856283825d7d6c5266796172a18399ab8aa3a37f9c875e81825f7f7d5b7a6b455e6c475f8c6684956e8f8e68887c5575845e7d916a8a996f90996f90926a8a845e7e7854726745607753718c66859871929871928c6685775371674561"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep24_zero_cash",
+        "season_num": 1,
+        "ep_num": 24,
+        "label": "S1 · EP 24",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.6214,
+        "hue": 319,
+        "accent_rgb": [
+          255,
+          62,
+          195
+        ],
+        "glow_rgb": [
+          237,
+          29,
+          138
+        ],
+        "tint_rgb": [
+          32,
+          5,
+          27
+        ],
+        "hero_zoom": 1.0361,
+        "hero_x_bias": -0.0912,
+        "hero_y_bias": 0.0825,
+        "frame_inset": 43,
+        "type_scale": 0.8834,
+        "grade_strength": 0.4744,
+        "tilt": 0.22,
+        "decoration": [
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:rail:right:none:y62:h319:s76:z104:x11:y28:i43:t088:g47:n00",
+        "id": "4f5b751856c69177"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep06_rent_auction",
+          "score": 0.811686,
+          "layout_similarity": 0.816406,
+          "luminance_similarity": 0.753906,
+          "difference_similarity": 0.679688,
+          "colour_similarity": 0.917416,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.812,
+        "closest_prior_episode": "ep06_rent_auction",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 71.1,
+      "video_path": "build/tiktok_4h/S01E24_ep24_zero_cash_20261207_173810/S01E24_ep24_zero_cash_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E24_ep24_zero_cash_20261207_173810/S01E24_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e24_ep24_zero_cash.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b16efe56adf7a9748c9c30c",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7716618846089596199",
+      "published_at_utc": "2026-12-07T17:43:45.724806+00:00",
+      "planned_gap_hours": 4.362
     }
   ],
   "custom_seasons": {},

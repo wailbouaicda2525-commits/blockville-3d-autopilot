@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-07T00:11:26.313419+00:00",
-    "next_slot_utc": "2026-12-07T17:30:00+00:00",
-    "now_utc": "2026-12-07T13:02:28.920430+00:00",
-    "planned_gap_hours": 12.851,
-    "reason": "وقت 08:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-07T13:10:42.936577+00:00",
+    "next_slot_utc": "2026-12-08T00:00:00+00:00",
+    "now_utc": "2026-12-07T17:32:27.128845+00:00",
+    "planned_gap_hours": 4.362,
+    "reason": "وقت 12:30 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-07T13:00:00+00:00",
+    "slot_utc": "2026-12-07T17:30:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-07T13:02:28.920430+00:00",
+    "target_utc": "2026-12-07T17:32:27.128845+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 23,
-  "episode_id": "ep23_shrinkflation",
-  "title": "S1 EP23: Coin-Sized $90 Pizza? Mega Mart's Insane Law",
-  "season_episode_label": "S1 · EP 23",
+  "ep_num": 24,
+  "episode_id": "ep24_zero_cash",
+  "title": "S1 EP24: 800,000 Pennies Crash City Hall! 💸",
+  "season_episode_label": "S1 · EP 24",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:band:left:none:y38:h208:s87:z106:x07:y12:i66:t103:g41:n00",
-  "miniature_sha256": "c655199c31ff526496efd18cf57d2c5bbaa1794fd0e59eaf02af6589e719c99c",
+  "cover_recipe": "clean-poster-v2:rail:right:none:y62:h319:s76:z104:x11:y28:i43:t088:g47:n00",
+  "miniature_sha256": "54a7a3610b6c59c9c1b395ed5e2d66638d31a7f4f484fa1d1d8a8b100c7766f2",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,69 +40,69 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000000003c003e007f803fc00000fe00fe00ff00fffffffffffffffe",
-    "luminance_hash": "00000fdc000000003e003e007f807fe00000fe80fe21fe21fff9fffffffe7ffe",
-    "difference_hash": "00ff00ef417f70fd2f6d2ae42cfc355833c91f746b5cfb5c1ebc00ff00ff00ff",
-    "colour_grid": "0d405a124b67135574135a7b0f58790e52710f4a670c3f5a0e5a7c0e62870f6b9310709a0e6f990f6c9416688d105c7e0c425f0e45640e47670a466507436207426007405d093f5d254456576e80607685314e5b0d303c0c2e390b2d39092d40334e5f687c8d6d80915e73822d4856102e3c0927340b293a344f5f6c8091697e8f6779886072813b52600d2a370d2a382d4e603b5b6e37596d3b4758343a4a192b45072747112c406a8da07599ac7699ad5d63754745542f3a54071f4627405c7596aa6b8da269899f4a62743747583a4e5e10202d324a5c6e8fa27091a57294a8708ea2718c9f6a88994f6b7c4663765b7c8f66889b7496a97c9fb27c9fb27596a96485994a6a7f496a7d5a7b8f6e8fa27a9bae7a9bae6e8fa25a7b8f45667a"
+    "layout_hash": "00000000000000000000600778077c07fffffffffffff87ff83fffff1ff80ff0",
+    "luminance_hash": "00000000000007e0c800c819fe678001fedeff7fffffcc3ff01fffff1ff80ff0",
+    "difference_hash": "007f187fc1fec0fe4d4e4ecc4b3256d42e4b2d8bdd5bd64b9ecfc1ff00ff00ff",
+    "colour_grid": "2b2a4434334b313a532d43642d4a702c44672e36502c2a3f3f4d793c5784355d8d346395356496345e8e31537f30497243619437669a376b9f376ca1376ca1376a9e366699376193466ba23a6ea5345d882b3e572e3e5635567b3a6ea43b6ea34770a83f72a75864846c474c71494b7159634a6d983d73aa4a7096516e88815d65894b52874c517a55594d6a833f73958d819599919aa582909d60709b5f719878868d8d967f7e89ab7fa1ac86a3a47793a36b80a2697ca88093ae92a6a5839e93698d856283825d7d6c5266796172a18399ab8aa3a37f9c875e81825f7f7d5b7a6b455e6c475f8c6684956e8f8e68887c5575845e7d916a8a996f90996f90926a8a845e7e7854726745607753718c66859871929871928c6685775371674561"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep23_shrinkflation",
+    "episode_id": "ep24_zero_cash",
     "season_num": 1,
-    "ep_num": 23,
-    "label": "S1 · EP 23",
+    "ep_num": 24,
+    "label": "S1 · EP 24",
     "nonce": 0,
-    "structure": "band",
-    "align": "left",
+    "structure": "rail",
+    "align": "right",
     "accent_line": "none",
-    "anchor_y": 0.3808,
-    "hue": 208,
+    "anchor_y": 0.6214,
+    "hue": 319,
     "accent_rgb": [
-      34,
-      153,
-      255
+      255,
+      62,
+      195
     ],
     "glow_rgb": [
-      3,
-      84,
-      222
+      237,
+      29,
+      138
     ],
     "tint_rgb": [
-      3,
-      37,
-      53
+      32,
+      5,
+      27
     ],
-    "hero_zoom": 1.0628,
-    "hero_x_bias": -0.1288,
-    "hero_y_bias": -0.085,
-    "frame_inset": 66,
-    "type_scale": 1.0311,
-    "grade_strength": 0.412,
-    "tilt": -5.03,
+    "hero_zoom": 1.0361,
+    "hero_x_bias": -0.0912,
+    "hero_y_bias": 0.0825,
+    "frame_inset": 43,
+    "type_scale": 0.8834,
+    "grade_strength": 0.4744,
+    "tilt": 0.22,
     "decoration": [
-      "brackets"
+      "streak"
     ],
-    "recipe": "clean-poster-v2:band:left:none:y38:h208:s87:z106:x07:y12:i66:t103:g41:n00",
-    "id": "3dcfc163eb131c17"
+    "recipe": "clean-poster-v2:rail:right:none:y62:h319:s76:z104:x11:y28:i43:t088:g47:n00",
+    "id": "4f5b751856c69177"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep15_noise_fine",
-      "score": 0.774712,
-      "layout_similarity": 0.773438,
-      "luminance_similarity": 0.722656,
-      "difference_similarity": 0.671875,
-      "colour_similarity": 0.876294,
+      "episode_id": "ep06_rent_auction",
+      "score": 0.811686,
+      "layout_similarity": 0.816406,
+      "luminance_similarity": 0.753906,
+      "difference_similarity": 0.679688,
+      "colour_similarity": 0.917416,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.775,
-    "closest_prior_episode": "ep15_noise_fine",
+    "closest_prior_score": 0.812,
+    "closest_prior_episode": "ep06_rent_auction",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -111,16 +111,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 84.233,
-  "video_path": "build/tiktok_4h/S01E23_ep23_shrinkflation_20261207_130317/S01E23_ep23_shrinkflation_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E23_ep23_shrinkflation_20261207_130317/S01E23_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e23_ep23_shrinkflation.jpg",
+  "duration_seconds": 71.1,
+  "video_path": "build/tiktok_4h/S01E24_ep24_zero_cash_20261207_173810/S01E24_ep24_zero_cash_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E24_ep24_zero_cash_20261207_173810/S01E24_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e24_ep24_zero_cash.jpg",
   "status": "sent",
-  "buffer_post_id": "6b16afe623bc2c64ee9a320f",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7716548485192928551",
-  "published_at_utc": "2026-12-07T13:10:42.936577+00:00",
-  "planned_gap_hours": 12.851,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7716548485192928551",
+  "buffer_post_id": "6b16efe56adf7a9748c9c30c",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7716618846089596199",
+  "published_at_utc": "2026-12-07T17:43:45.724806+00:00",
+  "planned_gap_hours": 4.362,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7716618846089596199",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -128,30 +128,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 84.2,
-    "duration_after_seconds": 84.23
+    "duration_before_seconds": 71.07,
+    "duration_after_seconds": 71.1
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00538,
-    "live_frame_delta": 0.33843,
+    "first_frame_delta": 0.00443,
+    "live_frame_delta": 0.28794,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 84.23
+    "duration_seconds": 71.1
   },
   "cover_audit": {
-    "episodes": 22,
-    "unique_covers": 22,
-    "unique_recipes": 22,
+    "episodes": 23,
+    "unique_covers": 23,
+    "unique_recipes": 23,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2527,
+  "frames": 2133,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -160,12 +160,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E23_ep23_shrinkflation_20261207_130317/S01E23_ep23_shrinkflation_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E24_ep24_zero_cash_20261207_173810/S01E24_ep24_zero_cash_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 84.23,
-        "size_bytes": 45366935,
+        "duration_seconds": 71.1,
+        "size_bytes": 40195878,
         "checks": {
           "width": {
             "value": 1080,
@@ -184,7 +184,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 84.23,
+            "value": 71.1,
             "expected": 3.0
           }
         },
@@ -193,16 +193,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E23_ep23_shrinkflation_20261207_130317/S01E23_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E24_ep24_zero_cash_20261207_173810/S01E24_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 191751,
+        "cover_size_bytes": 197191,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 232,
+        "caption_chars": 251,
         "problems": [],
         "ok": true
       },
@@ -210,7 +210,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 84.2,
-  "next_episode": "S1 EP24",
-  "completed_at_utc": "2026-12-07T13:10:42.939597+00:00"
+  "renderer_duration_seconds": 71.067,
+  "next_episode": "S1 EP25",
+  "completed_at_utc": "2026-12-07T17:43:45.727322+00:00"
 }
