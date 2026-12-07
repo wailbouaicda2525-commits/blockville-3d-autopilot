@@ -160,10 +160,17 @@
    "template_name": "Street Level",
    "voice": "vp19_us_hype",
    "voice_name": "Hype US"
+  },
+  "S2EP02": {
+   "episode_key": "S2EP02",
+   "template": "mt19_epic",
+   "template_name": "Epic Finale",
+   "voice": "vp17_us_theatrical",
+   "voice_name": "Theatrical US"
   }
  },
- "last_template": "mt16_street",
- "last_voice": "vp19_us_hype",
+ "last_template": "mt19_epic",
+ "last_voice": "vp17_us_theatrical",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -180,8 +187,7 @@
   "mt02_steady",
   "mt15_vault",
   "mt11_chill",
-  "mt04_slow",
-  "mt19_epic"
+  "mt04_slow"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -199,7 +205,6 @@
   "vp07_ca_friendly",
   "vp06_au_lift",
   "vp08_ie_lilt",
-  "vp13_us_male_lead",
-  "vp17_us_theatrical"
+  "vp13_us_male_lead"
  ]
 }

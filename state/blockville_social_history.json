@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 2,
+    "short_ep_index": 3,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -54,7 +54,8 @@
     "ep26_truth_siren",
     "ep27_mayor_bankrupt",
     "ep28_season1_finale",
-    "s2ep01_ai_takeover"
+    "s2ep01_ai_takeover",
+    "s2ep02_emotion_wifi"
   ],
   "episodes": [
     {
@@ -1878,6 +1879,85 @@
       },
       "created_at_utc": "2026-12-06T17:39:57.366721+00:00",
       "completed_at_utc": "2026-12-06T17:40:46.353940+00:00"
+    },
+    {
+      "content_key": "2026-12-07:stream-20261207T0005:s2ep02_emotion_wifi",
+      "date": "2026-12-07",
+      "social_slot": "stream-20261207T0005",
+      "season_num": 2,
+      "ep_num": 2,
+      "episode_id": "s2ep02_emotion_wifi",
+      "title": "S2 EP02: Frowning Costs $500? Blockville 2099 Chaos!",
+      "miniature_sha256": "15882b7c55ae9ac9fc639d502593d66ed35e4667f8e2c21bf8513cb382b2bd73",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000001fe01ff00fe07fe03ff01fe01fe0fffcfffffffff83ff01f00000000",
+        "luminance_hash": "000000001ff03ffc0b20c0007ff81fe00fe05fecfffffffff03ff00f00100000",
+        "difference_hash": "ffe75ff98cd89b3e49be4eae427ec9b345b345b7b989f988b9813993198dddce",
+        "colour_grid": "1e14301d16311d17311d17311d17311d16311e15301d15301f234517495d14636d14626d14626d1653631a2a481b264518134a3352693b717e376e7b386e7b376070343656171349412e4d5f303d6e373d65383a69353a6a323d4e223a1b0f435f4c42704335785145625c4d675f506d493f5929301d1043271c28464c36699c7586a98664a68146674a3a1d291a0e4929183c1e3c484695647c9888258889134e562b193c19184b2480651c846d308d6d698c821e86871d847042715a34795c447e853b7a812b6f75567876327273437a797175777b878864696e605d644b303f4e303f472b3a6247526c6068706f7556454f583d4a471b2d491c2d44182a5a303f5f444f5d47521f222c1f212b1b19231c1a231b182224242d272933272933"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep02_emotion_wifi",
+        "layout": "headline_top",
+        "motif": "signal_bars",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          255,
+          46,
+          77
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          136
+        ],
+        "tint_rgb": [
+          41,
+          14,
+          11
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": -0.1,
+        "recipe": "headline_top:signal_bars:open_cinema:h350:z120:x33:y10",
+        "id": "5008b1403d2721cb"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep17_hidden_fees",
+          "score": 0.726935,
+          "layout_similarity": 0.753906,
+          "luminance_similarity": 0.640625,
+          "difference_similarity": 0.480469,
+          "colour_similarity": 0.857721,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "7vtO7Kpx-YM",
+          "url": "https://www.youtube.com/shorts/7vtO7Kpx-YM",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-07T00:10:00.269104+00:00",
+      "completed_at_utc": "2026-12-07T00:10:59.875806+00:00"
     }
   ],
   "custom_seasons": {},
