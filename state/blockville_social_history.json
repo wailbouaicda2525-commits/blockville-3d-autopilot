@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 4,
+    "short_ep_index": 5,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -56,7 +56,8 @@
     "ep28_season1_finale",
     "s2ep01_ai_takeover",
     "s2ep02_emotion_wifi",
-    "s2ep03_teleport_glitch"
+    "s2ep03_teleport_glitch",
+    "s2ep04_robot_school"
   ],
   "episodes": [
     {
@@ -2038,6 +2039,85 @@
       },
       "created_at_utc": "2026-12-07T13:11:02.969883+00:00",
       "completed_at_utc": "2026-12-07T13:11:54.663358+00:00"
+    },
+    {
+      "content_key": "2026-12-07:stream-20261207T1805:s2ep04_robot_school",
+      "date": "2026-12-07",
+      "social_slot": "stream-20261207T1805",
+      "season_num": 2,
+      "ep_num": 4,
+      "episode_id": "s2ep04_robot_school",
+      "title": "S2 EP04: AI Teacher Grades My Debt, Not Homework! 😱 2099",
+      "miniature_sha256": "c560ffc794a78c04d7f0a9ac060890638398e0f4b5fc197e5817d72e6b4c9366",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000f01ffffffffffffffffffffffbfffffff800800003e007e000000000",
+        "luminance_hash": "00000000f00ffdfffffffffffffffffff34efbfff802c00007e107e000000000",
+        "difference_hash": "efff78713683c69e3efb3253cd327933d9e31d1befd9e4c372bed337efcff3bf",
+        "colour_grid": "23153e23163e22153e22153e23173d23173c24183b24183b7e645e78615b5e44615b3b5e5f4255634e538377438f843eb19072af8f72a47c71a86064b576449d97508daa5c8eaf5bccb969d4cb67ccc16fccbd6fd4ca5aafc56988be7a83b274b9a06cb7a669b5a56fb6a978bcb56fbcba70c2c45abab454b59277b38e77ac737abb807fc18d5ea78d5289a46474a26db198a6ad8ea29e4685bc4d74c35259a55e507b9e6c559d779f8ec79b86c69966aca24a839f4776895f7e786e9868717e825ebc623b9e5e3698583086522f7c533677663e8c60486e6153855a4a806d607b8d846d8c856877736467625e68635c4c43684d426c5a506b6f666b6f666b5d56675149654f4963262a33262a33262a33262a33262a33262a33262a33262a33"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep04_robot_school",
+        "layout": "diagonal_cards",
+        "motif": "split_light",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          137,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          242,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          31,
+          11,
+          41
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": 0.12,
+        "recipe": "diagonal_cards:split_light:open_cinema:h265:z100:x04:y32",
+        "id": "64575f60f8be8637"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep01_credit_score",
+          "score": 0.811849,
+          "layout_similarity": 0.875,
+          "luminance_similarity": 0.761719,
+          "difference_similarity": 0.511719,
+          "colour_similarity": 0.842838,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "X7YYO_000zM",
+          "url": "https://www.youtube.com/shorts/X7YYO_000zM",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-07T18:11:20.099593+00:00",
+      "completed_at_utc": "2026-12-07T18:12:18.457097+00:00"
     }
   ],
   "custom_seasons": {},
