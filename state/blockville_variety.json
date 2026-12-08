@@ -195,10 +195,17 @@
    "template_name": "Steady Doc",
    "voice": "vp07_ca_friendly",
    "voice_name": "Canadian Friendly"
+  },
+  "S2EP07": {
+   "episode_key": "S2EP07",
+   "template": "mt01_snap",
+   "template_name": "Snap Cuts",
+   "voice": "vp12_us_female_lead",
+   "voice_name": "US Female Lead"
   }
  },
- "last_template": "mt02_steady",
- "last_voice": "vp07_ca_friendly",
+ "last_template": "mt01_snap",
+ "last_voice": "vp12_us_female_lead",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -210,8 +217,7 @@
   "mt18_comedy",
   "mt06_low",
   "mt12_court",
-  "mt03_zoom",
-  "mt01_snap"
+  "mt03_zoom"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -224,7 +230,6 @@
   "vp11_us_slow",
   "vp15_us_mixed_b",
   "vp03_crisp_us",
-  "vp16_us_deadpan",
-  "vp12_us_female_lead"
+  "vp16_us_deadpan"
  ]
 }

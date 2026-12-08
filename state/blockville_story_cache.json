@@ -11310,5 +11310,396 @@
   ],
   "hook": "Sleeping is now a premium subscription!",
   "title": "Sleeping Costs $999! AI Ad Nightmare"
+ },
+ "S02EP07": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0055",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "NO LEGS?"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Buying time-freeze? Congrats, you just sold your legs to a corporation!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "float_tag": "INSPECTOR GLIT",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "sad_closed",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Scanner active. Zane, your blood-matching subscription expired. Compliance penalty: immediate horizontal locking.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "fail",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, I activated the freeze mid-jump! I’m stuck in the air like a broken drone!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "stern",
+      "float_tag": "SGT VOLT",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Sgt. Volt reporting: one citizen horizontally suspended. Is this legal? I need a permit for hovering.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "cool_shades",
+      "float_tag": "VEX",
+      "id": "chad",
+      "slot": "right"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "bounce",
+      1.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Bro, freeze my watch now! I don’t want to walk to the club, my vibes are high!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "shocked",
+      "float_tag": "CMD NOVA",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "riser",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Attention! The Mega Mart server is glitching. All frozen citizens must drop to the floor or be deleted!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "DR PULSE",
+      "id": "gizmo",
+      "slot": "right"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Zane! Don’t move! I hacked the Mainframe, your freeze is now a permanent tax-free status!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "AUNT CYRA",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      1.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Silly boy, built these roads in 2050. Just jog on air-pads, the real solution is pavement!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "DIR LUX",
+      "id": "ceo",
+      "slot": "right"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "siren",
+      1.5
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Director Lux detected a loophole! Zane, your frozen assets are now MegaCorp property. Hand over the data!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "DIR LUX",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "comic_pow",
+      0.0
+     ],
+     [
+      "vine_boom",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Got it! Zane hacks the cash-register, turning the CEO’s hologram into a giant frozen ice cube!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "smirk",
+      "float_tag": "CMD NOVA",
+      "id": "mayor",
+      "slot": "left"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "float_tag": "DIR LUX",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ],
+     [
+      "ding",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Commander Nova locks the CEO in the cryo-cell. You can’t freeze time if your server crashes!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "ZANE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Zane unfreezes, lands safely, and steals the watch. Team Zane or Team Mayor? Comment below now!",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Zane or Team Nova? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Freezing time costs your legs, not just credits!",
+  "title": "Frozen Mid-Air? The 2099 Watch Trap"
  }
 }

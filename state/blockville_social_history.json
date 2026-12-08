@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 7,
+    "short_ep_index": 8,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -59,7 +59,8 @@
     "s2ep03_teleport_glitch",
     "s2ep04_robot_school",
     "s2ep05_clone_tax",
-    "s2ep06_dream_ads"
+    "s2ep06_dream_ads",
+    "s2ep07_time_freeze"
   ],
   "episodes": [
     {
@@ -2278,6 +2279,85 @@
       },
       "created_at_utc": "2026-12-08T13:10:17.393906+00:00",
       "completed_at_utc": "2026-12-08T13:11:08.012242+00:00"
+    },
+    {
+      "content_key": "2026-12-08:stream-20261208T1735:s2ep07_time_freeze",
+      "date": "2026-12-08",
+      "social_slot": "stream-20261208T1735",
+      "season_num": 2,
+      "ep_num": 7,
+      "episode_id": "s2ep07_time_freeze",
+      "title": "S2 EP07: Frozen Mid-Air? The 2099 Watch Trap",
+      "miniature_sha256": "cba1725283266f04466afd5e03f8cc8748165e00a3ff85d1766ee0d7594a615a",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000ff00ffc0ffe0fff87ff8ffffff7fdc33ffffffffffff03ff00000000",
+        "luminance_hash": "00000000f000ffc0fbc0fff83ff8be4ffe7f9001c47fffffc7ff07e100000000",
+        "difference_hash": "6e775bfc767c6662796e198c27cc9763d71cd4ccc6042fcf6233f232f33f9d0f",
+        "colour_grid": "1a3e5716495d17485d17495d17455a1c1c3f1d0b341d0e344b5c7b34697c494f6f4a4a6b4847683a1f521e0d421a1c3fac7d6c928b6298825f947d6192755c35255015104a161d48b48467a9a05e92864fa3965ca5975e615d572d314f16224a8b665e94986da2986d9c9a6f9a9669ac9360524c5516284c4b756b38967272af903c9a8d22816f407545328e52299d5b819199688c4c729270377573276e703b7e7a36746c5c948275657d40585452646041595c4a6367656f725a6266667d7683948155b15d65af6663a76f69a67983a98682a8847ba67f6f696f395d43436c4a548c56639f6270a46e699e686493673b36471b1c2b2837324068434b734d4d6455484f54494f521e212a211d26211d26221e2624232b262a32262a32262a32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep07_time_freeze",
+        "layout": "asymmetric_stack",
+        "motif": "comic_arrows",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          255,
+          46,
+          190
+        ],
+        "secondary_rgb": [
+          75,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          25
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": 0.04,
+        "recipe": "asymmetric_stack:comic_arrows:open_cinema:h318:z129:x33:y24",
+        "id": "e73195440b1219ea"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep03_teleport_glitch",
+          "score": 0.786928,
+          "layout_similarity": 0.808594,
+          "luminance_similarity": 0.761719,
+          "difference_similarity": 0.511719,
+          "colour_similarity": 0.890891,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "WSlov4X1DJ0",
+          "url": "https://www.youtube.com/shorts/WSlov4X1DJ0",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-08T17:40:55.519860+00:00",
+      "completed_at_utc": "2026-12-08T17:41:57.494759+00:00"
     }
   ],
   "custom_seasons": {},
