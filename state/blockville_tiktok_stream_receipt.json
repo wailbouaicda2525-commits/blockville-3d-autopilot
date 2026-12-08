@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-08T00:11:22.895881+00:00",
-    "next_slot_utc": "2026-12-08T17:30:00+00:00",
-    "now_utc": "2026-12-08T13:02:27.568205+00:00",
-    "planned_gap_hours": 12.851,
-    "reason": "وقت 08:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-08T13:11:23.539623+00:00",
+    "next_slot_utc": "2026-12-09T00:00:00+00:00",
+    "now_utc": "2026-12-08T17:32:31.498756+00:00",
+    "planned_gap_hours": 4.352,
+    "reason": "وقت 12:30 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-08T13:00:00+00:00",
+    "slot_utc": "2026-12-08T17:30:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-08T13:02:27.568205+00:00",
+    "target_utc": "2026-12-08T17:32:31.498756+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 26,
-  "episode_id": "ep26_truth_siren",
-  "title": "S1 EP26: Lie? HEAD EXPLODES! Blockville's Siren Law",
-  "season_episode_label": "S1 · EP 26",
+  "ep_num": 27,
+  "episode_id": "ep27_mayor_bankrupt",
+  "title": "S1 EP27: Mayor's Gold Vault Audit Triggers Townwide Chaos!",
+  "season_episode_label": "S1 · EP 27",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:left:none:y53:h284:s84:z109:x08:y16:i35:t112:g70:n00",
-  "miniature_sha256": "ce786dbad45e9c2fed50e867ad93c2bb405a8d0a501c5cc9eb6ce1bf82812065",
+  "cover_recipe": "clean-poster-v2:frame:right:first:y57:h236:s82:z110:x13:y29:i60:t098:g52:n01",
+  "miniature_sha256": "ba77c10dc49deeefd099e7dc12e77f8278ab81d66bb2d87539bf48e478d1a8b4",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,87 +40,94 @@
       1080,
       1920
     ],
-    "layout_hash": "000000000780000000000000007e7fff7ffefff0fe00f00f000f00381ff81ff8",
-    "luminance_hash": "0000018c07c00fe00000000000007bfe7ffc7ff08809fc1f801f017c1ff81ff8",
-    "difference_hash": "009f00e783fe80fe8dc62e44c19a4daf28df1adaa6cca64ea64e998f81be017f",
-    "colour_grid": "312a4a37315239385f3b3e6a483a634d365d433052342848323a6d343f763746824147804f416e4e3e6a4a40703a3c7030415e34457536488537488538478138467f37458137447f2d3f49324358313b6329294c2b294a2f335d34447d36458029353f3138474735524b2e4d4b2e4d47375d3742763543794944556c667e745e7a7c5f7c806581846d887b719253577f64536a8b7c987d6b8a866c878b708b7d66815d4c6e493e606654767a6589775e847654746a4969614266523966503865613e7a613c7a603a7743255240214f522f65643d7c643e7c5a377257357157347049285a4826585a3470663e7e603d7856396b5b3c7160407766417468416e66437a5b3c724b31605134655c3d726a4782754d7e774c756b48825b3c71472e5c"
+    "layout_hash": "00001ff0fffffffffffefe1f3fff27ff81ffdfffffff1c1f0000000000000000",
+    "luminance_hash": "00c03ff0fffffffffffefc0e1fffff0bc0ffc1feffff001f0000000000000000",
+    "difference_hash": "007f187f07ff00fd06e747450f0d73a4624bc84f4b4fe34fdb4f44bf43bd41fd",
+    "colour_grid": "162a4d19345a193d67314467404967343e59223351182a4b144d861a59961b5b9631578037577c2c578416538c124b841060811166a5126bb2156db3166db1136ab01166ab125e9814695f136d8b126cb00f598f0e52840f5990126bb011608a10595011617524649b364664373c53344c6e1969aa14679f17547311558e2c4d7e474371403b8241438b30509f1c5fa2345071153471192d6f43386b675b93686198636a9e435c7e3d4d6e49537e5e64916f6689807694867f9d8081a3555e803a4065404569494d71383b5933334a43456353567b464a702b3051282d4e282e4e26274425233c2b2d4b3034562b3051222543232645272a482a2c482d2b3e282a472125431b1f3c191b371c1e3921233d24263f26253821233c1c1e39181a36"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep26_truth_siren",
+    "episode_id": "ep27_mayor_bankrupt",
     "season_num": 1,
-    "ep_num": 26,
-    "label": "S1 · EP 26",
-    "nonce": 0,
-    "structure": "ghost",
-    "align": "left",
-    "accent_line": "none",
-    "anchor_y": 0.5303,
-    "hue": 284,
+    "ep_num": 27,
+    "label": "S1 · EP 27",
+    "nonce": 1,
+    "structure": "frame",
+    "align": "right",
+    "accent_line": "first",
+    "anchor_y": 0.5664,
+    "hue": 236,
     "accent_rgb": [
-      197,
-      41,
+      47,
+      61,
       255
     ],
     "glow_rgb": [
-      192,
-      9,
-      214
+      38,
+      16,
+      241
     ],
     "tint_rgb": [
-      26,
-      3,
-      42
+      5,
+      15,
+      56
     ],
-    "hero_zoom": 1.0947,
-    "hero_x_bias": -0.1175,
-    "hero_y_bias": -0.0375,
-    "frame_inset": 35,
-    "type_scale": 1.1155,
-    "grade_strength": 0.7041,
-    "tilt": -0.77,
+    "hero_zoom": 1.0975,
+    "hero_x_bias": -0.07,
+    "hero_y_bias": 0.0887,
+    "frame_inset": 60,
+    "type_scale": 0.983,
+    "grade_strength": 0.5209,
+    "tilt": -2.02,
     "decoration": [
-      "grain"
+      "brackets",
+      "streak"
     ],
-    "recipe": "clean-poster-v2:ghost:left:none:y53:h284:s84:z109:x08:y16:i35:t112:g70:n00",
-    "id": "fc170cc97954568c"
+    "recipe": "clean-poster-v2:frame:right:first:y57:h236:s82:z110:x13:y29:i60:t098:g52:n01",
+    "id": "336f7379c95600eb"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep06_rent_auction",
-      "score": 0.789493,
-      "layout_similarity": 0.792969,
-      "luminance_similarity": 0.683594,
-      "difference_similarity": 0.683594,
-      "colour_similarity": 0.928717,
+      "episode_id": "ep07_word_limit",
+      "score": 0.862028,
+      "layout_similarity": 0.863281,
+      "luminance_similarity": 0.839844,
+      "difference_similarity": 0.757812,
+      "colour_similarity": 0.930842,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
-    "nonce": 0,
-    "closest_prior_score": 0.789,
-    "closest_prior_episode": "ep06_rent_auction",
+    "nonce": 1,
+    "closest_prior_score": 0.862,
+    "closest_prior_episode": "ep07_word_limit",
     "house_margin": 0.88,
-    "regenerated": []
+    "regenerated": [
+      {
+        "nonce": 0,
+        "score": 0.895,
+        "closest": "ep14_grade_stocks"
+      }
+    ]
   },
   "miniature_visual_unique": true,
   "single_frame_cover": true,
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_ep26_truth_siren_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e26_ep26_truth_siren.jpg",
+  "duration_seconds": 70.167,
+  "video_path": "build/tiktok_4h/S01E27_ep27_mayor_bankrupt_20261208_173350/S01E27_ep27_mayor_bankrupt_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E27_ep27_mayor_bankrupt_20261208_173350/S01E27_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e27_ep27_mayor_bankrupt.jpg",
   "status": "sent",
-  "buffer_post_id": "6b1801828f612b1e7b6c706d",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7716919672188226849",
-  "published_at_utc": "2026-12-08T13:11:23.539623+00:00",
-  "planned_gap_hours": 12.851,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7716919672188226849",
+  "buffer_post_id": "6b184020645af083189458b4",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7716988503850093857",
+  "published_at_utc": "2026-12-08T17:38:20.805788+00:00",
+  "planned_gap_hours": 4.352,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7716988503850093857",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -128,30 +135,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 88.0,
-    "duration_after_seconds": 88.03
+    "duration_before_seconds": 70.13,
+    "duration_after_seconds": 70.17
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00414,
-    "live_frame_delta": 0.38765,
+    "first_frame_delta": 0.00411,
+    "live_frame_delta": 0.37768,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 88.03
+    "duration_seconds": 70.17
   },
   "cover_audit": {
-    "episodes": 25,
-    "unique_covers": 25,
-    "unique_recipes": 25,
+    "episodes": 26,
+    "unique_covers": 26,
+    "unique_recipes": 26,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2641,
+  "frames": 2105,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -160,12 +167,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_ep26_truth_siren_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E27_ep27_mayor_bankrupt_20261208_173350/S01E27_ep27_mayor_bankrupt_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 88.03,
-        "size_bytes": 44355546,
+        "duration_seconds": 70.17,
+        "size_bytes": 34552240,
         "checks": {
           "width": {
             "value": 1080,
@@ -184,7 +191,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 88.03,
+            "value": 70.17,
             "expected": 3.0
           }
         },
@@ -193,16 +200,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E27_ep27_mayor_bankrupt_20261208_173350/S01E27_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 399911,
+        "cover_size_bytes": 198584,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 227,
+        "caption_chars": 234,
         "problems": [],
         "ok": true
       },
@@ -210,7 +217,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 88.0,
-  "next_episode": "S1 EP27",
-  "completed_at_utc": "2026-12-08T13:11:23.542920+00:00"
+  "renderer_duration_seconds": 70.133,
+  "next_episode": "S1 EP28",
+  "completed_at_utc": "2026-12-08T17:38:20.807943+00:00"
 }
