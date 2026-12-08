@@ -188,10 +188,17 @@
    "template_name": "Vault Heist",
    "voice": "vp06_au_lift",
    "voice_name": "Australian Lift"
+  },
+  "S2EP06": {
+   "episode_key": "S2EP06",
+   "template": "mt02_steady",
+   "template_name": "Steady Doc",
+   "voice": "vp07_ca_friendly",
+   "voice_name": "Canadian Friendly"
   }
  },
- "last_template": "mt15_vault",
- "last_voice": "vp06_au_lift",
+ "last_template": "mt02_steady",
+ "last_voice": "vp07_ca_friendly",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -204,8 +211,7 @@
   "mt06_low",
   "mt12_court",
   "mt03_zoom",
-  "mt01_snap",
-  "mt02_steady"
+  "mt01_snap"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -219,7 +225,6 @@
   "vp15_us_mixed_b",
   "vp03_crisp_us",
   "vp16_us_deadpan",
-  "vp12_us_female_lead",
-  "vp07_ca_friendly"
+  "vp12_us_female_lead"
  ]
 }

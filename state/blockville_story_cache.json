@@ -10971,5 +10971,344 @@
   ],
   "hook": "Your clone owes 400% tax or face deletion!",
   "title": "AI Overlord Taxes My Clone 400% 😱"
+ },
+ "S02EP06": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF00FF",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SLEEP = $999"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "DREAM PLUS PRO",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Sleeping is NOW a premium subscription! Upgrade to Dream Plus Pro or stay awake forever!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "Tired",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, you charge for REM cycle? I’m a courier, I need sleep to deliver pizzas on time!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "DRONE BOSS",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Compliance! You’re sleeping illegally. Failing to purchase the Dream Plus Pro package is a felony!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "Sgt. Volt",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "pop",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "I am arresting you for the crime of not paying for your unconsciousness. Please do not resist.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "angry",
+      "float_tag": "CMDR NOVA",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Citizens! Unpaid sleepers are draining city power grids. Pay up or be logged out of reality!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SLEEP MARKET CRASHED"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "HOLO-BILLIONAI",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "comic_pow",
+      0.0
+     ],
+     [
+      "whoosh",
+      0.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "POW! Vex just bought the entire sleep market. Now I own your nightmares. Subscribe to my channel!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "CYBER-ARCHITEC",
+      "id": "grandma",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ring",
+      0.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Zane, listen to Aunt Cyra. The AI can’t process legacy code. We just need to boot up a dial-up modem.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "GADGET GENIUS",
+      "id": "gizmo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      1.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Dr. Pulse approves! We’ll inject a buffer overflow into the dream stream. It’ll freeze the ads!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "happy",
+      "float_tag": "HACKER",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Here it comes! Everyone, disconnect your neural links! Let’s crash the Dream Plus Pro server right now!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "GLITCHING",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ],
+     [
+      "sad_pop",
+      1.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Error 404! My ad revenue is gone! I’m being deleted! No, wait, I’m just buffering! Help me!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "float_tag": "LAW ENFORCER",
+      "id": "officer",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "gavel",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Crime scene secured. The mainframe is offline. We are now in free sleep mode. Take him away!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "HERO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Victory! Sleep is free again thanks to Grandma’s dial-up hack. Who would you side with? Comment below!",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Would you pay for premium dreams? Team Milo or Team Lux? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Sleeping is now a premium subscription!",
+  "title": "Sleeping Costs $999! AI Ad Nightmare"
  }
 }

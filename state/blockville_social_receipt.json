@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-08:stream-20261208T0005:s2ep05_clone_tax",
-  "episode_id": "s2ep05_clone_tax",
+  "content_key": "2026-12-08:stream-20261208T1305:s2ep06_dream_ads",
+  "episode_id": "s2ep06_dream_ads",
   "season": 2,
-  "episode": 5,
+  "episode": 6,
   "date": "2026-12-08",
-  "slot": "stream-20261208T0005",
+  "slot": "stream-20261208T1305",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "9OGkqbzoDpA",
-      "url": "https://www.youtube.com/shorts/9OGkqbzoDpA",
+      "video_id": "6M7u-3TSagk",
+      "url": "https://www.youtube.com/shorts/6M7u-3TSagk",
       "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "87bfa33149465409209c01b9fc5596a4ffe56aff7985c13ab728991bf1dbdb52",
+  "miniature_sha256": "7ce9f203766f64deb6c669be04b59e4258b52b2dae7f203b7fbf5e148c58daa4",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000003f027fc07f08ff0fffff1dfffffffffffffffff800700000000",
-    "luminance_hash": "0000000080028360fbfc87f087f0ffffe18ff7dffffffd9fc7ff800700000000",
-    "difference_hash": "3d62ce85e299e1b9bd87e2d9e319f0f9b4e4f8c16d9b8ec6f2ecfec8becff13f",
-    "colour_grid": "211d2c1e1b2c1c1a2019171019170f1b19191e1b2b1e1c2f4a3f4339313e41362642371540361441361f38313d32375461554d40465e4c4c45656136676237605f4743495f42465b675d514c556d575a626e6f6875776f787a79545d73454b5e5c554a1f275270615fa288679f85669079652b2f543d475a73ac5d388f5e6f6e4aa97857ab7f5d966b4e5d6d50559a67bbc48e7f8d7c672319914b2e9e6b3f824231a38e6a9eb293c2b378ab995ea47a3cae833db08c42ad8843b8a15cb0b087a3986c999272928b6b777254777254887f5da19977969b85736f57585f6050626b3f616d42626e5062686c71706c77764d504f43474c373a3d212324212325323436494c4f495055262a32262a3224283122262e22262e232730262a32262a32"
+    "layout_hash": "000000000000800003c007e00fff1fffe3fff9fffc3ffffffffffffe00000000",
+    "luminance_hash": "000000008420bfbc800007e007ffffff419ff9bffc1fffff803fffff00000000",
+    "difference_hash": "dfe3629de69e8cd6d3b072b613399340f8c71ccfeec8cdd0f69572f75d0ffbbf",
+    "colour_grid": "15194016183f161940161a40161a40161a4016193f15183f273a5b292a562e42612d455f2d405b2d4260292c5729194d156b541856691e68712267661f5c5c1c5f67185369142a581146541124502f3d475c66465e6140364548122653111d5612367c133178525c73959072968e6f666f6e2144651f3c610d5bc4125ec0597092a28a6d9f8d7096937f70a8916dae962e70be325fa75330418459438b5d428b716591a5a17ca4a0899aa9808f9f75595b7530276941377c6e778f98a38ba4af6f73837c6377805f71774c5d704d5e795d6f7e62757e7888515c695257666354697a4b647a4f68705c6f5e5f6d5263703e59633b5e67465e6b5c60695d61674a5f6c3a5c652f525c23283123283123283124282c2528292328312228311f252f"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep05_clone_tax",
-    "layout": "split_reveal",
-    "motif": "portal_frame",
+    "episode_id": "s2ep06_dream_ads",
+    "layout": "portal_poster",
+    "motif": "checker_blocks",
     "composition_phase": 0,
     "phase_treatment": "open_cinema",
     "primary_rgb": [
-      255,
-      198,
-      46
+      46,
+      251,
+      255
     ],
     "secondary_rgb": [
+      245,
       54,
-      186,
-      245
+      131
     ],
     "tint_rgb": [
-      41,
-      40,
-      11
+      11,
+      33,
+      41
     ],
-    "hero_zoom": 1.1,
-    "hero_x_shift": -0.06,
-    "hero_y_shift": -0.03,
-    "recipe": "split_reveal:portal_frame:open_cinema:h043:z110:x14:y17",
-    "id": "9da37148be95ea62"
+    "hero_zoom": 1.2,
+    "hero_x_shift": 0.0,
+    "hero_y_shift": -0.1,
+    "recipe": "portal_poster:checker_blocks:open_cinema:h181:z120:x20:y10",
+    "id": "be5203bf1cd4bb93"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep17_hidden_fees",
-      "score": 0.800268,
-      "layout_similarity": 0.824219,
+      "episode_id": "s2ep05_clone_tax",
+      "score": 0.800703,
+      "layout_similarity": 0.828125,
       "luminance_similarity": 0.746094,
-      "difference_similarity": 0.625,
-      "colour_similarity": 0.874387,
+      "difference_similarity": 0.570312,
+      "colour_similarity": 0.89375,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E05_s2ep05_clone_tax_20261208_000629/S02E05_s2ep05_clone_tax_social.mp4",
+        "video": "build/youtube_4h/S02E06_s2ep06_dream_ads_20261208_130657/S02E06_s2ep06_dream_ads_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 85.19,
-        "size_bytes": 33750372,
+        "duration_seconds": 88.79,
+        "size_bytes": 28922615,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 85.19,
+            "value": 88.79,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E05_s2ep05_clone_tax_20261208_000629/S02E05_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E06_s2ep06_dream_ads_20261208_130657/S02E06_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 148835,
+        "thumbnail_size_bytes": 186168,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2044,
-  "duration_seconds": 85.186,
+  "frames": 2131,
+  "duration_seconds": 88.792,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 84.375,
-  "completed_at_utc": "2026-12-08T00:11:41.893594+00:00"
+  "renderer_duration_seconds": 88.0,
+  "completed_at_utc": "2026-12-08T13:11:08.012242+00:00"
 }

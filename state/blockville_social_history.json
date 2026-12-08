@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 6,
+    "short_ep_index": 7,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -58,7 +58,8 @@
     "s2ep02_emotion_wifi",
     "s2ep03_teleport_glitch",
     "s2ep04_robot_school",
-    "s2ep05_clone_tax"
+    "s2ep05_clone_tax",
+    "s2ep06_dream_ads"
   ],
   "episodes": [
     {
@@ -2198,6 +2199,85 @@
       },
       "created_at_utc": "2026-12-08T00:10:43.418306+00:00",
       "completed_at_utc": "2026-12-08T00:11:41.893594+00:00"
+    },
+    {
+      "content_key": "2026-12-08:stream-20261208T1305:s2ep06_dream_ads",
+      "date": "2026-12-08",
+      "social_slot": "stream-20261208T1305",
+      "season_num": 2,
+      "ep_num": 6,
+      "episode_id": "s2ep06_dream_ads",
+      "title": "S2 EP06: Sleeping Costs $999! AI Ad Nightmare",
+      "miniature_sha256": "7ce9f203766f64deb6c669be04b59e4258b52b2dae7f203b7fbf5e148c58daa4",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000800003c007e00fff1fffe3fff9fffc3ffffffffffffe00000000",
+        "luminance_hash": "000000008420bfbc800007e007ffffff419ff9bffc1fffff803fffff00000000",
+        "difference_hash": "dfe3629de69e8cd6d3b072b613399340f8c71ccfeec8cdd0f69572f75d0ffbbf",
+        "colour_grid": "15194016183f161940161a40161a40161a4016193f15183f273a5b292a562e42612d455f2d405b2d4260292c5729194d156b541856691e68712267661f5c5c1c5f67185369142a581146541124502f3d475c66465e6140364548122653111d5612367c133178525c73959072968e6f666f6e2144651f3c610d5bc4125ec0597092a28a6d9f8d7096937f70a8916dae962e70be325fa75330418459438b5d428b716591a5a17ca4a0899aa9808f9f75595b7530276941377c6e778f98a38ba4af6f73837c6377805f71774c5d704d5e795d6f7e62757e7888515c695257666354697a4b647a4f68705c6f5e5f6d5263703e59633b5e67465e6b5c60695d61674a5f6c3a5c652f525c23283123283123283124282c2528292328312228311f252f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep06_dream_ads",
+        "layout": "portal_poster",
+        "motif": "checker_blocks",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          46,
+          251,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          131
+        ],
+        "tint_rgb": [
+          11,
+          33,
+          41
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": -0.1,
+        "recipe": "portal_poster:checker_blocks:open_cinema:h181:z120:x20:y10",
+        "id": "be5203bf1cd4bb93"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep05_clone_tax",
+          "score": 0.800703,
+          "layout_similarity": 0.828125,
+          "luminance_similarity": 0.746094,
+          "difference_similarity": 0.570312,
+          "colour_similarity": 0.89375,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "6M7u-3TSagk",
+          "url": "https://www.youtube.com/shorts/6M7u-3TSagk",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-08T13:10:17.393906+00:00",
+      "completed_at_utc": "2026-12-08T13:11:08.012242+00:00"
     }
   ],
   "custom_seasons": {},
