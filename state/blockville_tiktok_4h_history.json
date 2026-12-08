@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 25,
+    "short_ep_index": 26,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -42,7 +42,8 @@
     "ep21_blink_ads",
     "ep22_smile_permit",
     "ep23_shrinkflation",
-    "ep24_zero_cash"
+    "ep24_zero_cash",
+    "ep25_reverse_prices"
   ],
   "episodes": [
     {
@@ -2445,6 +2446,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7716618846089596199",
       "published_at_utc": "2026-12-07T17:43:45.724806+00:00",
       "planned_gap_hours": 4.362
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 25,
+      "episode_id": "ep25_reverse_prices",
+      "title": "S1 EP25: Your Mansion Costs $2: Blockville Glitch!",
+      "season_episode_label": "S1 · EP 25",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:left:none:y46:h249:s74:z110:x14:y35:i38:t108:g61:n00",
+      "miniature_sha256": "082527f21744f9c882ff7898363e1f59a997052fd2b412f5f0093b99395833de",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000000000007fff7ffe7f807fc0ff00f00ff80f800f181e3ff83ff8",
+        "luminance_hash": "0000000c000003e000007fee7ffe7c007fc0e000fc9ffc1f841ff81c3ffc3ffc",
+        "difference_hash": "009f00c381fe80fe8ce42557279326ac336275ced646c64ed64e9e4f01bf01ff",
+        "colour_grid": "1a2541202c48223556213b632e385a3434542b2c481d233e153864163d6e18467a214878314063313c5e2d3e651d3a67123f5214446a17497f184a821a497e1a477a174478174376143e3d19444e1a406516355d16345a1638601b45761b45773d535961707d6a708767637d625d77595e79576a8f395781494c5b787c957f7992574c66463b543f3750333e5f203f68565067747596706e8f72647c5c4a6437263f3134522e3b5b4849753f41733a366b462a5042264e3c234e413e7041407048478248448148427e3a295b3727574132684c48844c49813d3d6a3b3b673a3b662120401b19363432594c4a7c494777403f6b4544734949794e456e5043634d47754745753637613a3966454474535387615b83645a7454538644437230305b"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep25_reverse_prices",
+        "season_num": 1,
+        "ep_num": 25,
+        "label": "S1 · EP 25",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.4581,
+        "hue": 249,
+        "accent_rgb": [
+          92,
+          65,
+          255
+        ],
+        "glow_rgb": [
+          97,
+          33,
+          240
+        ],
+        "tint_rgb": [
+          6,
+          5,
+          34
+        ],
+        "hero_zoom": 1.1027,
+        "hero_x_bias": -0.0638,
+        "hero_y_bias": 0.1513,
+        "frame_inset": 38,
+        "type_scale": 1.0756,
+        "grade_strength": 0.6112,
+        "tilt": -5.69,
+        "decoration": [
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:ghost:left:none:y46:h249:s74:z110:x14:y35:i38:t108:g61:n00",
+        "id": "3847b38db1ebb1c6"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep13_subscription_house",
+          "score": 0.78212,
+          "layout_similarity": 0.75,
+          "luminance_similarity": 0.78125,
+          "difference_similarity": 0.6875,
+          "colour_similarity": 0.913725,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.782,
+        "closest_prior_episode": "ep13_subscription_house",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S01E25_ep25_reverse_prices_20261208_000400/S01E25_ep25_reverse_prices_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E25_ep25_reverse_prices_20261208_000400/S01E25_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e25_ep25_reverse_prices.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b174abe471145638bdcf756",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7716718715433209127",
+      "published_at_utc": "2026-12-08T00:11:22.895881+00:00",
+      "planned_gap_hours": 6.312
     }
   ],
   "custom_seasons": {},
