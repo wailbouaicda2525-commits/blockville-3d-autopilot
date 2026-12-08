@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-07T17:43:45.724806+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-08T00:02:28.474934+00:00",
-    "planned_gap_hours": 6.312,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-08T00:11:22.895881+00:00",
+    "next_slot_utc": "2026-12-08T17:30:00+00:00",
+    "now_utc": "2026-12-08T13:02:27.568205+00:00",
+    "planned_gap_hours": 12.851,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-08T00:00:00+00:00",
+    "slot_utc": "2026-12-08T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-08T00:02:28.474934+00:00",
+    "target_utc": "2026-12-08T13:02:27.568205+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 1,
-  "ep_num": 25,
-  "episode_id": "ep25_reverse_prices",
-  "title": "S1 EP25: Your Mansion Costs $2: Blockville Glitch!",
-  "season_episode_label": "S1 · EP 25",
+  "ep_num": 26,
+  "episode_id": "ep26_truth_siren",
+  "title": "S1 EP26: Lie? HEAD EXPLODES! Blockville's Siren Law",
+  "season_episode_label": "S1 · EP 26",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:left:none:y46:h249:s74:z110:x14:y35:i38:t108:g61:n00",
-  "miniature_sha256": "082527f21744f9c882ff7898363e1f59a997052fd2b412f5f0093b99395833de",
+  "cover_recipe": "clean-poster-v2:ghost:left:none:y53:h284:s84:z109:x08:y16:i35:t112:g70:n00",
+  "miniature_sha256": "ce786dbad45e9c2fed50e867ad93c2bb405a8d0a501c5cc9eb6ce1bf82812065",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,69 +40,69 @@
       1080,
       1920
     ],
-    "layout_hash": "000000000000000000007fff7ffe7f807fc0ff00f00ff80f800f181e3ff83ff8",
-    "luminance_hash": "0000000c000003e000007fee7ffe7c007fc0e000fc9ffc1f841ff81c3ffc3ffc",
-    "difference_hash": "009f00c381fe80fe8ce42557279326ac336275ced646c64ed64e9e4f01bf01ff",
-    "colour_grid": "1a2541202c48223556213b632e385a3434542b2c481d233e153864163d6e18467a214878314063313c5e2d3e651d3a67123f5214446a17497f184a821a497e1a477a174478174376143e3d19444e1a406516355d16345a1638601b45761b45773d535961707d6a708767637d625d77595e79576a8f395781494c5b787c957f7992574c66463b543f3750333e5f203f68565067747596706e8f72647c5c4a6437263f3134522e3b5b4849753f41733a366b462a5042264e3c234e413e7041407048478248448148427e3a295b3727574132684c48844c49813d3d6a3b3b673a3b662120401b19363432594c4a7c494777403f6b4544734949794e456e5043634d47754745753637613a3966454474535387615b83645a7454538644437230305b"
+    "layout_hash": "000000000780000000000000007e7fff7ffefff0fe00f00f000f00381ff81ff8",
+    "luminance_hash": "0000018c07c00fe00000000000007bfe7ffc7ff08809fc1f801f017c1ff81ff8",
+    "difference_hash": "009f00e783fe80fe8dc62e44c19a4daf28df1adaa6cca64ea64e998f81be017f",
+    "colour_grid": "312a4a37315239385f3b3e6a483a634d365d433052342848323a6d343f763746824147804f416e4e3e6a4a40703a3c7030415e34457536488537488538478138467f37458137447f2d3f49324358313b6329294c2b294a2f335d34447d36458029353f3138474735524b2e4d4b2e4d47375d3742763543794944556c667e745e7a7c5f7c806581846d887b719253577f64536a8b7c987d6b8a866c878b708b7d66815d4c6e493e606654767a6589775e847654746a4969614266523966503865613e7a613c7a603a7743255240214f522f65643d7c643e7c5a377257357157347049285a4826585a3470663e7e603d7856396b5b3c7160407766417468416e66437a5b3c724b31605134655c3d726a4782754d7e774c756b48825b3c71472e5c"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "ep25_reverse_prices",
+    "episode_id": "ep26_truth_siren",
     "season_num": 1,
-    "ep_num": 25,
-    "label": "S1 · EP 25",
+    "ep_num": 26,
+    "label": "S1 · EP 26",
     "nonce": 0,
     "structure": "ghost",
     "align": "left",
     "accent_line": "none",
-    "anchor_y": 0.4581,
-    "hue": 249,
+    "anchor_y": 0.5303,
+    "hue": 284,
     "accent_rgb": [
-      92,
-      65,
+      197,
+      41,
       255
     ],
     "glow_rgb": [
-      97,
-      33,
-      240
+      192,
+      9,
+      214
     ],
     "tint_rgb": [
-      6,
-      5,
-      34
+      26,
+      3,
+      42
     ],
-    "hero_zoom": 1.1027,
-    "hero_x_bias": -0.0638,
-    "hero_y_bias": 0.1513,
-    "frame_inset": 38,
-    "type_scale": 1.0756,
-    "grade_strength": 0.6112,
-    "tilt": -5.69,
+    "hero_zoom": 1.0947,
+    "hero_x_bias": -0.1175,
+    "hero_y_bias": -0.0375,
+    "frame_inset": 35,
+    "type_scale": 1.1155,
+    "grade_strength": 0.7041,
+    "tilt": -0.77,
     "decoration": [
-      "corner_blocks"
+      "grain"
     ],
-    "recipe": "clean-poster-v2:ghost:left:none:y46:h249:s74:z110:x14:y35:i38:t108:g61:n00",
-    "id": "3847b38db1ebb1c6"
+    "recipe": "clean-poster-v2:ghost:left:none:y53:h284:s84:z109:x08:y16:i35:t112:g70:n00",
+    "id": "fc170cc97954568c"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep13_subscription_house",
-      "score": 0.78212,
-      "layout_similarity": 0.75,
-      "luminance_similarity": 0.78125,
-      "difference_similarity": 0.6875,
-      "colour_similarity": 0.913725,
+      "episode_id": "ep06_rent_auction",
+      "score": 0.789493,
+      "layout_similarity": 0.792969,
+      "luminance_similarity": 0.683594,
+      "difference_similarity": 0.683594,
+      "colour_similarity": 0.928717,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.782,
-    "closest_prior_episode": "ep13_subscription_house",
+    "closest_prior_score": 0.789,
+    "closest_prior_episode": "ep06_rent_auction",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -112,15 +112,15 @@
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
   "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S01E25_ep25_reverse_prices_20261208_000400/S01E25_ep25_reverse_prices_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S01E25_ep25_reverse_prices_20261208_000400/S01E25_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s01e25_ep25_reverse_prices.jpg",
+  "video_path": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_ep26_truth_siren_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s01e26_ep26_truth_siren.jpg",
   "status": "sent",
-  "buffer_post_id": "6b174abe471145638bdcf756",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7716718715433209127",
-  "published_at_utc": "2026-12-08T00:11:22.895881+00:00",
-  "planned_gap_hours": 6.312,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7716718715433209127",
+  "buffer_post_id": "6b1801828f612b1e7b6c706d",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7716919672188226849",
+  "published_at_utc": "2026-12-08T13:11:23.539623+00:00",
+  "planned_gap_hours": 12.851,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7716919672188226849",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -136,16 +136,16 @@
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00473,
-    "live_frame_delta": 0.378,
+    "first_frame_delta": 0.00414,
+    "live_frame_delta": 0.38765,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
     "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 24,
-    "unique_covers": 24,
-    "unique_recipes": 24,
+    "episodes": 25,
+    "unique_covers": 25,
+    "unique_recipes": 25,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
@@ -160,12 +160,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S01E25_ep25_reverse_prices_20261208_000400/S01E25_ep25_reverse_prices_tiktok.mp4",
+        "video": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_ep26_truth_siren_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
         "duration_seconds": 88.03,
-        "size_bytes": 42641525,
+        "size_bytes": 44355546,
         "checks": {
           "width": {
             "value": 1080,
@@ -193,16 +193,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S01E25_ep25_reverse_prices_20261208_000400/S01E25_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 213549,
+        "cover_size_bytes": 399911,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 214,
+        "caption_chars": 227,
         "problems": [],
         "ok": true
       },
@@ -211,6 +211,6 @@
     }
   },
   "renderer_duration_seconds": 88.0,
-  "next_episode": "S1 EP26",
-  "completed_at_utc": "2026-12-08T00:11:22.899061+00:00"
+  "next_episode": "S1 EP27",
+  "completed_at_utc": "2026-12-08T13:11:23.542920+00:00"
 }

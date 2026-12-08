@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 1,
-    "short_ep_index": 26,
+    "short_ep_index": 27,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -43,7 +43,8 @@
     "ep22_smile_permit",
     "ep23_shrinkflation",
     "ep24_zero_cash",
-    "ep25_reverse_prices"
+    "ep25_reverse_prices",
+    "ep26_truth_siren"
   ],
   "episodes": [
     {
@@ -2546,6 +2547,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7716718715433209127",
       "published_at_utc": "2026-12-08T00:11:22.895881+00:00",
       "planned_gap_hours": 6.312
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 1,
+      "ep_num": 26,
+      "episode_id": "ep26_truth_siren",
+      "title": "S1 EP26: Lie? HEAD EXPLODES! Blockville's Siren Law",
+      "season_episode_label": "S1 · EP 26",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:left:none:y53:h284:s84:z109:x08:y16:i35:t112:g70:n00",
+      "miniature_sha256": "ce786dbad45e9c2fed50e867ad93c2bb405a8d0a501c5cc9eb6ce1bf82812065",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000780000000000000007e7fff7ffefff0fe00f00f000f00381ff81ff8",
+        "luminance_hash": "0000018c07c00fe00000000000007bfe7ffc7ff08809fc1f801f017c1ff81ff8",
+        "difference_hash": "009f00e783fe80fe8dc62e44c19a4daf28df1adaa6cca64ea64e998f81be017f",
+        "colour_grid": "312a4a37315239385f3b3e6a483a634d365d433052342848323a6d343f763746824147804f416e4e3e6a4a40703a3c7030415e34457536488537488538478138467f37458137447f2d3f49324358313b6329294c2b294a2f335d34447d36458029353f3138474735524b2e4d4b2e4d47375d3742763543794944556c667e745e7a7c5f7c806581846d887b719253577f64536a8b7c987d6b8a866c878b708b7d66815d4c6e493e606654767a6589775e847654746a4969614266523966503865613e7a613c7a603a7743255240214f522f65643d7c643e7c5a377257357157347049285a4826585a3470663e7e603d7856396b5b3c7160407766417468416e66437a5b3c724b31605134655c3d726a4782754d7e774c756b48825b3c71472e5c"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "ep26_truth_siren",
+        "season_num": 1,
+        "ep_num": 26,
+        "label": "S1 · EP 26",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.5303,
+        "hue": 284,
+        "accent_rgb": [
+          197,
+          41,
+          255
+        ],
+        "glow_rgb": [
+          192,
+          9,
+          214
+        ],
+        "tint_rgb": [
+          26,
+          3,
+          42
+        ],
+        "hero_zoom": 1.0947,
+        "hero_x_bias": -0.1175,
+        "hero_y_bias": -0.0375,
+        "frame_inset": 35,
+        "type_scale": 1.1155,
+        "grade_strength": 0.7041,
+        "tilt": -0.77,
+        "decoration": [
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:ghost:left:none:y53:h284:s84:z109:x08:y16:i35:t112:g70:n00",
+        "id": "fc170cc97954568c"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep06_rent_auction",
+          "score": 0.789493,
+          "layout_similarity": 0.792969,
+          "luminance_similarity": 0.683594,
+          "difference_similarity": 0.683594,
+          "colour_similarity": 0.928717,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.789,
+        "closest_prior_episode": "ep06_rent_auction",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_ep26_truth_siren_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S01E26_ep26_truth_siren_20261208_130327/S01E26_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s01e26_ep26_truth_siren.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1801828f612b1e7b6c706d",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7716919672188226849",
+      "published_at_utc": "2026-12-08T13:11:23.539623+00:00",
+      "planned_gap_hours": 12.851
     }
   ],
   "custom_seasons": {},
