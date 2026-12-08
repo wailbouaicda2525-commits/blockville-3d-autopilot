@@ -181,10 +181,17 @@
    "template_name": "Chill",
    "voice": "vp08_ie_lilt",
    "voice_name": "Irish Lilt"
+  },
+  "S2EP05": {
+   "episode_key": "S2EP05",
+   "template": "mt15_vault",
+   "template_name": "Vault Heist",
+   "voice": "vp06_au_lift",
+   "voice_name": "Australian Lift"
   }
  },
- "last_template": "mt11_chill",
- "last_voice": "vp08_ie_lilt",
+ "last_template": "mt15_vault",
+ "last_voice": "vp06_au_lift",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -198,8 +205,7 @@
   "mt12_court",
   "mt03_zoom",
   "mt01_snap",
-  "mt02_steady",
-  "mt15_vault"
+  "mt02_steady"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -214,7 +220,6 @@
   "vp03_crisp_us",
   "vp16_us_deadpan",
   "vp12_us_female_lead",
-  "vp07_ca_friendly",
-  "vp06_au_lift"
+  "vp07_ca_friendly"
  ]
 }

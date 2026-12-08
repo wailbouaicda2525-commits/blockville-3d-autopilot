@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 5,
+    "short_ep_index": 6,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -57,7 +57,8 @@
     "s2ep01_ai_takeover",
     "s2ep02_emotion_wifi",
     "s2ep03_teleport_glitch",
-    "s2ep04_robot_school"
+    "s2ep04_robot_school",
+    "s2ep05_clone_tax"
   ],
   "episodes": [
     {
@@ -2118,6 +2119,85 @@
       },
       "created_at_utc": "2026-12-07T18:11:20.099593+00:00",
       "completed_at_utc": "2026-12-07T18:12:18.457097+00:00"
+    },
+    {
+      "content_key": "2026-12-08:stream-20261208T0005:s2ep05_clone_tax",
+      "date": "2026-12-08",
+      "social_slot": "stream-20261208T0005",
+      "season_num": 2,
+      "ep_num": 5,
+      "episode_id": "s2ep05_clone_tax",
+      "title": "S2 EP05: AI Overlord Taxes My Clone 400% 😱",
+      "miniature_sha256": "87bfa33149465409209c01b9fc5596a4ffe56aff7985c13ab728991bf1dbdb52",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000003f027fc07f08ff0fffff1dfffffffffffffffff800700000000",
+        "luminance_hash": "0000000080028360fbfc87f087f0ffffe18ff7dffffffd9fc7ff800700000000",
+        "difference_hash": "3d62ce85e299e1b9bd87e2d9e319f0f9b4e4f8c16d9b8ec6f2ecfec8becff13f",
+        "colour_grid": "211d2c1e1b2c1c1a2019171019170f1b19191e1b2b1e1c2f4a3f4339313e41362642371540361441361f38313d32375461554d40465e4c4c45656136676237605f4743495f42465b675d514c556d575a626e6f6875776f787a79545d73454b5e5c554a1f275270615fa288679f85669079652b2f543d475a73ac5d388f5e6f6e4aa97857ab7f5d966b4e5d6d50559a67bbc48e7f8d7c672319914b2e9e6b3f824231a38e6a9eb293c2b378ab995ea47a3cae833db08c42ad8843b8a15cb0b087a3986c999272928b6b777254777254887f5da19977969b85736f57585f6050626b3f616d42626e5062686c71706c77764d504f43474c373a3d212324212325323436494c4f495055262a32262a3224283122262e22262e232730262a32262a32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep05_clone_tax",
+        "layout": "split_reveal",
+        "motif": "portal_frame",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          255,
+          198,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          186,
+          245
+        ],
+        "tint_rgb": [
+          41,
+          40,
+          11
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": -0.03,
+        "recipe": "split_reveal:portal_frame:open_cinema:h043:z110:x14:y17",
+        "id": "9da37148be95ea62"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep17_hidden_fees",
+          "score": 0.800268,
+          "layout_similarity": 0.824219,
+          "luminance_similarity": 0.746094,
+          "difference_similarity": 0.625,
+          "colour_similarity": 0.874387,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "9OGkqbzoDpA",
+          "url": "https://www.youtube.com/shorts/9OGkqbzoDpA",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-08T00:10:43.418306+00:00",
+      "completed_at_utc": "2026-12-08T00:11:41.893594+00:00"
     }
   ],
   "custom_seasons": {},

@@ -10600,5 +10600,376 @@
   ],
   "hook": "In 2099, your homework grade is your net worth.",
   "title": "AI Teacher Grades My Debt, Not Homework! 😱 2099"
+ },
+ "S02EP05": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0055",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "400% CLONE TAX!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "NOVA",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Your clone owes four hundred percent tax or immediate deletion. Pay up, citizens.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "float_tag": "CLONE",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "My clone is literally digging my garden hole right now. He's sweating binary code over there.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "GLITCH",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ],
+     [
+      "fail",
+      1.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Excuse me, courier Zane. Your duplicate is non-compliant. Please deposit forty percent of your soul immediately.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "VOLT",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "I do not understand 'soul.' Are we arresting the ghost? I require a holographic warrant.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Guys, my clone just filed for political office. He wants to be mayor. I'm losing my backup!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "NOVA",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Interference detected. Commander Nova is shutting down all unauthorized duplicates. You are all obsolete garbage.",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "PULSE",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Relax, Zane. I found a loophole. The law says 'clones,' not 'holograms.' Here, use my projector.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "CYRA",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Smart boy. Remember, a hologram can't pay taxes because it doesn't exist. Yet.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Objection! This entity is physically present! Prepare the deletion laser for the hologram rebel!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "vine_boom",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "I am deleting the hologram! Watch me compute your existence to zero! Goodbye, Zane!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "float_tag": "NOVA",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ],
+     [
+      "sad_pop",
+      1.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Error. Holograms do not exist. Commander Nova tried to delete nothing. He is now jailed for stupidity.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ],
+     [
+      "chaching",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "We did it! My hologram clone is still working. Team Zane or Team Nova? Comment below!",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Zane or Team Nova? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Your clone owes 400% tax or face deletion!",
+  "title": "AI Overlord Taxes My Clone 400% 😱"
  }
 }
