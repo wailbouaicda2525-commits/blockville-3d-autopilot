@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 9,
+    "short_ep_index": 10,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -61,7 +61,8 @@
     "s2ep05_clone_tax",
     "s2ep06_dream_ads",
     "s2ep07_time_freeze",
-    "s2ep08_oxygen_tier"
+    "s2ep08_oxygen_tier",
+    "s2ep09_hologram_food"
   ],
   "episodes": [
     {
@@ -2438,6 +2439,85 @@
       },
       "created_at_utc": "2026-12-09T00:11:28.529787+00:00",
       "completed_at_utc": "2026-12-09T00:12:33.402379+00:00"
+    },
+    {
+      "content_key": "2026-12-09:stream-20261209T1305:s2ep09_hologram_food",
+      "date": "2026-12-09",
+      "social_slot": "stream-20261209T1305",
+      "season_num": 2,
+      "ep_num": 9,
+      "episode_id": "s2ep09_hologram_food",
+      "title": "S2 EP09: Hologram Meat Tastes Like Static Electricity! ⚡",
+      "miniature_sha256": "40b9b40a3efec83cdebdd9fb765181e9787536cf87eb489da5bef8b19687c9c0",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000003ff0fff1fff0007000107f00ff07fff0fff0fff0e1f000f000f00000000",
+        "luminance_hash": "000007ff07ff3fff0203000107f12bf1ffff0fff0fff040f040f000f00000000",
+        "difference_hash": "7dfba34ea2a08752834892b8e2bc207c347ec664e664e666e663c382e58efff5",
+        "colour_grid": "09335b0a335a12395c173d57173d57183d581a3d591a3d590e22471a2533425250546e3f546e3f5a6e417d6d37936f2f19264b40454d566872486f6f4971724e74746e725c93784514224f202b5b2f396d373c66383c673a3f683b4264505e65142051151f52403e685f5366615469534c61222a4d1c415f2c3872313a5d4c546b6187818ea38c56867b183c5d144568454e825154694f6c8e468b866ea2932d8b91356d9b4b6e8a232a522b2d3d6c7995418399618d8b4a8788758da8868b941d23461e23335961823b435a3e414f4447557880957a7c82161d3f151a2d333b6a23275120234c272a526468796f6e6f292d3e282c382f345134364f34364e3a3b524a4d574e4f56292c34292c34292c34292c34292c34292c342a2d342a2d34"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep09_hologram_food",
+        "layout": "headline_top",
+        "motif": "signal_bars",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          46,
+          68,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          144,
+          54
+        ],
+        "tint_rgb": [
+          15,
+          11,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.03,
+        "recipe": "headline_top:signal_bars:left_rail:h233:z110:x04:y17",
+        "id": "75599b7471bc5052"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep09_sunlight_paywall",
+          "score": 0.776103,
+          "layout_similarity": 0.773438,
+          "luminance_similarity": 0.769531,
+          "difference_similarity": 0.625,
+          "colour_similarity": 0.864502,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "GsFJEJEqgHU",
+          "url": "https://www.youtube.com/shorts/GsFJEJEqgHU",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-09T13:11:38.312644+00:00",
+      "completed_at_utc": "2026-12-09T13:12:30.152717+00:00"
     }
   ],
   "custom_seasons": {},

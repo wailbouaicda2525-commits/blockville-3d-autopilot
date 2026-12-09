@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-09:stream-20261209T0005:s2ep08_oxygen_tier",
-  "episode_id": "s2ep08_oxygen_tier",
+  "content_key": "2026-12-09:stream-20261209T1305:s2ep09_hologram_food",
+  "episode_id": "s2ep09_hologram_food",
   "season": 2,
-  "episode": 8,
+  "episode": 9,
   "date": "2026-12-09",
-  "slot": "stream-20261209T0005",
+  "slot": "stream-20261209T1305",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "KGV1bn__4iQ",
-      "url": "https://www.youtube.com/shorts/KGV1bn__4iQ",
+      "video_id": "GsFJEJEqgHU",
+      "url": "https://www.youtube.com/shorts/GsFJEJEqgHU",
       "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "db78de6ef3a1a182b398d0e870dae9e5fd497c94447e9f2525e32f5939155b9b",
+  "miniature_sha256": "40b9b40a3efec83cdebdd9fb765181e9787536cf87eb489da5bef8b19687c9c0",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000000000fe00ff01ff07fff7fff1fff0fff1fff0fff0fff03e00000",
-    "luminance_hash": "000000000c2008000fe00ff80fe06fff7fdf0fff2fff3fbf07e30fff10000000",
-    "difference_hash": "fbe746df469bade025f0c6bc26b425723562a58015a40694827862fd3d9fffff",
-    "colour_grid": "111b2f131c31151f34151e36151e36151e37151d38141c381216341b223c3047472d3f4a2c3d4a2e3d522c28742c22800a162d14252f335043292c49282949202250231b72302095151f312030357382449a85419882415044511c165f25187c2628302e39348a9453b09666b094646a5f5a26256317145d394b49465b4e898153ba776ab676676469592a6d69286f693e4a59505a607c4f53ac2666ab2564834a70769da38db0ae171e2f3a4248615756764a68754b676a5f68707a82929ba6131b1d3251283f64303b5c303b5932405e384660416f7c7918211e243c1f3f5a4251626953636b475a524357435c6a63324334354b34485f4c5665675766675063584d624c4c614d252a32252a32262a32262b32262b32262b32262b32262a32"
+    "layout_hash": "000003ff0fff1fff0007000107f00ff07fff0fff0fff0e1f000f000f00000000",
+    "luminance_hash": "000007ff07ff3fff0203000107f12bf1ffff0fff0fff040f040f000f00000000",
+    "difference_hash": "7dfba34ea2a08752834892b8e2bc207c347ec664e664e666e663c382e58efff5",
+    "colour_grid": "09335b0a335a12395c173d57173d57183d581a3d591a3d590e22471a2533425250546e3f546e3f5a6e417d6d37936f2f19264b40454d566872486f6f4971724e74746e725c93784514224f202b5b2f396d373c66383c673a3f683b4264505e65142051151f52403e685f5366615469534c61222a4d1c415f2c3872313a5d4c546b6187818ea38c56867b183c5d144568454e825154694f6c8e468b866ea2932d8b91356d9b4b6e8a232a522b2d3d6c7995418399618d8b4a8788758da8868b941d23461e23335961823b435a3e414f4447557880957a7c82161d3f151a2d333b6a23275120234c272a526468796f6e6f292d3e282c382f345134364f34364e3a3b524a4d574e4f56292c34292c34292c34292c34292c34292c342a2d342a2d34"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep08_oxygen_tier",
-    "layout": "impact_bottom",
-    "motif": "target_rings",
+    "episode_id": "s2ep09_hologram_food",
+    "layout": "headline_top",
+    "motif": "signal_bars",
     "composition_phase": 1,
     "phase_treatment": "left_rail",
     "primary_rgb": [
-      129,
-      255,
-      46
+      46,
+      68,
+      255
     ],
     "secondary_rgb": [
-      88,
-      54,
-      245
+      245,
+      144,
+      54
     ],
     "tint_rgb": [
-      16,
-      41,
-      11
+      15,
+      11,
+      41
     ],
-    "hero_zoom": 1.0,
-    "hero_x_shift": 0.18,
-    "hero_y_shift": 0.12,
-    "recipe": "impact_bottom:target_rings:left_rail:h096:z100:x38:y32",
-    "id": "20cdf726eb320f3f"
+    "hero_zoom": 1.1,
+    "hero_x_shift": -0.16,
+    "hero_y_shift": -0.03,
+    "recipe": "headline_top:signal_bars:left_rail:h233:z110:x04:y17",
+    "id": "75599b7471bc5052"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep06_dream_ads",
-      "score": 0.795338,
-      "layout_similarity": 0.816406,
-      "luminance_similarity": 0.726562,
-      "difference_similarity": 0.601562,
-      "colour_similarity": 0.899346,
+      "episode_id": "ep09_sunlight_paywall",
+      "score": 0.776103,
+      "layout_similarity": 0.773438,
+      "luminance_similarity": 0.769531,
+      "difference_similarity": 0.625,
+      "colour_similarity": 0.864502,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E08_s2ep08_oxygen_tier_20261209_000653/S02E08_s2ep08_oxygen_tier_social.mp4",
+        "video": "build/youtube_4h/S02E09_s2ep09_hologram_food_20261209_130632/S02E09_s2ep09_hologram_food_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 87.85,
-        "size_bytes": 37648596,
+        "duration_seconds": 88.79,
+        "size_bytes": 33934631,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 87.85,
+            "value": 88.79,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E08_s2ep08_oxygen_tier_20261209_000653/S02E08_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E09_s2ep09_hologram_food_20261209_130632/S02E09_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 154176,
+        "thumbnail_size_bytes": 157741,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2108,
-  "duration_seconds": 87.853,
+  "frames": 2131,
+  "duration_seconds": 88.792,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 87.042,
-  "completed_at_utc": "2026-12-09T00:12:33.402379+00:00"
+  "renderer_duration_seconds": 88.0,
+  "completed_at_utc": "2026-12-09T13:12:30.152717+00:00"
 }
