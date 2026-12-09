@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 1,
+    "short_ep_index": 2,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -46,7 +46,8 @@
     "ep25_reverse_prices",
     "ep26_truth_siren",
     "ep27_mayor_bankrupt",
-    "ep28_season1_finale"
+    "ep28_season1_finale",
+    "s2ep01_ai_takeover"
   ],
   "episodes": [
     {
@@ -2858,6 +2859,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7717089770421161249",
       "published_at_utc": "2026-12-09T00:11:15.978964+00:00",
       "planned_gap_hours": 6.402
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 1,
+      "episode_id": "s2ep01_ai_takeover",
+      "title": "S2 EP01: AI Charges Rent On Your Memories! 😱",
+      "season_episode_label": "S2 · EP 01",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:left:none:y38:h254:s66:z111:x14:y06:i39:t095:g46:n00",
+      "miniature_sha256": "6ddf0f4d4db1903070309c7eeeb0fd14842332585216944ab228e287ee9d45a7",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000007fc0ffc0fffffffffffffffffffce3c00000000000000000",
+        "luminance_hash": "00000004000000007fe07f807e1f7fffffcfbffffffcc3000000000000000000",
+        "difference_hash": "07cf3dc3d2fceb8c18741b702f8c362c36639cf3e9fa6bfce69ec3fcc1fc42fd",
+        "colour_grid": "23213c2929402727401815360e0b2e1d1c392d2d45272640120f38110f38100d390e0b380d0a37110e3a1c19431a1740120e3d120e3e130e40140f42130f410f0b3d0d093a100c3b3c385f645e81635c8160598059537a2a27540e0e3f1011415a5473948ba08f859c554d752f285a222f5b1a3f671d4167666078a191a29d8da1736d8a66638067657d5f61725c5a6758465f7b426a7a416b4c516c3862733a4b5f545a674a566777568074235f742662675c885b709a4b638b395673264769635a863f21553c20544d4672433f6a33305a1c1d441c1b4127234c1e19421e1941211d44201d431f1b421c163d1e183e1f1b411e1a41201c43221d45221d45201c431e1a411f1b41201b431f1b41211d43231f45231f45211d431f1b41201b43"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep01_ai_takeover",
+        "season_num": 2,
+        "ep_num": 1,
+        "label": "S2 · EP 01",
+        "nonce": 0,
+        "structure": "split",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.3791,
+        "hue": 254,
+        "accent_rgb": [
+          125,
+          86,
+          255
+        ],
+        "glow_rgb": [
+          109,
+          45,
+          207
+        ],
+        "tint_rgb": [
+          16,
+          12,
+          50
+        ],
+        "hero_zoom": 1.1148,
+        "hero_x_bias": -0.0587,
+        "hero_y_bias": -0.1375,
+        "frame_inset": 39,
+        "type_scale": 0.9479,
+        "grade_strength": 0.4598,
+        "tilt": 4.48,
+        "decoration": [
+          "double_frame",
+          "brackets"
+        ],
+        "recipe": "clean-poster-v2:split:left:none:y38:h254:s66:z111:x14:y06:i39:t095:g46:n00",
+        "id": "df2dacdfd2a9eb01"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep03_teleport_glitch",
+          "score": 0.821612,
+          "layout_similarity": 0.878906,
+          "luminance_similarity": 0.773438,
+          "difference_similarity": 0.542969,
+          "colour_similarity": 0.855324,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.822,
+        "closest_prior_episode": "s2ep03_teleport_glitch",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 68.367,
+      "video_path": "build/tiktok_4h/S02E01_s2ep01_ai_takeover_20261209_130328/S02E01_s2ep01_ai_takeover_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E01_s2ep01_ai_takeover_20261209_130328/S02E01_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e01_s2ep01_ai_takeover.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1952aeadeb549163f130ec",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7717290403631828263",
+      "published_at_utc": "2026-12-09T13:09:47.502261+00:00",
+      "planned_gap_hours": 12.854
     }
   ],
   "custom_seasons": {},
