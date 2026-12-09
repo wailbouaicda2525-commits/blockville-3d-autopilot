@@ -11701,5 +11701,390 @@
   ],
   "hook": "Freezing time costs your legs, not just credits!",
   "title": "Frozen Mid-Air? The 2099 Watch Trap"
+ },
+ "S02EP08": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "AIR IS PAID!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      1.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Bronze tier air tastes like battery acid? Welcome to the premium breathing district, citizen.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, my lungs are filing a lawsuit and my Uber credit just failed! I need air, not a subscription!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ring",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Citizen, your oxygen balance is negative four dollars. Please surrender your lungs for immediate billing.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Sgt. Volt, I am literally suffocating! This is illegal! I just want to take a deep, free breath!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Suffocating is a feature, not a bug. Platinum Oxygen clears your sinuses and your student loans.",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "PLANT HACK!"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ],
+     [
+      "comic_pow",
+      1.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Hold on! Who said air has to be digital? I built a breathing plant that ignores the cloud!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "grandma",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "id": "gizmo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Smartie. It’s just chlorophyll. Plants make oxygen for free. We built that stuff, not your AI lord.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Meet Pocket Fern! It’s a biological bypass. Breathe directly from the leaf. No bill, no cloud.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Free air! I’m planting thousands of these! The whole city can breathe without paying Nova!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "My plants are cheap! My oxygen is premium! Wait, why is the air getting so green?",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "System error! Oxygen saturation at 100 percent! Commander Nova, you’re banned from respiratory services!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 3.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "BREATHE FREE!"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Free breath for everyone! Team Milo or Team Mayor? Comment below and stay neon, Blockville!",
+    "vfx": "cash_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Bronze air tastes like battery acid? You're breathing luxury!",
+  "title": "Breathe Free or Die: 2099 Oxygen Scam"
  }
 }

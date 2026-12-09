@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 8,
+    "short_ep_index": 9,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -60,7 +60,8 @@
     "s2ep04_robot_school",
     "s2ep05_clone_tax",
     "s2ep06_dream_ads",
-    "s2ep07_time_freeze"
+    "s2ep07_time_freeze",
+    "s2ep08_oxygen_tier"
   ],
   "episodes": [
     {
@@ -2358,6 +2359,85 @@
       },
       "created_at_utc": "2026-12-08T17:40:55.519860+00:00",
       "completed_at_utc": "2026-12-08T17:41:57.494759+00:00"
+    },
+    {
+      "content_key": "2026-12-09:stream-20261209T0005:s2ep08_oxygen_tier",
+      "date": "2026-12-09",
+      "social_slot": "stream-20261209T0005",
+      "season_num": 2,
+      "ep_num": 8,
+      "episode_id": "s2ep08_oxygen_tier",
+      "title": "S2 EP08: Breathe Free or Die: 2099 Oxygen Scam",
+      "miniature_sha256": "db78de6ef3a1a182b398d0e870dae9e5fd497c94447e9f2525e32f5939155b9b",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000fe00ff01ff07fff7fff1fff0fff1fff0fff0fff03e00000",
+        "luminance_hash": "000000000c2008000fe00ff80fe06fff7fdf0fff2fff3fbf07e30fff10000000",
+        "difference_hash": "fbe746df469bade025f0c6bc26b425723562a58015a40694827862fd3d9fffff",
+        "colour_grid": "111b2f131c31151f34151e36151e36151e37151d38141c381216341b223c3047472d3f4a2c3d4a2e3d522c28742c22800a162d14252f335043292c49282949202250231b72302095151f312030357382449a85419882415044511c165f25187c2628302e39348a9453b09666b094646a5f5a26256317145d394b49465b4e898153ba776ab676676469592a6d69286f693e4a59505a607c4f53ac2666ab2564834a70769da38db0ae171e2f3a4248615756764a68754b676a5f68707a82929ba6131b1d3251283f64303b5c303b5932405e384660416f7c7918211e243c1f3f5a4251626953636b475a524357435c6a63324334354b34485f4c5665675766675063584d624c4c614d252a32252a32262a32262b32262b32262b32262b32262a32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep08_oxygen_tier",
+        "layout": "impact_bottom",
+        "motif": "target_rings",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          129,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          88,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          16,
+          41,
+          11
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.12,
+        "recipe": "impact_bottom:target_rings:left_rail:h096:z100:x38:y32",
+        "id": "20cdf726eb320f3f"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep06_dream_ads",
+          "score": 0.795338,
+          "layout_similarity": 0.816406,
+          "luminance_similarity": 0.726562,
+          "difference_similarity": 0.601562,
+          "colour_similarity": 0.899346,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "KGV1bn__4iQ",
+          "url": "https://www.youtube.com/shorts/KGV1bn__4iQ",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-09T00:11:28.529787+00:00",
+      "completed_at_utc": "2026-12-09T00:12:33.402379+00:00"
     }
   ],
   "custom_seasons": {},
