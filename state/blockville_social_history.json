@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 10,
+    "short_ep_index": 11,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -62,7 +62,8 @@
     "s2ep06_dream_ads",
     "s2ep07_time_freeze",
     "s2ep08_oxygen_tier",
-    "s2ep09_hologram_food"
+    "s2ep09_hologram_food",
+    "s2ep10_drone_curfew"
   ],
   "episodes": [
     {
@@ -2518,6 +2519,85 @@
       },
       "created_at_utc": "2026-12-09T13:11:38.312644+00:00",
       "completed_at_utc": "2026-12-09T13:12:30.152717+00:00"
+    },
+    {
+      "content_key": "2026-12-09:stream-20261209T1735:s2ep10_drone_curfew",
+      "date": "2026-12-09",
+      "social_slot": "stream-20261209T1735",
+      "season_num": 2,
+      "ep_num": 10,
+      "episode_id": "s2ep10_drone_curfew",
+      "title": "S2 EP10: LASER CURFEW? Aunt Cyra Hacks 2050 Tunnels! 🚓💥",
+      "miniature_sha256": "345e80f9242880783563fb99f56d608778db3b864de74b76f88c7f758705a72f",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000700030ff17ffefffe7fff7fff01ff07ff07ff001f000f00000000",
+        "luminance_hash": "00000000000f08030ff17ffe7ffe7fff600709df0cdf0fff041f041f00000000",
+        "difference_hash": "1e79678c06922c5921d8225b2f5322db7ee82c6426676264064766417647f9f3",
+        "colour_grid": "22192d2d1e2d311f2b281c252d1d242d202a2822322f243326262d362f3153383445322a443229483b353c575a356567161520321d216b31265936115f3a0f58331d333e523a6a72272f33403b3a80614b94784f90774c816c4f453b503750683e7c6e6aae9c84b9a57cc5a986c0a888b6a566aba3416a785e56497f705f8d7d6892877097856f8e836f76806b59715f774133883e3183392d823b2e8944327c3d338b50449a816b252426422928803a2d7f362989503374413b86807d958c881d171d2d1c1f715f545e7a6c5e796a645f598c81828d8a8b160f1829161a573b392d2727312928463b3b726a6c746a6b432e304b2f2f5335343f25243d2322472e2e6048475f484826293127272f27262c24242b24232a25242b27282f28272f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep10_drone_curfew",
+        "layout": "mid_billboards",
+        "motif": "diagonal_speed",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          255,
+          84,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          200
+        ],
+        "tint_rgb": [
+          41,
+          24,
+          11
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": -0.1,
+        "recipe": "mid_billboards:diagonal_speed:left_rail:h011:z120:x14:y10",
+        "id": "680b63e366861d03"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep10_parking_walk",
+          "score": 0.836535,
+          "layout_similarity": 0.871094,
+          "luminance_similarity": 0.839844,
+          "difference_similarity": 0.589844,
+          "colour_similarity": 0.867048,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "b7SkyUc4aMs",
+          "url": "https://www.youtube.com/shorts/b7SkyUc4aMs",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-09T17:41:06.765872+00:00",
+      "completed_at_utc": "2026-12-09T17:42:05.657026+00:00"
     }
   ],
   "custom_seasons": {},

@@ -216,10 +216,17 @@
    "template_name": "Courtroom",
    "voice": "vp03_crisp_us",
    "voice_name": "Crisp US"
+  },
+  "S2EP10": {
+   "episode_key": "S2EP10",
+   "template": "mt06_low",
+   "template_name": "Low Hero",
+   "voice": "vp15_us_mixed_b",
+   "voice_name": "Mixed Cast B"
   }
  },
- "last_template": "mt12_court",
- "last_voice": "vp03_crisp_us",
+ "last_template": "mt06_low",
+ "last_voice": "vp15_us_mixed_b",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -228,8 +235,7 @@
   "mt09_rapid",
   "mt05_money",
   "mt17_storm",
-  "mt18_comedy",
-  "mt06_low"
+  "mt18_comedy"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -239,7 +245,6 @@
   "vp02_warm_us",
   "vp05_gb_stage",
   "vp04_gb_news",
-  "vp11_us_slow",
-  "vp15_us_mixed_b"
+  "vp11_us_slow"
  ]
 }
