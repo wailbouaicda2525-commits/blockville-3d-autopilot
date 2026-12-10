@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 12,
+    "short_ep_index": 13,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -64,7 +64,8 @@
     "s2ep08_oxygen_tier",
     "s2ep09_hologram_food",
     "s2ep10_drone_curfew",
-    "s2ep11_skill_download"
+    "s2ep11_skill_download",
+    "s2ep12_cyber_jail"
   ],
   "episodes": [
     {
@@ -2678,6 +2679,85 @@
       },
       "created_at_utc": "2026-12-10T00:11:26.587355+00:00",
       "completed_at_utc": "2026-12-10T00:12:15.983195+00:00"
+    },
+    {
+      "content_key": "2026-12-10:stream-20261210T1305:s2ep12_cyber_jail",
+      "date": "2026-12-10",
+      "social_slot": "stream-20261210T1305",
+      "season_num": 2,
+      "ep_num": 12,
+      "episode_id": "s2ep12_cyber_jail",
+      "title": "S2 EP12: AI Overlord Sends Zane to 10‑Year VR Prison!",
+      "miniature_sha256": "688f1d378e8a11b087f1670f609d66cd3a15f8826a5a90ecaf5c1c505b34210e",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000700070fe707e007ff07ff2fff3fff3fff0fff07ff07f800000000",
+        "luminance_hash": "00000002400708071fef07c00fff63ff6fbf0fff7cf70fff07f8043e00000000",
+        "difference_hash": "b0fe4ec566914db04b3662f9633968e73487669b3748229f617d678d53f7ffff",
+        "colour_grid": "21133a23143b27163f291a3f27183f26173d271a3c271b3c36333e43314b502d61472b5b462b594c335a5d555560744d342f434039474d39623f38593f39593b35545457556b8457342d424041475d5f6d5776745b777347535c484b595c5d603420482a1b3e7b5472928e6d928b6a514f5b30395c43416f4d3463412f605f4471849171808f727e846b7a9d8b78949253406256496a6a5f9d5e998e478c967f94a59aa2b19496aa57326a793d908e4caf7758a375579f8d5eab9966b0a281ba3f275157316a7b4d8f8064858168858a6e998367997e69952b203930223e635369878f698990697275745c576e544d6a3d2d4e442d57523665563f65573f63553e68533e674e3d62232631232631232731232732232731232732232732232731"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep12_cyber_jail",
+        "layout": "split_reveal",
+        "motif": "portal_frame",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          207,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          178,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          41
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": 0.12,
+        "recipe": "split_reveal:portal_frame:left_rail:h285:z100:x33:y32",
+        "id": "9e13870c225e910c"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep08_oxygen_tier",
+          "score": 0.831876,
+          "layout_similarity": 0.855469,
+          "luminance_similarity": 0.808594,
+          "difference_similarity": 0.628906,
+          "colour_similarity": 0.892974,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "gbpGJ6Co1c4",
+          "url": "https://www.youtube.com/shorts/gbpGJ6Co1c4",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-10T13:09:55.625288+00:00",
+      "completed_at_utc": "2026-12-10T13:10:46.022690+00:00"
     }
   ],
   "custom_seasons": {},

@@ -230,18 +230,24 @@
    "template_name": "Comedy Beat",
    "voice": "vp11_us_slow",
    "voice_name": "Slow Burn US"
+  },
+  "S2EP12": {
+   "episode_key": "S2EP12",
+   "template": "mt17_storm",
+   "template_name": "Storm Cut",
+   "voice": "vp04_gb_news",
+   "voice_name": "British News"
   }
  },
- "last_template": "mt18_comedy",
- "last_voice": "vp11_us_slow",
+ "last_template": "mt17_storm",
+ "last_voice": "vp04_gb_news",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
   "mt08_wide",
   "mt14_lab",
   "mt09_rapid",
-  "mt05_money",
-  "mt17_storm"
+  "mt05_money"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -249,7 +255,6 @@
   "vp18_us_anchor",
   "vp01_bright_us",
   "vp02_warm_us",
-  "vp05_gb_stage",
-  "vp04_gb_news"
+  "vp05_gb_stage"
  ]
 }
