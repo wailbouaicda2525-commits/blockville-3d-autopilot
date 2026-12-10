@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-10:stream-20261210T1305:s2ep12_cyber_jail",
-  "episode_id": "s2ep12_cyber_jail",
+  "content_key": "2026-12-10:stream-20261210T1735:s2ep13_auto_walk",
+  "episode_id": "s2ep13_auto_walk",
   "season": 2,
-  "episode": 12,
+  "episode": 13,
   "date": "2026-12-10",
-  "slot": "stream-20261210T1305",
+  "slot": "stream-20261210T1735",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "gbpGJ6Co1c4",
-      "url": "https://www.youtube.com/shorts/gbpGJ6Co1c4",
+      "video_id": "Z5APM-Y6neI",
+      "url": "https://www.youtube.com/shorts/Z5APM-Y6neI",
       "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "688f1d378e8a11b087f1670f609d66cd3a15f8826a5a90ecaf5c1c505b34210e",
+  "miniature_sha256": "4a4bb481c5a36e1860d64d251a7f6448a073d38a77886e260b2ead85f41b6b01",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,38 +24,38 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000700070fe707e007ff07ff2fff3fff3fff0fff07ff07f800000000",
-    "luminance_hash": "00000002400708071fef07c00fff63ff6fbf0fff7cf70fff07f8043e00000000",
-    "difference_hash": "b0fe4ec566914db04b3662f9633968e73487669b3748229f617d678d53f7ffff",
-    "colour_grid": "21133a23143b27163f291a3f27183f26173d271a3c271b3c36333e43314b502d61472b5b462b594c335a5d555560744d342f434039474d39623f38593f39593b35545457556b8457342d424041475d5f6d5776745b777347535c484b595c5d603420482a1b3e7b5472928e6d928b6a514f5b30395c43416f4d3463412f605f4471849171808f727e846b7a9d8b78949253406256496a6a5f9d5e998e478c967f94a59aa2b19496aa57326a793d908e4caf7758a375579f8d5eab9966b0a281ba3f275157316a7b4d8f8064858168858a6e998367997e69952b203930223e635369878f698990697275745c576e544d6a3d2d4e442d57523665563f65573f63553e68533e674e3d62232631232631232731232732232731232732232732232731"
+    "layout_hash": "000000000ff81ff80fe00ff81ff87fffffff0fff0fff0fff03ff01ff00000000",
+    "luminance_hash": "000000008ff8bffd8fe18ff88ff8efc7ef3f8fff8b7fbeff803f83ff00000000",
+    "difference_hash": "5963e59e8696992ee5b0e6bea46ca5f3a591858d851987448910c1b6e78dfb7f",
+    "colour_grid": "1a1d29191c291d212c1a1f2e191e2e1a1f301a1f33191f35353b212730234755304154373d513841513c324358233b7541451f545b226a73296a762e68732d6b732b59633c364f7b4648203a3b1e7e7c3c887d488c7e4d665c4438364228366e474b1e40421fa19845ab9155b59f5eb29a5d6a5e532227585a642f535d327b9f5687ac87529273506d433f714533825f676f43525e477a9e4773ad891c84823a98944aa69a6aada040462c303d324f835d558d872a7b785b8a8c6f9193839c9648523b404f63566b7d4f657e4a647c5c6e8661728b718395363c28252e343d4a53435882475d8458677f5c67726471772c312e24272a3a3a3b42465b44495e484f5b484e5248505224283122262f24252d24252d25262e262931262a32262a32"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep12_cyber_jail",
-    "layout": "split_reveal",
-    "motif": "portal_frame",
+    "episode_id": "s2ep13_auto_walk",
+    "layout": "portal_poster",
+    "motif": "checker_blocks",
     "composition_phase": 1,
     "phase_treatment": "left_rail",
     "primary_rgb": [
-      207,
-      46,
-      255
+      242,
+      255,
+      46
     ],
     "secondary_rgb": [
-      178,
-      245,
-      54
+      54,
+      123,
+      245
     ],
     "tint_rgb": [
+      32,
       41,
-      11,
-      41
+      11
     ],
-    "hero_zoom": 1.0,
-    "hero_x_shift": 0.13,
-    "hero_y_shift": 0.12,
-    "recipe": "split_reveal:portal_frame:left_rail:h285:z100:x33:y32",
-    "id": "9e13870c225e910c"
+    "hero_zoom": 1.1,
+    "hero_x_shift": 0.18,
+    "hero_y_shift": -0.03,
+    "recipe": "portal_poster:checker_blocks:left_rail:h063:z110:x38:y17",
+    "id": "d912721f914eac3d"
   },
   "miniature_visual_check": {
     "visual_unique": true,
@@ -63,11 +63,11 @@
     "maximum_similarity": 0.9,
     "closest_prior": {
       "episode_id": "s2ep08_oxygen_tier",
-      "score": 0.831876,
-      "layout_similarity": 0.855469,
-      "luminance_similarity": 0.808594,
-      "difference_similarity": 0.628906,
-      "colour_similarity": 0.892974,
+      "score": 0.839938,
+      "layout_similarity": 0.867188,
+      "luminance_similarity": 0.78125,
+      "difference_similarity": 0.664062,
+      "colour_similarity": 0.909845,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E12_s2ep12_cyber_jail_20261210_130655/S02E12_s2ep12_cyber_jail_social.mp4",
+        "video": "build/youtube_4h/S02E13_s2ep13_auto_walk_20261210_173639/S02E13_s2ep13_auto_walk_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 72.34,
-        "size_bytes": 26830626,
+        "duration_seconds": 88.79,
+        "size_bytes": 33431577,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 72.34,
+            "value": 88.79,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E12_s2ep12_cyber_jail_20261210_130655/S02E12_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E13_s2ep13_auto_walk_20261210_173639/S02E13_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 192591,
+        "thumbnail_size_bytes": 155985,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 1736,
-  "duration_seconds": 72.343,
+  "frames": 2131,
+  "duration_seconds": 88.792,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 71.542,
-  "completed_at_utc": "2026-12-10T13:10:46.022690+00:00"
+  "renderer_duration_seconds": 88.0,
+  "completed_at_utc": "2026-12-10T17:41:13.714153+00:00"
 }

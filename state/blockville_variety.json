@@ -237,24 +237,29 @@
    "template_name": "Storm Cut",
    "voice": "vp04_gb_news",
    "voice_name": "British News"
+  },
+  "S2EP13": {
+   "episode_key": "S2EP13",
+   "template": "mt05_money",
+   "template_name": "Cash Rain",
+   "voice": "vp05_gb_stage",
+   "voice_name": "British Stage"
   }
  },
- "last_template": "mt17_storm",
- "last_voice": "vp04_gb_news",
+ "last_template": "mt05_money",
+ "last_voice": "vp05_gb_stage",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
   "mt08_wide",
   "mt14_lab",
-  "mt09_rapid",
-  "mt05_money"
+  "mt09_rapid"
  ],
  "voice_bag": [
   "vp10_us_rapid",
   "vp14_us_mixed_a",
   "vp18_us_anchor",
   "vp01_bright_us",
-  "vp02_warm_us",
-  "vp05_gb_stage"
+  "vp02_warm_us"
  ]
 }

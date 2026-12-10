@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 13,
+    "short_ep_index": 14,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -65,7 +65,8 @@
     "s2ep09_hologram_food",
     "s2ep10_drone_curfew",
     "s2ep11_skill_download",
-    "s2ep12_cyber_jail"
+    "s2ep12_cyber_jail",
+    "s2ep13_auto_walk"
   ],
   "episodes": [
     {
@@ -2758,6 +2759,85 @@
       },
       "created_at_utc": "2026-12-10T13:09:55.625288+00:00",
       "completed_at_utc": "2026-12-10T13:10:46.022690+00:00"
+    },
+    {
+      "content_key": "2026-12-10:stream-20261210T1735:s2ep13_auto_walk",
+      "date": "2026-12-10",
+      "social_slot": "stream-20261210T1735",
+      "season_num": 2,
+      "ep_num": 13,
+      "episode_id": "s2ep13_auto_walk",
+      "title": "S2 EP13: Cyber-Shoes Forced Me To Shop?! 😱 #shorts",
+      "miniature_sha256": "4a4bb481c5a36e1860d64d251a7f6448a073d38a77886e260b2ead85f41b6b01",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000ff81ff80fe00ff81ff87fffffff0fff0fff0fff03ff01ff00000000",
+        "luminance_hash": "000000008ff8bffd8fe18ff88ff8efc7ef3f8fff8b7fbeff803f83ff00000000",
+        "difference_hash": "5963e59e8696992ee5b0e6bea46ca5f3a591858d851987448910c1b6e78dfb7f",
+        "colour_grid": "1a1d29191c291d212c1a1f2e191e2e1a1f301a1f33191f35353b212730234755304154373d513841513c324358233b7541451f545b226a73296a762e68732d6b732b59633c364f7b4648203a3b1e7e7c3c887d488c7e4d665c4438364228366e474b1e40421fa19845ab9155b59f5eb29a5d6a5e532227585a642f535d327b9f5687ac87529273506d433f714533825f676f43525e477a9e4773ad891c84823a98944aa69a6aada040462c303d324f835d558d872a7b785b8a8c6f9193839c9648523b404f63566b7d4f657e4a647c5c6e8661728b718395363c28252e343d4a53435882475d8458677f5c67726471772c312e24272a3a3a3b42465b44495e484f5b484e5248505224283122262f24252d24252d25262e262931262a32262a32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep13_auto_walk",
+        "layout": "portal_poster",
+        "motif": "checker_blocks",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          242,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          123,
+          245
+        ],
+        "tint_rgb": [
+          32,
+          41,
+          11
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": -0.03,
+        "recipe": "portal_poster:checker_blocks:left_rail:h063:z110:x38:y17",
+        "id": "d912721f914eac3d"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep08_oxygen_tier",
+          "score": 0.839938,
+          "layout_similarity": 0.867188,
+          "luminance_similarity": 0.78125,
+          "difference_similarity": 0.664062,
+          "colour_similarity": 0.909845,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "Z5APM-Y6neI",
+          "url": "https://www.youtube.com/shorts/Z5APM-Y6neI",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-10T17:40:23.544355+00:00",
+      "completed_at_utc": "2026-12-10T17:41:13.714153+00:00"
     }
   ],
   "custom_seasons": {},
