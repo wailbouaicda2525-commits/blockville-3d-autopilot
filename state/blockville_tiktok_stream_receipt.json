@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-10T00:10:19.681854+00:00",
-    "next_slot_utc": "2026-12-10T17:30:00+00:00",
-    "now_utc": "2026-12-10T13:02:28.805532+00:00",
-    "planned_gap_hours": 12.869,
-    "reason": "وقت 08:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-10T13:08:24.210050+00:00",
+    "next_slot_utc": "2026-12-11T00:00:00+00:00",
+    "now_utc": "2026-12-10T17:32:28.282985+00:00",
+    "planned_gap_hours": 4.401,
+    "reason": "وقت 12:30 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-10T13:00:00+00:00",
+    "slot_utc": "2026-12-10T17:30:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-10T13:02:28.805532+00:00",
+    "target_utc": "2026-12-10T17:32:28.282985+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 4,
-  "episode_id": "s2ep04_robot_school",
-  "title": "S2 EP04: AI Teacher Grades My Debt, Not Homework! 😱 2099",
-  "season_episode_label": "S2 · EP 04",
+  "ep_num": 5,
+  "episode_id": "s2ep05_clone_tax",
+  "title": "S2 EP05: AI Overlord Taxes My Clone 400% 😱",
+  "season_episode_label": "S2 · EP 05",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:center:none:y48:h263:s71:z104:x18:y14:i70:t110:g71:n00",
-  "miniature_sha256": "90288820b820c58180b4432aa39ea2e4bd5be7bacf78db224a32bd3cc06a3ce4",
+  "cover_recipe": "clean-poster-v2:frame:left:first:y69:h308:s62:z107:x12:y21:i74:t099:g67:n01",
+  "miniature_sha256": "caad4573edb4d51025a1b1aa4867c80e9d45ebd79437183a32ca40e17cc5e2a7",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,89 +40,93 @@
       1080,
       1920
     ],
-    "layout_hash": "000000000000000080007ffc3ffe1ff03ffc7ffcfe00fc13ffffffffffff7ffe",
-    "luminance_hash": "0000000000000000fe233ff43ffc03c03ffc7ffcfc21fc3fffffffff7ffe7ffe",
-    "difference_hash": "679940fdd9f5c39de71c1aa61aa7096519772e17e69cfe990cff01ff00ff00ff",
-    "colour_grid": "0c07230c0623110c2916112f16112f100b280c06230c07230e08290b0528100a2d1b153a1c153a0f092d0b05280e08292c213e281d3a2a1e3b2b1e3b2b1d3a2b1f3b291e3a2a1f3b4d3d53503e4f513e505035484d304344394e3c395140394f3632546f62766d5d71806f827d6c7e716a826866813b37551f204a4d415853435982728b7f6e8951455d47405a3029452a2a55665b756f5e78816c8986708e695b7552516b26294a4f44756658846a5b865c436c5f456c584a6d3933513730575a488454437f52417c402e643d29604a3670432f654b3b7058497e5c4d845f508861518961518a6050895b4b8357497d4f4273594a8064558d6b5b966b5b9664558d594b804f427347396b55477b65558e705f9b705f9b65558e55477b483a6b"
+    "layout_hash": "0000000000000000000001c003e007f0fffffffffffffffffe1ffe1f03800000",
+    "luminance_hash": "0000000000000000000003e003e003e0f9dffbfffffffffffc1fffbf03c00000",
+    "difference_hash": "36c936c35b4f57cd5fad59b5493d61b55c41fc453b4f3f4e0e4913cd41fd40fd",
+    "colour_grid": "27162f2c1c352719341e102f1a0c2b241431301e372c1a32220e32220e33210e35200e341e0c32251138301a3f271136230d36200b351f0b341908251707211c092d200b35230d36230e39200b37200d342e1726321a2228122c200b36230e39210e3b1e0b382b143a693e527546574e2b47200c38210e3b2e25462c22433928487c4a63864f68613a562d21422d2445796582795f8161425f6b304d7b3d5b7239597152716d5d78946394aa64a494568b8e447892447aa25393a2619c8a628c7b5e7ea288a19a7d977d61786e5369896c8692749278577b634b688770887c657e3d2a412d1c324d35525e42625a405f412d4848334e4c37534b365247324d47314d442e4a402c472f1e3633223b3828403c2b443c2b4438284033223b2f1e37"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep04_robot_school",
+    "episode_id": "s2ep05_clone_tax",
     "season_num": 2,
-    "ep_num": 4,
-    "label": "S2 · EP 04",
-    "nonce": 0,
-    "structure": "ghost",
-    "align": "center",
-    "accent_line": "none",
-    "anchor_y": 0.4839,
-    "hue": 263,
+    "ep_num": 5,
+    "label": "S2 · EP 05",
+    "nonce": 1,
+    "structure": "frame",
+    "align": "left",
+    "accent_line": "first",
+    "anchor_y": 0.6919,
+    "hue": 308,
     "accent_rgb": [
-      143,
-      74,
-      255
+      255,
+      98,
+      235
     ],
     "glow_rgb": [
-      132,
-      36,
-      212
+      229,
+      61,
+      179
     ],
     "tint_rgb": [
-      14,
-      7,
-      37
+      40,
+      12,
+      41
     ],
-    "hero_zoom": 1.0361,
-    "hero_x_bias": -0.015,
-    "hero_y_bias": -0.065,
-    "frame_inset": 70,
-    "type_scale": 1.0955,
-    "grade_strength": 0.7121,
-    "tilt": -4.87,
+    "hero_zoom": 1.0722,
+    "hero_x_bias": -0.0838,
+    "hero_y_bias": 0.0125,
+    "frame_inset": 74,
+    "type_scale": 0.9877,
+    "grade_strength": 0.6656,
+    "tilt": 4.87,
     "decoration": [
-      "double_frame",
-      "streak",
       "corner_blocks"
     ],
-    "recipe": "clean-poster-v2:ghost:center:none:y48:h263:s71:z104:x18:y14:i70:t110:g71:n00",
-    "id": "6caec41243fb3fe4"
+    "recipe": "clean-poster-v2:frame:left:first:y69:h308:s62:z107:x12:y21:i74:t099:g67:n01",
+    "id": "f2f4f276a3c78e75"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep23_shrinkflation",
-      "score": 0.795976,
-      "layout_similarity": 0.808594,
-      "luminance_similarity": 0.765625,
-      "difference_similarity": 0.65625,
-      "colour_similarity": 0.860349,
+      "episode_id": "s2ep06_dream_ads",
+      "score": 0.79923,
+      "layout_similarity": 0.835938,
+      "luminance_similarity": 0.777344,
+      "difference_similarity": 0.496094,
+      "colour_similarity": 0.875054,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
-    "nonce": 0,
-    "closest_prior_score": 0.796,
-    "closest_prior_episode": "ep23_shrinkflation",
+    "nonce": 1,
+    "closest_prior_score": 0.799,
+    "closest_prior_episode": "s2ep06_dream_ads",
     "house_margin": 0.88,
-    "regenerated": []
+    "regenerated": [
+      {
+        "nonce": 0,
+        "score": 0.881,
+        "closest": "s2ep03_teleport_glitch"
+      }
+    ]
   },
   "miniature_visual_unique": true,
   "single_frame_cover": true,
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 75.2,
-  "video_path": "build/tiktok_4h/S02E04_s2ep04_robot_school_20261210_130309/S02E04_s2ep04_robot_school_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E04_s2ep04_robot_school_20261210_130309/S02E04_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e04_s2ep04_robot_school.jpg",
+  "duration_seconds": 84.4,
+  "video_path": "build/tiktok_4h/S02E05_s2ep05_clone_tax_20261210_173314/S02E05_s2ep05_clone_tax_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E05_s2ep05_clone_tax_20261210_173314/S02E05_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e05_s2ep05_clone_tax.jpg",
   "status": "sent",
-  "buffer_post_id": "6b1aa3ab3a49efafa176ce2d",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7717661019736214823",
-  "published_at_utc": "2026-12-10T13:08:24.210050+00:00",
-  "planned_gap_hours": 12.869,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7717661019736214823",
+  "buffer_post_id": "6b1ae396ed32473980955db4",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7717731176386972967",
+  "published_at_utc": "2026-12-10T17:40:18.165935+00:00",
+  "planned_gap_hours": 4.401,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7717731176386972967",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +134,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 75.17,
-    "duration_after_seconds": 75.2
+    "duration_before_seconds": 84.37,
+    "duration_after_seconds": 84.4
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00593,
-    "live_frame_delta": 0.30119,
+    "first_frame_delta": 0.00613,
+    "live_frame_delta": 0.29496,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 75.2
+    "duration_seconds": 84.4
   },
   "cover_audit": {
-    "episodes": 31,
-    "unique_covers": 31,
-    "unique_recipes": 31,
+    "episodes": 32,
+    "unique_covers": 32,
+    "unique_recipes": 32,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2256,
+  "frames": 2532,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +166,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E04_s2ep04_robot_school_20261210_130309/S02E04_s2ep04_robot_school_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E05_s2ep05_clone_tax_20261210_173314/S02E05_s2ep05_clone_tax_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 75.2,
-        "size_bytes": 32010532,
+        "duration_seconds": 84.4,
+        "size_bytes": 39449615,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +190,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 75.2,
+            "value": 84.4,
             "expected": 3.0
           }
         },
@@ -195,16 +199,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E04_s2ep04_robot_school_20261210_130309/S02E04_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E05_s2ep05_clone_tax_20261210_173314/S02E05_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 192851,
+        "cover_size_bytes": 169595,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 219,
+        "caption_chars": 200,
         "problems": [],
         "ok": true
       },
@@ -212,7 +216,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 75.167,
-  "next_episode": "S2 EP05",
-  "completed_at_utc": "2026-12-10T13:08:24.220399+00:00"
+  "renderer_duration_seconds": 84.367,
+  "next_episode": "S2 EP06",
+  "completed_at_utc": "2026-12-10T17:40:18.170059+00:00"
 }
