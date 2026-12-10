@@ -223,10 +223,17 @@
    "template_name": "Low Hero",
    "voice": "vp15_us_mixed_b",
    "voice_name": "Mixed Cast B"
+  },
+  "S2EP11": {
+   "episode_key": "S2EP11",
+   "template": "mt18_comedy",
+   "template_name": "Comedy Beat",
+   "voice": "vp11_us_slow",
+   "voice_name": "Slow Burn US"
   }
  },
- "last_template": "mt06_low",
- "last_voice": "vp15_us_mixed_b",
+ "last_template": "mt18_comedy",
+ "last_voice": "vp11_us_slow",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
@@ -234,8 +241,7 @@
   "mt14_lab",
   "mt09_rapid",
   "mt05_money",
-  "mt17_storm",
-  "mt18_comedy"
+  "mt17_storm"
  ],
  "voice_bag": [
   "vp10_us_rapid",
@@ -244,7 +250,6 @@
   "vp01_bright_us",
   "vp02_warm_us",
   "vp05_gb_stage",
-  "vp04_gb_news",
-  "vp11_us_slow"
+  "vp04_gb_news"
  ]
 }

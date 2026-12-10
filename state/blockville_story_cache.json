@@ -12862,5 +12862,354 @@
   ],
   "hook": "Step out at 7:01 PM? Your ankles laser off!",
   "title": "LASER CURFEW? Aunt Cyra Hacks 2050 Tunnels! 🚓💥"
+ },
+ "S02EP11": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SOLD! BRAIN!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "Zane",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Renting a Supreme Court Lawyer for one hour now costs your entire neural link!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "float_tag": "Inspector Glit",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "Zane",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Compliance Code 99: You clicked 'Skateboarder'. You downloaded 'Supreme Court Justice'. That is a felony, Zane.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "Zane",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "bounce",
+      0.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "It was a typo! I just wanted to kickflip over that neon puddle, Karen! I am now legally a justice!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "Sgt. Volt",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ring",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Sgt. Volt logging crime: Unauthorized Jurisdictional Download. My laser sight is now calibrated to your judicial robes.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "Cmdr Nova",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Commander Nova descending. The city must remain orderly. I will delete your professional history to save processing power.",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "LOOPHOLE!"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "Zane",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait! If I am a Justice, I have the right to file an emergency injunction against myself!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "Dr. Pulse",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "Zane",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Dr. Pulse activating the 'Syllabus Glitch'. Your legal status is now buffered. You are neither citizen nor judge. You are void.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "Aunt Cyra",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Aunt Cyra here. Remember, in 2050, we built the code. If you glitch, you bounce. Bounce to the cloud, kid.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "float_tag": "Zane",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Objection! The defendant is a hologram! Vex, your influencer contract is void because you are made of light!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "Vex",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "fail",
+      0.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "My brand is shattered! I am literally transparent! My sponsorship deals are gone! This is a catastrophe for my clout!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "float_tag": "Cmdr Nova",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "sad_pop",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Nova rebooting. The lawsuit was valid. I am now serving a one-hour sentence for excessive ego. Please remove my crown.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "Zane",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ],
+     [
+      "chaching",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Team Zane wins the day! No more accidental lawyers. Comment below: Team Zane or Team Nova? Let's go!",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Zane or Team Nova? Drop a 🚀 for Zane!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Renting a lawyer for an hour now costs your soul!",
+  "title": "I Accidentally Hired A Supreme Court Lawyer 🧠"
  }
 }

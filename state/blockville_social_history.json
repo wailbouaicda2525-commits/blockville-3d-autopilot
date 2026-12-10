@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 11,
+    "short_ep_index": 12,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -63,7 +63,8 @@
     "s2ep07_time_freeze",
     "s2ep08_oxygen_tier",
     "s2ep09_hologram_food",
-    "s2ep10_drone_curfew"
+    "s2ep10_drone_curfew",
+    "s2ep11_skill_download"
   ],
   "episodes": [
     {
@@ -2598,6 +2599,85 @@
       },
       "created_at_utc": "2026-12-09T17:41:06.765872+00:00",
       "completed_at_utc": "2026-12-09T17:42:05.657026+00:00"
+    },
+    {
+      "content_key": "2026-12-10:stream-20261210T0005:s2ep11_skill_download",
+      "date": "2026-12-10",
+      "social_slot": "stream-20261210T0005",
+      "season_num": 2,
+      "ep_num": 11,
+      "episode_id": "s2ep11_skill_download",
+      "title": "S2 EP11: I Accidentally Hired A Supreme Court Lawyer 🧠",
+      "miniature_sha256": "ea8f07158cef70f749f93ce8a0e7142107d7b44bf1328f3586a94757ec55a34e",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000007e00ffcffffffff3ffffff3ffff1fffffffff9f010f000000000000",
+        "luminance_hash": "000000008fa98ff9fffffffe8ff9eff1efff8fffffffe08f8c8f03c000000000",
+        "difference_hash": "7d6be6ccc696e4cc26cf8913a5fca4fca2c1c2c7e6f366c3a6e4e266fec7f977",
+        "colour_grid": "0d1f360d1f360d233a0e223b10203c131f3d171d3f191c40124c3f11423917655418635c2258602d526757347c6e24841d634c205749369d7a479f916b84966e78947844949527a46f6c8d9c66a6a884acb683adc577adc578a6bf68a7ae45ab47706d69647a8e8193b27ba2bc6ca8b86da9af57a78b4398278b5b26795237a87579a4969488a06a6c8f593f6969637e3282602e775d2eaa737ca387798cad4179ab687fb7a288bc2679542672522ca57a539d915e979740898d649f948e95a635ac722a8c5e29805b2d7c5e318061306e59479374768c912064481f513f3f5f5d6d4d7d70487e513a62675d74765d7f223b381f3032343b455335585436594031494744534b475724283123273023252d24222a24232a25242c262932262a32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep11_skill_download",
+        "layout": "diagonal_cards",
+        "motif": "split_light",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          46,
+          255,
+          145
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          234
+        ],
+        "tint_rgb": [
+          11,
+          41,
+          32
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": 0.04,
+        "recipe": "diagonal_cards:split_light:left_rail:h148:z129:x20:y24",
+        "id": "a9e75111d3c8ed52"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep03_teleport_glitch",
+          "score": 0.805738,
+          "layout_similarity": 0.824219,
+          "luminance_similarity": 0.75,
+          "difference_similarity": 0.644531,
+          "colour_similarity": 0.888453,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "NKyuzgXQF5s",
+          "url": "https://www.youtube.com/shorts/NKyuzgXQF5s",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-10T00:11:26.587355+00:00",
+      "completed_at_utc": "2026-12-10T00:12:15.983195+00:00"
     }
   ],
   "custom_seasons": {},
