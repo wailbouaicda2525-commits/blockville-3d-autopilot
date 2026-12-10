@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 4,
+    "short_ep_index": 5,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -49,7 +49,8 @@
     "ep28_season1_finale",
     "s2ep01_ai_takeover",
     "s2ep02_emotion_wifi",
-    "s2ep03_teleport_glitch"
+    "s2ep03_teleport_glitch",
+    "s2ep04_robot_school"
   ],
   "episodes": [
     {
@@ -3163,6 +3164,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7717460503831858471",
       "published_at_utc": "2026-12-10T00:10:19.681854+00:00",
       "planned_gap_hours": 6.358
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 4,
+      "episode_id": "s2ep04_robot_school",
+      "title": "S2 EP04: AI Teacher Grades My Debt, Not Homework! 😱 2099",
+      "season_episode_label": "S2 · EP 04",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:center:none:y48:h263:s71:z104:x18:y14:i70:t110:g71:n00",
+      "miniature_sha256": "90288820b820c58180b4432aa39ea2e4bd5be7bacf78db224a32bd3cc06a3ce4",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000000080007ffc3ffe1ff03ffc7ffcfe00fc13ffffffffffff7ffe",
+        "luminance_hash": "0000000000000000fe233ff43ffc03c03ffc7ffcfc21fc3fffffffff7ffe7ffe",
+        "difference_hash": "679940fdd9f5c39de71c1aa61aa7096519772e17e69cfe990cff01ff00ff00ff",
+        "colour_grid": "0c07230c0623110c2916112f16112f100b280c06230c07230e08290b0528100a2d1b153a1c153a0f092d0b05280e08292c213e281d3a2a1e3b2b1e3b2b1d3a2b1f3b291e3a2a1f3b4d3d53503e4f513e505035484d304344394e3c395140394f3632546f62766d5d71806f827d6c7e716a826866813b37551f204a4d415853435982728b7f6e8951455d47405a3029452a2a55665b756f5e78816c8986708e695b7552516b26294a4f44756658846a5b865c436c5f456c584a6d3933513730575a488454437f52417c402e643d29604a3670432f654b3b7058497e5c4d845f508861518961518a6050895b4b8357497d4f4273594a8064558d6b5b966b5b9664558d594b804f427347396b55477b65558e705f9b705f9b65558e55477b483a6b"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep04_robot_school",
+        "season_num": 2,
+        "ep_num": 4,
+        "label": "S2 · EP 04",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "center",
+        "accent_line": "none",
+        "anchor_y": 0.4839,
+        "hue": 263,
+        "accent_rgb": [
+          143,
+          74,
+          255
+        ],
+        "glow_rgb": [
+          132,
+          36,
+          212
+        ],
+        "tint_rgb": [
+          14,
+          7,
+          37
+        ],
+        "hero_zoom": 1.0361,
+        "hero_x_bias": -0.015,
+        "hero_y_bias": -0.065,
+        "frame_inset": 70,
+        "type_scale": 1.0955,
+        "grade_strength": 0.7121,
+        "tilt": -4.87,
+        "decoration": [
+          "double_frame",
+          "streak",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:ghost:center:none:y48:h263:s71:z104:x18:y14:i70:t110:g71:n00",
+        "id": "6caec41243fb3fe4"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep23_shrinkflation",
+          "score": 0.795976,
+          "layout_similarity": 0.808594,
+          "luminance_similarity": 0.765625,
+          "difference_similarity": 0.65625,
+          "colour_similarity": 0.860349,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.796,
+        "closest_prior_episode": "ep23_shrinkflation",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 75.2,
+      "video_path": "build/tiktok_4h/S02E04_s2ep04_robot_school_20261210_130309/S02E04_s2ep04_robot_school_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E04_s2ep04_robot_school_20261210_130309/S02E04_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e04_s2ep04_robot_school.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1aa3ab3a49efafa176ce2d",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7717661019736214823",
+      "published_at_utc": "2026-12-10T13:08:24.210050+00:00",
+      "planned_gap_hours": 12.869
     }
   ],
   "custom_seasons": {},
