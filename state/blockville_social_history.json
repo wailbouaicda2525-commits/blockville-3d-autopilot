@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 15,
+    "short_ep_index": 16,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -67,7 +67,8 @@
     "s2ep11_skill_download",
     "s2ep12_cyber_jail",
     "s2ep13_auto_walk",
-    "s2ep14_cloud_bank"
+    "s2ep14_cloud_bank",
+    "s2ep15_ai_judge"
   ],
   "episodes": [
     {
@@ -2920,6 +2921,85 @@
       "last_error": "YouTube miniature is not set on 4jxQtNyS28Q",
       "updated_at_utc": "2026-12-11T01:07:07.558622+00:00",
       "completed_at_utc": "2026-12-11T01:22:18.111503+00:00"
+    },
+    {
+      "content_key": "2026-12-11:stream-20261211T1305:s2ep15_ai_judge",
+      "date": "2026-12-11",
+      "social_slot": "stream-20261211T1305",
+      "season_num": 2,
+      "ep_num": 15,
+      "episode_id": "s2ep15_ai_judge",
+      "title": "S2 EP15: AI Judge Reads Your Browser History 😱",
+      "miniature_sha256": "88c99a757df3bb96144165296faae25c9687c84d621f8ae3dd3b5c49bdc064ce",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00f00000000000001fffffffcfff07f80ff80ffc3ffe000003c003c000000000",
+        "luminance_hash": "01fc0000000000002001ffffcffd87f807f807fdbbfd800183c107e000000000",
+        "difference_hash": "40fbc696c6948e66b79ac58cc27ed26ce26c907e9976a6ccd0f4f270f3cdf3bf",
+        "colour_grid": "50180a442318264244274d4929514a28514b32493d4d2511511b1e3a221f3f34403d33423b33413d364331343639281c4c26273531243e392e3a372f3a372f3a39303534262c311c4e40303451303e5d373d58373953343e5d393f5a363e603577562a31512b70915d87a77095a97180a56c698f5257844173371d28241428665b4ea48b84b8aa28929021514225331a511d1a331e0f37674575ab5b78b3a0188d8b224a43362c16512022524a47465a5c5e7e79728a88587d835a6366583c36612034542a3d582c4261344a61364c5a3449512d3e55282f6715304b11264e2b34525b4d525c4e432e38471227501f28480e1c3f0b173c1f2536433e3a433d2f2630420f1d4b111a21080f1f080f201018231a23221821231a23250e16270810"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep15_ai_judge",
+        "layout": "impact_bottom",
+        "motif": "target_rings",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          255,
+          46,
+          120
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          97
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          15
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": 0.04,
+        "recipe": "impact_bottom:target_rings:top_window:h338:z129:x14:y24",
+        "id": "0b94f66646119e02"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep18_vip_ropes",
+          "score": 0.766356,
+          "layout_similarity": 0.796875,
+          "luminance_similarity": 0.710938,
+          "difference_similarity": 0.574219,
+          "colour_similarity": 0.832952,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "9G_Sl3FTJI4",
+          "url": "https://www.youtube.com/shorts/9G_Sl3FTJI4",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-11T13:11:34.853158+00:00",
+      "completed_at_utc": "2026-12-11T13:12:26.648855+00:00"
     }
   ],
   "custom_seasons": {},

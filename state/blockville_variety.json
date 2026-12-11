@@ -251,20 +251,25 @@
    "template_name": "Rapid Fire",
    "voice": "vp02_warm_us",
    "voice_name": "Warm US"
+  },
+  "S2EP15": {
+   "episode_key": "S2EP15",
+   "template": "mt14_lab",
+   "template_name": "Lab Chaos",
+   "voice": "vp01_bright_us",
+   "voice_name": "Bright US"
   }
  },
- "last_template": "mt09_rapid",
- "last_voice": "vp02_warm_us",
+ "last_template": "mt14_lab",
+ "last_voice": "vp01_bright_us",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
-  "mt08_wide",
-  "mt14_lab"
+  "mt08_wide"
  ],
  "voice_bag": [
   "vp10_us_rapid",
   "vp14_us_mixed_a",
-  "vp18_us_anchor",
-  "vp01_bright_us"
+  "vp18_us_anchor"
  ]
 }

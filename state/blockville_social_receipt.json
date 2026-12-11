@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-11:stream-20261211T0005:s2ep14_cloud_bank",
-  "episode_id": "s2ep14_cloud_bank",
+  "content_key": "2026-12-11:stream-20261211T1305:s2ep15_ai_judge",
+  "episode_id": "s2ep15_ai_judge",
   "season": 2,
-  "episode": 14,
+  "episode": 15,
   "date": "2026-12-11",
-  "slot": "stream-20261211T0005",
+  "slot": "stream-20261211T1305",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "4jxQtNyS28Q",
-      "url": "https://www.youtube.com/shorts/4jxQtNyS28Q",
-      "playlist_id": "",
+      "video_id": "9G_Sl3FTJI4",
+      "url": "https://www.youtube.com/shorts/9G_Sl3FTJI4",
+      "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "ac90287468b495f8fe4fc5724faaf2c9129b238a9ec03b3e8926205c3959f18d",
+  "miniature_sha256": "88c99a757df3bb96144165296faae25c9687c84d621f8ae3dd3b5c49bdc064ce",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "0000000007fe0fff0fff0fff0ffe0ffc3ff00fe30fff3fff1fff03c300000000",
-    "luminance_hash": "0000000006fc0fff0fff0f3f0ffc0ffcefc11e0900c73fff0fff07c700000000",
-    "difference_hash": "4bebc693c653c667a597e59fa59fa676366c92cca668086f8461e2710d71ed61",
-    "colour_grid": "0d123a0a27470850660754690754680b5266104f63152e4d0d1e3b0c1f361e5c7722637a24637831607458576663344e11243d1b1d2d687370877e649484628c7f63b0785bae4d51253140392a31867b70ad89649f7653ad8a62bc8e5ebf76511d3544242f357a8476b49763a37f55b49661ac925c785e382a495f2f3c4b4779816692819aa3886d8c7c5b6d5f30271e3956614a545a386b72457263647c7834626b2351542a6248243b4d4241494757613e575c505f62385c642a535e3d6e81523d4f9b424c915d68876971977476786e75766d74886f753435475c343e79535e965961a05c64874853894e588d61691f2b382127323b34425b313f643a462c1a2b282a38484a531c212b1d212c151825080a1810121f080a19151824252932"
+    "layout_hash": "00f00000000000001fffffffcfff07f80ff80ffc3ffe000003c003c000000000",
+    "luminance_hash": "01fc0000000000002001ffffcffd87f807f807fdbbfd800183c107e000000000",
+    "difference_hash": "40fbc696c6948e66b79ac58cc27ed26ce26c907e9976a6ccd0f4f270f3cdf3bf",
+    "colour_grid": "50180a442318264244274d4929514a28514b32493d4d2511511b1e3a221f3f34403d33423b33413d364331343639281c4c26273531243e392e3a372f3a372f3a39303534262c311c4e40303451303e5d373d58373953343e5d393f5a363e603577562a31512b70915d87a77095a97180a56c698f5257844173371d28241428665b4ea48b84b8aa28929021514225331a511d1a331e0f37674575ab5b78b3a0188d8b224a43362c16512022524a47465a5c5e7e79728a88587d835a6366583c36612034542a3d582c4261344a61364c5a3449512d3e55282f6715304b11264e2b34525b4d525c4e432e38471227501f28480e1c3f0b173c1f2536433e3a433d2f2630420f1d4b111a21080f1f080f201018231a23221821231a23250e16270810"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep14_cloud_bank",
-    "layout": "asymmetric_stack",
-    "motif": "comic_arrows",
-    "composition_phase": 1,
-    "phase_treatment": "left_rail",
+    "episode_id": "s2ep15_ai_judge",
+    "layout": "impact_bottom",
+    "motif": "target_rings",
+    "composition_phase": 2,
+    "phase_treatment": "top_window",
     "primary_rgb": [
+      255,
       46,
-      181,
-      255
+      120
     ],
     "secondary_rgb": [
-      245,
       54,
-      67
+      245,
+      97
     ],
     "tint_rgb": [
+      41,
       11,
-      23,
-      41
+      15
     ],
-    "hero_zoom": 1.2,
-    "hero_x_shift": -0.16,
-    "hero_y_shift": -0.1,
-    "recipe": "asymmetric_stack:comic_arrows:left_rail:h201:z120:x04:y10",
-    "id": "55b1eacdc2e0d606"
+    "hero_zoom": 1.29,
+    "hero_x_shift": -0.06,
+    "hero_y_shift": 0.04,
+    "recipe": "impact_bottom:target_rings:top_window:h338:z129:x14:y24",
+    "id": "0b94f66646119e02"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep08_time_bank",
-      "score": 0.827112,
-      "layout_similarity": 0.851562,
-      "luminance_similarity": 0.785156,
-      "difference_similarity": 0.644531,
-      "colour_similarity": 0.892593,
+      "episode_id": "ep18_vip_ropes",
+      "score": 0.766356,
+      "layout_similarity": 0.796875,
+      "luminance_similarity": 0.710938,
+      "difference_similarity": 0.574219,
+      "colour_similarity": 0.832952,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E14_s2ep14_cloud_bank_20261211_000641/S02E14_s2ep14_cloud_bank_social.mp4",
+        "video": "build/youtube_4h/S02E15_s2ep15_ai_judge_20261211_130628/S02E15_s2ep15_ai_judge_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
         "duration_seconds": 88.79,
-        "size_bytes": 34865387,
+        "size_bytes": 33409585,
         "checks": {
           "width": {
             "value": 1080,
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E14_s2ep14_cloud_bank_20261211_000641/S02E14_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E15_s2ep15_ai_judge_20261211_130628/S02E15_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 146693,
+        "thumbnail_size_bytes": 143347,
         "problems": [],
         "ok": true
       },
@@ -135,5 +135,5 @@
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
   "renderer_duration_seconds": 88.0,
-  "completed_at_utc": "2026-12-11T01:22:18.111503+00:00"
+  "completed_at_utc": "2026-12-11T13:12:26.648855+00:00"
 }
