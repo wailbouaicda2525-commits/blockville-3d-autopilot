@@ -1,43 +1,35 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-10T06:31:21Z",
+  "updated_utc": "2026-12-11T06:31:15Z",
   "outliers": [
     {
       "channel": "Nutshell Animations",
       "video_id": "sNcRBg6qbM0",
       "title": "I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 6410133,
-      "median": 1294650,
-      "multiplier": 4.95
+      "views": 6634089,
+      "median": 1512861,
+      "multiplier": 4.39
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "mqeDfQ9U4S0",
       "title": "Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 5700938,
-      "median": 1294650,
-      "multiplier": 4.4
-    },
-    {
-      "channel": "Nutshell Animations",
-      "video_id": "0csQw8F1ty4",
-      "title": "Dora Be Like 😅 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 3400080,
-      "median": 1294650,
-      "multiplier": 2.63
+      "views": 6105510,
+      "median": 1512861,
+      "multiplier": 4.04
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "q3N8Z8Bo_dw",
       "title": "Stand Up 😜 (Animation Meme) Anim: @LazieLamb  #shorts",
-      "views": 3000859,
-      "median": 1294650,
-      "multiplier": 2.32
+      "views": 3337709,
+      "median": 1512861,
+      "multiplier": 2.21
     }
   ],
   "top_outlier_patterns": [
-    "(4.95x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
-    "(4.4x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-    "(2.63x) Dora Be Like 😅 (Animation Meme) Anim: RedFlowerCrown #shorts"
+    "(4.39x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
+    "(4.04x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
+    "(2.21x) Stand Up 😜 (Animation Meme) Anim: @LazieLamb  #shorts"
   ]
 }
