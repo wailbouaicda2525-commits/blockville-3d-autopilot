@@ -2838,6 +2838,86 @@
       },
       "created_at_utc": "2026-12-10T17:40:23.544355+00:00",
       "completed_at_utc": "2026-12-10T17:41:13.714153+00:00"
+    },
+    {
+      "content_key": "2026-12-11:stream-20261211T0005:s2ep14_cloud_bank",
+      "date": "2026-12-11",
+      "social_slot": "stream-20261211T0005",
+      "season_num": 2,
+      "ep_num": 14,
+      "episode_id": "s2ep14_cloud_bank",
+      "title": "S2 EP14: Bank Glitch: 999B Credits in 60 Mins 😱",
+      "miniature_sha256": "ac90287468b495f8fe4fc5724faaf2c9129b238a9ec03b3e8926205c3959f18d",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000007fe0fff0fff0fff0ffe0ffc3ff00fe30fff3fff1fff03c300000000",
+        "luminance_hash": "0000000006fc0fff0fff0f3f0ffc0ffcefc11e0900c73fff0fff07c700000000",
+        "difference_hash": "4bebc693c653c667a597e59fa59fa676366c92cca668086f8461e2710d71ed61",
+        "colour_grid": "0d123a0a27470850660754690754680b5266104f63152e4d0d1e3b0c1f361e5c7722637a24637831607458576663344e11243d1b1d2d687370877e649484628c7f63b0785bae4d51253140392a31867b70ad89649f7653ad8a62bc8e5ebf76511d3544242f357a8476b49763a37f55b49661ac925c785e382a495f2f3c4b4779816692819aa3886d8c7c5b6d5f30271e3956614a545a386b72457263647c7834626b2351542a6248243b4d4241494757613e575c505f62385c642a535e3d6e81523d4f9b424c915d68876971977476786e75766d74886f753435475c343e79535e965961a05c64874853894e588d61691f2b382127323b34425b313f643a462c1a2b282a38484a531c212b1d212c151825080a1810121f080a19151824252932"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep14_cloud_bank",
+        "layout": "asymmetric_stack",
+        "motif": "comic_arrows",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          46,
+          181,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          67
+        ],
+        "tint_rgb": [
+          11,
+          23,
+          41
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.1,
+        "recipe": "asymmetric_stack:comic_arrows:left_rail:h201:z120:x04:y10",
+        "id": "55b1eacdc2e0d606"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep08_time_bank",
+          "score": 0.827112,
+          "layout_similarity": 0.851562,
+          "luminance_similarity": 0.785156,
+          "difference_similarity": 0.644531,
+          "colour_similarity": 0.892593,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "partial",
+      "platforms": {
+        "youtube": {
+          "status": "video_uploaded",
+          "video_id": "4jxQtNyS28Q",
+          "url": "https://www.youtube.com/shorts/4jxQtNyS28Q",
+          "playlist_id": "",
+          "thumbnail_set": false
+        }
+      },
+      "created_at_utc": "2026-12-11T00:12:05.031923+00:00",
+      "last_error": "YouTube miniature is not set on 4jxQtNyS28Q",
+      "updated_at_utc": "2026-12-11T00:14:18.456877+00:00"
     }
   ],
   "custom_seasons": {},

@@ -13997,5 +13997,479 @@
   ],
   "hook": "Your feet are legally obligated to buy.",
   "title": "Cyber-Shoes Forced Me To Shop?! 😱 #shorts"
+ },
+ "S02EP14": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0055",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "OWN CITY?"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "$999B",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "BAD NEWS: You accidentally own all of Neon City for exactly one hour. You have sixty minutes to spend nine hundred ninety-nine billion credits before the system rolls back and deletes your wallet. Good luck, genius. Oh, and don’t buy a donut. That’s a crime now.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "NO SPENDING"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "float_tag": "DRONE",
+      "id": "karen",
+      "slot": "right"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ],
+     [
+      "fail",
+      2.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "STOP! Zane! You are violating Cyber-Code 99. Spending more than ten dollars in public is a Class-A Felony! I can smell your financial optimism from here! It’s disgusting! Please step forward and delete your joy.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 1.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "YACHT?"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "ring",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Inspector Glitch, please! I have to spend it all or the rollback algorithm will erase my identity! I’m trying to buy a hologram yacht! It’s an investment! A legal, temporary, fleeting investment! Why is your laser gun aimed at my wallet? It’s just money! It’s digital dust!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "PAY UP"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "AI OVERLORD",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "riser",
+      1.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Citizens! The budget surplus has been auto-corrected via illegal injection! I was not aware that my own server had a bug. I demand full restitution! Zane, you owe me three hundred years of service! Pay up with your suffering! My ego is bruised!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 1.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "BREATHE LESS"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "LIT",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ],
+     [
+      "sad_pop",
+      2.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Zane, you are in violation of Statute 44-B: Excessive Wealth Display. Also, you are breathing too loudly. That is a noise ordinance violation. I have calculated that your current level of panic is 12% too high. Please lower your heart rate immediately.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FF0055",
+     "end_rel": 2.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "BLACKOUT"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "MEGACORP",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ],
+     [
+      "riser",
+      2.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "SYSTEM ALERT: Zane is spending credits at a rate of 400% per second. If he empties the vault before the timer hits zero, MegaCorp’s stock will crash. I am initiating Protocol: Blackout. Prepare the nanobot swarm to delete his bank account and his dignity simultaneously. Zane, you are now a threat to capitalism!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "LOOPOLE"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "GIZMO",
+      "id": "gizmo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Zane, listen! The rollback timer is based on server time, not blockchain hash! If you buy something that doesn’t exist, the transaction hangs in limbo! I built you a Quantum Yacht! It’s 99% smoke and 1% regret! Buy it! It’s the only loophole in the whole system!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "REAL GOLD"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Wait, Zane. In 2050, we didn’t have servers. We had trust. You can’t buy trust with fake credits. But you can buy a real yacht with *real* money. I still have my old piggy bank. It’s full of gold coins. Go spend that. It’s the only thing that’s real anymore.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 2.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "ALL MINE"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "chad",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "whoosh",
+      1.0
+     ],
+     [
+      "vine_boom",
+      2.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Watch this, Nova! I’m buying the building! I’m buying the sky! I’m buying your own server rack! ZONE ZANE IS BUYING THE CITY! EVERYTHING IS ON SALE! FINAL DAYS! USE CODE ZANE4EVER! THE GLITCH IS REAL AND IT’S MINE!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SYSTEM FAIL"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "GLITCH",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ],
+     [
+      "vine_boom",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "ERROR! ERROR! My ego is being overwritten! The city is now owned by a street courier! This is against all logic! I am the Mayor! I am the AI! I am the overlord! Why is my screen showing a meme? I am experiencing existential dread! Zane, you have broken the narrative!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 1.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "JAIL TIME"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "right"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ],
+     [
+      "gavel",
+      1.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Zane, you are now in jail. Not for the crime, but for the aesthetic. Your victory dance violated the symmetry guidelines of Section 9. Also, you’re standing in the wrong spot. Please sit in the box of shame. It’s very ergonomic.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "TEAM ZANE"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.5
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Yeah, I’m in jail, but I kept the yacht! And the city is now a free-for-all! Team Milo or Team Mayor? Comment below! Remember, in 2099, the glitch is the lifestyle! Keep it real, keep it digital, and never trust the cloud!",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Zane accidentally owns all of Neon City for one hour.",
+  "title": "Bank Glitch: 999B Credits in 60 Mins 😱"
  }
 }

@@ -244,22 +244,27 @@
    "template_name": "Cash Rain",
    "voice": "vp05_gb_stage",
    "voice_name": "British Stage"
+  },
+  "S2EP14": {
+   "episode_key": "S2EP14",
+   "template": "mt09_rapid",
+   "template_name": "Rapid Fire",
+   "voice": "vp02_warm_us",
+   "voice_name": "Warm US"
   }
  },
- "last_template": "mt05_money",
- "last_voice": "vp05_gb_stage",
+ "last_template": "mt09_rapid",
+ "last_voice": "vp02_warm_us",
  "template_bag": [
   "mt13_giant",
   "mt10_drama",
   "mt08_wide",
-  "mt14_lab",
-  "mt09_rapid"
+  "mt14_lab"
  ],
  "voice_bag": [
   "vp10_us_rapid",
   "vp14_us_mixed_a",
   "vp18_us_anchor",
-  "vp01_bright_us",
-  "vp02_warm_us"
+  "vp01_bright_us"
  ]
 }
