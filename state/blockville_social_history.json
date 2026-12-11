@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 16,
+    "short_ep_index": 17,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -68,7 +68,8 @@
     "s2ep12_cyber_jail",
     "s2ep13_auto_walk",
     "s2ep14_cloud_bank",
-    "s2ep15_ai_judge"
+    "s2ep15_ai_judge",
+    "s2ep16_battery_city"
   ],
   "episodes": [
     {
@@ -3000,6 +3001,85 @@
       },
       "created_at_utc": "2026-12-11T13:11:34.853158+00:00",
       "completed_at_utc": "2026-12-11T13:12:26.648855+00:00"
+    },
+    {
+      "content_key": "2026-12-11:stream-20261211T1735:s2ep16_battery_city",
+      "date": "2026-12-11",
+      "social_slot": "stream-20261211T1735",
+      "season_num": 2,
+      "ep_num": 16,
+      "episode_id": "s2ep16_battery_city",
+      "title": "S2 EP16: AA Batteries Make Millionaires When Neon City Goes Dark",
+      "miniature_sha256": "ed035063da0dee0482144fe5226d5437a32a59cafbe76aea524e2cae38ac5495",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000000000007ffc7fffffffffffffffffffffffffe00000000",
+        "luminance_hash": "00000000000037fc0000040007fec3dffffffffffd7fffffffffffff00000000",
+        "difference_hash": "b5eb5a955a94925e966e8636c37bd8e7e08f3489868dee8ff35e7697696ffffe",
+        "colour_grid": "111c33121c34131d35172236152035131d34121c34121c331928361c223b1c213a1c223b1d223b1d223b1d223b1a2736133828414c513c444c434c53485058474f563840480e2421183430284d332a5634284f352a543629513322432d161f302038631c4650445d45585e605761614b624b2b5d3d264257347da41550ae3e517b7191926a7f9b69727c6baa7d60a77b61999e5a7eb15a7eab4da8814191998396ad89b39d82ae988da1a28f9ca680919f4b8169537d7783a09b7db9887eb7886087715c896b54876041764345754a599165529d5952975a467b4e427b4a3b7c413c7a393d793a3c7d42397642366f42375f4136633f32663a31653931643832653a34623e325e3d222830222830222830222830222830222830222830222830"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep16_battery_city",
+        "layout": "headline_top",
+        "motif": "signal_bars",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          59,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          152,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          11,
+          41,
+          17
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": 0.12,
+        "recipe": "headline_top:signal_bars:top_window:h116:z100:x20:y32",
+        "id": "20bcec7972380bd5"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep06_dream_ads",
+          "score": 0.864803,
+          "layout_similarity": 0.902344,
+          "luminance_similarity": 0.839844,
+          "difference_similarity": 0.636719,
+          "colour_similarity": 0.903704,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "JWBpKz9xGzI",
+          "url": "https://www.youtube.com/shorts/JWBpKz9xGzI",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-11T17:40:11.306135+00:00",
+      "completed_at_utc": "2026-12-11T17:41:09.276983+00:00"
     }
   ],
   "custom_seasons": {},

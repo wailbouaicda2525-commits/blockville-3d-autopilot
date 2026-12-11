@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-11:stream-20261211T1305:s2ep15_ai_judge",
-  "episode_id": "s2ep15_ai_judge",
+  "content_key": "2026-12-11:stream-20261211T1735:s2ep16_battery_city",
+  "episode_id": "s2ep16_battery_city",
   "season": 2,
-  "episode": 15,
+  "episode": 16,
   "date": "2026-12-11",
-  "slot": "stream-20261211T1305",
+  "slot": "stream-20261211T1735",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "9G_Sl3FTJI4",
-      "url": "https://www.youtube.com/shorts/9G_Sl3FTJI4",
+      "video_id": "JWBpKz9xGzI",
+      "url": "https://www.youtube.com/shorts/JWBpKz9xGzI",
       "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "88c99a757df3bb96144165296faae25c9687c84d621f8ae3dd3b5c49bdc064ce",
+  "miniature_sha256": "ed035063da0dee0482144fe5226d5437a32a59cafbe76aea524e2cae38ac5495",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "00f00000000000001fffffffcfff07f80ff80ffc3ffe000003c003c000000000",
-    "luminance_hash": "01fc0000000000002001ffffcffd87f807f807fdbbfd800183c107e000000000",
-    "difference_hash": "40fbc696c6948e66b79ac58cc27ed26ce26c907e9976a6ccd0f4f270f3cdf3bf",
-    "colour_grid": "50180a442318264244274d4929514a28514b32493d4d2511511b1e3a221f3f34403d33423b33413d364331343639281c4c26273531243e392e3a372f3a372f3a39303534262c311c4e40303451303e5d373d58373953343e5d393f5a363e603577562a31512b70915d87a77095a97180a56c698f5257844173371d28241428665b4ea48b84b8aa28929021514225331a511d1a331e0f37674575ab5b78b3a0188d8b224a43362c16512022524a47465a5c5e7e79728a88587d835a6366583c36612034542a3d582c4261344a61364c5a3449512d3e55282f6715304b11264e2b34525b4d525c4e432e38471227501f28480e1c3f0b173c1f2536433e3a433d2f2630420f1d4b111a21080f1f080f201018231a23221821231a23250e16270810"
+    "layout_hash": "00000000000000000000000007ffc7fffffffffffffffffffffffffe00000000",
+    "luminance_hash": "00000000000037fc0000040007fec3dffffffffffd7fffffffffffff00000000",
+    "difference_hash": "b5eb5a955a94925e966e8636c37bd8e7e08f3489868dee8ff35e7697696ffffe",
+    "colour_grid": "111c33121c34131d35172236152035131d34121c34121c331928361c223b1c213a1c223b1d223b1d223b1d223b1a2736133828414c513c444c434c53485058474f563840480e2421183430284d332a5634284f352a543629513322432d161f302038631c4650445d45585e605761614b624b2b5d3d264257347da41550ae3e517b7191926a7f9b69727c6baa7d60a77b61999e5a7eb15a7eab4da8814191998396ad89b39d82ae988da1a28f9ca680919f4b8169537d7783a09b7db9887eb7886087715c896b54876041764345754a599165529d5952975a467b4e427b4a3b7c413c7a393d793a3c7d42397642366f42375f4136633f32663a31653931643832653a34623e325e3d222830222830222830222830222830222830222830222830"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep15_ai_judge",
-    "layout": "impact_bottom",
-    "motif": "target_rings",
+    "episode_id": "s2ep16_battery_city",
+    "layout": "headline_top",
+    "motif": "signal_bars",
     "composition_phase": 2,
     "phase_treatment": "top_window",
     "primary_rgb": [
+      59,
       255,
-      46,
-      120
+      46
     ],
     "secondary_rgb": [
+      152,
       54,
-      245,
-      97
+      245
     ],
     "tint_rgb": [
-      41,
       11,
-      15
+      41,
+      17
     ],
-    "hero_zoom": 1.29,
-    "hero_x_shift": -0.06,
-    "hero_y_shift": 0.04,
-    "recipe": "impact_bottom:target_rings:top_window:h338:z129:x14:y24",
-    "id": "0b94f66646119e02"
+    "hero_zoom": 1.0,
+    "hero_x_shift": 0.0,
+    "hero_y_shift": 0.12,
+    "recipe": "headline_top:signal_bars:top_window:h116:z100:x20:y32",
+    "id": "20bcec7972380bd5"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep18_vip_ropes",
-      "score": 0.766356,
-      "layout_similarity": 0.796875,
-      "luminance_similarity": 0.710938,
-      "difference_similarity": 0.574219,
-      "colour_similarity": 0.832952,
+      "episode_id": "s2ep06_dream_ads",
+      "score": 0.864803,
+      "layout_similarity": 0.902344,
+      "luminance_similarity": 0.839844,
+      "difference_similarity": 0.636719,
+      "colour_similarity": 0.903704,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E15_s2ep15_ai_judge_20261211_130628/S02E15_s2ep15_ai_judge_social.mp4",
+        "video": "build/youtube_4h/S02E16_s2ep16_battery_city_20261211_173659/S02E16_s2ep16_battery_city_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 88.79,
-        "size_bytes": 33409585,
+        "duration_seconds": 74.8,
+        "size_bytes": 36123123,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 88.79,
+            "value": 74.8,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E15_s2ep15_ai_judge_20261211_130628/S02E15_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E16_s2ep16_battery_city_20261211_173659/S02E16_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 143347,
+        "thumbnail_size_bytes": 189174,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2131,
-  "duration_seconds": 88.792,
+  "frames": 1795,
+  "duration_seconds": 74.797,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 88.0,
-  "completed_at_utc": "2026-12-11T13:12:26.648855+00:00"
+  "renderer_duration_seconds": 74.0,
+  "completed_at_utc": "2026-12-11T17:41:09.276983+00:00"
 }
