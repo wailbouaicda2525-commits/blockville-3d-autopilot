@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 14,
+    "short_ep_index": 15,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -66,7 +66,8 @@
     "s2ep10_drone_curfew",
     "s2ep11_skill_download",
     "s2ep12_cyber_jail",
-    "s2ep13_auto_walk"
+    "s2ep13_auto_walk",
+    "s2ep14_cloud_bank"
   ],
   "episodes": [
     {
@@ -2905,19 +2906,20 @@
       "miniature_unique": true,
       "miniature_visual_unique": true,
       "same_episode_crossposted": true,
-      "status": "partial",
+      "status": "sent",
       "platforms": {
         "youtube": {
-          "status": "video_uploaded",
+          "status": "sent",
           "video_id": "4jxQtNyS28Q",
           "url": "https://www.youtube.com/shorts/4jxQtNyS28Q",
           "playlist_id": "",
-          "thumbnail_set": false
+          "thumbnail_set": true
         }
       },
       "created_at_utc": "2026-12-11T00:12:05.031923+00:00",
       "last_error": "YouTube miniature is not set on 4jxQtNyS28Q",
-      "updated_at_utc": "2026-12-11T01:07:07.558622+00:00"
+      "updated_at_utc": "2026-12-11T01:07:07.558622+00:00",
+      "completed_at_utc": "2026-12-11T01:22:18.111503+00:00"
     }
   ],
   "custom_seasons": {},

@@ -6,14 +6,14 @@
   "episode": 14,
   "date": "2026-12-11",
   "slot": "stream-20261211T0005",
-  "status": "partial",
+  "status": "sent",
   "platforms": {
     "youtube": {
-      "status": "video_uploaded",
+      "status": "sent",
       "video_id": "4jxQtNyS28Q",
       "url": "https://www.youtube.com/shorts/4jxQtNyS28Q",
       "playlist_id": "",
-      "thumbnail_set": false
+      "thumbnail_set": true
     }
   },
   "miniature_sha256": "ac90287468b495f8fe4fc5724faaf2c9129b238a9ec03b3e8926205c3959f18d",
@@ -135,5 +135,5 @@
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
   "renderer_duration_seconds": 88.0,
-  "last_error": "YouTube miniature is not set on 4jxQtNyS28Q"
+  "completed_at_utc": "2026-12-11T01:22:18.111503+00:00"
 }
