@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 7,
+    "short_ep_index": 8,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -52,7 +52,8 @@
     "s2ep03_teleport_glitch",
     "s2ep04_robot_school",
     "s2ep05_clone_tax",
-    "s2ep06_dream_ads"
+    "s2ep06_dream_ads",
+    "s2ep07_time_freeze"
   ],
   "episodes": [
     {
@@ -3475,6 +3476,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7717831390829497633",
       "published_at_utc": "2026-12-11T00:09:35.567896+00:00",
       "planned_gap_hours": 6.37
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 7,
+      "episode_id": "s2ep07_time_freeze",
+      "title": "S2 EP07: Frozen Mid-Air? The 2099 Watch Trap",
+      "season_episode_label": "S2 · EP 07",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:left:last:y62:h287:s77:z109:x31:y33:i31:t109:g48:n00",
+      "miniature_sha256": "af31d5ae84c50ba0d69f815b91a0d0b2c73fb9320ef81b3390c2a02a7e069537",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000000003c007e00ff01ff8fffffffffffffffffc1f000800000000",
+        "luminance_hash": "000000000000000007e007e00fe007f8ff87fffffffffffffc1f003800000000",
+        "difference_hash": "4fa1cde3ff7ee3fcf338c2b8c33cb32c13c054d854da36caf6cebdce81fec0fd",
+        "colour_grid": "29173d2f1f40302242261a3d16093217083228163d2e1a40200d411c093d1b093d19083d18073c1b083e250f45250e43200f481b07401b0c451b134b1b134b1b0f471a07401e09411f124b1b084227275b334a7b364c7b2c33651a09431d0a431f144c26114561405e75557077556e583a5e1f0c431c0a422d27573524505c3f587e5770754f6a6d49633d274d1f1443706d8b9684a19d88a48875905c557b4347663c4560424c648f749da486ae9e81a9977ca5927ba57a68965b4b7e67527d77448b813f977c3f91793192742d8d84369c893ca07046824c365e4b355d49345b3b234a351d434a305a553b66513b623929483a2b4a3d2d4c402e4c402e4c402f4e3c2c4b3a29492e1e3c2e213c342641372a45372a453427422e213c2e1e3c"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep07_time_freeze",
+        "season_num": 2,
+        "ep_num": 7,
+        "label": "S2 · EP 07",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "left",
+        "accent_line": "last",
+        "anchor_y": 0.6162,
+        "hue": 287,
+        "accent_rgb": [
+          214,
+          58,
+          255
+        ],
+        "glow_rgb": [
+          216,
+          24,
+          225
+        ],
+        "tint_rgb": [
+          44,
+          8,
+          63
+        ],
+        "hero_zoom": 1.0891,
+        "hero_x_bias": 0.1125,
+        "hero_y_bias": 0.1338,
+        "frame_inset": 31,
+        "type_scale": 1.0944,
+        "grade_strength": 0.4797,
+        "tilt": -2.41,
+        "decoration": [
+          "brackets",
+          "streak",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:frame:left:last:y62:h287:s77:z109:x31:y33:i31:t109:g48:n00",
+        "id": "84f9c8818684cc14"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep05_clone_tax",
+          "score": 0.86529,
+          "layout_similarity": 0.890625,
+          "luminance_similarity": 0.867188,
+          "difference_similarity": 0.582031,
+          "colour_similarity": 0.939338,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.865,
+        "closest_prior_episode": "s2ep05_clone_tax",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 73.0,
+      "video_path": "build/tiktok_4h/S02E07_s2ep07_time_freeze_20261211_130305/S02E07_s2ep07_time_freeze_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E07_s2ep07_time_freeze_20261211_130305/S02E07_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e07_s2ep07_time_freeze.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1bf529dd9ca66b83564760",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7718032007011257639",
+      "published_at_utc": "2026-12-11T13:07:47.335682+00:00",
+      "planned_gap_hours": 12.881
     }
   ],
   "custom_seasons": {},
