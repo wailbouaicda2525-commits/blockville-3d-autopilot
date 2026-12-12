@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 11,
+    "short_ep_index": 12,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -56,7 +56,8 @@
     "s2ep07_time_freeze",
     "s2ep08_oxygen_tier",
     "s2ep09_hologram_food",
-    "s2ep10_drone_curfew"
+    "s2ep10_drone_curfew",
+    "s2ep11_skill_download"
   ],
   "episodes": [
     {
@@ -3884,6 +3885,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7718403170245856551",
       "published_at_utc": "2026-12-12T13:08:00.796213+00:00",
       "planned_gap_hours": 12.904
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 11,
+      "episode_id": "s2ep11_skill_download",
+      "title": "S2 EP11: I Accidentally Hired A Supreme Court Lawyer 🧠",
+      "season_episode_label": "S2 · EP 11",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:center:last:y48:h277:s69:z101:x12:y14:i34:t091:g72:n00",
+      "miniature_sha256": "d2d6282dd405cdad32d61ac78fa89a60fc99365a02a5d461dd66c30e0701fefa",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000000000000003c00ff01ff8fffffffffe7ffe7fffffffffffff7ffe",
+        "luminance_hash": "0000000000000000000003c00ff08ff1fffffffffe3ffc3fffffffffffff7ffe",
+        "difference_hash": "649fe0fcffbcefccf1b4c83cc1bce2d8fcccf6c0e69c969c8d9c80fe00ff00ff",
+        "colour_grid": "231934231935251b39281f3e2a21402c233f2a1f3a271c381e12371c10361e12392619422619421e123a1d123727194120133c1d103b1d113b1e123d1e123d1d113c1e103b2b1a4820133e1e113c221a452e33602f366226224d1e113d2b1a4921153f2c1f486252767e6d917f6f9069597a2b1e472b1c4a3f40604b47698c7b99a18aa89d86a48a7a954644634341658768a7885aae845bab805ba6785b9f7f59a78357a88263a28e6caa8a65a78664a4604e83594b7c8062a08f6aac8f6cac7d6199775c95745a91533c694e386281629b8d6da9906eac7d609881639d8566a186649d87649c8968a48465a08464a06d528577599083649f8b6ba78b6ba783659f775a917053895f45766c51847e60988869a48869a47e60986d5185604676"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep11_skill_download",
+        "season_num": 2,
+        "ep_num": 11,
+        "label": "S2 · EP 11",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "center",
+        "accent_line": "last",
+        "anchor_y": 0.4788,
+        "hue": 277,
+        "accent_rgb": [
+          188,
+          79,
+          255
+        ],
+        "glow_rgb": [
+          174,
+          40,
+          210
+        ],
+        "tint_rgb": [
+          26,
+          9,
+          43
+        ],
+        "hero_zoom": 1.0084,
+        "hero_x_bias": -0.0825,
+        "hero_y_bias": -0.0575,
+        "frame_inset": 34,
+        "type_scale": 0.9104,
+        "grade_strength": 0.7174,
+        "tilt": 5.91,
+        "decoration": [
+          "streak",
+          "grain",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:rail:center:last:y48:h277:s69:z101:x12:y14:i34:t091:g72:n00",
+        "id": "3a47af1669a0a5ec"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep03_teleport_glitch",
+          "score": 0.865998,
+          "layout_similarity": 0.886719,
+          "luminance_similarity": 0.875,
+          "difference_similarity": 0.703125,
+          "colour_similarity": 0.885458,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.866,
+        "closest_prior_episode": "s2ep03_teleport_glitch",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S02E11_s2ep11_skill_download_20261212_173312/S02E11_s2ep11_skill_download_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E11_s2ep11_skill_download_20261212_173312/S02E11_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e11_s2ep11_skill_download.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1d864e669944ad5fe912a6",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7718473052769619239",
+      "published_at_utc": "2026-12-12T17:39:06.610629+00:00",
+      "planned_gap_hours": 4.407
     }
   ],
   "custom_seasons": {},
