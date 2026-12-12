@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-11T17:38:40.240369+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-12T00:02:26.730808+00:00",
-    "planned_gap_hours": 6.396,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-12T00:08:09.244153+00:00",
+    "next_slot_utc": "2026-12-12T17:30:00+00:00",
+    "now_utc": "2026-12-12T13:02:24.845678+00:00",
+    "planned_gap_hours": 12.904,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-12T00:00:00+00:00",
+    "slot_utc": "2026-12-12T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-12T00:02:26.730808+00:00",
+    "target_utc": "2026-12-12T13:02:24.845678+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 9,
-  "episode_id": "s2ep09_hologram_food",
-  "title": "S2 EP09: Hologram Meat Tastes Like Static Electricity! ⚡",
-  "season_episode_label": "S2 · EP 09",
+  "ep_num": 10,
+  "episode_id": "s2ep10_drone_curfew",
+  "title": "S2 EP10: LASER CURFEW? Aunt Cyra Hacks 2050 Tunnels! 🚓💥",
+  "season_episode_label": "S2 · EP 10",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:rail:center:first:y42:h320:s61:z108:x17:y07:i47:t101:g70:n00",
-  "miniature_sha256": "17b237ef7bccd93c9f3f10f0da394459ba797e68bb12c719a9a7bf5586234ec3",
+  "cover_recipe": "clean-poster-v2:ghost:right:none:y42:h315:s71:z111:x06:y20:i67:t115:g74:n00",
+  "miniature_sha256": "f967f0c606de7865908b537e87ded91d8f17c8e54d9a49293ffe3a9548df3c4d",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,70 +40,70 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000000000000e7f0ffffffffffe0ffc7ff3ffe1fff7ffffffffe7ffc",
-    "luminance_hash": "00000000000000000c0862607ffe7ffec0c0fedffe9ffe1ffebffffffffe3ffc",
-    "difference_hash": "e6dfe0fcd9ecc17cc6e66178315f367bfc70164d0f4dd34c9b4e04bf00ff00ff",
-    "colour_grid": "1a09221808231e0f2b2617332617331d0e2a1808231b0a24251738221639241a3f2f254b30254b241a3f23163a2f1d3f303056323155413854423a56423a564139543f35513f365c584469503f5c724a4d654d5c604d5f644c566b484b52416188507d8c4d838b4a8290508396538696518480487870496f8e6180977a97977894a67e94ad859aa07b907e647f71536f7b55777056785e4f7066576b70637a4d4a67463a5d6346679c6d90ac789ea8789e735e7c635672705a7c835a81885b82a26f94a16e94a471976a4767492d4b7f557896668c8b5d838f5f8393638795658a8656787f4e6f9a65899e6b9086577d88597a986488a77196ae769cae769ca871969864887d507275496889597a9f6b8eac759bac769b9f6b8e89597b724766"
+    "layout_hash": "0000000000000000000000003ffe7ffc39fcf81ff81fc01ffe3fffffffffffff",
+    "luminance_hash": "0000000000000000000000001ffe7ffc0080d89ffe1fc21ffe1fffffffffffff",
+    "difference_hash": "06cf1cc95b7dc7ad73c44fab0b2b18db9c65ce49eb496b4d6b4d034f00ff00ff",
+    "colour_grid": "3518373c203d361c3a261132241132311a393c223e391d3a311239381a412c1039250b34270d36290f362c10372f1238270c35240a33240a33230a3122092f230a31240a32270c35230d33230d33270e34240c2b220a23220c2b230d33240d332615374a3c596d5a73674e62664b5c70596c69556e3926454b314a755c7083687c896b7f8c6d81886e8277657a402e4b4d2d4b5836535631505728466735535f3253593c5b5238587f497c623d695d33605d20485f21436a2e5c7b4477864c807846764d285249244c54274c3e14336837608a52848b53857c4878713c6a753f6c62355e48244673426e8e55888a5284854a7d8f51869a5b919d5e94995c9097598e8f5287864b7e7f41768d4e849e5d94a9679fa9679f9e5d958e4e847f4176"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep09_hologram_food",
+    "episode_id": "s2ep10_drone_curfew",
     "season_num": 2,
-    "ep_num": 9,
-    "label": "S2 · EP 09",
+    "ep_num": 10,
+    "label": "S2 · EP 10",
     "nonce": 0,
-    "structure": "rail",
-    "align": "center",
-    "accent_line": "first",
-    "anchor_y": 0.422,
-    "hue": 320,
+    "structure": "ghost",
+    "align": "right",
+    "accent_line": "none",
+    "anchor_y": 0.4237,
+    "hue": 315,
     "accent_rgb": [
       255,
-      98,
-      202
+      75,
+      210
     ],
     "glow_rgb": [
-      253,
-      67,
-      159
+      204,
+      36,
+      134
     ],
     "tint_rgb": [
-      42,
-      12,
-      36
+      65,
+      13,
+      59
     ],
-    "hero_zoom": 1.0825,
-    "hero_x_bias": -0.0325,
-    "hero_y_bias": -0.1263,
-    "frame_inset": 47,
-    "type_scale": 1.0053,
-    "grade_strength": 0.7002,
-    "tilt": -3.17,
+    "hero_zoom": 1.112,
+    "hero_x_bias": -0.1363,
+    "hero_y_bias": 0.0013,
+    "frame_inset": 67,
+    "type_scale": 1.1506,
+    "grade_strength": 0.736,
+    "tilt": 1.75,
     "decoration": [
-      "double_frame",
-      "tick_rail"
+      "brackets",
+      "streak"
     ],
-    "recipe": "clean-poster-v2:rail:center:first:y42:h320:s61:z108:x17:y07:i47:t101:g70:n00",
-    "id": "c120abe41fe7592a"
+    "recipe": "clean-poster-v2:ghost:right:none:y42:h315:s71:z111:x06:y20:i67:t115:g74:n00",
+    "id": "e86bdfcd20b2a355"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep04_robot_school",
-      "score": 0.816514,
-      "layout_similarity": 0.84375,
-      "luminance_similarity": 0.765625,
-      "difference_similarity": 0.609375,
-      "colour_similarity": 0.895071,
+      "episode_id": "s2ep09_hologram_food",
+      "score": 0.831938,
+      "layout_similarity": 0.824219,
+      "luminance_similarity": 0.882812,
+      "difference_similarity": 0.65625,
+      "colour_similarity": 0.894063,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.817,
-    "closest_prior_episode": "s2ep04_robot_school",
+    "closest_prior_score": 0.832,
+    "closest_prior_episode": "s2ep09_hologram_food",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,15 +113,15 @@
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
   "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S02E09_s2ep09_hologram_food_20261212_000308/S02E09_s2ep09_hologram_food_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E09_s2ep09_hologram_food_20261212_000308/S02E09_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e09_s2ep09_hologram_food.jpg",
+  "video_path": "build/tiktok_4h/S02E10_s2ep10_drone_curfew_20261212_130304/S02E10_s2ep10_drone_curfew_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E10_s2ep10_drone_curfew_20261212_130304/S02E10_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e10_s2ep10_drone_curfew.jpg",
   "status": "sent",
-  "buffer_post_id": "6b1c8ffd669944ad5fa4d716",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7718202173493955879",
-  "published_at_utc": "2026-12-12T00:08:09.244153+00:00",
-  "planned_gap_hours": 6.396,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7718202173493955879",
+  "buffer_post_id": "6b1d46b8f30f22d706c8c20b",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7718403170245856551",
+  "published_at_utc": "2026-12-12T13:08:00.796213+00:00",
+  "planned_gap_hours": 12.904,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7718403170245856551",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -137,16 +137,16 @@
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00504,
-    "live_frame_delta": 0.22614,
+    "first_frame_delta": 0.00541,
+    "live_frame_delta": 0.28841,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
     "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 36,
-    "unique_covers": 36,
-    "unique_recipes": 36,
+    "episodes": 37,
+    "unique_covers": 37,
+    "unique_recipes": 37,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
@@ -161,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E09_s2ep09_hologram_food_20261212_000308/S02E09_s2ep09_hologram_food_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E10_s2ep10_drone_curfew_20261212_130304/S02E10_s2ep10_drone_curfew_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
         "duration_seconds": 88.03,
-        "size_bytes": 40089957,
+        "size_bytes": 35223315,
         "checks": {
           "width": {
             "value": 1080,
@@ -194,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E09_s2ep09_hologram_food_20261212_000308/S02E09_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E10_s2ep10_drone_curfew_20261212_130304/S02E10_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 201699,
+        "cover_size_bytes": 190176,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 196,
+        "caption_chars": 214,
         "problems": [],
         "ok": true
       },
@@ -212,6 +212,6 @@
     }
   },
   "renderer_duration_seconds": 88.0,
-  "next_episode": "S2 EP10",
-  "completed_at_utc": "2026-12-12T00:08:09.246981+00:00"
+  "next_episode": "S2 EP11",
+  "completed_at_utc": "2026-12-12T13:08:00.799098+00:00"
 }

@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 10,
+    "short_ep_index": 11,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -55,7 +55,8 @@
     "s2ep06_dream_ads",
     "s2ep07_time_freeze",
     "s2ep08_oxygen_tier",
-    "s2ep09_hologram_food"
+    "s2ep09_hologram_food",
+    "s2ep10_drone_curfew"
   ],
   "episodes": [
     {
@@ -3782,6 +3783,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7718202173493955879",
       "published_at_utc": "2026-12-12T00:08:09.244153+00:00",
       "planned_gap_hours": 6.396
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 10,
+      "episode_id": "s2ep10_drone_curfew",
+      "title": "S2 EP10: LASER CURFEW? Aunt Cyra Hacks 2050 Tunnels! 🚓💥",
+      "season_episode_label": "S2 · EP 10",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:right:none:y42:h315:s71:z111:x06:y20:i67:t115:g74:n00",
+      "miniature_sha256": "f967f0c606de7865908b537e87ded91d8f17c8e54d9a49293ffe3a9548df3c4d",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000000000000000003ffe7ffc39fcf81ff81fc01ffe3fffffffffffff",
+        "luminance_hash": "0000000000000000000000001ffe7ffc0080d89ffe1fc21ffe1fffffffffffff",
+        "difference_hash": "06cf1cc95b7dc7ad73c44fab0b2b18db9c65ce49eb496b4d6b4d034f00ff00ff",
+        "colour_grid": "3518373c203d361c3a261132241132311a393c223e391d3a311239381a412c1039250b34270d36290f362c10372f1238270c35240a33240a33230a3122092f230a31240a32270c35230d33230d33270e34240c2b220a23220c2b230d33240d332615374a3c596d5a73674e62664b5c70596c69556e3926454b314a755c7083687c896b7f8c6d81886e8277657a402e4b4d2d4b5836535631505728466735535f3253593c5b5238587f497c623d695d33605d20485f21436a2e5c7b4477864c807846764d285249244c54274c3e14336837608a52848b53857c4878713c6a753f6c62355e48244673426e8e55888a5284854a7d8f51869a5b919d5e94995c9097598e8f5287864b7e7f41768d4e849e5d94a9679fa9679f9e5d958e4e847f4176"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep10_drone_curfew",
+        "season_num": 2,
+        "ep_num": 10,
+        "label": "S2 · EP 10",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.4237,
+        "hue": 315,
+        "accent_rgb": [
+          255,
+          75,
+          210
+        ],
+        "glow_rgb": [
+          204,
+          36,
+          134
+        ],
+        "tint_rgb": [
+          65,
+          13,
+          59
+        ],
+        "hero_zoom": 1.112,
+        "hero_x_bias": -0.1363,
+        "hero_y_bias": 0.0013,
+        "frame_inset": 67,
+        "type_scale": 1.1506,
+        "grade_strength": 0.736,
+        "tilt": 1.75,
+        "decoration": [
+          "brackets",
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:ghost:right:none:y42:h315:s71:z111:x06:y20:i67:t115:g74:n00",
+        "id": "e86bdfcd20b2a355"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep09_hologram_food",
+          "score": 0.831938,
+          "layout_similarity": 0.824219,
+          "luminance_similarity": 0.882812,
+          "difference_similarity": 0.65625,
+          "colour_similarity": 0.894063,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.832,
+        "closest_prior_episode": "s2ep09_hologram_food",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S02E10_s2ep10_drone_curfew_20261212_130304/S02E10_s2ep10_drone_curfew_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E10_s2ep10_drone_curfew_20261212_130304/S02E10_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e10_s2ep10_drone_curfew.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1d46b8f30f22d706c8c20b",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7718403170245856551",
+      "published_at_utc": "2026-12-12T13:08:00.796213+00:00",
+      "planned_gap_hours": 12.904
     }
   ],
   "custom_seasons": {},
