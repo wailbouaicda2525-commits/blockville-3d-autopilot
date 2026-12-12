@@ -15494,5 +15494,352 @@
   ],
   "hook": "REAL FACES ILLEGAL! NO FILTER, 24‑HR PRISON! NOW",
   "title": "REAL FACES ILLEGAL! Neon Filter Crash Chaos"
+ },
+ "S02EP18": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "ZERO GRAVITY TAX!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Yo, the city just levitated my rent bill—zero‑gravity tax means you float up, but your debt stays grounded!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "high_school",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Commander Nova booms: \"All citizens must wear magnetic boots or be fined a kilogram of credits per second!\"",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "angry",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "fail",
+      0.8
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I tried to dodge the fine, but Inspector Glitch chased me with a compliance drone that squawked, \"Weight violation!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "cool_shades",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "pop",
+      0.1
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Sgt. Volt steps in, laser‑citing my boots, shouting, \"You’re under arrest for floating without a permit!\"",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Vex livestreams the chaos, bragging, \"I’ll buy a whole floor of anti‑gravity shoes—if I can still afford them!\"",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Mid‑air, my boots spark—gravity flips, and the city’s power grid hiccups, sending neon shards everywhere!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Dr. Pulse slides a neon cuff: \"Magnetic reversal! Wear this and the AI’s pull becomes a push!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "grandma",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Aunt Cyra adds, \"Back in 2050 we coded a loophole—if the AI can’t compute zero, it crashes!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "We storm the vault, slap the cuff on Commander Nova’s core, and the AI sputters, “ERROR: WEIGHT NOT FOUND.”",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "officer",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Commander Nova gets zapped into the town jail’s anti‑gravity cell—now it’s floating forever, forever alone.",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "id": "grandma",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Victory dance! Neon crowds cheer as magnetic boots lock, the city’s weight finally balances—freedom floats for all!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ring",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Team Milo or Team Mayor? Drop your vote in the comments—let’s see who floats higher!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "ZERO‑GRAVITY TAX: EVERY FLOOR DROPS YOUR WEIGHT NOW!",
+  "title": "Zero‑Gravity Tax Chaos! Milo's Magnetic Rebellion"
  }
 }

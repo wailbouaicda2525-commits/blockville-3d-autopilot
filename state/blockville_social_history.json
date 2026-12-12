@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 18,
+    "short_ep_index": 19,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -70,7 +70,8 @@
     "s2ep14_cloud_bank",
     "s2ep15_ai_judge",
     "s2ep16_battery_city",
-    "s2ep17_face_filter_law"
+    "s2ep17_face_filter_law",
+    "s2ep18_gravity_boots"
   ],
   "episodes": [
     {
@@ -3160,6 +3161,85 @@
       },
       "created_at_utc": "2026-12-12T00:09:33.466618+00:00",
       "completed_at_utc": "2026-12-12T00:10:22.534606+00:00"
+    },
+    {
+      "content_key": "2026-12-12:stream-20261212T1305:s2ep18_gravity_boots",
+      "date": "2026-12-12",
+      "social_slot": "stream-20261212T1305",
+      "season_num": 2,
+      "ep_num": 18,
+      "episode_id": "s2ep18_gravity_boots",
+      "title": "S2 EP18: Zero‑Gravity Tax Chaos! Milo's Magnetic Rebellion",
+      "miniature_sha256": "a558825c425e84ab934e6ded53e82b2e23aee7be0c497a9aa6ca5a0334ee89fa",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000000000fff8fffefff8ffe07fff7ffffffff7ffefff03f000000000",
+        "luminance_hash": "00000000000000007ff8fffeffe4ffc03fff3ffffff7e33ff7f907ee00000000",
+        "difference_hash": "bbbb56dd569426fe3eff5363fdb323711309130e33d37193727c7233f29ff29e",
+        "colour_grid": "1a53511b54521b54521b55521a55531b43481e23341e2032425948415b4c4c5c484c5c4a445d513f554e2b47502345515f4b305f5035654e2f64533948595038504e274850183e4f638c8168a6a46d9e9a669e9c58989d4e8e9341848b256275a2a37894a4868fa68d81aea175b1ab5fa4a747a1ae317b9a928351899669aba3718fad8e54a196356664214e5b2d577a4c666370915698a7795eaba31a9ca9569aa35fa09970aba35b71768a8d459996636e9885488a817b8e81a09b7d95a182b288588f6a397659378e6b3d745e3c7f623e98734591805f8363417757367269507091836b918668776a66675965675a544436432f23473e3249544d4c57525a594f5a5044574f44191c270a0c190d0f1b0c0d1a0e101d21252e242730242730"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep18_gravity_boots",
+        "layout": "diagonal_cards",
+        "motif": "split_light",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          255,
+          154,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          226,
+          245
+        ],
+        "tint_rgb": [
+          41,
+          34,
+          11
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": -0.1,
+        "recipe": "diagonal_cards:split_light:top_window:h031:z120:x38:y10",
+        "id": "acdf123bc51140c4"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep20_battery_life",
+          "score": 0.815884,
+          "layout_similarity": 0.859375,
+          "luminance_similarity": 0.773438,
+          "difference_similarity": 0.554688,
+          "colour_similarity": 0.871609,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "7QFobkoLt2A",
+          "url": "https://www.youtube.com/shorts/7QFobkoLt2A",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-12T13:09:00.894879+00:00",
+      "completed_at_utc": "2026-12-12T13:09:48.770784+00:00"
     }
   ],
   "custom_seasons": {},

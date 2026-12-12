@@ -272,14 +272,17 @@
    "template_name": "Drama Build",
    "voice": "vp14_us_mixed_a",
    "voice_name": "Mixed Cast A"
+  },
+  "S2EP18": {
+   "episode_key": "S2EP18",
+   "template": "mt13_giant",
+   "template_name": "Giant Gag",
+   "voice": "vp10_us_rapid",
+   "voice_name": "Rapid US"
   }
  },
- "last_template": "mt10_drama",
- "last_voice": "vp14_us_mixed_a",
- "template_bag": [
-  "mt13_giant"
- ],
- "voice_bag": [
-  "vp10_us_rapid"
- ]
+ "last_template": "mt13_giant",
+ "last_voice": "vp10_us_rapid",
+ "template_bag": [],
+ "voice_bag": []
 }
