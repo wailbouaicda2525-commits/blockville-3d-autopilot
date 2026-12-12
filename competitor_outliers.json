@@ -1,35 +1,35 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-11T06:31:15Z",
+  "updated_utc": "2026-12-12T06:31:18Z",
   "outliers": [
     {
       "channel": "Nutshell Animations",
       "video_id": "sNcRBg6qbM0",
       "title": "I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 6634089,
-      "median": 1512861,
-      "multiplier": 4.39
+      "views": 6884601,
+      "median": 1771592,
+      "multiplier": 3.89
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "mqeDfQ9U4S0",
       "title": "Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 6105510,
-      "median": 1512861,
-      "multiplier": 4.04
+      "views": 6525630,
+      "median": 1771592,
+      "multiplier": 3.68
     },
     {
-      "channel": "Nutshell Animations",
-      "video_id": "q3N8Z8Bo_dw",
-      "title": "Stand Up 😜 (Animation Meme) Anim: @LazieLamb  #shorts",
-      "views": 3337709,
-      "median": 1512861,
-      "multiplier": 2.21
+      "channel": "The Land Of Boggs",
+      "video_id": "KMbECbqswCs",
+      "title": "Pumpkin Spice Boggo Returns!",
+      "views": 3015255,
+      "median": 1233676,
+      "multiplier": 2.44
     }
   ],
   "top_outlier_patterns": [
-    "(4.39x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
-    "(4.04x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-    "(2.21x) Stand Up 😜 (Animation Meme) Anim: @LazieLamb  #shorts"
+    "(3.89x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
+    "(3.68x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
+    "(2.44x) Pumpkin Spice Boggo Returns!"
   ]
 }
