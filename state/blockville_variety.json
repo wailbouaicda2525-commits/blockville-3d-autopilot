@@ -279,10 +279,57 @@
    "template_name": "Giant Gag",
    "voice": "vp10_us_rapid",
    "voice_name": "Rapid US"
+  },
+  "S2EP19": {
+   "episode_key": "S2EP19",
+   "template": "mt12_court",
+   "template_name": "Courtroom",
+   "voice": "vp11_us_slow",
+   "voice_name": "Slow Burn US"
   }
  },
- "last_template": "mt13_giant",
- "last_voice": "vp10_us_rapid",
- "template_bag": [],
- "voice_bag": []
+ "last_template": "mt12_court",
+ "last_voice": "vp11_us_slow",
+ "template_bag": [
+  "mt07_pingpong",
+  "mt08_wide",
+  "mt18_comedy",
+  "mt04_slow",
+  "mt17_storm",
+  "mt10_drama",
+  "mt19_epic",
+  "mt11_chill",
+  "mt15_vault",
+  "mt06_low",
+  "mt02_steady",
+  "mt13_giant",
+  "mt05_money",
+  "mt20_minimal",
+  "mt16_street",
+  "mt09_rapid",
+  "mt03_zoom",
+  "mt14_lab",
+  "mt01_snap"
+ ],
+ "voice_bag": [
+  "vp04_gb_news",
+  "vp20_us_calm",
+  "vp02_warm_us",
+  "vp08_ie_lilt",
+  "vp03_crisp_us",
+  "vp12_us_female_lead",
+  "vp09_us_deep",
+  "vp05_gb_stage",
+  "vp19_us_hype",
+  "vp16_us_deadpan",
+  "vp10_us_rapid",
+  "vp17_us_theatrical",
+  "vp01_bright_us",
+  "vp06_au_lift",
+  "vp18_us_anchor",
+  "vp15_us_mixed_b",
+  "vp07_ca_friendly",
+  "vp14_us_mixed_a",
+  "vp13_us_male_lead"
+ ]
 }

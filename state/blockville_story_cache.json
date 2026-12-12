@@ -15841,5 +15841,325 @@
   ],
   "hook": "ZERO‑GRAVITY TAX: EVERY FLOOR DROPS YOUR WEIGHT NOW!",
   "title": "Zero‑Gravity Tax Chaos! Milo's Magnetic Rebellion"
+ },
+ "S02EP19": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SELL MEMORY"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "$10,000",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "MegaCorp pays ten grand to delete one embarrassing memory! I sold all mine instantly!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, you sold your vault PIN? Dude, your bank account just got wiped to zero!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Violation detected! Unauthorized memory deletion! Inspectors, lock down the square immediately!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ring",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "I am hereby arresting you for the crime of forgetting. Do you understand the word forgetting?",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "sad_pop",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Officer, I didn't forget my PIN! I just... don't remember selling it. Does that count?",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "SILENCE! I am Commander Nova, your neural overlord. All memories are city property now!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Relax, Zane. I built a memory buffer. It stores deleted data in a quantum cloud!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Genius, sweetie! Just upload the PIN to my old 2050 cyber-architect backup drive.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "No! My PIN is gone! I am broke! MegaCorp is taking all my hologram ads!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "cool_shades",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "cheer",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Hold on, Vex! Here, take my backup drive. Your PIN is safe. You're welcome.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Arrest the CEO! He caused massive confusion! Oh no, my own memory got corrupted!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Team Milo or Team Vex? Would you sell a bad memory for cash? Comment below!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Would you sell a bad memory for cash? Team Milo or Team Vex? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "MegaCorp pays ten grand to delete one embarrassing memory. Vex sold everything, even his vault PIN.",
+  "title": "Sold My Vault PIN For $10k 💸 #Shorts"
  }
 }
