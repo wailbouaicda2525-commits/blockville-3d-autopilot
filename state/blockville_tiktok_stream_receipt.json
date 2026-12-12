@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-11T13:07:47.335682+00:00",
-    "next_slot_utc": "2026-12-12T00:00:00+00:00",
-    "now_utc": "2026-12-11T17:32:27.194321+00:00",
-    "planned_gap_hours": 4.411,
-    "reason": "وقت 12:30 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-11T17:38:40.240369+00:00",
+    "next_slot_utc": null,
+    "now_utc": "2026-12-12T00:02:26.730808+00:00",
+    "planned_gap_hours": 6.396,
+    "reason": "وقت 19:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-11T17:30:00+00:00",
+    "slot_utc": "2026-12-12T00:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-11T17:32:27.194321+00:00",
+    "target_utc": "2026-12-12T00:02:26.730808+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 8,
-  "episode_id": "s2ep08_oxygen_tier",
-  "title": "S2 EP08: Breathe Free or Die: 2099 Oxygen Scam",
-  "season_episode_label": "S2 · EP 08",
+  "ep_num": 9,
+  "episode_id": "s2ep09_hologram_food",
+  "title": "S2 EP09: Hologram Meat Tastes Like Static Electricity! ⚡",
+  "season_episode_label": "S2 · EP 09",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:band:left:last:y68:h231:s66:z102:x22:y34:i47:t098:g41:n00",
-  "miniature_sha256": "35bc516ac26a9562504df98c732d8ea1b770721c5de941efffce133ba9017795",
+  "cover_recipe": "clean-poster-v2:rail:center:first:y42:h320:s61:z108:x17:y07:i47:t101:g70:n00",
+  "miniature_sha256": "17b237ef7bccd93c9f3f10f0da394459ba797e68bb12c719a9a7bf5586234ec3",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,51 +40,51 @@
       1080,
       1920
     ],
-    "layout_hash": "000000000000000000007fc07fe07fe07ffcfffcfff87c003fc0ffffffffffff",
-    "luminance_hash": "000000040000000000007fc07fc03fe180007ff878007c0007e07fc0ffffffff",
-    "difference_hash": "2f9f3d83d76cd9dc3ed42f7c2b789974d9c8344e2e9c2db632b633fd00ff00ff",
-    "colour_grid": "232838292f3f262a3e1a1a36181933292e402f3544252b3b161937151738141639131439121338171a3c2024441b1e3d14163b11143a11133a11133b11133b11133a11133914163b19294b193a5b1d375425284024243d16173c11133b14163d464a595968705f69686c675a66605630304913163e14163e33454a536268535a606b5d66675c643142501b36491d374a3245543a4b5c3a40564c425b4d435c3f4a5b324754273c49484e60686c7f626578525369595b70595d7243495c262d413f46646066904c537e272f5b262e572b345a2a3356262e442e375b364176374278364075333d70303a672c365d272f46485069515a735b647e616b855f698359627b4f5871464f674e566f5c66806e789378839f78839f6e78945d66814e566f"
+    "layout_hash": "00000000000000000000e7f0ffffffffffe0ffc7ff3ffe1fff7ffffffffe7ffc",
+    "luminance_hash": "00000000000000000c0862607ffe7ffec0c0fedffe9ffe1ffebffffffffe3ffc",
+    "difference_hash": "e6dfe0fcd9ecc17cc6e66178315f367bfc70164d0f4dd34c9b4e04bf00ff00ff",
+    "colour_grid": "1a09221808231e0f2b2617332617331d0e2a1808231b0a24251738221639241a3f2f254b30254b241a3f23163a2f1d3f303056323155413854423a56423a564139543f35513f365c584469503f5c724a4d654d5c604d5f644c566b484b52416188507d8c4d838b4a8290508396538696518480487870496f8e6180977a97977894a67e94ad859aa07b907e647f71536f7b55777056785e4f7066576b70637a4d4a67463a5d6346679c6d90ac789ea8789e735e7c635672705a7c835a81885b82a26f94a16e94a471976a4767492d4b7f557896668c8b5d838f5f8393638795658a8656787f4e6f9a65899e6b9086577d88597a986488a77196ae769cae769ca871969864887d507275496889597a9f6b8eac759bac769b9f6b8e89597b724766"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep08_oxygen_tier",
+    "episode_id": "s2ep09_hologram_food",
     "season_num": 2,
-    "ep_num": 8,
-    "label": "S2 · EP 08",
+    "ep_num": 9,
+    "label": "S2 · EP 09",
     "nonce": 0,
-    "structure": "band",
-    "align": "left",
-    "accent_line": "last",
-    "anchor_y": 0.6798,
-    "hue": 231,
+    "structure": "rail",
+    "align": "center",
+    "accent_line": "first",
+    "anchor_y": 0.422,
+    "hue": 320,
     "accent_rgb": [
-      87,
-      112,
-      255
+      255,
+      98,
+      202
     ],
     "glow_rgb": [
-      52,
-      49,
-      221
+      253,
+      67,
+      159
     ],
     "tint_rgb": [
-      9,
-      17,
-      37
+      42,
+      12,
+      36
     ],
-    "hero_zoom": 1.0164,
-    "hero_x_bias": 0.0162,
-    "hero_y_bias": 0.14,
+    "hero_zoom": 1.0825,
+    "hero_x_bias": -0.0325,
+    "hero_y_bias": -0.1263,
     "frame_inset": 47,
-    "type_scale": 0.983,
-    "grade_strength": 0.4106,
-    "tilt": -5.47,
+    "type_scale": 1.0053,
+    "grade_strength": 0.7002,
+    "tilt": -3.17,
     "decoration": [
       "double_frame",
-      "grain"
+      "tick_rail"
     ],
-    "recipe": "clean-poster-v2:band:left:last:y68:h231:s66:z102:x22:y34:i47:t098:g41:n00",
-    "id": "65b381f288da6e8a"
+    "recipe": "clean-poster-v2:rail:center:first:y42:h320:s61:z108:x17:y07:i47:t101:g70:n00",
+    "id": "c120abe41fe7592a"
   },
   "miniature_visual_check": {
     "visual_unique": true,
@@ -92,17 +92,17 @@
     "maximum_similarity": 0.9,
     "closest_prior": {
       "episode_id": "s2ep04_robot_school",
-      "score": 0.82338,
-      "layout_similarity": 0.863281,
-      "luminance_similarity": 0.71875,
+      "score": 0.816514,
+      "layout_similarity": 0.84375,
+      "luminance_similarity": 0.765625,
       "difference_similarity": 0.609375,
-      "colour_similarity": 0.920806,
+      "colour_similarity": 0.895071,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.823,
+    "closest_prior_score": 0.817,
     "closest_prior_episode": "s2ep04_robot_school",
     "house_margin": 0.88,
     "regenerated": []
@@ -112,16 +112,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 87.067,
-  "video_path": "build/tiktok_4h/S02E08_s2ep08_oxygen_tier_20261211_173320/S02E08_s2ep08_oxygen_tier_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E08_s2ep08_oxygen_tier_20261211_173320/S02E08_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e08_s2ep08_oxygen_tier.jpg",
+  "duration_seconds": 88.033,
+  "video_path": "build/tiktok_4h/S02E09_s2ep09_hologram_food_20261212_000308/S02E09_s2ep09_hologram_food_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E09_s2ep09_hologram_food_20261212_000308/S02E09_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e09_s2ep09_hologram_food.jpg",
   "status": "sent",
-  "buffer_post_id": "6b1c34b3493a6639d487d3a0",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7718101836317642023",
-  "published_at_utc": "2026-12-11T17:38:40.240369+00:00",
-  "planned_gap_hours": 4.411,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7718101836317642023",
+  "buffer_post_id": "6b1c8ffd669944ad5fa4d716",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7718202173493955879",
+  "published_at_utc": "2026-12-12T00:08:09.244153+00:00",
+  "planned_gap_hours": 6.396,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7718202173493955879",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -129,30 +129,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 87.03,
-    "duration_after_seconds": 87.07
+    "duration_before_seconds": 88.0,
+    "duration_after_seconds": 88.03
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00473,
-    "live_frame_delta": 0.26952,
+    "first_frame_delta": 0.00504,
+    "live_frame_delta": 0.22614,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 87.07
+    "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 35,
-    "unique_covers": 35,
-    "unique_recipes": 35,
+    "episodes": 36,
+    "unique_covers": 36,
+    "unique_recipes": 36,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2612,
+  "frames": 2641,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -161,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E08_s2ep08_oxygen_tier_20261211_173320/S02E08_s2ep08_oxygen_tier_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E09_s2ep09_hologram_food_20261212_000308/S02E09_s2ep09_hologram_food_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 87.07,
-        "size_bytes": 44805604,
+        "duration_seconds": 88.03,
+        "size_bytes": 40089957,
         "checks": {
           "width": {
             "value": 1080,
@@ -185,7 +185,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 87.07,
+            "value": 88.03,
             "expected": 3.0
           }
         },
@@ -194,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E08_s2ep08_oxygen_tier_20261211_173320/S02E08_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E09_s2ep09_hologram_food_20261212_000308/S02E09_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 404509,
+        "cover_size_bytes": 201699,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 224,
+        "caption_chars": 196,
         "problems": [],
         "ok": true
       },
@@ -211,7 +211,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 87.033,
-  "next_episode": "S2 EP09",
-  "completed_at_utc": "2026-12-11T17:38:40.243450+00:00"
+  "renderer_duration_seconds": 88.0,
+  "next_episode": "S2 EP10",
+  "completed_at_utc": "2026-12-12T00:08:09.246981+00:00"
 }
