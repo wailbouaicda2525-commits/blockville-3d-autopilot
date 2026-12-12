@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 17,
+    "short_ep_index": 18,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -69,7 +69,8 @@
     "s2ep13_auto_walk",
     "s2ep14_cloud_bank",
     "s2ep15_ai_judge",
-    "s2ep16_battery_city"
+    "s2ep16_battery_city",
+    "s2ep17_face_filter_law"
   ],
   "episodes": [
     {
@@ -3080,6 +3081,85 @@
       },
       "created_at_utc": "2026-12-11T17:40:11.306135+00:00",
       "completed_at_utc": "2026-12-11T17:41:09.276983+00:00"
+    },
+    {
+      "content_key": "2026-12-12:stream-20261212T0005:s2ep17_face_filter_law",
+      "date": "2026-12-12",
+      "social_slot": "stream-20261212T0005",
+      "season_num": 2,
+      "ep_num": 17,
+      "episode_id": "s2ep17_face_filter_law",
+      "title": "S2 EP17: REAL FACES ILLEGAL! Neon Filter Crash Chaos",
+      "miniature_sha256": "5311586d8bf6986930e46d989a4fdcd75a5dcc485493db5d4f0ae6fc9375cd72",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000000ffffffffffffc00fffffffffffff000f000000000000",
+        "luminance_hash": "00000000000000000000ffff7ffedff7c003ffffffffffff001e000000000000",
+        "difference_hash": "8e78479dc69dcf18c9de29a735bbc5f86e687d8ef9e7d0f0dc8fdc89f3cf7ce7",
+        "colour_grid": "1c123e2114462215482014432215472114461f13422114462b2a4331274d362b5c342a58342a57352a5a31254c2d2245102e30151e441c295b1829531a29531c235413103b140f3d33423e403a4a4c464650494e4f474b4e45444439493027418e835bbaa972bcac71c3af64beac72bbaa6fb8a7687e6d5c52639c7564838477888b7c8589788e7b6c7d6c647a647588454fc547399f413c8a453f89423e9d433e915342a46e6fb37983a76f78a73e73955e85984a76a25d75ac7c75b8776eb9706c9e6965a060668d8d877f8984826d65966155a66256a5423b7b41397e32266d30236130226342377a4d43864b4286353063322b652f255d2f225b2d205a372e653c356c3933692225311f2230201f2d231f27221f2b2121302124321c1f2f"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep17_face_filter_law",
+        "layout": "mid_billboards",
+        "motif": "diagonal_speed",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          93,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          208,
+          54
+        ],
+        "tint_rgb": [
+          25,
+          11,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": -0.03,
+        "recipe": "mid_billboards:diagonal_speed:top_window:h253:z110:x33:y17",
+        "id": "d2e0239e46dc9f71"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep17_hidden_fees",
+          "score": 0.85554,
+          "layout_similarity": 0.925781,
+          "luminance_similarity": 0.820312,
+          "difference_similarity": 0.539062,
+          "colour_similarity": 0.862854,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "N-n8lgrdixU",
+          "url": "https://www.youtube.com/shorts/N-n8lgrdixU",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-12T00:09:33.466618+00:00",
+      "completed_at_utc": "2026-12-12T00:10:22.534606+00:00"
     }
   ],
   "custom_seasons": {},
