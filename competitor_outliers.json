@@ -1,35 +1,51 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-12T06:31:18Z",
+  "updated_utc": "2026-12-13T06:31:17Z",
   "outliers": [
     {
-      "channel": "Nutshell Animations",
-      "video_id": "sNcRBg6qbM0",
-      "title": "I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 6884601,
-      "median": 1771592,
-      "multiplier": 3.89
+      "channel": "The Land Of Boggs",
+      "video_id": "KMbECbqswCs",
+      "title": "Pumpkin Spice Boggo Returns!",
+      "views": 3053221,
+      "median": 929203,
+      "multiplier": 3.29
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "mqeDfQ9U4S0",
       "title": "Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 6525630,
-      "median": 1771592,
-      "multiplier": 3.68
+      "views": 7100758,
+      "median": 2323805,
+      "multiplier": 3.06
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "sNcRBg6qbM0",
+      "title": "I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
+      "views": 7114119,
+      "median": 2323805,
+      "multiplier": 3.06
     },
     {
       "channel": "The Land Of Boggs",
-      "video_id": "KMbECbqswCs",
-      "title": "Pumpkin Spice Boggo Returns!",
-      "views": 3015255,
-      "median": 1233676,
-      "multiplier": 2.44
+      "video_id": "jvF5jpgC6nk",
+      "title": "Just one bite...",
+      "views": 2183297,
+      "median": 929203,
+      "multiplier": 2.35
+    },
+    {
+      "channel": "The Land Of Boggs",
+      "video_id": "Krwe97CO5ww",
+      "title": "Sick boyfriend REDEEMED",
+      "views": 2094584,
+      "median": 929203,
+      "multiplier": 2.25
     }
   ],
   "top_outlier_patterns": [
-    "(3.89x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
-    "(3.68x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-    "(2.44x) Pumpkin Spice Boggo Returns!"
+    "(3.29x) Pumpkin Spice Boggo Returns!",
+    "(3.06x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
+    "(3.06x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts"
   ]
 }
