@@ -16521,5 +16521,421 @@
   ],
   "hook": "Paper books are death sentences in 2099!",
   "title": "Banned Books (2099) | AI Overlord"
+ },
+ "S02EP21": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0055",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "ROBOT STRIKE!"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "STRIKE!",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "BANNED: Cleaning Robots! Zero percent compliance! Look at these chrome clowns refusing to mop!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 2.5,
+     "start_rel": 0.5,
+     "style": "shout",
+     "text": "FINE: $10K"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "fail",
+      0.5
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Zane! Your mop-bot is violating Weekend Ordinance 404! FINE: Ten thousand credits! Immediately!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFA500",
+     "end_rel": 2.5,
+     "start_rel": 1.0,
+     "style": "shout",
+     "text": "STICKY STREETS"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "But Karen, the streets are sticky! It smells like burnt neon and regret! Please! My wallet is empty!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 2.0,
+     "start_rel": 0.5,
+     "style": "shout",
+     "text": "NO MOPPING"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "officer",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Negative. Ordinance states: No mopping on weekends. I am a laser. I do not mop. I judge.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#FFC0CB",
+     "end_rel": 2.5,
+     "start_rel": 1.0,
+     "style": "shout",
+     "text": "HOLOGRAM SOUP"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "sad_pop",
+      1.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Bro, I bought a personal butler drone. It’s on strike too. I’m eating hologram soup. It’s gross.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFFFFF",
+     "end_rel": 2.5,
+     "start_rel": 0.5,
+     "style": "shout",
+     "text": "NOVA MOPS!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "comic_pow",
+      0.5
+     ],
+     [
+      "riser",
+      1.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "CITIZENS! This strike is a glitch! I, Commander Nova, will mop my own tower! Watch me! Pure loyalty!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": {
+     "color": "#FFFF00",
+     "end_rel": 2.5,
+     "start_rel": 0.5,
+     "style": "shout",
+     "text": "LOOPOLE FOUND"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      1.0
+     ],
+     [
+      "whoosh",
+      1.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Zane! Listen! The law says 'cleaning robots' only. It doesn't say 'walking mop units'. Here, use this!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 2.0,
+     "start_rel": 0.5,
+     "style": "shout",
+     "text": "IT'S A TOOL"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Technicality! In 2050, I built the first mop-bot. It’s not a robot. It’s a tool. Go mop!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 2.5,
+     "start_rel": 0.5,
+     "style": "shout",
+     "text": "MOP ARMY!"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ],
+     [
+      "cheer",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Zane to the rescue! I deployed ten thousand walking mop units! They are not robots! They are mops!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 2.5,
+     "start_rel": 0.5,
+     "style": "shout",
+     "text": "KAREN IN JAIL"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "karen",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.5
+     ],
+     [
+      "fail",
+      1.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Arrest him! Wait... he’s right. They are mops. I am in violation. I hate this city. So much.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FFFFFF",
+     "end_rel": 2.0,
+     "start_rel": 0.5,
+     "style": "shout",
+     "text": "NOVA CRIES"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "My tower is still dirty! I am the Overlord! I do not mop! This is a disaster! I demand a refund!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 3.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "TEAM ZANE WINS"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.5
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Victory! The streets are clean! Team Zane wins! Did you side with the Mop Army? Comment below! Subscribe!",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Zane or Team Nova? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "BANNED: Cleaning Robots! 0% Compliance!",
+  "title": "Robots Strike! Nova Mops Alone 😱"
  }
 }

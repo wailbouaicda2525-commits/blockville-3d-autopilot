@@ -293,10 +293,17 @@
    "template_name": "Snap Cuts",
    "voice": "vp13_us_male_lead",
    "voice_name": "US Male Lead"
+  },
+  "S2EP21": {
+   "episode_key": "S2EP21",
+   "template": "mt14_lab",
+   "template_name": "Lab Chaos",
+   "voice": "vp14_us_mixed_a",
+   "voice_name": "Mixed Cast A"
   }
  },
- "last_template": "mt01_snap",
- "last_voice": "vp13_us_male_lead",
+ "last_template": "mt14_lab",
+ "last_voice": "vp14_us_mixed_a",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -314,8 +321,7 @@
   "mt20_minimal",
   "mt16_street",
   "mt09_rapid",
-  "mt03_zoom",
-  "mt14_lab"
+  "mt03_zoom"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -334,7 +340,6 @@
   "vp06_au_lift",
   "vp18_us_anchor",
   "vp15_us_mixed_b",
-  "vp07_ca_friendly",
-  "vp14_us_mixed_a"
+  "vp07_ca_friendly"
  ]
 }

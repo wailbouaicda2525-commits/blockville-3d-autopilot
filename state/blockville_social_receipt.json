@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-13:stream-20261213T0005:s2ep20_glitch_market",
-  "episode_id": "s2ep20_glitch_market",
+  "content_key": "2026-12-13:stream-20261213T1305:s2ep21_robot_strike",
+  "episode_id": "s2ep21_robot_strike",
   "season": 2,
-  "episode": 20,
+  "episode": 21,
   "date": "2026-12-13",
-  "slot": "stream-20261213T0005",
+  "slot": "stream-20261213T1305",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "5V91v67_36U",
-      "url": "https://www.youtube.com/shorts/5V91v67_36U",
+      "video_id": "cA4oj6qdJJg",
+      "url": "https://www.youtube.com/shorts/cA4oj6qdJJg",
       "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "0d246d89c7ba9eda6ace62d3b1bb9163df706b23c4ae633d6158bf3a7eabeb11",
+  "miniature_sha256": "7c7eea1cd1b7399e7243e2d6a3566e41d428ab5db9808325921af9f4e8e13b66",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "000000000000000000000ff80ff8ffffffffffffffffffffffff07fb00000000",
-    "luminance_hash": "00000000000000000000ffff0ff0fffff327ffffffffffffdfff87ed00000000",
-    "difference_hash": "3debc39cc29695d6957aa69a871ca39833d07a126d04ad8ee264f2f6ffcff3ff",
-    "colour_grid": "1f0b371d0b351e0b351e0b361e0b351e0b361d0b351d0c344412502e0f3d41134c44144f3e134942134d3210402519334513504c15535e1a60631c63541a57581a5b5016552e1d39482751333039453d394e403f4942394b403a3931392f39364e306a3c3e528a7d5c9d88659787609e8c5e4e4b4f34424e4e6979416a649a6d67bd7171be6a74b2736950635a387265b3a4bf958b909a2656b9226cb82267b120617c567b6ca79eb59abb968f97954a68a12f60a7326da3406f966b8ea081a6976f966f7f6b687260696b5e7374687a7f6f7a83728a73837c407f5f476260595e65775a6b7c606662626a556b755673523b5a4938534b4451525b51535b514d48524d3d564f3f55262932262932262932252931252931262932262932262932"
+    "layout_hash": "00000000000000000000fff8fffcfff3ffe3ffffffffffffffffe3ff00000000",
+    "luminance_hash": "00000000842080008000fefcfffc8fe3ff87ff99f7ffffffffffb3ff00000000",
+    "difference_hash": "3d6bc6dcc69c8f7acdb8be060a76c5f9f5d8d74cd8cdc486cc84b8e9f9cefdcf",
+    "colour_grid": "141c29121a29131b2a131b2a131b2a131b2a121a29121a2a243424172524283e28283d28273c28273b27192423161f2d2331250e1e3115363d153739153639152f340e14270e1130303b4329295830365b3035553236552f30541f1e4f1315506a6d5e8b786d967e728269648e786c907c6e695d6721206b4982495254437c897291947b848f775f685a344b4622696489b38965767c497a735f857d376d76285566264b5a44858983977c5e667156696f5b6c6850696058705f55685266866f7991915962bf5c70ae6175a6627e9b6e8697788996748b89607d59516179546079545d935961995f69945d69925a6c7e41513d38453b373e47444670444771444c5745514744514825293124283024232b24222a24222a25272f262a32262a32"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep20_glitch_market",
-    "layout": "portal_poster",
-    "motif": "checker_blocks",
+    "episode_id": "s2ep21_robot_strike",
+    "layout": "asymmetric_stack",
+    "motif": "comic_arrows",
     "composition_phase": 2,
     "phase_treatment": "top_window",
     "primary_rgb": [
+      173,
       255,
-      46,
-      234
+      46
     ],
     "secondary_rgb": [
-      114,
-      245,
-      54
+      54,
+      59,
+      245
     ],
     "tint_rgb": [
+      22,
       41,
-      11,
-      31
+      11
     ],
-    "hero_zoom": 1.0,
-    "hero_x_shift": -0.06,
-    "hero_y_shift": 0.12,
-    "recipe": "portal_poster:checker_blocks:top_window:h305:z100:x14:y32",
-    "id": "c1441f719ad2d8d6"
+    "hero_zoom": 1.1,
+    "hero_x_shift": 0.0,
+    "hero_y_shift": -0.03,
+    "recipe": "asymmetric_stack:comic_arrows:top_window:h083:z110:x20:y17",
+    "id": "437639125c504f0b"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep16_battery_city",
-      "score": 0.85716,
-      "layout_similarity": 0.910156,
-      "luminance_similarity": 0.804688,
-      "difference_similarity": 0.613281,
-      "colour_similarity": 0.888535,
+      "episode_id": "s2ep20_glitch_market",
+      "score": 0.879714,
+      "layout_similarity": 0.925781,
+      "luminance_similarity": 0.863281,
+      "difference_similarity": 0.636719,
+      "colour_similarity": 0.896228,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E20_s2ep20_glitch_market_20261213_000644/S02E20_s2ep20_glitch_market_social.mp4",
+        "video": "build/youtube_4h/S02E21_s2ep21_robot_strike_20261213_130634/S02E21_s2ep21_robot_strike_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 85.06,
-        "size_bytes": 31829729,
+        "duration_seconds": 87.73,
+        "size_bytes": 33928226,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 85.06,
+            "value": 87.73,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E20_s2ep20_glitch_market_20261213_000644/S02E20_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E21_s2ep21_robot_strike_20261213_130634/S02E21_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 147192,
+        "thumbnail_size_bytes": 145813,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2041,
-  "duration_seconds": 85.058,
+  "frames": 2105,
+  "duration_seconds": 87.725,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 84.25,
-  "completed_at_utc": "2026-12-13T00:11:14.257446+00:00"
+  "renderer_duration_seconds": 86.917,
+  "completed_at_utc": "2026-12-13T13:10:59.339611+00:00"
 }
