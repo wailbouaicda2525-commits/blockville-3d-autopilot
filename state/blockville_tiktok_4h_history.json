@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 14,
+    "short_ep_index": 15,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -59,7 +59,8 @@
     "s2ep10_drone_curfew",
     "s2ep11_skill_download",
     "s2ep12_cyber_jail",
-    "s2ep13_auto_walk"
+    "s2ep13_auto_walk",
+    "s2ep14_cloud_bank"
   ],
   "episodes": [
     {
@@ -4197,6 +4198,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7718774988462902567",
       "published_at_utc": "2026-12-13T13:10:42.997108+00:00",
       "planned_gap_hours": 12.914
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 14,
+      "episode_id": "s2ep14_cloud_bank",
+      "title": "S2 EP14: Bank Glitch: 999B Credits in 60 Mins 😱",
+      "season_episode_label": "S2 · EP 14",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:center:none:y73:h249:s71:z103:x29:y05:i66:t097:g55:n00",
+      "miniature_sha256": "e05603fea305856e04653fee5fbd77a5ce8bbf28cb028185643e07bba7947bb2",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000000007e00ff01ff003c0c380ffffffffffffffffffffffffffff",
+        "luminance_hash": "00000000000007e007e00ff83ef007c0e187f99fffff8ff37ffe7ffedffb7ffe",
+        "difference_hash": "26cf60f940fc67f964b9869e9b3de0f178c37cc170b5e69834cb32ef423d00ff",
+        "colour_grid": "13142e1717321918351614351412341918351b1c351819310b0a310908310c0d381718441718440c0d370a09320d0c320c0a36090c3a0d2f5b0f3b67103b670d29550909370c0a360d0b3611103b323e603b4e6e414f6d363b5c16143d0d0b36130f373c314d58495c55465957485b5547582e27430e0b3512163722233635374944455c40435a2a2c3d12152d0f143634475d2f4156233a4e3241561f3c5b163650253b512e41574c4b7046466a4a537258617e52607f4652733e426549486c3f3e604442646c688675708c797490706c8947456742416344426165617f6d688479728e756e8a797491716c8b4d4b6b3d3a6247446c4d486e574e72584e74544f774d4a733f3d643b366e433f754d497e5350815450894f4a82443f763b366e"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep14_cloud_bank",
+        "season_num": 2,
+        "ep_num": 14,
+        "label": "S2 · EP 14",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "center",
+        "accent_line": "none",
+        "anchor_y": 0.7348,
+        "hue": 249,
+        "accent_rgb": [
+          102,
+          74,
+          255
+        ],
+        "glow_rgb": [
+          108,
+          42,
+          248
+        ],
+        "tint_rgb": [
+          8,
+          8,
+          41
+        ],
+        "hero_zoom": 1.0281,
+        "hero_x_bias": 0.0862,
+        "hero_y_bias": -0.1525,
+        "frame_inset": 66,
+        "type_scale": 0.9678,
+        "grade_strength": 0.5461,
+        "tilt": -2.35,
+        "decoration": [
+          "double_frame"
+        ],
+        "recipe": "clean-poster-v2:ghost:center:none:y73:h249:s71:z103:x29:y05:i66:t097:g55:n00",
+        "id": "044049abdf928e53"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep11_skill_download",
+          "score": 0.833338,
+          "layout_similarity": 0.867188,
+          "luminance_similarity": 0.785156,
+          "difference_similarity": 0.660156,
+          "colour_similarity": 0.875286,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.833,
+        "closest_prior_episode": "s2ep11_skill_download",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S02E14_s2ep14_cloud_bank_20261213_173310/S02E14_s2ep14_cloud_bank_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E14_s2ep14_cloud_bank_20261213_173310/S02E14_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e14_s2ep14_cloud_bank.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1ed80b74fb13340966caea",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7718844385391152423",
+      "published_at_utc": "2026-12-13T17:40:07.199245+00:00",
+      "planned_gap_hours": 4.362
     }
   ],
   "custom_seasons": {},
