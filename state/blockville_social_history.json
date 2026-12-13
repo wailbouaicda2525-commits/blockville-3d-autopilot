@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 20,
+    "short_ep_index": 21,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -72,7 +72,8 @@
     "s2ep16_battery_city",
     "s2ep17_face_filter_law",
     "s2ep18_gravity_boots",
-    "s2ep19_memory_erase"
+    "s2ep19_memory_erase",
+    "s2ep20_glitch_market"
   ],
   "episodes": [
     {
@@ -3320,6 +3321,85 @@
       },
       "created_at_utc": "2026-12-12T17:39:37.151137+00:00",
       "completed_at_utc": "2026-12-12T17:40:24.389420+00:00"
+    },
+    {
+      "content_key": "2026-12-13:stream-20261213T0005:s2ep20_glitch_market",
+      "date": "2026-12-13",
+      "social_slot": "stream-20261213T0005",
+      "season_num": 2,
+      "ep_num": 20,
+      "episode_id": "s2ep20_glitch_market",
+      "title": "S2 EP20: Banned Books (2099) | AI Overlord",
+      "miniature_sha256": "0d246d89c7ba9eda6ace62d3b1bb9163df706b23c4ae633d6158bf3a7eabeb11",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000000000000ff80ff8ffffffffffffffffffffffff07fb00000000",
+        "luminance_hash": "00000000000000000000ffff0ff0fffff327ffffffffffffdfff87ed00000000",
+        "difference_hash": "3debc39cc29695d6957aa69a871ca39833d07a126d04ad8ee264f2f6ffcff3ff",
+        "colour_grid": "1f0b371d0b351e0b351e0b361e0b351e0b361d0b351d0c344412502e0f3d41134c44144f3e134942134d3210402519334513504c15535e1a60631c63541a57581a5b5016552e1d39482751333039453d394e403f4942394b403a3931392f39364e306a3c3e528a7d5c9d88659787609e8c5e4e4b4f34424e4e6979416a649a6d67bd7171be6a74b2736950635a387265b3a4bf958b909a2656b9226cb82267b120617c567b6ca79eb59abb968f97954a68a12f60a7326da3406f966b8ea081a6976f966f7f6b687260696b5e7374687a7f6f7a83728a73837c407f5f476260595e65775a6b7c606662626a556b755673523b5a4938534b4451525b51535b514d48524d3d564f3f55262932262932262932252931252931262932262932262932"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep20_glitch_market",
+        "layout": "portal_poster",
+        "motif": "checker_blocks",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          255,
+          46,
+          234
+        ],
+        "secondary_rgb": [
+          114,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          31
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": 0.12,
+        "recipe": "portal_poster:checker_blocks:top_window:h305:z100:x14:y32",
+        "id": "c1441f719ad2d8d6"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep16_battery_city",
+          "score": 0.85716,
+          "layout_similarity": 0.910156,
+          "luminance_similarity": 0.804688,
+          "difference_similarity": 0.613281,
+          "colour_similarity": 0.888535,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "5V91v67_36U",
+          "url": "https://www.youtube.com/shorts/5V91v67_36U",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-13T00:10:25.046882+00:00",
+      "completed_at_utc": "2026-12-13T00:11:14.257446+00:00"
     }
   ],
   "custom_seasons": {},
