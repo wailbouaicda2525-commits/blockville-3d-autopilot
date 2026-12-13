@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 22,
+    "short_ep_index": 23,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -74,7 +74,8 @@
     "s2ep18_gravity_boots",
     "s2ep19_memory_erase",
     "s2ep20_glitch_market",
-    "s2ep21_robot_strike"
+    "s2ep21_robot_strike",
+    "s2ep22_voice_subscription"
   ],
   "episodes": [
     {
@@ -3480,6 +3481,85 @@
       },
       "created_at_utc": "2026-12-13T13:10:10.559279+00:00",
       "completed_at_utc": "2026-12-13T13:10:59.339611+00:00"
+    },
+    {
+      "content_key": "2026-12-13:stream-20261213T1735:s2ep22_voice_subscription",
+      "date": "2026-12-13",
+      "social_slot": "stream-20261213T1735",
+      "season_num": 2,
+      "ep_num": 22,
+      "episode_id": "s2ep22_voice_subscription",
+      "title": "S2 EP22: Pay $79 or Talk Like a Chipmunk? Neon Rebellion!",
+      "miniature_sha256": "9f8e7e23d2f487d1bc0f162d9c61c47bddcdd6157b0fd48f2250f7827c3506fc",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000003f007fc1fff3fff7fff3ff07ffffffefff8c000810003c000000000",
+        "luminance_hash": "000000b0034007f00ffe3dff7ffe1fe17f3fbffcfff88000824067e000000000",
+        "difference_hash": "396d065d2139b1be469f0e67367b19fc498989c7c2dedd8ff17671f139cbf1ce",
+        "colour_grid": "112c4b0f475b12485d14495d154c62134a6315254c1613422323322d364134405a414c644353703d5079373d76343577281f23322b295d544f978267907f6b807b8c3d4c9b2e429d362b23604d3aa28664a17f57ad9266ba9a7689839d5a66aa4a3b2ca98960b89662a37e54b69962b49660a58f6d6e708b423b3762806f6a9a8397ac8d5c9380506e5c4a3f2c544d574a5076427b746593647fa698227d833b73796b6f6f5d665f6a536b646c6a77806674817f567378627a816f747a3435396e5355343f5d2a42692c4266243e5d29416726375a1c2130624b4d39344842394e64515f614f5b32334b14213d151c2c3f3f532f304a2d28414b3e4b3f364b2f334c27334f26324b1b202b111522080a190f111c080a19161a27222732222732"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep22_voice_subscription",
+        "layout": "impact_bottom",
+        "motif": "target_rings",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          46,
+          112,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          105,
+          54
+        ],
+        "tint_rgb": [
+          11,
+          14,
+          41
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": -0.1,
+        "recipe": "impact_bottom:target_rings:diamond_cut:h221:z120:x33:y10",
+        "id": "f02dcc348e8e1bca"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep25_reverse_prices",
+          "score": 0.814226,
+          "layout_similarity": 0.84375,
+          "luminance_similarity": 0.769531,
+          "difference_similarity": 0.625,
+          "colour_similarity": 0.872304,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "DCqc1Kwwsog",
+          "url": "https://www.youtube.com/shorts/DCqc1Kwwsog",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-13T17:39:39.800827+00:00",
+      "completed_at_utc": "2026-12-13T17:40:34.736977+00:00"
     }
   ],
   "custom_seasons": {},

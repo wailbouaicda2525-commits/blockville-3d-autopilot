@@ -300,10 +300,17 @@
    "template_name": "Lab Chaos",
    "voice": "vp14_us_mixed_a",
    "voice_name": "Mixed Cast A"
+  },
+  "S2EP22": {
+   "episode_key": "S2EP22",
+   "template": "mt03_zoom",
+   "template_name": "Zoom Punch",
+   "voice": "vp07_ca_friendly",
+   "voice_name": "Canadian Friendly"
   }
  },
- "last_template": "mt14_lab",
- "last_voice": "vp14_us_mixed_a",
+ "last_template": "mt03_zoom",
+ "last_voice": "vp07_ca_friendly",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -320,8 +327,7 @@
   "mt05_money",
   "mt20_minimal",
   "mt16_street",
-  "mt09_rapid",
-  "mt03_zoom"
+  "mt09_rapid"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -339,7 +345,6 @@
   "vp01_bright_us",
   "vp06_au_lift",
   "vp18_us_anchor",
-  "vp15_us_mixed_b",
-  "vp07_ca_friendly"
+  "vp15_us_mixed_b"
  ]
 }
