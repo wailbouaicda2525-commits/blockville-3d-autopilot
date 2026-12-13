@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 13,
+    "short_ep_index": 14,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -58,7 +58,8 @@
     "s2ep09_hologram_food",
     "s2ep10_drone_curfew",
     "s2ep11_skill_download",
-    "s2ep12_cyber_jail"
+    "s2ep12_cyber_jail",
+    "s2ep13_auto_walk"
   ],
   "episodes": [
     {
@@ -4095,6 +4096,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7718573144297983265",
       "published_at_utc": "2026-12-13T00:07:34.519252+00:00",
       "planned_gap_hours": 6.389
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 13,
+      "episode_id": "s2ep13_auto_walk",
+      "title": "S2 EP13: Cyber-Shoes Forced Me To Shop?! 😱 #shorts",
+      "season_episode_label": "S2 · EP 13",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:right:last:y40:h307:s73:z105:x34:y26:i66:t096:g41:n00",
+      "miniature_sha256": "6daf7dc373871b28465197e3956c80367cbc4c0cc7d4d0afe034f8e76da3b320",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000ffc1ffe0ffe07fefffffffffe3ff81fe01f001000000000",
+        "luminance_hash": "00000000000000000ffc1ffe0ffe03fcffbffdbffcbffc1fc03f1bf000000000",
+        "difference_hash": "4fe31cd95fedf2fcc3bfccb3c09bd1ef5cc33ec876ccc6cdfecd497d40fd41fd",
+        "colour_grid": "2e1338351d3e2e1b3b241337200f372210372e183b33193b2f0f4334154a270d4220093f220b40240c40270b3f2b0c3f270c43230941230f4624154b24164c231147230941270b42240f433a225164567b68688b67688a645b7f5d466e371f4f21104239204a7f586a977083a37f94a3849c8c7291442f59262346261d3c452b3f8c477c9e4e8fa152938e488b472b585b566b5a55684d475c56455f52436c4c406c5a4a72594e676e55736d54735a4b683d3f573a3c564b45625d4c6a68516f58425f55405d4f3c592b1d39281a364f3b585f49665f486547344f45334e42304b3a263f3a253f4a36514e3b564d39543b29433c2b45402f4942324a43324a4130493d2c463c2944301e3833223b36273e392a41392a4136273f33223b301e39"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep13_auto_walk",
+        "season_num": 2,
+        "ep_num": 13,
+        "label": "S2 · EP 13",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "right",
+        "accent_line": "last",
+        "anchor_y": 0.3997,
+        "hue": 307,
+        "accent_rgb": [
+          255,
+          69,
+          233
+        ],
+        "glow_rgb": [
+          231,
+          34,
+          175
+        ],
+        "tint_rgb": [
+          65,
+          11,
+          66
+        ],
+        "hero_zoom": 1.0469,
+        "hero_x_bias": 0.1438,
+        "hero_y_bias": 0.06,
+        "frame_inset": 66,
+        "type_scale": 0.9561,
+        "grade_strength": 0.4133,
+        "tilt": 1.42,
+        "decoration": [
+          "double_frame",
+          "brackets"
+        ],
+        "recipe": "clean-poster-v2:frame:right:last:y40:h307:s73:z105:x34:y26:i66:t096:g41:n00",
+        "id": "b6fa4699cd186257"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep07_time_freeze",
+          "score": 0.85412,
+          "layout_similarity": 0.871094,
+          "luminance_similarity": 0.839844,
+          "difference_similarity": 0.65625,
+          "colour_similarity": 0.921773,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.854,
+        "closest_prior_episode": "s2ep07_time_freeze",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S02E13_s2ep13_auto_walk_20261213_130311/S02E13_s2ep13_auto_walk_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E13_s2ep13_auto_walk_20261213_130311/S02E13_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e13_s2ep13_auto_walk.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1e98e74e5641fbccc3060c",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7718774988462902567",
+      "published_at_utc": "2026-12-13T13:10:42.997108+00:00",
+      "planned_gap_hours": 12.914
     }
   ],
   "custom_seasons": {},

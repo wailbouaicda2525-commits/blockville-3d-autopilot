@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-12T17:39:06.610629+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-13T00:02:26.351532+00:00",
-    "planned_gap_hours": 6.389,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-13T00:07:34.519252+00:00",
+    "next_slot_utc": "2026-12-13T17:30:00+00:00",
+    "now_utc": "2026-12-13T13:02:25.785294+00:00",
+    "planned_gap_hours": 12.914,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-13T00:00:00+00:00",
+    "slot_utc": "2026-12-13T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-13T00:02:26.351532+00:00",
+    "target_utc": "2026-12-13T13:02:25.785294+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 12,
-  "episode_id": "s2ep12_cyber_jail",
-  "title": "S2 EP12: AI Overlord Sends Zane to 10‑Year VR Prison!",
-  "season_episode_label": "S2 · EP 12",
+  "ep_num": 13,
+  "episode_id": "s2ep13_auto_walk",
+  "title": "S2 EP13: Cyber-Shoes Forced Me To Shop?! 😱 #shorts",
+  "season_episode_label": "S2 · EP 13",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:frame:left:none:y39:h230:s81:z109:x25:y26:i63:t092:g70:n01",
-  "miniature_sha256": "4f5d4e2f42627be4755481d775160eabbc5a164ed5cd0ebde9991947b3701ef9",
+  "cover_recipe": "clean-poster-v2:frame:right:last:y40:h307:s73:z105:x34:y26:i66:t096:g41:n00",
+  "miniature_sha256": "6daf7dc373871b28465197e3956c80367cbc4c0cc7d4d0afe034f8e76da3b320",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,94 +40,88 @@
       1080,
       1920
     ],
-    "layout_hash": "01c003e000000000f000fffffffe7ffee1fffffffe3ffc1f0000000000000000",
-    "luminance_hash": "01c003f000000000e001fffe7ffc77fc618ffebffe3fc01f0df0000000000000",
-    "difference_hash": "287f71fbd0fdefcc79fc1073197631b674e0fa4d5b4dfb1dccbd43ff41fd40fd",
-    "colour_grid": "1f2742232b46242a48343d5d3c4666303a57252f4a1d2642141c41131a401a22492f3c603240632832591e264d161e4413334b101d430f1643111946121946101743101741122645225d5f3050662930592c315d2c325d272b54272e521c3f4b335b61687b8e686c8c707a9b737fa1676d8d5f63802a41532e4051485977434d736064806368845c617d4955712135503847632a3f691d3060293a592e425f313f5e374869354c683b4b6c39456d38436d2e3f622539583542693e48713c496d384164333b5f313a5d2a3050232743333a5e363e63353d613036562f355630375831365633354f3137572a3150272d4b252a46262b48292e4c2b304e2c304c292e4c262a472429441f233c21253f252942272b45272b4625294221253f1f233c"
+    "layout_hash": "00000000000000000ffc1ffe0ffe07fefffffffffe3ff81fe01f001000000000",
+    "luminance_hash": "00000000000000000ffc1ffe0ffe03fcffbffdbffcbffc1fc03f1bf000000000",
+    "difference_hash": "4fe31cd95fedf2fcc3bfccb3c09bd1ef5cc33ec876ccc6cdfecd497d40fd41fd",
+    "colour_grid": "2e1338351d3e2e1b3b241337200f372210372e183b33193b2f0f4334154a270d4220093f220b40240c40270b3f2b0c3f270c43230941230f4624154b24164c231147230941270b42240f433a225164567b68688b67688a645b7f5d466e371f4f21104239204a7f586a977083a37f94a3849c8c7291442f59262346261d3c452b3f8c477c9e4e8fa152938e488b472b585b566b5a55684d475c56455f52436c4c406c5a4a72594e676e55736d54735a4b683d3f573a3c564b45625d4c6a68516f58425f55405d4f3c592b1d39281a364f3b585f49665f486547344f45334e42304b3a263f3a253f4a36514e3b564d39543b29433c2b45402f4942324a43324a4130493d2c463c2944301e3833223b36273e392a41392a4136273f33223b301e39"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep12_cyber_jail",
+    "episode_id": "s2ep13_auto_walk",
     "season_num": 2,
-    "ep_num": 12,
-    "label": "S2 · EP 12",
-    "nonce": 1,
+    "ep_num": 13,
+    "label": "S2 · EP 13",
+    "nonce": 0,
     "structure": "frame",
-    "align": "left",
-    "accent_line": "none",
-    "anchor_y": 0.3877,
-    "hue": 230,
+    "align": "right",
+    "accent_line": "last",
+    "anchor_y": 0.3997,
+    "hue": 307,
     "accent_rgb": [
-      49,
-      83,
-      255
+      255,
+      69,
+      233
     ],
     "glow_rgb": [
-      16,
-      16,
-      221
+      231,
+      34,
+      175
     ],
     "tint_rgb": [
-      5,
-      20,
-      54
+      65,
+      11,
+      66
     ],
-    "hero_zoom": 1.0942,
-    "hero_x_bias": 0.0463,
-    "hero_y_bias": 0.055,
-    "frame_inset": 63,
-    "type_scale": 0.9198,
-    "grade_strength": 0.6975,
-    "tilt": 3.77,
+    "hero_zoom": 1.0469,
+    "hero_x_bias": 0.1438,
+    "hero_y_bias": 0.06,
+    "frame_inset": 66,
+    "type_scale": 0.9561,
+    "grade_strength": 0.4133,
+    "tilt": 1.42,
     "decoration": [
-      "brackets",
-      "grain"
+      "double_frame",
+      "brackets"
     ],
-    "recipe": "clean-poster-v2:frame:left:none:y39:h230:s81:z109:x25:y26:i63:t092:g70:n01",
-    "id": "bfd174c3d5f1bcce"
+    "recipe": "clean-poster-v2:frame:right:last:y40:h307:s73:z105:x34:y26:i66:t096:g41:n00",
+    "id": "b6fa4699cd186257"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep17_face_filter_law",
-      "score": 0.831086,
+      "episode_id": "s2ep07_time_freeze",
+      "score": 0.85412,
       "layout_similarity": 0.871094,
-      "luminance_similarity": 0.804688,
-      "difference_similarity": 0.554688,
-      "colour_similarity": 0.889025,
+      "luminance_similarity": 0.839844,
+      "difference_similarity": 0.65625,
+      "colour_similarity": 0.921773,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
-    "nonce": 1,
-    "closest_prior_score": 0.831,
-    "closest_prior_episode": "s2ep17_face_filter_law",
+    "nonce": 0,
+    "closest_prior_score": 0.854,
+    "closest_prior_episode": "s2ep07_time_freeze",
     "house_margin": 0.88,
-    "regenerated": [
-      {
-        "nonce": 0,
-        "score": 0.881,
-        "closest": "s2ep11_skill_download"
-      }
-    ]
+    "regenerated": []
   },
   "miniature_visual_unique": true,
   "single_frame_cover": true,
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 71.567,
-  "video_path": "build/tiktok_4h/S02E12_s2ep12_cyber_jail_20261213_000306/S02E12_s2ep12_cyber_jail_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E12_s2ep12_cyber_jail_20261213_000306/S02E12_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e12_s2ep12_cyber_jail.jpg",
+  "duration_seconds": 88.033,
+  "video_path": "build/tiktok_4h/S02E13_s2ep13_auto_walk_20261213_130311/S02E13_s2ep13_auto_walk_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E13_s2ep13_auto_walk_20261213_130311/S02E13_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e13_s2ep13_auto_walk.jpg",
   "status": "sent",
-  "buffer_post_id": "6b1de15acc218f1d97741c30",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7718573144297983265",
-  "published_at_utc": "2026-12-13T00:07:34.519252+00:00",
-  "planned_gap_hours": 6.389,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7718573144297983265",
+  "buffer_post_id": "6b1e98e74e5641fbccc3060c",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7718774988462902567",
+  "published_at_utc": "2026-12-13T13:10:42.997108+00:00",
+  "planned_gap_hours": 12.914,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7718774988462902567",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -135,30 +129,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 71.53,
-    "duration_after_seconds": 71.57
+    "duration_before_seconds": 88.0,
+    "duration_after_seconds": 88.03
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00453,
-    "live_frame_delta": 0.34652,
+    "first_frame_delta": 0.00526,
+    "live_frame_delta": 0.18318,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 71.57
+    "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 39,
-    "unique_covers": 39,
-    "unique_recipes": 39,
+    "episodes": 40,
+    "unique_covers": 40,
+    "unique_recipes": 40,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2147,
+  "frames": 2641,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -167,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E12_s2ep12_cyber_jail_20261213_000306/S02E12_s2ep12_cyber_jail_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E13_s2ep13_auto_walk_20261213_130311/S02E13_s2ep13_auto_walk_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 71.57,
-        "size_bytes": 31009507,
+        "duration_seconds": 88.03,
+        "size_bytes": 39257935,
         "checks": {
           "width": {
             "value": 1080,
@@ -191,7 +185,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 71.57,
+            "value": 88.03,
             "expected": 3.0
           }
         },
@@ -200,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E12_s2ep12_cyber_jail_20261213_000306/S02E12_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E13_s2ep13_auto_walk_20261213_130311/S02E13_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 403739,
+        "cover_size_bytes": 182376,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 210,
+        "caption_chars": 206,
         "problems": [],
         "ok": true
       },
@@ -217,7 +211,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 71.533,
-  "next_episode": "S2 EP13",
-  "completed_at_utc": "2026-12-13T00:07:34.522439+00:00"
+  "renderer_duration_seconds": 88.0,
+  "next_episode": "S2 EP14",
+  "completed_at_utc": "2026-12-13T13:10:43.001752+00:00"
 }
