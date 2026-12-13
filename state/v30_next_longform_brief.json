@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-12-12T21:37:39Z",
+  "updated_utc": "2026-12-13T09:37:50Z",
   "source_short_id": "JtxFrZSDv3o",
   "source_short_title": "In Blockville, Your Credit Score Floats Over Your Head... #Shorts",
   "source_short_views": 1261,
-  "source_short_vpd": 86.6,
+  "source_short_vpd": 83.7,
   "consumed": false,
   "wiki_or_topic_keyword": "Credit Score Visualization",
-  "expanded_angle": "Explore the surreal economy of Blockville where credit scores manifest as floating halos, influencing every social interaction and dictating survival, and investigate the controversial loophole introduced by Milo that challenges the mayor's draconian system. The documentary will dissect the psychological impact of visible financial status, compare it to real-world credit stigma, and reveal how a single hack can upend a dystopian monetary hierarchy.",
-  "cold_open_12s_script": "Imagine your credit score glowing above your head—bright for the rich, dark for the broke. In Blockville, that glow can save or doom you, and one rebel's loophole could shatter the system forever.",
+  "expanded_angle": "Explore how visualizing personal credit scores as floating halos in a dystopian city reflects societal pressure and the psychology of wealth, and investigate Milo's controversial loophole that lets citizens hack their aura to survive. The documentary will interview economists, psychologists, and 3D artists to reveal the real-world parallels of gamified finance and the human cost of extreme credit surveillance.",
+  "cold_open_12s_script": "Imagine your credit score glowing above your head, pulsing louder with every purchase—until yours drops to NEGATIVE ONE MILLION, and the city turns on you. This is Blockville, where money becomes visible, and survival hinges on a single loophole.",
   "titles_abc": [
-    "When Credit Scores Float: Blockville's Dystopian Economy",
-    "Floating Credit Scores & Milo's Loophole: Surviving Blockville",
-    "Blockville Exposed: The Halo of Debt and the Rebel Hack"
+    "When Credit Scores Float: Surviving Blockville’s Money Halo",
+    "Blockville’s Credit Aura: The Dark Side of Visible Debt",
+    "Floating Scores & Milo’s Loophole: Inside Blockville’s Financial Dystopia"
   ],
-  "bridge_comment_for_short": "Want to see if Milo's loophole really works? Dive into the full story here 👉 {LONG_URL} and decide: TEAM MILO or TEAM MAYOR?"
+  "bridge_comment_for_short": "Want to see how Milo’s loophole could save you from a negative‑million aura? Watch the full deep dive here: {LONG_URL}"
 }
