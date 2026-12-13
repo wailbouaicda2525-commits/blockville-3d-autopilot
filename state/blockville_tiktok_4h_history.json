@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 12,
+    "short_ep_index": 13,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -57,7 +57,8 @@
     "s2ep08_oxygen_tier",
     "s2ep09_hologram_food",
     "s2ep10_drone_curfew",
-    "s2ep11_skill_download"
+    "s2ep11_skill_download",
+    "s2ep12_cyber_jail"
   ],
   "episodes": [
     {
@@ -3987,6 +3988,113 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7718473052769619239",
       "published_at_utc": "2026-12-12T17:39:06.610629+00:00",
       "planned_gap_hours": 4.407
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 12,
+      "episode_id": "s2ep12_cyber_jail",
+      "title": "S2 EP12: AI Overlord Sends Zane to 10‑Year VR Prison!",
+      "season_episode_label": "S2 · EP 12",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:left:none:y39:h230:s81:z109:x25:y26:i63:t092:g70:n01",
+      "miniature_sha256": "4f5d4e2f42627be4755481d775160eabbc5a164ed5cd0ebde9991947b3701ef9",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "01c003e000000000f000fffffffe7ffee1fffffffe3ffc1f0000000000000000",
+        "luminance_hash": "01c003f000000000e001fffe7ffc77fc618ffebffe3fc01f0df0000000000000",
+        "difference_hash": "287f71fbd0fdefcc79fc1073197631b674e0fa4d5b4dfb1dccbd43ff41fd40fd",
+        "colour_grid": "1f2742232b46242a48343d5d3c4666303a57252f4a1d2642141c41131a401a22492f3c603240632832591e264d161e4413334b101d430f1643111946121946101743101741122645225d5f3050662930592c315d2c325d272b54272e521c3f4b335b61687b8e686c8c707a9b737fa1676d8d5f63802a41532e4051485977434d736064806368845c617d4955712135503847632a3f691d3060293a592e425f313f5e374869354c683b4b6c39456d38436d2e3f622539583542693e48713c496d384164333b5f313a5d2a3050232743333a5e363e63353d613036562f355630375831365633354f3137572a3150272d4b252a46262b48292e4c2b304e2c304c292e4c262a472429441f233c21253f252942272b45272b4625294221253f1f233c"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep12_cyber_jail",
+        "season_num": 2,
+        "ep_num": 12,
+        "label": "S2 · EP 12",
+        "nonce": 1,
+        "structure": "frame",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.3877,
+        "hue": 230,
+        "accent_rgb": [
+          49,
+          83,
+          255
+        ],
+        "glow_rgb": [
+          16,
+          16,
+          221
+        ],
+        "tint_rgb": [
+          5,
+          20,
+          54
+        ],
+        "hero_zoom": 1.0942,
+        "hero_x_bias": 0.0463,
+        "hero_y_bias": 0.055,
+        "frame_inset": 63,
+        "type_scale": 0.9198,
+        "grade_strength": 0.6975,
+        "tilt": 3.77,
+        "decoration": [
+          "brackets",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:frame:left:none:y39:h230:s81:z109:x25:y26:i63:t092:g70:n01",
+        "id": "bfd174c3d5f1bcce"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep17_face_filter_law",
+          "score": 0.831086,
+          "layout_similarity": 0.871094,
+          "luminance_similarity": 0.804688,
+          "difference_similarity": 0.554688,
+          "colour_similarity": 0.889025,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 1,
+        "closest_prior_score": 0.831,
+        "closest_prior_episode": "s2ep17_face_filter_law",
+        "house_margin": 0.88,
+        "regenerated": [
+          {
+            "nonce": 0,
+            "score": 0.881,
+            "closest": "s2ep11_skill_download"
+          }
+        ]
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 71.567,
+      "video_path": "build/tiktok_4h/S02E12_s2ep12_cyber_jail_20261213_000306/S02E12_s2ep12_cyber_jail_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E12_s2ep12_cyber_jail_20261213_000306/S02E12_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e12_s2ep12_cyber_jail.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1de15acc218f1d97741c30",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7718573144297983265",
+      "published_at_utc": "2026-12-13T00:07:34.519252+00:00",
+      "planned_gap_hours": 6.389
     }
   ],
   "custom_seasons": {},
