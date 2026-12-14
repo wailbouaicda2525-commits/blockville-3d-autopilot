@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 15,
+    "short_ep_index": 16,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -60,7 +60,8 @@
     "s2ep11_skill_download",
     "s2ep12_cyber_jail",
     "s2ep13_auto_walk",
-    "s2ep14_cloud_bank"
+    "s2ep14_cloud_bank",
+    "s2ep15_ai_judge"
   ],
   "episodes": [
     {
@@ -4298,6 +4299,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7718844385391152423",
       "published_at_utc": "2026-12-13T17:40:07.199245+00:00",
       "planned_gap_hours": 4.362
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 15,
+      "episode_id": "s2ep15_ai_judge",
+      "title": "S2 EP15: AI Judge Reads Your Browser History 😱",
+      "season_episode_label": "S2 · EP 15",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:right:none:y40:h256:s78:z109:x29:y19:i54:t107:g48:n00",
+      "miniature_sha256": "1ee7b52c4e015c4664926980a384122c90883d1056feb717eb78c48173cbf8dd",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000001f007fc3fff7fff7fffffff03fe0000000000000000000000000000",
+        "luminance_hash": "0000300000e001f01ffe1ffe3ffef7fe03fe0000000000000000000000000000",
+        "difference_hash": "407f18cf4e3ef05cccabcd5bc34fd937d87bc074d87cd9fcdfccd9bcdefc5efd",
+        "colour_grid": "210f232813242b111e2f131d3318222f17232914232110233416283e1d2d3d172240181e482223431f233715213114233e1722401720431b244c2d3167513c614a384620253e1823451a225a333d66576d616d8d747f99757a8f78606e5a3641491c236f4d59927e969789a79c8caba08ea8947c9064414c5223255d34395d4a5e7567848675929889a18a7689613f4c3817223314211d102928355842476e3f3f623d33522c1f3d15092a1006280e072a11123615163b0e0e320e072a11092b10092b0d05270d05280f0a2f100c310e092d0d052811082a15092b13052812052811082d10092e12072c15052917082c17082c15052916052917082c17082d16072b15052917082c170a3017082c18082c19082c19082c18082c17082c170a30"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep15_ai_judge",
+        "season_num": 2,
+        "ep_num": 15,
+        "label": "S2 · EP 15",
+        "nonce": 0,
+        "structure": "split",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.4014,
+        "hue": 256,
+        "accent_rgb": [
+          107,
+          56,
+          255
+        ],
+        "glow_rgb": [
+          116,
+          24,
+          242
+        ],
+        "tint_rgb": [
+          10,
+          5,
+          42
+        ],
+        "hero_zoom": 1.0947,
+        "hero_x_bias": 0.085,
+        "hero_y_bias": -0.01,
+        "frame_inset": 54,
+        "type_scale": 1.0698,
+        "grade_strength": 0.4837,
+        "tilt": -2.73,
+        "decoration": [
+          "double_frame",
+          "streak",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:split:right:none:y40:h256:s78:z109:x29:y19:i54:t107:g48:n00",
+        "id": "1eda6e3e41c04232"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep28_season1_finale",
+          "score": 0.79252,
+          "layout_similarity": 0.804688,
+          "luminance_similarity": 0.789062,
+          "difference_similarity": 0.589844,
+          "colour_similarity": 0.865332,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.793,
+        "closest_prior_episode": "ep28_season1_finale",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S02E15_s2ep15_ai_judge_20261214_000315/S02E15_s2ep15_ai_judge_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E15_s2ep15_ai_judge_20261214_000315/S02E15_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e15_s2ep15_ai_judge.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1f330b409ff957989ef9b1",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7718944389699013927",
+      "published_at_utc": "2026-12-14T00:08:23.380292+00:00",
+      "planned_gap_hours": 6.373
     }
   ],
   "custom_seasons": {},
