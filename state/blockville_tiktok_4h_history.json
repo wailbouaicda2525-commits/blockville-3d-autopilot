@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 16,
+    "short_ep_index": 17,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -61,7 +61,8 @@
     "s2ep12_cyber_jail",
     "s2ep13_auto_walk",
     "s2ep14_cloud_bank",
-    "s2ep15_ai_judge"
+    "s2ep15_ai_judge",
+    "s2ep16_battery_city"
   ],
   "episodes": [
     {
@@ -4401,6 +4402,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7718944389699013927",
       "published_at_utc": "2026-12-14T00:08:23.380292+00:00",
       "planned_gap_hours": 6.373
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 16,
+      "episode_id": "s2ep16_battery_city",
+      "title": "S2 EP16: AA Batteries Make Millionaires When Neon City Goes Dark",
+      "season_episode_label": "S2 · EP 16",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:left:none:y35:h259:s77:z101:x25:y26:i67:t102:g52:n00",
+      "miniature_sha256": "41af0112eaccd9f3cd7a5c5d7338bb8f7f071e58b829ecd5a7d6afaed6c25df1",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000007ff87f807fc07ff8fffffe7ffe7fffffffffffff3ffc1ff8",
+        "luminance_hash": "00000380000000007ffc7e003fc07ffee13ffe7efc7ffffafffeffff3ffc1ff8",
+        "difference_hash": "18ff72e7c8e57491367b3b69237428ed788d1697f69d1d7d037d00ff01ff01ff",
+        "colour_grid": "1f1a3c221e3f282346413c5d433e5d2e2b492520421c153b130d3e120b3e1e1848343059322d571f194a1f174b1c184b1f3950282554231b512b22582d2459292256292955243f553f6c6b7981987269916b66935e5d8d574f7e4b506f2b4e543b555c787a96867aa07a759d545585251f5514174520354b4f51686469996364957976977573955254783f4e703e4866666a90595c984f539345598343578566639966669667527d6d6a9e6a639c66609845406e4b4575746ba67369a46f59926f669f6d659f6c649d6c5d8d71618f6f66a05c568e5a538d655c956c629d7268a3776ba2776ba07167a2635b945a518c554c846056906b629c7268a37268a36b629c605690564c87473d77554c85645b9470649673648c655b94554c85483e77"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep16_battery_city",
+        "season_num": 2,
+        "ep_num": 16,
+        "label": "S2 · EP 16",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.3533,
+        "hue": 259,
+        "accent_rgb": [
+          120,
+          59,
+          255
+        ],
+        "glow_rgb": [
+          133,
+          28,
+          247
+        ],
+        "tint_rgb": [
+          18,
+          8,
+          62
+        ],
+        "hero_zoom": 1.0089,
+        "hero_x_bias": 0.0475,
+        "hero_y_bias": 0.0638,
+        "frame_inset": 67,
+        "type_scale": 1.017,
+        "grade_strength": 0.5155,
+        "tilt": 3.94,
+        "decoration": [
+          "double_frame",
+          "brackets",
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:rail:left:none:y35:h259:s77:z101:x25:y26:i67:t102:g52:n00",
+        "id": "beec579e11cfc426"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep20_battery_life",
+          "score": 0.834093,
+          "layout_similarity": 0.84375,
+          "luminance_similarity": 0.808594,
+          "difference_similarity": 0.6875,
+          "colour_similarity": 0.905229,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.834,
+        "closest_prior_episode": "ep20_battery_life",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 74.033,
+      "video_path": "build/tiktok_4h/S02E16_s2ep16_battery_city_20261214_130320/S02E16_s2ep16_battery_city_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E16_s2ep16_battery_city_20261214_130320/S02E16_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e16_s2ep16_battery_city.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b1fea1b550d677fa20b378b",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7719145771542613287",
+      "published_at_utc": "2026-12-14T13:09:41.645082+00:00",
+      "planned_gap_hours": 12.902
     }
   ],
   "custom_seasons": {},
