@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-14T00:08:23.380292+00:00",
-    "next_slot_utc": "2026-12-14T17:30:00+00:00",
-    "now_utc": "2026-12-14T13:02:30.164931+00:00",
-    "planned_gap_hours": 12.902,
-    "reason": "وقت 08:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-14T13:09:41.645082+00:00",
+    "next_slot_utc": "2026-12-15T00:00:00+00:00",
+    "now_utc": "2026-12-14T17:47:28.550534+00:00",
+    "planned_gap_hours": 4.63,
+    "reason": "وقت 12:30 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-14T13:00:00+00:00",
+    "slot_utc": "2026-12-14T17:30:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-14T13:02:30.164931+00:00",
+    "target_utc": "2026-12-14T17:47:28.550534+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 16,
-  "episode_id": "s2ep16_battery_city",
-  "title": "S2 EP16: AA Batteries Make Millionaires When Neon City Goes Dark",
-  "season_episode_label": "S2 · EP 16",
+  "ep_num": 17,
+  "episode_id": "s2ep17_face_filter_law",
+  "title": "S2 EP17: REAL FACES ILLEGAL! Neon Filter Crash Chaos",
+  "season_episode_label": "S2 · EP 17",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:rail:left:none:y35:h259:s77:z101:x25:y26:i67:t102:g52:n00",
-  "miniature_sha256": "41af0112eaccd9f3cd7a5c5d7338bb8f7f071e58b829ecd5a7d6afaed6c25df1",
+  "cover_recipe": "clean-poster-v2:split:center:first:y40:h292:s82:z105:x17:y21:i71:t094:g49:n00",
+  "miniature_sha256": "7fa8965299fc432706aae2355abac709374ea269759a2b660004bd1a24645c2c",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,71 +40,70 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000000007ff87f807fc07ff8fffffe7ffe7fffffffffffff3ffc1ff8",
-    "luminance_hash": "00000380000000007ffc7e003fc07ffee13ffe7efc7ffffafffeffff3ffc1ff8",
-    "difference_hash": "18ff72e7c8e57491367b3b69237428ed788d1697f69d1d7d037d00ff01ff01ff",
-    "colour_grid": "1f1a3c221e3f282346413c5d433e5d2e2b492520421c153b130d3e120b3e1e1848343059322d571f194a1f174b1c184b1f3950282554231b512b22582d2459292256292955243f553f6c6b7981987269916b66935e5d8d574f7e4b506f2b4e543b555c787a96867aa07a759d545585251f5514174520354b4f51686469996364957976977573955254783f4e703e4866666a90595c984f539345598343578566639966669667527d6d6a9e6a639c66609845406e4b4575746ba67369a46f59926f669f6d659f6c649d6c5d8d71618f6f66a05c568e5a538d655c956c629d7268a3776ba2776ba07167a2635b945a518c554c846056906b629c7268a37268a36b629c605690564c87473d77554c85645b9470649673648c655b94554c85483e77"
+    "layout_hash": "002001f000008000f000fff83ff83ff8fffffffffffffc000000000000000000",
+    "luminance_hash": "006001f80000c000f0e0fffc5ff84fe0e3effffffffffc000000000000000000",
+    "difference_hash": "363f64fdc83df3993afb1a3f49ad63b13873e6cf164ffe5dfecd4dfd437d637b",
+    "colour_grid": "2a13392c183b2a193d352248543c60553c5e3d26482e173c230b3f1f073d2009404027595d416b523760351b4c250a3f2b3e4c2420471f0844210b48240f4a230d471f064221074241565f61437e5625794e318158318656267e4f116d2f0b5038484f624e7693619ba06da3a871a79d659e5c2970290b4b443349443a64806080a587a4a88aa780617b422c5234215479567b5449863c36735f5b7b65658d524d7a6a5180715c86876c9a83649f775e9d585a865a5d8b655b94865d9c7d55917c5591764e8c6f46854f2d664a265f4d25624f21604a1d5a471c584116533d124f390d48380c463c104c3e124f3d134e3e124e3d114e3e124f40134c40134c3e124f3c104d3a104b3d104e3e124f3f144f41154d41154e3f144f3e124e3c104d"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep16_battery_city",
+    "episode_id": "s2ep17_face_filter_law",
     "season_num": 2,
-    "ep_num": 16,
-    "label": "S2 · EP 16",
+    "ep_num": 17,
+    "label": "S2 · EP 17",
     "nonce": 0,
-    "structure": "rail",
-    "align": "left",
-    "accent_line": "none",
-    "anchor_y": 0.3533,
-    "hue": 259,
+    "structure": "split",
+    "align": "center",
+    "accent_line": "first",
+    "anchor_y": 0.3962,
+    "hue": 292,
     "accent_rgb": [
-      120,
-      59,
+      228,
+      47,
       255
     ],
     "glow_rgb": [
-      133,
-      28,
-      247
+      215,
+      14,
+      208
     ],
     "tint_rgb": [
-      18,
-      8,
-      62
+      49,
+      5,
+      65
     ],
-    "hero_zoom": 1.0089,
-    "hero_x_bias": 0.0475,
-    "hero_y_bias": 0.0638,
-    "frame_inset": 67,
-    "type_scale": 1.017,
-    "grade_strength": 0.5155,
-    "tilt": 3.94,
+    "hero_zoom": 1.0455,
+    "hero_x_bias": -0.0338,
+    "hero_y_bias": 0.0138,
+    "frame_inset": 71,
+    "type_scale": 0.935,
+    "grade_strength": 0.489,
+    "tilt": 0.0,
     "decoration": [
       "double_frame",
-      "brackets",
-      "streak"
+      "brackets"
     ],
-    "recipe": "clean-poster-v2:rail:left:none:y35:h259:s77:z101:x25:y26:i67:t102:g52:n00",
-    "id": "beec579e11cfc426"
+    "recipe": "clean-poster-v2:split:center:first:y40:h292:s82:z105:x17:y21:i71:t094:g49:n00",
+    "id": "e2a6306084dd3897"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep20_battery_life",
-      "score": 0.834093,
-      "layout_similarity": 0.84375,
-      "luminance_similarity": 0.808594,
-      "difference_similarity": 0.6875,
-      "colour_similarity": 0.905229,
+      "episode_id": "s2ep12_cyber_jail",
+      "score": 0.857983,
+      "layout_similarity": 0.886719,
+      "luminance_similarity": 0.820312,
+      "difference_similarity": 0.671875,
+      "colour_similarity": 0.910226,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.834,
-    "closest_prior_episode": "ep20_battery_life",
+    "closest_prior_score": 0.858,
+    "closest_prior_episode": "s2ep12_cyber_jail",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,16 +112,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 74.033,
-  "video_path": "build/tiktok_4h/S02E16_s2ep16_battery_city_20261214_130320/S02E16_s2ep16_battery_city_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E16_s2ep16_battery_city_20261214_130320/S02E16_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e16_s2ep16_battery_city.jpg",
+  "duration_seconds": 71.5,
+  "video_path": "build/tiktok_4h/S02E17_s2ep17_face_filter_law_20261214_174839/S02E17_s2ep17_face_filter_law_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E17_s2ep17_face_filter_law_20261214_174839/S02E17_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e17_s2ep17_face_filter_law.jpg",
   "status": "sent",
-  "buffer_post_id": "6b1fea1b550d677fa20b378b",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7719145771542613287",
-  "published_at_utc": "2026-12-14T13:09:41.645082+00:00",
-  "planned_gap_hours": 12.902,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7719145771542613287",
+  "buffer_post_id": "6b202cb9c9e93cfc9303082e",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7719218984922418471",
+  "published_at_utc": "2026-12-14T17:53:42.622110+00:00",
+  "planned_gap_hours": 4.63,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7719218984922418471",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +129,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 74.0,
-    "duration_after_seconds": 74.03
+    "duration_before_seconds": 71.47,
+    "duration_after_seconds": 71.5
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00574,
-    "live_frame_delta": 0.26713,
+    "first_frame_delta": 0.00453,
+    "live_frame_delta": 0.34069,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 74.03
+    "duration_seconds": 71.5
   },
   "cover_audit": {
-    "episodes": 43,
-    "unique_covers": 43,
-    "unique_recipes": 43,
+    "episodes": 44,
+    "unique_covers": 44,
+    "unique_recipes": 44,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2221,
+  "frames": 2145,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E16_s2ep16_battery_city_20261214_130320/S02E16_s2ep16_battery_city_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E17_s2ep17_face_filter_law_20261214_174839/S02E17_s2ep17_face_filter_law_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 74.03,
-        "size_bytes": 42025552,
+        "duration_seconds": 71.5,
+        "size_bytes": 34230550,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +185,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 74.03,
+            "value": 71.5,
             "expected": 3.0
           }
         },
@@ -195,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E16_s2ep16_battery_city_20261214_130320/S02E16_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E17_s2ep17_face_filter_law_20261214_174839/S02E17_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 218242,
+        "cover_size_bytes": 210321,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 266,
+        "caption_chars": 217,
         "problems": [],
         "ok": true
       },
@@ -212,7 +211,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 74.0,
-  "next_episode": "S2 EP17",
-  "completed_at_utc": "2026-12-14T13:09:41.649517+00:00"
+  "renderer_duration_seconds": 71.467,
+  "next_episode": "S2 EP18",
+  "completed_at_utc": "2026-12-14T17:53:42.625842+00:00"
 }

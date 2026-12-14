@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 17,
+    "short_ep_index": 18,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -62,7 +62,8 @@
     "s2ep13_auto_walk",
     "s2ep14_cloud_bank",
     "s2ep15_ai_judge",
-    "s2ep16_battery_city"
+    "s2ep16_battery_city",
+    "s2ep17_face_filter_law"
   ],
   "episodes": [
     {
@@ -4504,6 +4505,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7719145771542613287",
       "published_at_utc": "2026-12-14T13:09:41.645082+00:00",
       "planned_gap_hours": 12.902
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 17,
+      "episode_id": "s2ep17_face_filter_law",
+      "title": "S2 EP17: REAL FACES ILLEGAL! Neon Filter Crash Chaos",
+      "season_episode_label": "S2 · EP 17",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:center:first:y40:h292:s82:z105:x17:y21:i71:t094:g49:n00",
+      "miniature_sha256": "7fa8965299fc432706aae2355abac709374ea269759a2b660004bd1a24645c2c",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "002001f000008000f000fff83ff83ff8fffffffffffffc000000000000000000",
+        "luminance_hash": "006001f80000c000f0e0fffc5ff84fe0e3effffffffffc000000000000000000",
+        "difference_hash": "363f64fdc83df3993afb1a3f49ad63b13873e6cf164ffe5dfecd4dfd437d637b",
+        "colour_grid": "2a13392c183b2a193d352248543c60553c5e3d26482e173c230b3f1f073d2009404027595d416b523760351b4c250a3f2b3e4c2420471f0844210b48240f4a230d471f064221074241565f61437e5625794e318158318656267e4f116d2f0b5038484f624e7693619ba06da3a871a79d659e5c2970290b4b443349443a64806080a587a4a88aa780617b422c5234215479567b5449863c36735f5b7b65658d524d7a6a5180715c86876c9a83649f775e9d585a865a5d8b655b94865d9c7d55917c5591764e8c6f46854f2d664a265f4d25624f21604a1d5a471c584116533d124f390d48380c463c104c3e124f3d134e3e124e3d114e3e124f40134c40134c3e124f3c104d3a104b3d104e3e124f3f144f41154d41154e3f144f3e124e3c104d"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep17_face_filter_law",
+        "season_num": 2,
+        "ep_num": 17,
+        "label": "S2 · EP 17",
+        "nonce": 0,
+        "structure": "split",
+        "align": "center",
+        "accent_line": "first",
+        "anchor_y": 0.3962,
+        "hue": 292,
+        "accent_rgb": [
+          228,
+          47,
+          255
+        ],
+        "glow_rgb": [
+          215,
+          14,
+          208
+        ],
+        "tint_rgb": [
+          49,
+          5,
+          65
+        ],
+        "hero_zoom": 1.0455,
+        "hero_x_bias": -0.0338,
+        "hero_y_bias": 0.0138,
+        "frame_inset": 71,
+        "type_scale": 0.935,
+        "grade_strength": 0.489,
+        "tilt": 0.0,
+        "decoration": [
+          "double_frame",
+          "brackets"
+        ],
+        "recipe": "clean-poster-v2:split:center:first:y40:h292:s82:z105:x17:y21:i71:t094:g49:n00",
+        "id": "e2a6306084dd3897"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep12_cyber_jail",
+          "score": 0.857983,
+          "layout_similarity": 0.886719,
+          "luminance_similarity": 0.820312,
+          "difference_similarity": 0.671875,
+          "colour_similarity": 0.910226,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.858,
+        "closest_prior_episode": "s2ep12_cyber_jail",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 71.5,
+      "video_path": "build/tiktok_4h/S02E17_s2ep17_face_filter_law_20261214_174839/S02E17_s2ep17_face_filter_law_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E17_s2ep17_face_filter_law_20261214_174839/S02E17_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e17_s2ep17_face_filter_law.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b202cb9c9e93cfc9303082e",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7719218984922418471",
+      "published_at_utc": "2026-12-14T17:53:42.622110+00:00",
+      "planned_gap_hours": 4.63
     }
   ],
   "custom_seasons": {},
