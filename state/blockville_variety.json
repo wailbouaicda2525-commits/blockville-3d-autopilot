@@ -321,10 +321,17 @@
    "template_name": "Street Level",
    "voice": "vp18_us_anchor",
    "voice_name": "News Anchor US"
+  },
+  "S2EP25": {
+   "episode_key": "S2EP25",
+   "template": "mt20_minimal",
+   "template_name": "Minimal",
+   "voice": "vp06_au_lift",
+   "voice_name": "Australian Lift"
   }
  },
- "last_template": "mt16_street",
- "last_voice": "vp18_us_anchor",
+ "last_template": "mt20_minimal",
+ "last_voice": "vp06_au_lift",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -338,8 +345,7 @@
   "mt06_low",
   "mt02_steady",
   "mt13_giant",
-  "mt05_money",
-  "mt20_minimal"
+  "mt05_money"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -354,7 +360,6 @@
   "vp16_us_deadpan",
   "vp10_us_rapid",
   "vp17_us_theatrical",
-  "vp01_bright_us",
-  "vp06_au_lift"
+  "vp01_bright_us"
  ]
 }
