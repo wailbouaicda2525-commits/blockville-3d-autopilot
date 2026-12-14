@@ -314,10 +314,17 @@
    "template_name": "Rapid Fire",
    "voice": "vp15_us_mixed_b",
    "voice_name": "Mixed Cast B"
+  },
+  "S2EP24": {
+   "episode_key": "S2EP24",
+   "template": "mt16_street",
+   "template_name": "Street Level",
+   "voice": "vp18_us_anchor",
+   "voice_name": "News Anchor US"
   }
  },
- "last_template": "mt09_rapid",
- "last_voice": "vp15_us_mixed_b",
+ "last_template": "mt16_street",
+ "last_voice": "vp18_us_anchor",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -332,8 +339,7 @@
   "mt02_steady",
   "mt13_giant",
   "mt05_money",
-  "mt20_minimal",
-  "mt16_street"
+  "mt20_minimal"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -349,7 +355,6 @@
   "vp10_us_rapid",
   "vp17_us_theatrical",
   "vp01_bright_us",
-  "vp06_au_lift",
-  "vp18_us_anchor"
+  "vp06_au_lift"
  ]
 }
