@@ -1,51 +1,43 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-13T06:31:17Z",
+  "updated_utc": "2026-12-14T06:31:12Z",
   "outliers": [
     {
       "channel": "The Land Of Boggs",
       "video_id": "KMbECbqswCs",
       "title": "Pumpkin Spice Boggo Returns!",
-      "views": 3053221,
-      "median": 929203,
-      "multiplier": 3.29
+      "views": 3089190,
+      "median": 942802,
+      "multiplier": 3.28
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "mqeDfQ9U4S0",
       "title": "Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 7100758,
-      "median": 2323805,
-      "multiplier": 3.06
-    },
-    {
-      "channel": "Nutshell Animations",
-      "video_id": "sNcRBg6qbM0",
-      "title": "I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 7114119,
-      "median": 2323805,
-      "multiplier": 3.06
+      "views": 7589220,
+      "median": 2702919,
+      "multiplier": 2.81
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "jvF5jpgC6nk",
       "title": "Just one bite...",
-      "views": 2183297,
-      "median": 929203,
-      "multiplier": 2.35
+      "views": 2202579,
+      "median": 942802,
+      "multiplier": 2.34
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "Krwe97CO5ww",
       "title": "Sick boyfriend REDEEMED",
-      "views": 2094584,
-      "median": 929203,
-      "multiplier": 2.25
+      "views": 2141291,
+      "median": 942802,
+      "multiplier": 2.27
     }
   ],
   "top_outlier_patterns": [
-    "(3.29x) Pumpkin Spice Boggo Returns!",
-    "(3.06x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-    "(3.06x) I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts"
+    "(3.28x) Pumpkin Spice Boggo Returns!",
+    "(2.81x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
+    "(2.34x) Just one bite..."
   ]
 }
