@@ -307,10 +307,17 @@
    "template_name": "Zoom Punch",
    "voice": "vp07_ca_friendly",
    "voice_name": "Canadian Friendly"
+  },
+  "S2EP23": {
+   "episode_key": "S2EP23",
+   "template": "mt09_rapid",
+   "template_name": "Rapid Fire",
+   "voice": "vp15_us_mixed_b",
+   "voice_name": "Mixed Cast B"
   }
  },
- "last_template": "mt03_zoom",
- "last_voice": "vp07_ca_friendly",
+ "last_template": "mt09_rapid",
+ "last_voice": "vp15_us_mixed_b",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -326,8 +333,7 @@
   "mt13_giant",
   "mt05_money",
   "mt20_minimal",
-  "mt16_street",
-  "mt09_rapid"
+  "mt16_street"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -344,7 +350,6 @@
   "vp17_us_theatrical",
   "vp01_bright_us",
   "vp06_au_lift",
-  "vp18_us_anchor",
-  "vp15_us_mixed_b"
+  "vp18_us_anchor"
  ]
 }

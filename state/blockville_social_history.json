@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 23,
+    "short_ep_index": 24,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -75,7 +75,8 @@
     "s2ep19_memory_erase",
     "s2ep20_glitch_market",
     "s2ep21_robot_strike",
-    "s2ep22_voice_subscription"
+    "s2ep22_voice_subscription",
+    "s2ep23_hologram_mayor"
   ],
   "episodes": [
     {
@@ -3560,6 +3561,85 @@
       },
       "created_at_utc": "2026-12-13T17:39:39.800827+00:00",
       "completed_at_utc": "2026-12-13T17:40:34.736977+00:00"
+    },
+    {
+      "content_key": "2026-12-14:stream-20261214T0005:s2ep23_hologram_mayor",
+      "date": "2026-12-14",
+      "social_slot": "stream-20261214T0005",
+      "season_num": 2,
+      "ep_num": 23,
+      "episode_id": "s2ep23_hologram_mayor",
+      "title": "S2 EP23: Hologram Mayor Exposed! Milo Hacks Neon City",
+      "miniature_sha256": "b52f7d0ad630d6bc8f1f3bd45c6dc8a52bce9ed642e27134c9fd55c03d34f01c",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000001e003fe1ffe000000003fe07ff7fffffffefff8fff0ff80000000000000",
+        "luminance_hash": "000001f001fe3ffe082000007fe07fe3fffffffcfff8fef0ffc0800000000000",
+        "difference_hash": "eb1b5cd9607b9a938c9a9d5c32b2633113091307e30ef31bd376d39dd293f29e",
+        "colour_grid": "1a535d19545f19545e1c565f225861234954251e34261730253f3a23433d27463f4c65567a77627f5a506f3d446833412e2c295253555a5b5c706f697d6f638c6660915a589233432d26235032355834375d3838623b38623c3b6232347e24393a3b345e5349665b4c6468556268564c3f36411a20681d3a33636934948a6eb49c68ac9b32a498356a5e493d386d616e4883857ca25181b68d5e9392168f9565a1a294948f6e7f75309888439d786ea49053878714848a5d929674666f2c2e3633927c208c79598e83437a7b1c7379496b6f3e30382020293c70603661535959506252515a4a4c462c332b1c251e1b243e3b3e312129472023461c23431824522832472b343f2a34161925080a180e0f1a0c0d190b0d1b1f222d232631232631"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep23_hologram_mayor",
+        "layout": "headline_top",
+        "motif": "signal_bars",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          255,
+          46,
+          51
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          160
+        ],
+        "tint_rgb": [
+          41,
+          18,
+          11
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.04,
+        "recipe": "headline_top:signal_bars:diamond_cut:h358:z129:x38:y24",
+        "id": "20ef69e16366180d"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep02_gravity_tax",
+          "score": 0.780842,
+          "layout_similarity": 0.8125,
+          "luminance_similarity": 0.773438,
+          "difference_similarity": 0.5625,
+          "colour_similarity": 0.814365,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "dN_SSQv_sc4",
+          "url": "https://www.youtube.com/shorts/dN_SSQv_sc4",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-14T00:10:03.951925+00:00",
+      "completed_at_utc": "2026-12-14T00:10:55.719438+00:00"
     }
   ],
   "custom_seasons": {},
