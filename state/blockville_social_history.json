@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 27,
+    "short_ep_index": 28,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -79,7 +79,8 @@
     "s2ep23_hologram_mayor",
     "s2ep24_firewall_heist",
     "s2ep25_sgt_volt_awakens",
-    "s2ep26_sky_tower_siege"
+    "s2ep26_sky_tower_siege",
+    "s2ep27_trial_of_2099"
   ],
   "episodes": [
     {
@@ -3880,6 +3881,85 @@
       },
       "created_at_utc": "2026-12-15T00:10:08.953415+00:00",
       "completed_at_utc": "2026-12-15T00:11:47.727367+00:00"
+    },
+    {
+      "content_key": "2026-12-15:stream-20261215T1305:s2ep27_trial_of_2099",
+      "date": "2026-12-15",
+      "social_slot": "stream-20261215T1305",
+      "season_num": 2,
+      "ep_num": 27,
+      "episode_id": "s2ep27_trial_of_2099",
+      "title": "S2 EP27: AI Overlord Tries To Delete Me! 😱",
+      "miniature_sha256": "6a21bc3ae5262f7001886b90d7cc17d39f1ce24a6587a88f7483635c25ae3f9d",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "1fc01fff0fff0fff0fffffffff7fe00fc000e000f800fffcffe003c000000000",
+        "luminance_hash": "3fc017ff87ffbfbb8e7fb77ff67fc003c000c004c000bffc87e087e000000000",
+        "difference_hash": "9b6f9a66c0d09194c318939cb332de39f38bde36ce6e826fd376d3f03d8ff37f",
+        "colour_grid": "3e271d50463b54534855554b575449433026432b20452b20223f442c393b2d4e54385c6143696c355e633e61625060611546521b4550275a6332646b30575f2e636d2d68714f767c2040483a272c7c624d7d63476b3730847d695a736c5a80833d6262814c45964c359150347f301e9a6535926b44797d6d397c82573935591c1a5514125425186d391472411d7a5844437886312b2a131818121b1d1f1311331c163e2b2745282a6b596e4e343d24262b1c171a2922253c21203d292b29222d604a63754a5a7b59676847547c5a677b5965654553391e2c5e3e536927397c344796405490475a572d3c331d282d1926471b27470f1b53162366212f58202d39121b270a112c0e17260910260810260810260810250810250810250810250810"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep27_trial_of_2099",
+        "layout": "portal_poster",
+        "motif": "checker_blocks",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          46,
+          225,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          106
+        ],
+        "tint_rgb": [
+          11,
+          29,
+          41
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": 0.04,
+        "recipe": "portal_poster:checker_blocks:diamond_cut:h188:z129:x33:y24",
+        "id": "41f450cb113e236a"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep27_mayor_bankrupt",
+          "score": 0.749187,
+          "layout_similarity": 0.746094,
+          "luminance_similarity": 0.714844,
+          "difference_similarity": 0.660156,
+          "colour_similarity": 0.832653,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "ef49DYICxhw",
+          "url": "https://www.youtube.com/shorts/ef49DYICxhw",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-15T13:10:22.221113+00:00",
+      "completed_at_utc": "2026-12-15T13:11:23.725446+00:00"
     }
   ],
   "custom_seasons": {},

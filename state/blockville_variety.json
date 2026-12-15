@@ -335,10 +335,17 @@
    "template_name": "Cash Rain",
    "voice": "vp01_bright_us",
    "voice_name": "Bright US"
+  },
+  "S2EP27": {
+   "episode_key": "S2EP27",
+   "template": "mt13_giant",
+   "template_name": "Giant Gag",
+   "voice": "vp17_us_theatrical",
+   "voice_name": "Theatrical US"
   }
  },
- "last_template": "mt05_money",
- "last_voice": "vp01_bright_us",
+ "last_template": "mt13_giant",
+ "last_voice": "vp17_us_theatrical",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -350,8 +357,7 @@
   "mt11_chill",
   "mt15_vault",
   "mt06_low",
-  "mt02_steady",
-  "mt13_giant"
+  "mt02_steady"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -364,7 +370,6 @@
   "vp05_gb_stage",
   "vp19_us_hype",
   "vp16_us_deadpan",
-  "vp10_us_rapid",
-  "vp17_us_theatrical"
+  "vp10_us_rapid"
  ]
 }
