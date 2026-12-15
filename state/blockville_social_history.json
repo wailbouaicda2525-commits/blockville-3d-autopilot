@@ -20,8 +20,8 @@
     "daily_cap": "replaced by the randomized 4-5h cadence (2026-12-01)"
   },
   "season_progress": {
-    "short_season": 2,
-    "short_ep_index": 28,
+    "short_season": 3,
+    "short_ep_index": 1,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -80,7 +80,8 @@
     "s2ep24_firewall_heist",
     "s2ep25_sgt_volt_awakens",
     "s2ep26_sky_tower_siege",
-    "s2ep27_trial_of_2099"
+    "s2ep27_trial_of_2099",
+    "s2ep28_season2_finale"
   ],
   "episodes": [
     {
@@ -3960,6 +3961,85 @@
       },
       "created_at_utc": "2026-12-15T13:10:22.221113+00:00",
       "completed_at_utc": "2026-12-15T13:11:23.725446+00:00"
+    },
+    {
+      "content_key": "2026-12-15:stream-20261215T1735:s2ep28_season2_finale",
+      "date": "2026-12-15",
+      "social_slot": "stream-20261215T1735",
+      "season_num": 2,
+      "ep_num": 28,
+      "episode_id": "s2ep28_season2_finale",
+      "title": "S2 EP28 FINALE: AI Overlord Glitches Out! Season 2 Finale",
+      "miniature_sha256": "9b1a3da78f46f1632db9316590a4bdaf4718feba6e0cf2334778fd184025d829",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000000003e007f03ffffffffffffff8fff8fffcfffcfff000000000",
+        "luminance_hash": "000000000000000003f607e02ffffbffffbfb7f8dc38fffefffeffe000000000",
+        "difference_hash": "f97f46d14132931708bb80b4313a78e17ec1d8acc68c369b316363f977bffeee",
+        "colour_grid": "1d122f1d132f1f13301f1331241434241434251434251334151e241d23293c2a3b432e444d2f4b5a2e515e2c57622c5a090c1d0e152127263f2c2b59302b5d662d6e822173861e7509121f182c332f5160277b832b80853f5d766a326f872477122b322e4b5868685a958e6a978e69736a624c4e69703d7466b48656bb83407e5d74946877966e5d855e58ab756caa8999c1a484a39f52888d588a72477c76407375627a756b75785a92635b6f635c6665565d62575c64707579484b5223252f4ba95548c04e5cb0624e90584b89576aa471508757294c344987504b995059a15d69aa6c63a7654e94514082442a4e324f4c4f544d525f615d6b6b67676764575355473346422f43262932262932262a33262a33262933262932262932262932"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep28_season2_finale",
+        "layout": "asymmetric_stack",
+        "motif": "comic_arrows",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          255,
+          46,
+          164
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          57
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          21
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.12,
+        "recipe": "asymmetric_stack:comic_arrows:diamond_cut:h325:z100:x38:y32",
+        "id": "1cc80dcac74878de"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep16_battery_city",
+          "score": 0.842831,
+          "layout_similarity": 0.878906,
+          "luminance_similarity": 0.804688,
+          "difference_similarity": 0.617188,
+          "colour_similarity": 0.896187,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "0XbFKnwTti8",
+          "url": "https://www.youtube.com/shorts/0XbFKnwTti8",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-15T17:40:26.308551+00:00",
+      "completed_at_utc": "2026-12-15T17:41:34.351925+00:00"
     }
   ],
   "custom_seasons": {},

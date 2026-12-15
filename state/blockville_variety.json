@@ -342,10 +342,17 @@
    "template_name": "Giant Gag",
    "voice": "vp17_us_theatrical",
    "voice_name": "Theatrical US"
+  },
+  "S2EP28": {
+   "episode_key": "S2EP28",
+   "template": "mt02_steady",
+   "template_name": "Steady Doc",
+   "voice": "vp10_us_rapid",
+   "voice_name": "Rapid US"
   }
  },
- "last_template": "mt13_giant",
- "last_voice": "vp17_us_theatrical",
+ "last_template": "mt02_steady",
+ "last_voice": "vp10_us_rapid",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -356,8 +363,7 @@
   "mt19_epic",
   "mt11_chill",
   "mt15_vault",
-  "mt06_low",
-  "mt02_steady"
+  "mt06_low"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -369,7 +375,6 @@
   "vp09_us_deep",
   "vp05_gb_stage",
   "vp19_us_hype",
-  "vp16_us_deadpan",
-  "vp10_us_rapid"
+  "vp16_us_deadpan"
  ]
 }

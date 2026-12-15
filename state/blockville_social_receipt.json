@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-15:stream-20261215T1305:s2ep27_trial_of_2099",
-  "episode_id": "s2ep27_trial_of_2099",
+  "content_key": "2026-12-15:stream-20261215T1735:s2ep28_season2_finale",
+  "episode_id": "s2ep28_season2_finale",
   "season": 2,
-  "episode": 27,
+  "episode": 28,
   "date": "2026-12-15",
-  "slot": "stream-20261215T1305",
+  "slot": "stream-20261215T1735",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "ef49DYICxhw",
-      "url": "https://www.youtube.com/shorts/ef49DYICxhw",
+      "video_id": "0XbFKnwTti8",
+      "url": "https://www.youtube.com/shorts/0XbFKnwTti8",
       "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "6a21bc3ae5262f7001886b90d7cc17d39f1ce24a6587a88f7483635c25ae3f9d",
+  "miniature_sha256": "9b1a3da78f46f1632db9316590a4bdaf4718feba6e0cf2334778fd184025d829",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "1fc01fff0fff0fff0fffffffff7fe00fc000e000f800fffcffe003c000000000",
-    "luminance_hash": "3fc017ff87ffbfbb8e7fb77ff67fc003c000c004c000bffc87e087e000000000",
-    "difference_hash": "9b6f9a66c0d09194c318939cb332de39f38bde36ce6e826fd376d3f03d8ff37f",
-    "colour_grid": "3e271d50463b54534855554b575449433026432b20452b20223f442c393b2d4e54385c6143696c355e633e61625060611546521b4550275a6332646b30575f2e636d2d68714f767c2040483a272c7c624d7d63476b3730847d695a736c5a80833d6262814c45964c359150347f301e9a6535926b44797d6d397c82573935591c1a5514125425186d391472411d7a5844437886312b2a131818121b1d1f1311331c163e2b2745282a6b596e4e343d24262b1c171a2922253c21203d292b29222d604a63754a5a7b59676847547c5a677b5965654553391e2c5e3e536927397c344796405490475a572d3c331d282d1926471b27470f1b53162366212f58202d39121b270a112c0e17260910260810260810260810250810250810250810250810"
+    "layout_hash": "000000000000000003e007f03ffffffffffffff8fff8fffcfffcfff000000000",
+    "luminance_hash": "000000000000000003f607e02ffffbffffbfb7f8dc38fffefffeffe000000000",
+    "difference_hash": "f97f46d14132931708bb80b4313a78e17ec1d8acc68c369b316363f977bffeee",
+    "colour_grid": "1d122f1d132f1f13301f1331241434241434251434251334151e241d23293c2a3b432e444d2f4b5a2e515e2c57622c5a090c1d0e152127263f2c2b59302b5d662d6e822173861e7509121f182c332f5160277b832b80853f5d766a326f872477122b322e4b5868685a958e6a978e69736a624c4e69703d7466b48656bb83407e5d74946877966e5d855e58ab756caa8999c1a484a39f52888d588a72477c76407375627a756b75785a92635b6f635c6665565d62575c64707579484b5223252f4ba95548c04e5cb0624e90584b89576aa471508757294c344987504b995059a15d69aa6c63a7654e94514082442a4e324f4c4f544d525f615d6b6b67676764575355473346422f43262932262932262a33262a33262933262932262932262932"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep27_trial_of_2099",
-    "layout": "portal_poster",
-    "motif": "checker_blocks",
+    "episode_id": "s2ep28_season2_finale",
+    "layout": "asymmetric_stack",
+    "motif": "comic_arrows",
     "composition_phase": 3,
     "phase_treatment": "diamond_cut",
     "primary_rgb": [
+      255,
       46,
-      225,
-      255
+      164
     ],
     "secondary_rgb": [
-      245,
       54,
-      106
+      245,
+      57
     ],
     "tint_rgb": [
+      41,
       11,
-      29,
-      41
+      21
     ],
-    "hero_zoom": 1.29,
-    "hero_x_shift": 0.13,
-    "hero_y_shift": 0.04,
-    "recipe": "portal_poster:checker_blocks:diamond_cut:h188:z129:x33:y24",
-    "id": "41f450cb113e236a"
+    "hero_zoom": 1.0,
+    "hero_x_shift": 0.18,
+    "hero_y_shift": 0.12,
+    "recipe": "asymmetric_stack:comic_arrows:diamond_cut:h325:z100:x38:y32",
+    "id": "1cc80dcac74878de"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep27_mayor_bankrupt",
-      "score": 0.749187,
-      "layout_similarity": 0.746094,
-      "luminance_similarity": 0.714844,
-      "difference_similarity": 0.660156,
-      "colour_similarity": 0.832653,
+      "episode_id": "s2ep16_battery_city",
+      "score": 0.842831,
+      "layout_similarity": 0.878906,
+      "luminance_similarity": 0.804688,
+      "difference_similarity": 0.617188,
+      "colour_similarity": 0.896187,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E27_s2ep27_trial_of_2099_20261215_130647/S02E27_s2ep27_trial_of_2099_social.mp4",
+        "video": "build/youtube_4h/S02E28_s2ep28_season2_finale_20261215_173710/S02E28_s2ep28_season2_finale_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 82.75,
-        "size_bytes": 28861465,
+        "duration_seconds": 86.59,
+        "size_bytes": 34456713,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 82.75,
+            "value": 86.59,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E27_s2ep27_trial_of_2099_20261215_130647/S02E27_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E28_s2ep28_season2_finale_20261215_173710/S02E28_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 172594,
+        "thumbnail_size_bytes": 154916,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 1986,
-  "duration_seconds": 82.754,
+  "frames": 2078,
+  "duration_seconds": 86.594,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 81.958,
-  "completed_at_utc": "2026-12-15T13:11:23.725446+00:00"
+  "renderer_duration_seconds": 85.792,
+  "completed_at_utc": "2026-12-15T17:41:34.351925+00:00"
 }
