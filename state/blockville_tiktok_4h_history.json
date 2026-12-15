@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 20,
+    "short_ep_index": 21,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -65,7 +65,8 @@
     "s2ep16_battery_city",
     "s2ep17_face_filter_law",
     "s2ep18_gravity_boots",
-    "s2ep19_memory_erase"
+    "s2ep19_memory_erase",
+    "s2ep20_glitch_market"
   ],
   "episodes": [
     {
@@ -4810,6 +4811,104 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7719516843194502433",
       "published_at_utc": "2026-12-15T13:09:13.325396+00:00",
       "planned_gap_hours": 12.888
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 20,
+      "episode_id": "s2ep20_glitch_market",
+      "title": "S2 EP20: Banned Books (2099) | AI Overlord",
+      "season_episode_label": "S2 · EP 20",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:right:none:y56:h243:s84:z101:x23:y11:i56:t105:g44:n00",
+      "miniature_sha256": "9b063b5282796df39cb2f6f6294727d4fb653e7ad685597e4c392e81a8c27387",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000000003e00ff00ff0fffffffffffffefe00000000000000000000",
+        "luminance_hash": "000000000000000007e00ff807e0f7f7fffffffef81c00000000000000000000",
+        "difference_hash": "0fc71cf9dbbccdc4f338c2b6c334f3392dc32d4bfe4fc6ccdeccc9fcc3fc41ff",
+        "colour_grid": "10112e191b361618351010300f0e301010301718331618310c0e3811123d0a0a36060733090935080833080831090931080d3b050634060736090937090a3707083604053407083609104007083724213c4a41414c4342302b3c090a380809380a13431213423c38546556646657644c44541a1b470a0b3a1b3d5a1d38523d445e6b54736b51704f4a5e1f385119344e7084a48290a9847e9c90729b896692816e9079869f566885696c9a67689157527a4d3f6752466b5650715354753234581c204614183d1014380b0b2f0d0c3014163a171b3e171b3e13173a1014381014370f12350f123511153811163913183b1115370f133711153912163a12163a1115391013371115370f133610143713173a14193c14193c13173a1014370f1336"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep20_glitch_market",
+        "season_num": 2,
+        "ep_num": 20,
+        "label": "S2 · EP 20",
+        "nonce": 0,
+        "structure": "split",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.5647,
+        "hue": 243,
+        "accent_rgb": [
+          50,
+          40,
+          255
+        ],
+        "glow_rgb": [
+          52,
+          8,
+          215
+        ],
+        "tint_rgb": [
+          2,
+          6,
+          39
+        ],
+        "hero_zoom": 1.0075,
+        "hero_x_bias": 0.0325,
+        "hero_y_bias": -0.0863,
+        "frame_inset": 56,
+        "type_scale": 1.0463,
+        "grade_strength": 0.4359,
+        "tilt": -5.14,
+        "decoration": [],
+        "recipe": "clean-poster-v2:split:right:none:y56:h243:s84:z101:x23:y11:i56:t105:g44:n00",
+        "id": "6c98e8dd262c09ab"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep01_ai_takeover",
+          "score": 0.856496,
+          "layout_similarity": 0.886719,
+          "luminance_similarity": 0.835938,
+          "difference_similarity": 0.640625,
+          "colour_similarity": 0.904357,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.856,
+        "closest_prior_episode": "s2ep01_ai_takeover",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 84.267,
+      "video_path": "build/tiktok_4h/S02E20_s2ep20_glitch_market_20261215_173326/S02E20_s2ep20_glitch_market_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E20_s2ep20_glitch_market_20261215_173326/S02E20_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e20_s2ep20_glitch_market.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b217b332b3ddc0f3becf1bd",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7719586729258224929",
+      "published_at_utc": "2026-12-15T17:40:49.412645+00:00",
+      "planned_gap_hours": 4.388
     }
   ],
   "custom_seasons": {},
