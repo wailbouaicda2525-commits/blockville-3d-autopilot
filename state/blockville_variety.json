@@ -328,10 +328,17 @@
    "template_name": "Minimal",
    "voice": "vp06_au_lift",
    "voice_name": "Australian Lift"
+  },
+  "S2EP26": {
+   "episode_key": "S2EP26",
+   "template": "mt05_money",
+   "template_name": "Cash Rain",
+   "voice": "vp01_bright_us",
+   "voice_name": "Bright US"
   }
  },
- "last_template": "mt20_minimal",
- "last_voice": "vp06_au_lift",
+ "last_template": "mt05_money",
+ "last_voice": "vp01_bright_us",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -344,8 +351,7 @@
   "mt15_vault",
   "mt06_low",
   "mt02_steady",
-  "mt13_giant",
-  "mt05_money"
+  "mt13_giant"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -359,7 +365,6 @@
   "vp19_us_hype",
   "vp16_us_deadpan",
   "vp10_us_rapid",
-  "vp17_us_theatrical",
-  "vp01_bright_us"
+  "vp17_us_theatrical"
  ]
 }

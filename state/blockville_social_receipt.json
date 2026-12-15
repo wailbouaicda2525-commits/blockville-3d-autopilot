@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-14:stream-20261214T1735:s2ep25_sgt_volt_awakens",
-  "episode_id": "s2ep25_sgt_volt_awakens",
+  "content_key": "2026-12-15:stream-20261215T0005:s2ep26_sky_tower_siege",
+  "episode_id": "s2ep26_sky_tower_siege",
   "season": 2,
-  "episode": 25,
-  "date": "2026-12-14",
-  "slot": "stream-20261214T1735",
+  "episode": 26,
+  "date": "2026-12-15",
+  "slot": "stream-20261215T0005",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "2Moh2M7dNhw",
-      "url": "https://www.youtube.com/shorts/2Moh2M7dNhw",
+      "video_id": "HgLzgQxcTCo",
+      "url": "https://www.youtube.com/shorts/HgLzgQxcTCo",
       "playlist_id": "PLLG8jP3gNQiM",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "f1ecdb1fb19f1705b3a67708c14f70bd54957db1eb012b9765824e033fa08524",
+  "miniature_sha256": "0664070a5a3bce9caa8e34aab57c6f24722aed275442329da8a052a33584f1b2",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000007ffffffffff3fffc7ffc7fffffffffee00087c007c000000000",
-    "luminance_hash": "00000000000d07f97fff7fff3fffc7f3c3fffffcffa7c000cfc007e000000000",
-    "difference_hash": "f9ffc650e076e23c26de39a3a5bb60fcf0e1b8e77cdbe61ac276d3f6ff87bb77",
-    "colour_grid": "1d103e1c0c3d1d0c3d1d0d3f21104222104222104223124235205c2b144e34185e39246a44316f4a2f7254367160416d47346e3c2c5a4d46825877ac6693937782987759917c5684877c6fa2a861acac83b1b981b9c274bdbe79a7977c91777f6f567c988c6ea89a76b5b16cb6b86ab4b969b1bd509590636054b74e3c7e675980909d8e9ab17278985e616c3a7990606b60c54347b64259a080a57e75b586499e7e859c7b8a9b6c9576aa8771b36869af6d829472859461779b8b75a46f64669759bf6e3c985d35875833815b347f5a32815e34815f4b626b4d7d5c4b656b61627979587678524649362f322a383e28433e4d3b3c41464840595b3e52543b393b312b30312f343223273021252f21232c24222624212523232b22263020252f"
+    "layout_hash": "00000000007f007f1fff1fff1fffe7ffffc3fffefffefff0ffc0230000000000",
+    "luminance_hash": "00000000427f02731f3f1fef0fffc7e7ff83ffeefffefdb043c07d0000000000",
+    "difference_hash": "f9ee46556111619c45b45f35670460f178f138f36b432c9d70f97cc973bfedfe",
+    "colour_grid": "1c1f2f1d20301e21301f223123253224263123262f23252e2d363f374140424b3e4653474e5a495c624365693e696c3f363930333d42374c503e696e3e696c61745a6d6f4393882e3a3d33575c5c70726b6d726c666b656a6d6b6e7263a79b433e3e386c6654a48d5ca2895ea58d60a68d649c8d66afa14b4e855930533c5b7456879b787b94756f714e8e734eb69e6185c39a5dad99429a7e72a87a3b8c87333f3c6f382a88744892aa9493a1708b9d5ea2a8548c9857868147a38841726532748d877b8d7b7a846f7379616c736173755a5e5a34443f244d666e49646e4564775070844e697a34434924272126271f4e5850545a4a53584655584451513b4c4c36494934424234262a32262a32262a32262a32262a32262a32262a32262a32"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep25_sgt_volt_awakens",
-    "layout": "diagonal_cards",
-    "motif": "split_light",
+    "episode_id": "s2ep26_sky_tower_siege",
+    "layout": "split_reveal",
+    "motif": "portal_frame",
     "composition_phase": 3,
     "phase_treatment": "diamond_cut",
     "primary_rgb": [
-      163,
-      46,
-      255
+      255,
+      224,
+      46
     ],
     "secondary_rgb": [
-      218,
-      245,
-      54
+      54,
+      162,
+      245
     ],
     "tint_rgb": [
-      35,
-      11,
-      41
+      38,
+      41,
+      11
     ],
-    "hero_zoom": 1.1,
-    "hero_x_shift": -0.06,
-    "hero_y_shift": -0.03,
-    "recipe": "diagonal_cards:split_light:diamond_cut:h273:z110:x14:y17",
-    "id": "55b321a9d5a70948"
+    "hero_zoom": 1.2,
+    "hero_x_shift": 0.0,
+    "hero_y_shift": -0.1,
+    "recipe": "split_reveal:portal_frame:diamond_cut:h051:z120:x20:y10",
+    "id": "9035357590175663"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep22_voice_subscription",
-      "score": 0.833329,
-      "layout_similarity": 0.859375,
-      "luminance_similarity": 0.816406,
-      "difference_similarity": 0.605469,
-      "colour_similarity": 0.894771,
+      "episode_id": "s2ep24_firewall_heist",
+      "score": 0.822939,
+      "layout_similarity": 0.84375,
+      "luminance_similarity": 0.789062,
+      "difference_similarity": 0.65625,
+      "colour_similarity": 0.882666,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E25_s2ep25_sgt_volt_awakens_20261214_173646/S02E25_s2ep25_sgt_volt_awakens_social.mp4",
+        "video": "build/youtube_4h/S02E26_s2ep26_sky_tower_siege_20261215_000641/S02E26_s2ep26_sky_tower_siege_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 75.18,
-        "size_bytes": 25558888,
+        "duration_seconds": 88.79,
+        "size_bytes": 35116376,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 75.18,
+            "value": 88.79,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E25_s2ep25_sgt_volt_awakens_20261214_173646/S02E25_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S02E26_s2ep26_sky_tower_siege_20261215_000641/S02E26_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 188253,
+        "thumbnail_size_bytes": 168923,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 1804,
-  "duration_seconds": 75.181,
+  "frames": 2131,
+  "duration_seconds": 88.792,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 74.375,
-  "completed_at_utc": "2026-12-14T17:42:00.204188+00:00"
+  "renderer_duration_seconds": 88.0,
+  "completed_at_utc": "2026-12-15T00:11:47.727367+00:00"
 }

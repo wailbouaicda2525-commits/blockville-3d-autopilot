@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 26,
+    "short_ep_index": 27,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -78,7 +78,8 @@
     "s2ep22_voice_subscription",
     "s2ep23_hologram_mayor",
     "s2ep24_firewall_heist",
-    "s2ep25_sgt_volt_awakens"
+    "s2ep25_sgt_volt_awakens",
+    "s2ep26_sky_tower_siege"
   ],
   "episodes": [
     {
@@ -3800,6 +3801,85 @@
       },
       "created_at_utc": "2026-12-14T17:41:02.098277+00:00",
       "completed_at_utc": "2026-12-14T17:42:00.204188+00:00"
+    },
+    {
+      "content_key": "2026-12-15:stream-20261215T0005:s2ep26_sky_tower_siege",
+      "date": "2026-12-15",
+      "social_slot": "stream-20261215T0005",
+      "season_num": 2,
+      "ep_num": 26,
+      "episode_id": "s2ep26_sky_tower_siege",
+      "title": "S2 EP26: AI Mayor Turns Billboards Into Laser Mazes! 💀",
+      "miniature_sha256": "0664070a5a3bce9caa8e34aab57c6f24722aed275442329da8a052a33584f1b2",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000007f007f1fff1fff1fffe7ffffc3fffefffefff0ffc0230000000000",
+        "luminance_hash": "00000000427f02731f3f1fef0fffc7e7ff83ffeefffefdb043c07d0000000000",
+        "difference_hash": "f9ee46556111619c45b45f35670460f178f138f36b432c9d70f97cc973bfedfe",
+        "colour_grid": "1c1f2f1d20301e21301f223123253224263123262f23252e2d363f374140424b3e4653474e5a495c624365693e696c3f363930333d42374c503e696e3e696c61745a6d6f4393882e3a3d33575c5c70726b6d726c666b656a6d6b6e7263a79b433e3e386c6654a48d5ca2895ea58d60a68d649c8d66afa14b4e855930533c5b7456879b787b94756f714e8e734eb69e6185c39a5dad99429a7e72a87a3b8c87333f3c6f382a88744892aa9493a1708b9d5ea2a8548c9857868147a38841726532748d877b8d7b7a846f7379616c736173755a5e5a34443f244d666e49646e4564775070844e697a34434924272126271f4e5850545a4a53584655584451513b4c4c36494934424234262a32262a32262a32262a32262a32262a32262a32262a32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s2ep26_sky_tower_siege",
+        "layout": "split_reveal",
+        "motif": "portal_frame",
+        "composition_phase": 3,
+        "phase_treatment": "diamond_cut",
+        "primary_rgb": [
+          255,
+          224,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          162,
+          245
+        ],
+        "tint_rgb": [
+          38,
+          41,
+          11
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": -0.1,
+        "recipe": "split_reveal:portal_frame:diamond_cut:h051:z120:x20:y10",
+        "id": "9035357590175663"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep24_firewall_heist",
+          "score": 0.822939,
+          "layout_similarity": 0.84375,
+          "luminance_similarity": 0.789062,
+          "difference_similarity": 0.65625,
+          "colour_similarity": 0.882666,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "HgLzgQxcTCo",
+          "url": "https://www.youtube.com/shorts/HgLzgQxcTCo",
+          "playlist_id": "PLLG8jP3gNQiM",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-15T00:10:08.953415+00:00",
+      "completed_at_utc": "2026-12-15T00:11:47.727367+00:00"
     }
   ],
   "custom_seasons": {},
