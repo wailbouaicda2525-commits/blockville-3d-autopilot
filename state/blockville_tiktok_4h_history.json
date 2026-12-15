@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 18,
+    "short_ep_index": 19,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -63,7 +63,8 @@
     "s2ep14_cloud_bank",
     "s2ep15_ai_judge",
     "s2ep16_battery_city",
-    "s2ep17_face_filter_law"
+    "s2ep17_face_filter_law",
+    "s2ep18_gravity_boots"
   ],
   "episodes": [
     {
@@ -4606,6 +4607,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7719218984922418471",
       "published_at_utc": "2026-12-14T17:53:42.622110+00:00",
       "planned_gap_hours": 4.63
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 18,
+      "episode_id": "s2ep18_gravity_boots",
+      "title": "S2 EP18: Zero‑Gravity Tax Chaos! Milo's Magnetic Rebellion",
+      "season_episode_label": "S2 · EP 18",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:right:last:y64:h245:s79:z104:x13:y33:i64:t087:g60:n00",
+      "miniature_sha256": "60ae5e0ae95a3058997438a9fc43b14e2302eb9698750c943e5cc129b573de57",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "006001f001c001c0c7e0fff8fff0ffe0c7ffeffffffffe3f001f000000000000",
+        "luminance_hash": "00e003f000c08000e7e0e7f8bff0bfe0c3ffc7fffffffc1f001f000000000000",
+        "difference_hash": "7c7f187b987de67866bc369e933f98f8f08bd00f78dbde8ccecf5ccd537f41ff",
+        "colour_grid": "16183e191a4013133b28284f3e3e6536385b2427491a1c410f104414154a15174b343a663f46703338651315470d0e410f2d4d0912460b2960113a70153e730f2d63080c43090e421c5f63143755283c6c334e7e394f7d33406f17174b0b15431853572341584c43685a4d6f5b4e70594c6c2c27500c0f43223a5f413f634b476b4e4d744e4e7436375714163c12154839497b1828681a2f63384a73465b895b678d616588485278414a7a343b7836437c6069946a739d787ba57b78a3575a874042713f4071393881383288353278413c8f47419344437f292b52282a5122234c15133a1a183c2e2c5839386636366122224521214423224327214028224029264926264a2222441b1a3a1e1d3c22213f26243d27243a2222401d1d3c171736"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep18_gravity_boots",
+        "season_num": 2,
+        "ep_num": 18,
+        "label": "S2 · EP 18",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "right",
+        "accent_line": "last",
+        "anchor_y": 0.6386,
+        "hue": 245,
+        "accent_rgb": [
+          72,
+          54,
+          255
+        ],
+        "glow_rgb": [
+          76,
+          21,
+          233
+        ],
+        "tint_rgb": [
+          7,
+          10,
+          64
+        ],
+        "hero_zoom": 1.0361,
+        "hero_x_bias": -0.0725,
+        "hero_y_bias": 0.1325,
+        "frame_inset": 64,
+        "type_scale": 0.8729,
+        "grade_strength": 0.5966,
+        "tilt": -2.08,
+        "decoration": [
+          "brackets",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:frame:right:last:y64:h245:s79:z104:x13:y33:i64:t087:g60:n00",
+        "id": "d25be7a042d7a7a7"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep17_face_filter_law",
+          "score": 0.840724,
+          "layout_similarity": 0.847656,
+          "luminance_similarity": 0.859375,
+          "difference_similarity": 0.632812,
+          "colour_similarity": 0.909872,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.841,
+        "closest_prior_episode": "s2ep17_face_filter_law",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 79.7,
+      "video_path": "build/tiktok_4h/S02E18_s2ep18_gravity_boots_20261215_000322/S02E18_s2ep18_gravity_boots_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E18_s2ep18_gravity_boots_20261215_000322/S02E18_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e18_s2ep18_gravity_boots.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2084bacc963722843b20eb",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7719315696542354727",
+      "published_at_utc": "2026-12-15T00:09:10.936397+00:00",
+      "planned_gap_hours": 6.146
     }
   ],
   "custom_seasons": {},
