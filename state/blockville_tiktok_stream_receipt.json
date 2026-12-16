@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-15T17:40:49.412645+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-16T00:02:25.394275+00:00",
-    "planned_gap_hours": 6.36,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-16T00:08:02.765805+00:00",
+    "next_slot_utc": "2026-12-16T17:30:00+00:00",
+    "now_utc": "2026-12-16T13:02:29.491665+00:00",
+    "planned_gap_hours": 12.907,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-16T00:00:00+00:00",
+    "slot_utc": "2026-12-16T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-16T00:02:25.394275+00:00",
+    "target_utc": "2026-12-16T13:02:29.491665+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 21,
-  "episode_id": "s2ep21_robot_strike",
-  "title": "S2 EP21: Robots Strike! Nova Mops Alone 😱",
-  "season_episode_label": "S2 · EP 21",
+  "ep_num": 22,
+  "episode_id": "s2ep22_voice_subscription",
+  "title": "S2 EP22: Pay $79 or Talk Like a Chipmunk? Neon Rebellion!",
+  "season_episode_label": "S2 · EP 22",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:band:center:none:y61:h317:s80:z107:x16:y33:i56:t093:g58:n00",
-  "miniature_sha256": "49aea1d7184c6fcebc98a22f01e2e79da17c2839eea6c2ca30b573e5eb2eec45",
+  "cover_recipe": "clean-poster-v2:split:right:last:y48:h277:s59:z107:x26:y13:i40:t105:g65:n00",
+  "miniature_sha256": "896d7f9daa92abad4901530501db9f017566a7b9d21349e76952ce6881758346",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,71 +40,70 @@
       1080,
       1920
     ],
-    "layout_hash": "0000000000000000000003e00ff00ff03ffc7ffe7ffe383efc3fffffffffffff",
-    "luminance_hash": "0000000000000000000007e00ff00ff075c47ffe3bfc0000fc3fffffffffffff",
-    "difference_hash": "47d3c0f8f9f4df4cc37cf2b0c33cc31c34e327a30957a65ff6cd0ecf00ff00ff",
-    "colour_grid": "2b1730301e3436253b34233e2b1b38241531281730301b32271133241033271237301a41301a41251136240f3227113328133a250f3725103925123b25123b251139250f3728123829163f2510392c244c343a60363b612e284f25113928133a2a18412e163d5637566e516a7352695f3d5931183f28133b311b424321437841567e445a7c445979445746244430163d51334e6a4c64715066714f676e4c645e3f5663465d4c2e495b3a558c6e83886c80876c808a6f83866b7f886b80583752502c4b603d5a5e3d5952355056395466446067436055304f784d72784d7472496f512e504f2c4d7d4f768c5b8487587f8052788a5a8294618a976088965f8796628b8c5b8481537972456a80527893628b9f6b969f6b9693628b81527973456b"
+    "layout_hash": "007001f801f001e0e7f0fffcfffecfffe3fffffff00000000000000000000000",
+    "luminance_hash": "006001f801e084c0e7f0fffcfffe87fee3ffcffff80000000000000000000000",
+    "difference_hash": "3c3f38bdd87ce27c725c125b23a3d0bb7059e847fe67f64cd644d64ce9bec5ff",
+    "colour_grid": "261e342b223a1e16312a213e4b3f5c4c405a362e432922361c14351e1539191135403656584d685146622c23421911301f313f15133519234a253c622d4467283c6017163c140c3237655b3045513b3b5d4c54785155774c4e6f221d43170f36466761797c869b8299a0859e9e839b9d839a82718b41365935415337334f5a465f87708da38ba7a08ca4968398574b6a595576283167252d5c555672766299715699795194684f816a61874440773537693c3f5a4a3c673e2f5d452d5b3a284c3a2d4c312343291d3a1f1630201630201630271a36291c3723183121152f20152f190e27190e261c112b251833271a3522163020142e20142e20132d21132d22142f231631241731231730241731261933271a33281a3226193324173121162f"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep21_robot_strike",
+    "episode_id": "s2ep22_voice_subscription",
     "season_num": 2,
-    "ep_num": 21,
-    "label": "S2 · EP 21",
+    "ep_num": 22,
+    "label": "S2 · EP 22",
     "nonce": 0,
-    "structure": "band",
-    "align": "center",
-    "accent_line": "none",
-    "anchor_y": 0.6145,
-    "hue": 317,
+    "structure": "split",
+    "align": "right",
+    "accent_line": "last",
+    "anchor_y": 0.477,
+    "hue": 277,
     "accent_rgb": [
-      255,
-      51,
-      199
+      197,
+      104,
+      255
     ],
     "glow_rgb": [
-      227,
-      18,
-      134
+      207,
+      71,
+      245
     ],
     "tint_rgb": [
-      41,
-      4,
+      22,
+      11,
       35
     ],
-    "hero_zoom": 1.0689,
-    "hero_x_bias": -0.045,
-    "hero_y_bias": 0.1275,
-    "frame_inset": 56,
-    "type_scale": 0.9338,
-    "grade_strength": 0.5806,
-    "tilt": 0.82,
+    "hero_zoom": 1.0656,
+    "hero_x_bias": 0.0612,
+    "hero_y_bias": -0.0675,
+    "frame_inset": 40,
+    "type_scale": 1.0498,
+    "grade_strength": 0.647,
+    "tilt": -6.45,
     "decoration": [
       "streak",
-      "grain",
-      "corner_blocks"
+      "tick_rail"
     ],
-    "recipe": "clean-poster-v2:band:center:none:y61:h317:s80:z107:x16:y33:i56:t093:g58:n00",
-    "id": "2ef0335bfa80ec26"
+    "recipe": "clean-poster-v2:split:right:last:y48:h277:s59:z107:x26:y13:i40:t105:g65:n00",
+    "id": "840149a1bda2bddb"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep11_skill_download",
-      "score": 0.871635,
-      "layout_similarity": 0.902344,
-      "luminance_similarity": 0.84375,
-      "difference_similarity": 0.667969,
-      "colour_similarity": 0.918723,
+      "episode_id": "s2ep18_gravity_boots",
+      "score": 0.811043,
+      "layout_similarity": 0.800781,
+      "luminance_similarity": 0.796875,
+      "difference_similarity": 0.699219,
+      "colour_similarity": 0.906386,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.872,
-    "closest_prior_episode": "s2ep11_skill_download",
+    "closest_prior_score": 0.811,
+    "closest_prior_episode": "s2ep18_gravity_boots",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,16 +112,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 86.967,
-  "video_path": "build/tiktok_4h/S02E21_s2ep21_robot_strike_20261216_000301/S02E21_s2ep21_robot_strike_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E21_s2ep21_robot_strike_20261216_000301/S02E21_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e21_s2ep21_robot_strike.jpg",
+  "duration_seconds": 77.933,
+  "video_path": "build/tiktok_4h/S02E22_s2ep22_voice_subscription_20261216_130318/S02E22_s2ep22_voice_subscription_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E22_s2ep22_voice_subscription_20261216_130318/S02E22_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e22_s2ep22_voice_subscription.jpg",
   "status": "sent",
-  "buffer_post_id": "6b21d5f67c4af8f7e6b07ea0",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7719686449351691553",
-  "published_at_utc": "2026-12-16T00:08:02.765805+00:00",
-  "planned_gap_hours": 6.36,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7719686449351691553",
+  "buffer_post_id": "6b228d6c323ba08067d00111",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7719888292648406305",
+  "published_at_utc": "2026-12-16T13:11:14.877345+00:00",
+  "planned_gap_hours": 12.907,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7719888292648406305",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +129,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 86.93,
-    "duration_after_seconds": 86.97
+    "duration_before_seconds": 77.9,
+    "duration_after_seconds": 77.93
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.005,
-    "live_frame_delta": 0.23879,
+    "first_frame_delta": 0.00506,
+    "live_frame_delta": 0.35925,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 86.97
+    "duration_seconds": 77.93
   },
   "cover_audit": {
-    "episodes": 48,
-    "unique_covers": 48,
-    "unique_recipes": 48,
+    "episodes": 49,
+    "unique_covers": 49,
+    "unique_recipes": 49,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2609,
+  "frames": 2338,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E21_s2ep21_robot_strike_20261216_000301/S02E21_s2ep21_robot_strike_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E22_s2ep22_voice_subscription_20261216_130318/S02E22_s2ep22_voice_subscription_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 86.97,
-        "size_bytes": 39815666,
+        "duration_seconds": 77.93,
+        "size_bytes": 43006444,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +185,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 86.97,
+            "value": 77.93,
             "expected": 3.0
           }
         },
@@ -195,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E21_s2ep21_robot_strike_20261216_000301/S02E21_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E22_s2ep22_voice_subscription_20261216_130318/S02E22_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 404768,
+        "cover_size_bytes": 200961,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 196,
+        "caption_chars": 224,
         "problems": [],
         "ok": true
       },
@@ -212,7 +211,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 86.933,
-  "next_episode": "S2 EP22",
-  "completed_at_utc": "2026-12-16T00:08:02.769560+00:00"
+  "renderer_duration_seconds": 77.9,
+  "next_episode": "S2 EP23",
+  "completed_at_utc": "2026-12-16T13:11:14.883114+00:00"
 }

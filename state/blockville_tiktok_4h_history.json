@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 22,
+    "short_ep_index": 23,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -67,7 +67,8 @@
     "s2ep18_gravity_boots",
     "s2ep19_memory_erase",
     "s2ep20_glitch_market",
-    "s2ep21_robot_strike"
+    "s2ep21_robot_strike",
+    "s2ep22_voice_subscription"
   ],
   "episodes": [
     {
@@ -5012,6 +5013,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7719686449351691553",
       "published_at_utc": "2026-12-16T00:08:02.765805+00:00",
       "planned_gap_hours": 6.36
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 22,
+      "episode_id": "s2ep22_voice_subscription",
+      "title": "S2 EP22: Pay $79 or Talk Like a Chipmunk? Neon Rebellion!",
+      "season_episode_label": "S2 · EP 22",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:right:last:y48:h277:s59:z107:x26:y13:i40:t105:g65:n00",
+      "miniature_sha256": "896d7f9daa92abad4901530501db9f017566a7b9d21349e76952ce6881758346",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "007001f801f001e0e7f0fffcfffecfffe3fffffff00000000000000000000000",
+        "luminance_hash": "006001f801e084c0e7f0fffcfffe87fee3ffcffff80000000000000000000000",
+        "difference_hash": "3c3f38bdd87ce27c725c125b23a3d0bb7059e847fe67f64cd644d64ce9bec5ff",
+        "colour_grid": "261e342b223a1e16312a213e4b3f5c4c405a362e432922361c14351e1539191135403656584d685146622c23421911301f313f15133519234a253c622d4467283c6017163c140c3237655b3045513b3b5d4c54785155774c4e6f221d43170f36466761797c869b8299a0859e9e839b9d839a82718b41365935415337334f5a465f87708da38ba7a08ca4968398574b6a595576283167252d5c555672766299715699795194684f816a61874440773537693c3f5a4a3c673e2f5d452d5b3a284c3a2d4c312343291d3a1f1630201630201630271a36291c3723183121152f20152f190e27190e261c112b251833271a3522163020142e20142e20132d21132d22142f231631241731231730241731261933271a33281a3226193324173121162f"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep22_voice_subscription",
+        "season_num": 2,
+        "ep_num": 22,
+        "label": "S2 · EP 22",
+        "nonce": 0,
+        "structure": "split",
+        "align": "right",
+        "accent_line": "last",
+        "anchor_y": 0.477,
+        "hue": 277,
+        "accent_rgb": [
+          197,
+          104,
+          255
+        ],
+        "glow_rgb": [
+          207,
+          71,
+          245
+        ],
+        "tint_rgb": [
+          22,
+          11,
+          35
+        ],
+        "hero_zoom": 1.0656,
+        "hero_x_bias": 0.0612,
+        "hero_y_bias": -0.0675,
+        "frame_inset": 40,
+        "type_scale": 1.0498,
+        "grade_strength": 0.647,
+        "tilt": -6.45,
+        "decoration": [
+          "streak",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:split:right:last:y48:h277:s59:z107:x26:y13:i40:t105:g65:n00",
+        "id": "840149a1bda2bddb"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep18_gravity_boots",
+          "score": 0.811043,
+          "layout_similarity": 0.800781,
+          "luminance_similarity": 0.796875,
+          "difference_similarity": 0.699219,
+          "colour_similarity": 0.906386,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.811,
+        "closest_prior_episode": "s2ep18_gravity_boots",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 77.933,
+      "video_path": "build/tiktok_4h/S02E22_s2ep22_voice_subscription_20261216_130318/S02E22_s2ep22_voice_subscription_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E22_s2ep22_voice_subscription_20261216_130318/S02E22_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e22_s2ep22_voice_subscription.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b228d6c323ba08067d00111",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7719888292648406305",
+      "published_at_utc": "2026-12-16T13:11:14.877345+00:00",
+      "planned_gap_hours": 12.907
     }
   ],
   "custom_seasons": {},
