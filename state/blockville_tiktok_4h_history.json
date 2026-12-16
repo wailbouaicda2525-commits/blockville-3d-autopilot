@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 23,
+    "short_ep_index": 24,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -68,7 +68,8 @@
     "s2ep19_memory_erase",
     "s2ep20_glitch_market",
     "s2ep21_robot_strike",
-    "s2ep22_voice_subscription"
+    "s2ep22_voice_subscription",
+    "s2ep23_hologram_mayor"
   ],
   "episodes": [
     {
@@ -5114,6 +5115,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7719888292648406305",
       "published_at_utc": "2026-12-16T13:11:14.877345+00:00",
       "planned_gap_hours": 12.907
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 23,
+      "episode_id": "s2ep23_hologram_mayor",
+      "title": "S2 EP23: Hologram Mayor Exposed! Milo Hacks Neon City",
+      "season_episode_label": "S2 · EP 23",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:right:last:y34:h212:s84:z109:x29:y10:i68:t100:g68:n00",
+      "miniature_sha256": "c662efe1a86740f7ee74877abc789ac9bc5ea2da12af46ff35997e09fc95b50c",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000600000000007f80ffc1ff801e081e0c1fffffffffffc1ffe1fffffffff",
+        "luminance_hash": "000001f80000000007d027fe193803f0c0c2c1cffccffffffc0ffc0ffffffffe",
+        "difference_hash": "6c3f38bd587df23c736b336b0d9fc29df87de067de6706678667466769ef01bf",
+        "colour_grid": "1a293c1d2c3f1824391f2a41303f553040542535471d2d3f15253f1b2a45162440263a5132495c2f45591f304815243c132f3e101f39112642153651183b54173850122641121e3a194548173446394c664c678246627c435d753b4c65232d4719454f214e7333537f3b5c88395b893a5b8536547a21314f1a3b4e233b5432455c354b63394c62364d6326384d1a2a462c50711a3d6818385c254f672f57731e4d6d2647642b4a673b5d792849732248712254682e5d761c54703a5d7c3e5d7a486989496a8d45688b2c5773345a732c5873476a8c4a6a8c3e5e7f406284426386213853213448243b57486a8e496b8e365878395c7d3c5d7f39506e3a506d3a527145698c3f63843559793f628446698c516e8c536d834c6b8c406485325574"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep23_hologram_mayor",
+        "season_num": 2,
+        "ep_num": 23,
+        "label": "S2 · EP 23",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "right",
+        "accent_line": "last",
+        "anchor_y": 0.343,
+        "hue": 212,
+        "accent_rgb": [
+          40,
+          140,
+          255
+        ],
+        "glow_rgb": [
+          8,
+          69,
+          211
+        ],
+        "tint_rgb": [
+          4,
+          40,
+          64
+        ],
+        "hero_zoom": 1.0863,
+        "hero_x_bias": 0.0875,
+        "hero_y_bias": -0.105,
+        "frame_inset": 68,
+        "type_scale": 0.9983,
+        "grade_strength": 0.6789,
+        "tilt": 2.19,
+        "decoration": [
+          "double_frame",
+          "brackets",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:ghost:right:last:y34:h212:s84:z109:x29:y10:i68:t100:g68:n00",
+        "id": "6b5303ab71571d4b"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep14_cloud_bank",
+          "score": 0.83696,
+          "layout_similarity": 0.894531,
+          "luminance_similarity": 0.742188,
+          "difference_similarity": 0.550781,
+          "colour_similarity": 0.915659,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.837,
+        "closest_prior_episode": "s2ep14_cloud_bank",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 76.233,
+      "video_path": "build/tiktok_4h/S02E23_s2ep23_hologram_mayor_20261216_173319/S02E23_s2ep23_hologram_mayor_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E23_s2ep23_hologram_mayor_20261216_173319/S02E23_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e23_s2ep23_hologram_mayor.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b22cca44081125c003543df",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7719957764939762977",
+      "published_at_utc": "2026-12-16T17:40:34.086965+00:00",
+      "planned_gap_hours": 4.354
     }
   ],
   "custom_seasons": {},
