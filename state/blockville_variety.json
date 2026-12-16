@@ -356,10 +356,17 @@
    "template_name": "Low Hero",
    "voice": "vp16_us_deadpan",
    "voice_name": "Deadpan US"
+  },
+  "S3EP02": {
+   "episode_key": "S3EP02",
+   "template": "mt15_vault",
+   "template_name": "Vault Heist",
+   "voice": "vp19_us_hype",
+   "voice_name": "Hype US"
   }
  },
- "last_template": "mt06_low",
- "last_voice": "vp16_us_deadpan",
+ "last_template": "mt15_vault",
+ "last_voice": "vp19_us_hype",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -368,8 +375,7 @@
   "mt17_storm",
   "mt10_drama",
   "mt19_epic",
-  "mt11_chill",
-  "mt15_vault"
+  "mt11_chill"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -379,7 +385,6 @@
   "vp03_crisp_us",
   "vp12_us_female_lead",
   "vp09_us_deep",
-  "vp05_gb_stage",
-  "vp19_us_hype"
+  "vp05_gb_stage"
  ]
 }

@@ -19928,5 +19928,394 @@
   ],
   "hook": "BREAKING: $100M island game has a fatal flaw!",
   "title": "The $100M Island Trapdoor! 🏝️💸 #Shorts"
+ },
+ "S03EP02": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "WEIGHT LIMIT!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "REFEREE",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "CONTESTANT",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      1.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Step on red? You are cooked! The bridge weighs you, and gravity is undefeated!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "HOST",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "cool_shades",
+      "float_tag": "RIVAL",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Welcome to the Coconut Gauntlet, where arrogance gets squashed like a tropical fruit juice box!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "DUDE",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, is that a sensor? I thought this was just expensive wood and bad vibes!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "smirk",
+      "float_tag": "EGO",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Look at me! I am the weight! I am the bridge! I am the treasure itself!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "REF",
+      "id": "karen",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "gavel",
+      0.8
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Stop posturing! The sensor detects mass distribution! Move your feet or lose your socks!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FF4500",
+     "end_rel": 1.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "CRUNCHING!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "DANGER",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "fail",
+      0.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "I’m not moving! I’m too important! My muscles are strictly legal!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "NANA",
+      "id": "grandma",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      1.2
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Look at the rivets. They’re rusty. Rico’s pride is heavier than the whole island!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "float_tag": "GENIUS",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "If you float your weight, the sensor reads zero. Physics is a cheat code, Milo.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "float_tag": "LOSER",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "SNAP! Oh no. My dignity. It’s gone. I’m just a pile of meat now!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "ZERO GRAVITY!"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "WINNER",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "PRO",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "cheer",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Time to fly! I am lighter than air and smarter than your algorithm!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "float_tag": "HOST",
+      "id": "mayor",
+      "slot": "left"
+     },
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "SECURITY",
+      "id": "officer",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "gavel",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Rico is disqualified for breaking the bridge! Milo takes the hundred million dollars, huh?",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 3.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "SUBSCRIBE!"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "LEGEND",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "ALLY",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "ding",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Team Milo or Team Rico? Comment below before I buy a private island made of cheese!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Is Rico a genius or a disaster? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "One wrong step means instant disqualification and eternal regret!",
+  "title": "Rico Broke The Bridge! $100M Loser"
  }
 }
