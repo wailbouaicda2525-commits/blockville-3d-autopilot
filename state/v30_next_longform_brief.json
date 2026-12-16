@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-12-15T21:37:39Z",
+  "updated_utc": "2026-12-16T09:38:01Z",
   "source_short_id": "rooDMLCf7Wk",
   "source_short_title": "S1 EP10: Sidewalk Meter Madness: $5/Second Chaos! #Shorts",
   "source_short_views": 1179,
-  "source_short_vpd": 86.9,
+  "source_short_vpd": 83.8,
   "consumed": false,
-  "wiki_or_topic_keyword": "Dynamic pricing sidewalks",
-  "expanded_angle": "Explore the bizarre reality of micro‑micropayments that charge pedestrians per second, tracing its origins from experimental urban economics to dystopian satire, and examine the social, legal, and psychological impacts on everyday commuters. Interviews with economists, city planners, and citizens reveal how a $5‑per‑second rule reshapes public space, behavior, and the future of urban monetization.",
-  "cold_open_12s_script": "Imagine every step you take costing you five dollars a second—watch as a simple sidewalk becomes a high‑stakes battlefield, exposing the hidden tyranny of hyper‑dynamic pricing in our cities!",
+  "wiki_or_topic_keyword": "Sidewalk Pricing Law",
+  "expanded_angle": "Explore the bizarre origins and economic impact of micro‑time pricing laws, from sidewalk meters to AI‑driven surge pricing, revealing how governments and corporations monetize every second of idle time. Interviews with urban economists, legal scholars, and citizens illustrate the social consequences of turning public space into a profit machine.",
+  "cold_open_12s_script": "Imagine paying five dollars every second you stand still—on a sidewalk. In the next 15 minutes we’ll expose the hidden world where time is taxed, and how a single crazy law sparked a global pricing frenzy.",
   "titles_abc": [
-    "Sidewalk Surge: $5/Second Chaos Explained",
-    "When Pavements Price You: The $5/Second Law",
-    "Walking on Money: The $5/Second Sidewalk Experiment"
+    "Sidewalk Meter Madness: The $5‑Per‑Second Law Explained",
+    "How a Crazy Sidewalk Tax Sparked Global Surge Pricing",
+    "From Sidewalks to Supermarkets: The Rise of Time‑Based Fees"
   ],
-  "bridge_comment_for_short": "Can't believe the chaos? Dive deeper into the $5‑per‑second sidewalk saga in the full episode here: {LONG_URL}"
+  "bridge_comment_for_short": "Want the full story behind the $5/second sidewalk chaos? Dive into the deep‑dive episode now! {LONG_URL}"
 }
