@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 1,
+    "short_ep_index": 2,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -81,7 +81,8 @@
     "s2ep25_sgt_volt_awakens",
     "s2ep26_sky_tower_siege",
     "s2ep27_trial_of_2099",
-    "s2ep28_season2_finale"
+    "s2ep28_season2_finale",
+    "s3ep01_golden_ticket"
   ],
   "episodes": [
     {
@@ -4040,6 +4041,85 @@
       },
       "created_at_utc": "2026-12-15T17:40:26.308551+00:00",
       "completed_at_utc": "2026-12-15T17:41:34.351925+00:00"
+    },
+    {
+      "content_key": "2026-12-16:stream-20261216T0005:s3ep01_golden_ticket",
+      "date": "2026-12-16",
+      "social_slot": "stream-20261216T0005",
+      "season_num": 3,
+      "ep_num": 1,
+      "episode_id": "s3ep01_golden_ticket",
+      "title": "S3 EP01: The $100M Island Trapdoor! 🏝️💸 #Shorts",
+      "miniature_sha256": "a2785ca0e63a186a03c34a2440807726b9cdb3a4c78faa14d86345cf0e5fbcd1",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000f803f001f879ffffffffffffffffffffffffe003c0018000000000000000",
+        "luminance_hash": "0000fc03f000f0f9fffffe0fffffffffffffffffc00380018001840000000000",
+        "difference_hash": "76f1e6c9bac8da36ef30b7b18e59b53dbe3dbe71ca44d98cc270e23327237733",
+        "colour_grid": "8466078165076959081e29070c1c070c1d073635077f6107a6930d9d820c5f7015345a17294f162c531653590d916b12cfa90ab5910a585b18555e305d6834656a3866622e6f5b1dd9b10bd5a208bc921b7d7a4472724679774a988844c09222dfb30af1a604dea41d9e92528886588b8857af974cde9c23d9b00be5a30ccca025b39e4baea558b0a156b19a4bbc9b50aaab14bd982fa791419e8c1aa79f419f9732978317a7884067a643717a5673765d716a3e76744b7371486d7242628c4d618d5e3c614438613f415d29455a25415b263a5936496a715d775245522b465749474f62464e5e2836302d3d2f535f63464d3446432443454d2e2b482a2743151523272b3043484822221d2122201c202a0c0f180a0d15080b13141820222526"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep01_golden_ticket",
+        "layout": "impact_bottom",
+        "motif": "checker_blocks",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          119,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          98,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          15,
+          41,
+          11
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.1,
+        "recipe": "impact_bottom:checker_blocks:open_cinema:h099:z120:x04:y10",
+        "id": "7b2b5acd409a3c97"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep06_rent_auction",
+          "score": 0.8166,
+          "layout_similarity": 0.863281,
+          "luminance_similarity": 0.824219,
+          "difference_similarity": 0.523438,
+          "colour_similarity": 0.834954,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "kfpHZIu2IP0",
+          "url": "https://www.youtube.com/shorts/kfpHZIu2IP0",
+          "playlist_id": "",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-16T00:08:58.417642+00:00",
+      "completed_at_utc": "2026-12-16T00:10:20.226823+00:00"
     }
   ],
   "custom_seasons": {},

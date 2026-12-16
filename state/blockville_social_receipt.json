@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-15:stream-20261215T1735:s2ep28_season2_finale",
-  "episode_id": "s2ep28_season2_finale",
-  "season": 2,
-  "episode": 28,
-  "date": "2026-12-15",
-  "slot": "stream-20261215T1735",
+  "content_key": "2026-12-16:stream-20261216T0005:s3ep01_golden_ticket",
+  "episode_id": "s3ep01_golden_ticket",
+  "season": 3,
+  "episode": 1,
+  "date": "2026-12-16",
+  "slot": "stream-20261216T0005",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "0XbFKnwTti8",
-      "url": "https://www.youtube.com/shorts/0XbFKnwTti8",
-      "playlist_id": "PLLG8jP3gNQiM",
+      "video_id": "kfpHZIu2IP0",
+      "url": "https://www.youtube.com/shorts/kfpHZIu2IP0",
+      "playlist_id": "",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "9b1a3da78f46f1632db9316590a4bdaf4718feba6e0cf2334778fd184025d829",
+  "miniature_sha256": "a2785ca0e63a186a03c34a2440807726b9cdb3a4c78faa14d86345cf0e5fbcd1",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "000000000000000003e007f03ffffffffffffff8fff8fffcfffcfff000000000",
-    "luminance_hash": "000000000000000003f607e02ffffbffffbfb7f8dc38fffefffeffe000000000",
-    "difference_hash": "f97f46d14132931708bb80b4313a78e17ec1d8acc68c369b316363f977bffeee",
-    "colour_grid": "1d122f1d132f1f13301f1331241434241434251434251334151e241d23293c2a3b432e444d2f4b5a2e515e2c57622c5a090c1d0e152127263f2c2b59302b5d662d6e822173861e7509121f182c332f5160277b832b80853f5d766a326f872477122b322e4b5868685a958e6a978e69736a624c4e69703d7466b48656bb83407e5d74946877966e5d855e58ab756caa8999c1a484a39f52888d588a72477c76407375627a756b75785a92635b6f635c6665565d62575c64707579484b5223252f4ba95548c04e5cb0624e90584b89576aa471508757294c344987504b995059a15d69aa6c63a7654e94514082442a4e324f4c4f544d525f615d6b6b67676764575355473346422f43262932262932262a33262a33262933262932262932262932"
+    "layout_hash": "0000f803f001f879ffffffffffffffffffffffffe003c0018000000000000000",
+    "luminance_hash": "0000fc03f000f0f9fffffe0fffffffffffffffffc00380018001840000000000",
+    "difference_hash": "76f1e6c9bac8da36ef30b7b18e59b53dbe3dbe71ca44d98cc270e23327237733",
+    "colour_grid": "8466078165076959081e29070c1c070c1d073635077f6107a6930d9d820c5f7015345a17294f162c531653590d916b12cfa90ab5910a585b18555e305d6834656a3866622e6f5b1dd9b10bd5a208bc921b7d7a4472724679774a988844c09222dfb30af1a604dea41d9e92528886588b8857af974cde9c23d9b00be5a30ccca025b39e4baea558b0a156b19a4bbc9b50aaab14bd982fa791419e8c1aa79f419f9732978317a7884067a643717a5673765d716a3e76744b7371486d7242628c4d618d5e3c614438613f415d29455a25415b263a5936496a715d775245522b465749474f62464e5e2836302d3d2f535f63464d3446432443454d2e2b482a2743151523272b3043484822221d2122201c202a0c0f180a0d15080b13141820222526"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s2ep28_season2_finale",
-    "layout": "asymmetric_stack",
-    "motif": "comic_arrows",
-    "composition_phase": 3,
-    "phase_treatment": "diamond_cut",
+    "episode_id": "s3ep01_golden_ticket",
+    "layout": "impact_bottom",
+    "motif": "checker_blocks",
+    "composition_phase": 0,
+    "phase_treatment": "open_cinema",
     "primary_rgb": [
+      119,
       255,
-      46,
-      164
+      46
     ],
     "secondary_rgb": [
+      98,
       54,
-      245,
-      57
+      245
     ],
     "tint_rgb": [
+      15,
       41,
-      11,
-      21
+      11
     ],
-    "hero_zoom": 1.0,
-    "hero_x_shift": 0.18,
-    "hero_y_shift": 0.12,
-    "recipe": "asymmetric_stack:comic_arrows:diamond_cut:h325:z100:x38:y32",
-    "id": "1cc80dcac74878de"
+    "hero_zoom": 1.2,
+    "hero_x_shift": -0.16,
+    "hero_y_shift": -0.1,
+    "recipe": "impact_bottom:checker_blocks:open_cinema:h099:z120:x04:y10",
+    "id": "7b2b5acd409a3c97"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep16_battery_city",
-      "score": 0.842831,
-      "layout_similarity": 0.878906,
-      "luminance_similarity": 0.804688,
-      "difference_similarity": 0.617188,
-      "colour_similarity": 0.896187,
+      "episode_id": "ep06_rent_auction",
+      "score": 0.8166,
+      "layout_similarity": 0.863281,
+      "luminance_similarity": 0.824219,
+      "difference_similarity": 0.523438,
+      "colour_similarity": 0.834954,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S02E28_s2ep28_season2_finale_20261215_173710/S02E28_s2ep28_season2_finale_social.mp4",
+        "video": "build/youtube_4h/S03E01_s3ep01_golden_ticket_20261216_000620/S03E01_s3ep01_golden_ticket_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 86.59,
-        "size_bytes": 34456713,
+        "duration_seconds": 88.79,
+        "size_bytes": 40136344,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 86.59,
+            "value": 88.79,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S02E28_s2ep28_season2_finale_20261215_173710/S02E28_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S03E01_s3ep01_golden_ticket_20261216_000620/S03E01_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 154916,
+        "thumbnail_size_bytes": 136433,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2078,
-  "duration_seconds": 86.594,
+  "frames": 2131,
+  "duration_seconds": 88.792,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 85.792,
-  "completed_at_utc": "2026-12-15T17:41:34.351925+00:00"
+  "renderer_duration_seconds": 88.0,
+  "completed_at_utc": "2026-12-16T00:10:20.226823+00:00"
 }

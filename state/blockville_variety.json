@@ -349,10 +349,17 @@
    "template_name": "Steady Doc",
    "voice": "vp10_us_rapid",
    "voice_name": "Rapid US"
+  },
+  "S3EP01": {
+   "episode_key": "S3EP01",
+   "template": "mt06_low",
+   "template_name": "Low Hero",
+   "voice": "vp16_us_deadpan",
+   "voice_name": "Deadpan US"
   }
  },
- "last_template": "mt02_steady",
- "last_voice": "vp10_us_rapid",
+ "last_template": "mt06_low",
+ "last_voice": "vp16_us_deadpan",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -362,8 +369,7 @@
   "mt10_drama",
   "mt19_epic",
   "mt11_chill",
-  "mt15_vault",
-  "mt06_low"
+  "mt15_vault"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -374,7 +380,6 @@
   "vp12_us_female_lead",
   "vp09_us_deep",
   "vp05_gb_stage",
-  "vp19_us_hype",
-  "vp16_us_deadpan"
+  "vp19_us_hype"
  ]
 }
