@@ -363,10 +363,17 @@
    "template_name": "Vault Heist",
    "voice": "vp19_us_hype",
    "voice_name": "Hype US"
+  },
+  "S3EP03": {
+   "episode_key": "S3EP03",
+   "template": "mt11_chill",
+   "template_name": "Chill",
+   "voice": "vp05_gb_stage",
+   "voice_name": "British Stage"
   }
  },
- "last_template": "mt15_vault",
- "last_voice": "vp19_us_hype",
+ "last_template": "mt11_chill",
+ "last_voice": "vp05_gb_stage",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
@@ -374,8 +381,7 @@
   "mt04_slow",
   "mt17_storm",
   "mt10_drama",
-  "mt19_epic",
-  "mt11_chill"
+  "mt19_epic"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -384,7 +390,6 @@
   "vp08_ie_lilt",
   "vp03_crisp_us",
   "vp12_us_female_lead",
-  "vp09_us_deep",
-  "vp05_gb_stage"
+  "vp09_us_deep"
  ]
 }

@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-16:stream-20261216T1320:s3ep02_glass_bridge",
-  "episode_id": "s3ep02_glass_bridge",
+  "content_key": "2026-12-16:stream-20261216T1735:s3ep03_invisible_maze",
+  "episode_id": "s3ep03_invisible_maze",
   "season": 3,
-  "episode": 2,
+  "episode": 3,
   "date": "2026-12-16",
-  "slot": "stream-20261216T1320",
+  "slot": "stream-20261216T1735",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "rTNp2yzCXVI",
-      "url": "https://www.youtube.com/shorts/rTNp2yzCXVI",
+      "video_id": "qkJ6j_YuLkk",
+      "url": "https://www.youtube.com/shorts/qkJ6j_YuLkk",
       "playlist_id": "PLPlW5hXbG_IQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "6487df4cfabb9214c7af290bb4d59c4b08b10e99a5243070acdf6bc8a0f9f564",
+  "miniature_sha256": "a7a81448b47889a3cf40258243f2d372690bd767c4b86aa2c88fc534c96e9baf",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "ff80ffe7ffffffffe007e001ffc0ffc0ff00fe01fe03ff83f803000100000000",
-    "luminance_hash": "ff80ffc7ffffffffc003c003f7e0ffc0ff00fe01fe037fe7f807400100000000",
-    "difference_hash": "b7f332f233e659747388eaac72fc33be6dce7b4623700df07c707ce4c86ee3ab",
-    "colour_grid": "6f6f7b6f6f7a726f78786b687c5b3b5d4e29534f3564552d7d839b84898d898d9496989f9084687267377868547a655598907683836d7e80778a8a83847b5d7d72507d6f5f937a5b907c4b544c4e42405c4441523a355c3e3a6a4d46629b7a5d9b9dab595b664b47525b4f5d5b4b624f29564f163c96342b9fa7b4a09e6199891d9f892ca8562eb4251bab110eac120d969a92928b2588810d7d6c1e99271eaf0d0db20d0cb31b1586794e827514747520564e28571c1a640b117f0c109b45326965537a75537a7b666d695f724e48492d2b49372795856c5a62785b61694c5270434c68474b673735524c452e7a7561424955394048323950353b53373d54373c523f413b4a4a4122262b1e23281f242922272b24272c25282d25282c23272b"
+    "layout_hash": "0000c003f81ffe7ffc3fffffffffffffe007f81fffffffff0000000000000000",
+    "luminance_hash": "00000000f00ffffff80fffffffffd7ffc003fc9ffdff8fff0001000000000000",
+    "difference_hash": "cf0ff71233320de50e061e43595fd2e878f86ec67ec6c2fcf6caff4eaf77fb3f",
+    "colour_grid": "955a07935a078e5a0b865a11865a118e5a0c935a08945a07b47714ae6e1290581b8f541c91551c91571cad6d12b57c1488a433d39916a5892f787f45777f45848440d59517d6a01b78a33dcdac349f95475666525b6b56758557d0a837dbab2c91b77a7fcca989c0a481baa47ec1a985c3a886c8a597bd7181878770838a7c827d988c6f988e70918f7488987d88a980ab6e6d995b4e7f50418955378b57397c50399b604d988c779e8f8e8e959a758f82478551538b595987648c969889a0a38075766b7a83698d8c5c9e88609f89688d8579888f768e9466575a49535e474f57453b37473a365351535e6670566a7149464d3e444f3d424b433c3a443c3941414a3d434d313c472327312327312327302526262526262327302226301e232d"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s3ep02_glass_bridge",
-    "layout": "headline_top",
-    "motif": "comic_arrows",
+    "episode_id": "s3ep03_invisible_maze",
+    "layout": "mid_billboards",
+    "motif": "target_rings",
     "composition_phase": 0,
     "phase_treatment": "open_cinema",
     "primary_rgb": [
-      46,
-      58,
-      255
+      255,
+      95,
+      46
     ],
     "secondary_rgb": [
+      54,
       245,
-      154,
-      54
+      209
     ],
     "tint_rgb": [
-      17,
-      11,
-      41
+      41,
+      25,
+      11
     ],
-    "hero_zoom": 1.29,
-    "hero_x_shift": -0.06,
-    "hero_y_shift": 0.04,
-    "recipe": "headline_top:comic_arrows:open_cinema:h236:z129:x14:y24",
-    "id": "ab1ac81021cc45ce"
+    "hero_zoom": 1.0,
+    "hero_x_shift": 0.0,
+    "hero_y_shift": 0.12,
+    "recipe": "mid_billboards:target_rings:open_cinema:h014:z100:x20:y32",
+    "id": "39bbbe5fe4ec6265"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep02_gravity_tax",
-      "score": 0.715978,
-      "layout_similarity": 0.734375,
-      "luminance_similarity": 0.722656,
-      "difference_similarity": 0.5,
-      "colour_similarity": 0.770125,
+      "episode_id": "ep03_mandatory_tip",
+      "score": 0.803463,
+      "layout_similarity": 0.824219,
+      "luminance_similarity": 0.808594,
+      "difference_similarity": 0.574219,
+      "colour_similarity": 0.859504,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S03E02_s3ep02_glass_bridge_20261216_132203/S03E02_s3ep02_glass_bridge_social.mp4",
+        "video": "build/youtube_4h/S03E03_s3ep03_invisible_maze_20261216_173616/S03E03_s3ep03_invisible_maze_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 69.76,
-        "size_bytes": 53776867,
+        "duration_seconds": 82.22,
+        "size_bytes": 38637585,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 69.76,
+            "value": 82.22,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S03E02_s3ep02_glass_bridge_20261216_132203/S03E02_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S03E03_s3ep03_invisible_maze_20261216_173616/S03E03_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 143513,
+        "thumbnail_size_bytes": 169057,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 1674,
-  "duration_seconds": 69.762,
+  "frames": 1973,
+  "duration_seconds": 82.221,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 68.958,
-  "completed_at_utc": "2026-12-16T13:25:48.396653+00:00"
+  "renderer_duration_seconds": 81.417,
+  "completed_at_utc": "2026-12-16T17:39:54.026663+00:00"
 }
