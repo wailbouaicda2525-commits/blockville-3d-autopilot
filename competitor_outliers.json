@@ -1,35 +1,17 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-15T06:31:15Z",
+  "updated_utc": "2026-12-16T06:31:15Z",
   "outliers": [
     {
-      "channel": "Nutshell Animations",
-      "video_id": "mqeDfQ9U4S0",
-      "title": "Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 7778666,
-      "median": 2865124,
-      "multiplier": 2.71
-    },
-    {
       "channel": "The Land Of Boggs",
-      "video_id": "jvF5jpgC6nk",
-      "title": "Just one bite...",
-      "views": 2223086,
-      "median": 983628,
-      "multiplier": 2.26
-    },
-    {
-      "channel": "The Land Of Boggs",
-      "video_id": "Krwe97CO5ww",
-      "title": "Sick boyfriend REDEEMED",
-      "views": 2188543,
-      "median": 983628,
-      "multiplier": 2.22
+      "video_id": "R30eEFRoqMU",
+      "title": "Too Old For The Kids Table",
+      "views": 2379043,
+      "median": 1056170,
+      "multiplier": 2.25
     }
   ],
   "top_outlier_patterns": [
-    "(2.71x) Commas Matter 😅 (Animation Meme) Anim: Mansurella #shorts",
-    "(2.26x) Just one bite...",
-    "(2.22x) Sick boyfriend REDEEMED"
+    "(2.25x) Too Old For The Kids Table"
   ]
 }
