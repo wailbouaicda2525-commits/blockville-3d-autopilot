@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 2,
+    "short_ep_index": 3,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -82,7 +82,8 @@
     "s2ep26_sky_tower_siege",
     "s2ep27_trial_of_2099",
     "s2ep28_season2_finale",
-    "s3ep01_golden_ticket"
+    "s3ep01_golden_ticket",
+    "s3ep02_glass_bridge"
   ],
   "episodes": [
     {
@@ -4120,12 +4121,92 @@
       },
       "created_at_utc": "2026-12-16T00:08:58.417642+00:00",
       "completed_at_utc": "2026-12-16T00:10:20.226823+00:00"
+    },
+    {
+      "content_key": "2026-12-16:stream-20261216T1320:s3ep02_glass_bridge",
+      "date": "2026-12-16",
+      "social_slot": "stream-20261216T1320",
+      "season_num": 3,
+      "ep_num": 2,
+      "episode_id": "s3ep02_glass_bridge",
+      "title": "S3 EP02: Rico Broke The Bridge! $100M Loser",
+      "miniature_sha256": "6487df4cfabb9214c7af290bb4d59c4b08b10e99a5243070acdf6bc8a0f9f564",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "ff80ffe7ffffffffe007e001ffc0ffc0ff00fe01fe03ff83f803000100000000",
+        "luminance_hash": "ff80ffc7ffffffffc003c003f7e0ffc0ff00fe01fe037fe7f807400100000000",
+        "difference_hash": "b7f332f233e659747388eaac72fc33be6dce7b4623700df07c707ce4c86ee3ab",
+        "colour_grid": "6f6f7b6f6f7a726f78786b687c5b3b5d4e29534f3564552d7d839b84898d898d9496989f9084687267377868547a655598907683836d7e80778a8a83847b5d7d72507d6f5f937a5b907c4b544c4e42405c4441523a355c3e3a6a4d46629b7a5d9b9dab595b664b47525b4f5d5b4b624f29564f163c96342b9fa7b4a09e6199891d9f892ca8562eb4251bab110eac120d969a92928b2588810d7d6c1e99271eaf0d0db20d0cb31b1586794e827514747520564e28571c1a640b117f0c109b45326965537a75537a7b666d695f724e48492d2b49372795856c5a62785b61694c5270434c68474b673735524c452e7a7561424955394048323950353b53373d54373c523f413b4a4a4122262b1e23281f242922272b24272c25282d25282c23272b"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep02_glass_bridge",
+        "layout": "headline_top",
+        "motif": "comic_arrows",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          46,
+          58,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          154,
+          54
+        ],
+        "tint_rgb": [
+          17,
+          11,
+          41
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": 0.04,
+        "recipe": "headline_top:comic_arrows:open_cinema:h236:z129:x14:y24",
+        "id": "ab1ac81021cc45ce"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep02_gravity_tax",
+          "score": 0.715978,
+          "layout_similarity": 0.734375,
+          "luminance_similarity": 0.722656,
+          "difference_similarity": 0.5,
+          "colour_similarity": 0.770125,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "rTNp2yzCXVI",
+          "url": "https://www.youtube.com/shorts/rTNp2yzCXVI",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-16T13:24:47.516320+00:00",
+      "completed_at_utc": "2026-12-16T13:25:48.396653+00:00"
     }
   ],
   "custom_seasons": {},
   "season_playlists": {
     "s1_short": "PLJNK62xzYtVQ",
-    "s2_short": "PLLG8jP3gNQiM"
+    "s2_short": "PLLG8jP3gNQiM",
+    "s3_short": "PLPlW5hXbG_IQ"
   },
   "pre_unified_miniatures": [
     {

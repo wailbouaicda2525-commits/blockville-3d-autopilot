@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-16:stream-20261216T0005:s3ep01_golden_ticket",
-  "episode_id": "s3ep01_golden_ticket",
+  "content_key": "2026-12-16:stream-20261216T1320:s3ep02_glass_bridge",
+  "episode_id": "s3ep02_glass_bridge",
   "season": 3,
-  "episode": 1,
+  "episode": 2,
   "date": "2026-12-16",
-  "slot": "stream-20261216T0005",
+  "slot": "stream-20261216T1320",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "kfpHZIu2IP0",
-      "url": "https://www.youtube.com/shorts/kfpHZIu2IP0",
-      "playlist_id": "",
+      "video_id": "rTNp2yzCXVI",
+      "url": "https://www.youtube.com/shorts/rTNp2yzCXVI",
+      "playlist_id": "PLPlW5hXbG_IQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "a2785ca0e63a186a03c34a2440807726b9cdb3a4c78faa14d86345cf0e5fbcd1",
+  "miniature_sha256": "6487df4cfabb9214c7af290bb4d59c4b08b10e99a5243070acdf6bc8a0f9f564",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "0000f803f001f879ffffffffffffffffffffffffe003c0018000000000000000",
-    "luminance_hash": "0000fc03f000f0f9fffffe0fffffffffffffffffc00380018001840000000000",
-    "difference_hash": "76f1e6c9bac8da36ef30b7b18e59b53dbe3dbe71ca44d98cc270e23327237733",
-    "colour_grid": "8466078165076959081e29070c1c070c1d073635077f6107a6930d9d820c5f7015345a17294f162c531653590d916b12cfa90ab5910a585b18555e305d6834656a3866622e6f5b1dd9b10bd5a208bc921b7d7a4472724679774a988844c09222dfb30af1a604dea41d9e92528886588b8857af974cde9c23d9b00be5a30ccca025b39e4baea558b0a156b19a4bbc9b50aaab14bd982fa791419e8c1aa79f419f9732978317a7884067a643717a5673765d716a3e76744b7371486d7242628c4d618d5e3c614438613f415d29455a25415b263a5936496a715d775245522b465749474f62464e5e2836302d3d2f535f63464d3446432443454d2e2b482a2743151523272b3043484822221d2122201c202a0c0f180a0d15080b13141820222526"
+    "layout_hash": "ff80ffe7ffffffffe007e001ffc0ffc0ff00fe01fe03ff83f803000100000000",
+    "luminance_hash": "ff80ffc7ffffffffc003c003f7e0ffc0ff00fe01fe037fe7f807400100000000",
+    "difference_hash": "b7f332f233e659747388eaac72fc33be6dce7b4623700df07c707ce4c86ee3ab",
+    "colour_grid": "6f6f7b6f6f7a726f78786b687c5b3b5d4e29534f3564552d7d839b84898d898d9496989f9084687267377868547a655598907683836d7e80778a8a83847b5d7d72507d6f5f937a5b907c4b544c4e42405c4441523a355c3e3a6a4d46629b7a5d9b9dab595b664b47525b4f5d5b4b624f29564f163c96342b9fa7b4a09e6199891d9f892ca8562eb4251bab110eac120d969a92928b2588810d7d6c1e99271eaf0d0db20d0cb31b1586794e827514747520564e28571c1a640b117f0c109b45326965537a75537a7b666d695f724e48492d2b49372795856c5a62785b61694c5270434c68474b673735524c452e7a7561424955394048323950353b53373d54373c523f413b4a4a4122262b1e23281f242922272b24272c25282d25282c23272b"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s3ep01_golden_ticket",
-    "layout": "impact_bottom",
-    "motif": "checker_blocks",
+    "episode_id": "s3ep02_glass_bridge",
+    "layout": "headline_top",
+    "motif": "comic_arrows",
     "composition_phase": 0,
     "phase_treatment": "open_cinema",
     "primary_rgb": [
-      119,
-      255,
-      46
+      46,
+      58,
+      255
     ],
     "secondary_rgb": [
-      98,
-      54,
-      245
+      245,
+      154,
+      54
     ],
     "tint_rgb": [
-      15,
-      41,
-      11
+      17,
+      11,
+      41
     ],
-    "hero_zoom": 1.2,
-    "hero_x_shift": -0.16,
-    "hero_y_shift": -0.1,
-    "recipe": "impact_bottom:checker_blocks:open_cinema:h099:z120:x04:y10",
-    "id": "7b2b5acd409a3c97"
+    "hero_zoom": 1.29,
+    "hero_x_shift": -0.06,
+    "hero_y_shift": 0.04,
+    "recipe": "headline_top:comic_arrows:open_cinema:h236:z129:x14:y24",
+    "id": "ab1ac81021cc45ce"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep06_rent_auction",
-      "score": 0.8166,
-      "layout_similarity": 0.863281,
-      "luminance_similarity": 0.824219,
-      "difference_similarity": 0.523438,
-      "colour_similarity": 0.834954,
+      "episode_id": "ep02_gravity_tax",
+      "score": 0.715978,
+      "layout_similarity": 0.734375,
+      "luminance_similarity": 0.722656,
+      "difference_similarity": 0.5,
+      "colour_similarity": 0.770125,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S03E01_s3ep01_golden_ticket_20261216_000620/S03E01_s3ep01_golden_ticket_social.mp4",
+        "video": "build/youtube_4h/S03E02_s3ep02_glass_bridge_20261216_132203/S03E02_s3ep02_glass_bridge_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 88.79,
-        "size_bytes": 40136344,
+        "duration_seconds": 69.76,
+        "size_bytes": 53776867,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 88.79,
+            "value": 69.76,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S03E01_s3ep01_golden_ticket_20261216_000620/S03E01_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S03E02_s3ep02_glass_bridge_20261216_132203/S03E02_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 136433,
+        "thumbnail_size_bytes": 143513,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2131,
-  "duration_seconds": 88.792,
+  "frames": 1674,
+  "duration_seconds": 69.762,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 88.0,
-  "completed_at_utc": "2026-12-16T00:10:20.226823+00:00"
+  "renderer_duration_seconds": 68.958,
+  "completed_at_utc": "2026-12-16T13:25:48.396653+00:00"
 }
