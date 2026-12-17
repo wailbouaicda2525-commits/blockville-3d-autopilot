@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-16T17:40:34.086965+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-17T00:02:49.060490+00:00",
-    "planned_gap_hours": 6.371,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-17T00:08:19.849262+00:00",
+    "next_slot_utc": "2026-12-17T17:30:00+00:00",
+    "now_utc": "2026-12-17T13:02:28.115185+00:00",
+    "planned_gap_hours": 12.902,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-17T00:00:00+00:00",
+    "slot_utc": "2026-12-17T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-17T00:02:49.060490+00:00",
+    "target_utc": "2026-12-17T13:02:28.115185+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 24,
-  "episode_id": "s2ep24_firewall_heist",
-  "title": "S2 EP24: Stealing AI Keys = Instant Death? 😱",
-  "season_episode_label": "S2 · EP 24",
+  "ep_num": 25,
+  "episode_id": "s2ep25_sgt_volt_awakens",
+  "title": "S2 EP25: Sgt. Volt Turns on Nova – Glitchy AI Overlord’s Own Quota!",
+  "season_episode_label": "S2 · EP 25",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:left:last:y65:h231:s78:z109:x33:y08:i57:t115:g62:n00",
-  "miniature_sha256": "00e24dc8c8116e5c0e1a78203295ef33a628d3f91eb521b715be0be749dc066f",
+  "cover_recipe": "clean-poster-v2:band:center:last:y55:h320:s78:z104:x20:y24:i71:t096:g49:n00",
+  "miniature_sha256": "ed46c6d96d4b4ecab3cdc9f2b6682c0878465e3893d62d49734371c91e61647e",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,71 +40,70 @@
       1080,
       1920
     ],
-    "layout_hash": "0000000003fc0fff1fff1fff1fe700033fff7ffe7fc07f0000041c3c3ffc1ff8",
-    "luminance_hash": "0000000007fc0fff181f3dff3f7f00017dfe7dfe7fc03c120018297c3ff81ff8",
-    "difference_hash": "27fd0cefc07f47ef8dc79e8587319b3014eb24cf23cc16cd16cf3d8f85ff01ff",
-    "colour_grid": "141d3a19233e1c26411d27431a254118233f18223f121c3a1928491b2b4c25355835466b3b4c733b4b7336466d2332561d2d4f26365a3b5078415a84415b8543598343557f3c4d75202f5035456b3150791d4d761e4d75304f7145547643537a222f4f39476b424d6d3e476140476046495e444c65414e741f2b49363e5b41425a3d41583d41582e32472f38543b486b303854585d795960794a5974586686525d7a575d7a444d6c424454666984797e9c727b99646f8f414d6e3f46652b324f3d4161434d954a55a4444d9732396d2b3257343b60333b5f303a68323e7c313c7c2c31692628563339623a436e38416a333f7538447c3c48803f487d3f477f3f498039457c3440722f3b6e374478424f8648558b48558c424f833744752f3b6a"
+    "layout_hash": "000001f000000000e000f3e007e03ff83ffc1ff80000001fffffffffffffffff",
+    "luminance_hash": "006001f80000c000f2e0f3e000001ef81ff81ff80000041ffebffffffffefffe",
+    "difference_hash": "343f60fdcc3df7953a381abd533d1a374ead4ce571f9c64d3ecf013f037f027f",
+    "colour_grid": "3014313118342e19373b24435b3f585a3d5441253e3417342b0d36260736260b3a4829516443605737543a19412c0a373340412b223f240b3d250f42281344270f4025073a280a3b3d5f493f5a4e31305139426b3c456d332d5924083c270d3c403d40443f45502e4c6a3c5b6f3f5b6030533b1142330b3e46153b693f5f7f53707144637f52707f537060345642103c4d1940744b6b906b8688607d8e678389647f6d42634b18414d1a4354204a5b27517728627b2b6557244e541f494e19445a29535727525929544c1a474a18445b2a5564305c64305b7e517a81557e7d527b7342647240618858808a5c85794d767e4c7688578192628b9e66789e667b93628b7e507a663a64723d697f4c778c5c859b64749865808c5c867d4b76693762"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep24_firewall_heist",
+    "episode_id": "s2ep25_sgt_volt_awakens",
     "season_num": 2,
-    "ep_num": 24,
-    "label": "S2 · EP 24",
+    "ep_num": 25,
+    "label": "S2 · EP 25",
     "nonce": 0,
-    "structure": "ghost",
-    "align": "left",
+    "structure": "band",
+    "align": "center",
     "accent_line": "last",
-    "anchor_y": 0.6523,
-    "hue": 231,
+    "anchor_y": 0.5527,
+    "hue": 320,
     "accent_rgb": [
-      57,
-      87,
-      255
+      255,
+      55,
+      189
     ],
     "glow_rgb": [
-      30,
-      26,
-      251
+      239,
+      23,
+      132
     ],
     "tint_rgb": [
+      63,
       7,
-      21,
-      56
+      52
     ],
-    "hero_zoom": 1.0881,
-    "hero_x_bias": 0.125,
-    "hero_y_bias": -0.1237,
-    "frame_inset": 57,
-    "type_scale": 1.1495,
-    "grade_strength": 0.6152,
-    "tilt": 0.16,
+    "hero_zoom": 1.0352,
+    "hero_x_bias": 0.0038,
+    "hero_y_bias": 0.0425,
+    "frame_inset": 71,
+    "type_scale": 0.9573,
+    "grade_strength": 0.493,
+    "tilt": 4.21,
     "decoration": [
       "double_frame",
-      "brackets",
-      "streak"
+      "brackets"
     ],
-    "recipe": "clean-poster-v2:ghost:left:last:y65:h231:s78:z109:x33:y08:i57:t115:g62:n00",
-    "id": "63ab97d41d68ef6f"
+    "recipe": "clean-poster-v2:band:center:last:y55:h320:s78:z104:x20:y24:i71:t096:g49:n00",
+    "id": "7af52a487f2faacc"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep22_voice_subscription",
-      "score": 0.724032,
-      "layout_similarity": 0.722656,
-      "luminance_similarity": 0.664062,
-      "difference_similarity": 0.542969,
-      "colour_similarity": 0.872113,
+      "episode_id": "s2ep04_robot_school",
+      "score": 0.816658,
+      "layout_similarity": 0.835938,
+      "luminance_similarity": 0.75,
+      "difference_similarity": 0.648438,
+      "colour_similarity": 0.910635,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.724,
-    "closest_prior_episode": "s2ep22_voice_subscription",
+    "closest_prior_score": 0.817,
+    "closest_prior_episode": "s2ep04_robot_school",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,16 +112,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 63.167,
-  "video_path": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_s2ep24_firewall_heist_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e24_s2ep24_firewall_heist.jpg",
+  "duration_seconds": 74.433,
+  "video_path": "build/tiktok_4h/S02E25_s2ep25_sgt_volt_awakens_20261217_130300/S02E25_s2ep25_sgt_volt_awakens_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E25_s2ep25_sgt_volt_awakens_20261217_130300/S02E25_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e25_s2ep25_sgt_volt_awakens.jpg",
   "status": "sent",
-  "buffer_post_id": "6b2327879d055cc19dae2d9d",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7720057586132798753",
-  "published_at_utc": "2026-12-17T00:08:19.849262+00:00",
-  "planned_gap_hours": 6.371,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7720057586132798753",
+  "buffer_post_id": "6b23de2bce32c16b473cdfc9",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7720258685448097063",
+  "published_at_utc": "2026-12-17T13:08:48.899461+00:00",
+  "planned_gap_hours": 12.902,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7720258685448097063",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +129,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 63.13,
-    "duration_after_seconds": 63.17
+    "duration_before_seconds": 74.4,
+    "duration_after_seconds": 74.43
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00438,
-    "live_frame_delta": 0.29361,
+    "first_frame_delta": 0.00513,
+    "live_frame_delta": 0.27396,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 63.17
+    "duration_seconds": 74.43
   },
   "cover_audit": {
-    "episodes": 51,
-    "unique_covers": 51,
-    "unique_recipes": 51,
+    "episodes": 52,
+    "unique_covers": 52,
+    "unique_recipes": 52,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 1895,
+  "frames": 2233,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_s2ep24_firewall_heist_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E25_s2ep25_sgt_volt_awakens_20261217_130300/S02E25_s2ep25_sgt_volt_awakens_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 63.17,
-        "size_bytes": 29336422,
+        "duration_seconds": 74.43,
+        "size_bytes": 29860838,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +185,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 63.17,
+            "value": 74.43,
             "expected": 3.0
           }
         },
@@ -195,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E25_s2ep25_sgt_volt_awakens_20261217_130300/S02E25_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 197400,
+        "cover_size_bytes": 199151,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 216,
+        "caption_chars": 229,
         "problems": [],
         "ok": true
       },
@@ -212,7 +211,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 63.133,
-  "next_episode": "S2 EP25",
-  "completed_at_utc": "2026-12-17T00:08:19.853639+00:00"
+  "renderer_duration_seconds": 74.4,
+  "next_episode": "S2 EP26",
+  "completed_at_utc": "2026-12-17T13:08:48.903266+00:00"
 }

@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 25,
+    "short_ep_index": 26,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -70,7 +70,8 @@
     "s2ep21_robot_strike",
     "s2ep22_voice_subscription",
     "s2ep23_hologram_mayor",
-    "s2ep24_firewall_heist"
+    "s2ep24_firewall_heist",
+    "s2ep25_sgt_volt_awakens"
   ],
   "episodes": [
     {
@@ -5320,6 +5321,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7720057586132798753",
       "published_at_utc": "2026-12-17T00:08:19.849262+00:00",
       "planned_gap_hours": 6.371
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 25,
+      "episode_id": "s2ep25_sgt_volt_awakens",
+      "title": "S2 EP25: Sgt. Volt Turns on Nova – Glitchy AI Overlord’s Own Quota!",
+      "season_episode_label": "S2 · EP 25",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:band:center:last:y55:h320:s78:z104:x20:y24:i71:t096:g49:n00",
+      "miniature_sha256": "ed46c6d96d4b4ecab3cdc9f2b6682c0878465e3893d62d49734371c91e61647e",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000001f000000000e000f3e007e03ff83ffc1ff80000001fffffffffffffffff",
+        "luminance_hash": "006001f80000c000f2e0f3e000001ef81ff81ff80000041ffebffffffffefffe",
+        "difference_hash": "343f60fdcc3df7953a381abd533d1a374ead4ce571f9c64d3ecf013f037f027f",
+        "colour_grid": "3014313118342e19373b24435b3f585a3d5441253e3417342b0d36260736260b3a4829516443605737543a19412c0a373340412b223f240b3d250f42281344270f4025073a280a3b3d5f493f5a4e31305139426b3c456d332d5924083c270d3c403d40443f45502e4c6a3c5b6f3f5b6030533b1142330b3e46153b693f5f7f53707144637f52707f537060345642103c4d1940744b6b906b8688607d8e678389647f6d42634b18414d1a4354204a5b27517728627b2b6557244e541f494e19445a29535727525929544c1a474a18445b2a5564305c64305b7e517a81557e7d527b7342647240618858808a5c85794d767e4c7688578192628b9e66789e667b93628b7e507a663a64723d697f4c778c5c859b64749865808c5c867d4b76693762"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep25_sgt_volt_awakens",
+        "season_num": 2,
+        "ep_num": 25,
+        "label": "S2 · EP 25",
+        "nonce": 0,
+        "structure": "band",
+        "align": "center",
+        "accent_line": "last",
+        "anchor_y": 0.5527,
+        "hue": 320,
+        "accent_rgb": [
+          255,
+          55,
+          189
+        ],
+        "glow_rgb": [
+          239,
+          23,
+          132
+        ],
+        "tint_rgb": [
+          63,
+          7,
+          52
+        ],
+        "hero_zoom": 1.0352,
+        "hero_x_bias": 0.0038,
+        "hero_y_bias": 0.0425,
+        "frame_inset": 71,
+        "type_scale": 0.9573,
+        "grade_strength": 0.493,
+        "tilt": 4.21,
+        "decoration": [
+          "double_frame",
+          "brackets"
+        ],
+        "recipe": "clean-poster-v2:band:center:last:y55:h320:s78:z104:x20:y24:i71:t096:g49:n00",
+        "id": "7af52a487f2faacc"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep04_robot_school",
+          "score": 0.816658,
+          "layout_similarity": 0.835938,
+          "luminance_similarity": 0.75,
+          "difference_similarity": 0.648438,
+          "colour_similarity": 0.910635,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.817,
+        "closest_prior_episode": "s2ep04_robot_school",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 74.433,
+      "video_path": "build/tiktok_4h/S02E25_s2ep25_sgt_volt_awakens_20261217_130300/S02E25_s2ep25_sgt_volt_awakens_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E25_s2ep25_sgt_volt_awakens_20261217_130300/S02E25_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e25_s2ep25_sgt_volt_awakens.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b23de2bce32c16b473cdfc9",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7720258685448097063",
+      "published_at_utc": "2026-12-17T13:08:48.899461+00:00",
+      "planned_gap_hours": 12.902
     }
   ],
   "custom_seasons": {},
