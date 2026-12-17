@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-16T13:11:14.877345+00:00",
-    "next_slot_utc": "2026-12-17T00:00:00+00:00",
-    "now_utc": "2026-12-16T17:32:27.688860+00:00",
-    "planned_gap_hours": 4.354,
-    "reason": "وقت 12:30 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-16T17:40:34.086965+00:00",
+    "next_slot_utc": null,
+    "now_utc": "2026-12-17T00:02:49.060490+00:00",
+    "planned_gap_hours": 6.371,
+    "reason": "وقت 19:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-16T17:30:00+00:00",
+    "slot_utc": "2026-12-17T00:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-16T17:32:27.688860+00:00",
+    "target_utc": "2026-12-17T00:02:49.060490+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 23,
-  "episode_id": "s2ep23_hologram_mayor",
-  "title": "S2 EP23: Hologram Mayor Exposed! Milo Hacks Neon City",
-  "season_episode_label": "S2 · EP 23",
+  "ep_num": 24,
+  "episode_id": "s2ep24_firewall_heist",
+  "title": "S2 EP24: Stealing AI Keys = Instant Death? 😱",
+  "season_episode_label": "S2 · EP 24",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:ghost:right:last:y34:h212:s84:z109:x29:y10:i68:t100:g68:n00",
-  "miniature_sha256": "c662efe1a86740f7ee74877abc789ac9bc5ea2da12af46ff35997e09fc95b50c",
+  "cover_recipe": "clean-poster-v2:ghost:left:last:y65:h231:s78:z109:x33:y08:i57:t115:g62:n00",
+  "miniature_sha256": "00e24dc8c8116e5c0e1a78203295ef33a628d3f91eb521b715be0be749dc066f",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,71 +40,71 @@
       1080,
       1920
     ],
-    "layout_hash": "000000600000000007f80ffc1ff801e081e0c1fffffffffffc1ffe1fffffffff",
-    "luminance_hash": "000001f80000000007d027fe193803f0c0c2c1cffccffffffc0ffc0ffffffffe",
-    "difference_hash": "6c3f38bd587df23c736b336b0d9fc29df87de067de6706678667466769ef01bf",
-    "colour_grid": "1a293c1d2c3f1824391f2a41303f553040542535471d2d3f15253f1b2a45162440263a5132495c2f45591f304815243c132f3e101f39112642153651183b54173850122641121e3a194548173446394c664c678246627c435d753b4c65232d4719454f214e7333537f3b5c88395b893a5b8536547a21314f1a3b4e233b5432455c354b63394c62364d6326384d1a2a462c50711a3d6818385c254f672f57731e4d6d2647642b4a673b5d792849732248712254682e5d761c54703a5d7c3e5d7a486989496a8d45688b2c5773345a732c5873476a8c4a6a8c3e5e7f406284426386213853213448243b57486a8e496b8e365878395c7d3c5d7f39506e3a506d3a527145698c3f63843559793f628446698c516e8c536d834c6b8c406485325574"
+    "layout_hash": "0000000003fc0fff1fff1fff1fe700033fff7ffe7fc07f0000041c3c3ffc1ff8",
+    "luminance_hash": "0000000007fc0fff181f3dff3f7f00017dfe7dfe7fc03c120018297c3ff81ff8",
+    "difference_hash": "27fd0cefc07f47ef8dc79e8587319b3014eb24cf23cc16cd16cf3d8f85ff01ff",
+    "colour_grid": "141d3a19233e1c26411d27431a254118233f18223f121c3a1928491b2b4c25355835466b3b4c733b4b7336466d2332561d2d4f26365a3b5078415a84415b8543598343557f3c4d75202f5035456b3150791d4d761e4d75304f7145547643537a222f4f39476b424d6d3e476140476046495e444c65414e741f2b49363e5b41425a3d41583d41582e32472f38543b486b303854585d795960794a5974586686525d7a575d7a444d6c424454666984797e9c727b99646f8f414d6e3f46652b324f3d4161434d954a55a4444d9732396d2b3257343b60333b5f303a68323e7c313c7c2c31692628563339623a436e38416a333f7538447c3c48803f487d3f477f3f498039457c3440722f3b6e374478424f8648558b48558c424f833744752f3b6a"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep23_hologram_mayor",
+    "episode_id": "s2ep24_firewall_heist",
     "season_num": 2,
-    "ep_num": 23,
-    "label": "S2 · EP 23",
+    "ep_num": 24,
+    "label": "S2 · EP 24",
     "nonce": 0,
     "structure": "ghost",
-    "align": "right",
+    "align": "left",
     "accent_line": "last",
-    "anchor_y": 0.343,
-    "hue": 212,
+    "anchor_y": 0.6523,
+    "hue": 231,
     "accent_rgb": [
-      40,
-      140,
+      57,
+      87,
       255
     ],
     "glow_rgb": [
-      8,
-      69,
-      211
+      30,
+      26,
+      251
     ],
     "tint_rgb": [
-      4,
-      40,
-      64
+      7,
+      21,
+      56
     ],
-    "hero_zoom": 1.0863,
-    "hero_x_bias": 0.0875,
-    "hero_y_bias": -0.105,
-    "frame_inset": 68,
-    "type_scale": 0.9983,
-    "grade_strength": 0.6789,
-    "tilt": 2.19,
+    "hero_zoom": 1.0881,
+    "hero_x_bias": 0.125,
+    "hero_y_bias": -0.1237,
+    "frame_inset": 57,
+    "type_scale": 1.1495,
+    "grade_strength": 0.6152,
+    "tilt": 0.16,
     "decoration": [
       "double_frame",
       "brackets",
-      "grain"
+      "streak"
     ],
-    "recipe": "clean-poster-v2:ghost:right:last:y34:h212:s84:z109:x29:y10:i68:t100:g68:n00",
-    "id": "6b5303ab71571d4b"
+    "recipe": "clean-poster-v2:ghost:left:last:y65:h231:s78:z109:x33:y08:i57:t115:g62:n00",
+    "id": "63ab97d41d68ef6f"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep14_cloud_bank",
-      "score": 0.83696,
-      "layout_similarity": 0.894531,
-      "luminance_similarity": 0.742188,
-      "difference_similarity": 0.550781,
-      "colour_similarity": 0.915659,
+      "episode_id": "s2ep22_voice_subscription",
+      "score": 0.724032,
+      "layout_similarity": 0.722656,
+      "luminance_similarity": 0.664062,
+      "difference_similarity": 0.542969,
+      "colour_similarity": 0.872113,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.837,
-    "closest_prior_episode": "s2ep14_cloud_bank",
+    "closest_prior_score": 0.724,
+    "closest_prior_episode": "s2ep22_voice_subscription",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,16 +113,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 76.233,
-  "video_path": "build/tiktok_4h/S02E23_s2ep23_hologram_mayor_20261216_173319/S02E23_s2ep23_hologram_mayor_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E23_s2ep23_hologram_mayor_20261216_173319/S02E23_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e23_s2ep23_hologram_mayor.jpg",
+  "duration_seconds": 63.167,
+  "video_path": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_s2ep24_firewall_heist_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e24_s2ep24_firewall_heist.jpg",
   "status": "sent",
-  "buffer_post_id": "6b22cca44081125c003543df",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7719957764939762977",
-  "published_at_utc": "2026-12-16T17:40:34.086965+00:00",
-  "planned_gap_hours": 4.354,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7719957764939762977",
+  "buffer_post_id": "6b2327879d055cc19dae2d9d",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7720057586132798753",
+  "published_at_utc": "2026-12-17T00:08:19.849262+00:00",
+  "planned_gap_hours": 6.371,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7720057586132798753",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +130,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 76.2,
-    "duration_after_seconds": 76.23
+    "duration_before_seconds": 63.13,
+    "duration_after_seconds": 63.17
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00441,
-    "live_frame_delta": 0.26781,
+    "first_frame_delta": 0.00438,
+    "live_frame_delta": 0.29361,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 76.23
+    "duration_seconds": 63.17
   },
   "cover_audit": {
-    "episodes": 50,
-    "unique_covers": 50,
-    "unique_recipes": 50,
+    "episodes": 51,
+    "unique_covers": 51,
+    "unique_recipes": 51,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2287,
+  "frames": 1895,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +162,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E23_s2ep23_hologram_mayor_20261216_173319/S02E23_s2ep23_hologram_mayor_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_s2ep24_firewall_heist_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 76.23,
-        "size_bytes": 36602245,
+        "duration_seconds": 63.17,
+        "size_bytes": 29336422,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +186,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 76.23,
+            "value": 63.17,
             "expected": 3.0
           }
         },
@@ -195,16 +195,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E23_s2ep23_hologram_mayor_20261216_173319/S02E23_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 407421,
+        "cover_size_bytes": 197400,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 229,
+        "caption_chars": 216,
         "problems": [],
         "ok": true
       },
@@ -212,7 +212,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 76.2,
-  "next_episode": "S2 EP24",
-  "completed_at_utc": "2026-12-16T17:40:34.093161+00:00"
+  "renderer_duration_seconds": 63.133,
+  "next_episode": "S2 EP25",
+  "completed_at_utc": "2026-12-17T00:08:19.853639+00:00"
 }

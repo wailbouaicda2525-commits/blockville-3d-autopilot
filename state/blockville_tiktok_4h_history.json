@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 24,
+    "short_ep_index": 25,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -69,7 +69,8 @@
     "s2ep20_glitch_market",
     "s2ep21_robot_strike",
     "s2ep22_voice_subscription",
-    "s2ep23_hologram_mayor"
+    "s2ep23_hologram_mayor",
+    "s2ep24_firewall_heist"
   ],
   "episodes": [
     {
@@ -5217,6 +5218,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7719957764939762977",
       "published_at_utc": "2026-12-16T17:40:34.086965+00:00",
       "planned_gap_hours": 4.354
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 24,
+      "episode_id": "s2ep24_firewall_heist",
+      "title": "S2 EP24: Stealing AI Keys = Instant Death? 😱",
+      "season_episode_label": "S2 · EP 24",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:left:last:y65:h231:s78:z109:x33:y08:i57:t115:g62:n00",
+      "miniature_sha256": "00e24dc8c8116e5c0e1a78203295ef33a628d3f91eb521b715be0be749dc066f",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000003fc0fff1fff1fff1fe700033fff7ffe7fc07f0000041c3c3ffc1ff8",
+        "luminance_hash": "0000000007fc0fff181f3dff3f7f00017dfe7dfe7fc03c120018297c3ff81ff8",
+        "difference_hash": "27fd0cefc07f47ef8dc79e8587319b3014eb24cf23cc16cd16cf3d8f85ff01ff",
+        "colour_grid": "141d3a19233e1c26411d27431a254118233f18223f121c3a1928491b2b4c25355835466b3b4c733b4b7336466d2332561d2d4f26365a3b5078415a84415b8543598343557f3c4d75202f5035456b3150791d4d761e4d75304f7145547643537a222f4f39476b424d6d3e476140476046495e444c65414e741f2b49363e5b41425a3d41583d41582e32472f38543b486b303854585d795960794a5974586686525d7a575d7a444d6c424454666984797e9c727b99646f8f414d6e3f46652b324f3d4161434d954a55a4444d9732396d2b3257343b60333b5f303a68323e7c313c7c2c31692628563339623a436e38416a333f7538447c3c48803f487d3f477f3f498039457c3440722f3b6e374478424f8648558b48558c424f833744752f3b6a"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep24_firewall_heist",
+        "season_num": 2,
+        "ep_num": 24,
+        "label": "S2 · EP 24",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "left",
+        "accent_line": "last",
+        "anchor_y": 0.6523,
+        "hue": 231,
+        "accent_rgb": [
+          57,
+          87,
+          255
+        ],
+        "glow_rgb": [
+          30,
+          26,
+          251
+        ],
+        "tint_rgb": [
+          7,
+          21,
+          56
+        ],
+        "hero_zoom": 1.0881,
+        "hero_x_bias": 0.125,
+        "hero_y_bias": -0.1237,
+        "frame_inset": 57,
+        "type_scale": 1.1495,
+        "grade_strength": 0.6152,
+        "tilt": 0.16,
+        "decoration": [
+          "double_frame",
+          "brackets",
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:ghost:left:last:y65:h231:s78:z109:x33:y08:i57:t115:g62:n00",
+        "id": "63ab97d41d68ef6f"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep22_voice_subscription",
+          "score": 0.724032,
+          "layout_similarity": 0.722656,
+          "luminance_similarity": 0.664062,
+          "difference_similarity": 0.542969,
+          "colour_similarity": 0.872113,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.724,
+        "closest_prior_episode": "s2ep22_voice_subscription",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 63.167,
+      "video_path": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_s2ep24_firewall_heist_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E24_s2ep24_firewall_heist_20261217_000346/S02E24_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e24_s2ep24_firewall_heist.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2327879d055cc19dae2d9d",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7720057586132798753",
+      "published_at_utc": "2026-12-17T00:08:19.849262+00:00",
+      "planned_gap_hours": 6.371
     }
   ],
   "custom_seasons": {},
