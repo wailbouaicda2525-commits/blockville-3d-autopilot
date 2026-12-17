@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 26,
+    "short_ep_index": 27,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -71,7 +71,8 @@
     "s2ep22_voice_subscription",
     "s2ep23_hologram_mayor",
     "s2ep24_firewall_heist",
-    "s2ep25_sgt_volt_awakens"
+    "s2ep25_sgt_volt_awakens",
+    "s2ep26_sky_tower_siege"
   ],
   "episodes": [
     {
@@ -5422,6 +5423,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7720258685448097063",
       "published_at_utc": "2026-12-17T13:08:48.899461+00:00",
       "planned_gap_hours": 12.902
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 26,
+      "episode_id": "s2ep26_sky_tower_siege",
+      "title": "S2 EP26: AI Mayor Turns Billboards Into Laser Mazes! 💀",
+      "season_episode_label": "S2 · EP 26",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:left:none:y38:h272:s85:z107:x23:y18:i53:t095:g42:n00",
+      "miniature_sha256": "1e6f953f98207f201f7ce99146323c3b4a92379d100cf6bdfb06f56038a2287f",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000007fc07ff0fffffffffffcf800000000000000000000000000",
+        "luminance_hash": "3c18000c000000007fc07fe07fff7fffff80f000000000000000000000000000",
+        "difference_hash": "278f3dc3d36cf99c147c11f135a73cbffce6fed6c6dcfe9cdfdcc7fdc1fd61fd",
+        "colour_grid": "2d2443332b4730294620193d1a13382d2544382f4b3127462014431f13431d12431b11421910411f14462c1e4e27194920144821144921144a23154c20134a1a0f42190e3e1d10413a2e5d65568070608a736893575382221c451c11271e1331473b688271978b789c887da063608954486457414d49354949496c797593796d8788758e8e7a958d77908268836046665c688359637f484d6d413f663f376336234e3b214d371d4b442f633a265a321f5329194b28174929144528103e2d1646321e512e1b4d2e1a4d291447271245291547230f3e2b1747311d502f1b4e2f1c4e2f1b4d301a4d2e1a4d2b17492f1b4d2f1b4e2e1a4d301c4f311d50311d50301c4f2e1a4d2f1b4e2f1a4f2f1a4e311d50331f51331f51311d502f1a4e2f1a4f"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep26_sky_tower_siege",
+        "season_num": 2,
+        "ep_num": 26,
+        "label": "S2 · EP 26",
+        "nonce": 0,
+        "structure": "split",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.3756,
+        "hue": 272,
+        "accent_rgb": [
+          156,
+          38,
+          255
+        ],
+        "glow_rgb": [
+          172,
+          7,
+          240
+        ],
+        "tint_rgb": [
+          26,
+          3,
+          59
+        ],
+        "hero_zoom": 1.0727,
+        "hero_x_bias": 0.03,
+        "hero_y_bias": -0.0237,
+        "frame_inset": 53,
+        "type_scale": 0.9455,
+        "grade_strength": 0.4159,
+        "tilt": 3.66,
+        "decoration": [
+          "brackets",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:split:left:none:y38:h272:s85:z107:x23:y18:i53:t095:g42:n00",
+        "id": "128568af8409dc1a"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep01_ai_takeover",
+          "score": 0.849937,
+          "layout_similarity": 0.855469,
+          "luminance_similarity": 0.804688,
+          "difference_similarity": 0.738281,
+          "colour_similarity": 0.932108,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.85,
+        "closest_prior_episode": "s2ep01_ai_takeover",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S02E26_s2ep26_sky_tower_siege_20261217_173337/S02E26_s2ep26_sky_tower_siege_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E26_s2ep26_sky_tower_siege_20261217_173337/S02E26_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e26_s2ep26_sky_tower_siege.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b241dd7f3cc4cb5c3aeaec1",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7720328537462328609",
+      "published_at_utc": "2026-12-17T17:39:17.338208+00:00",
+      "planned_gap_hours": 4.396
     }
   ],
   "custom_seasons": {},
