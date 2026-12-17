@@ -384,22 +384,27 @@
    "template_name": "Drama Build",
    "voice": "vp12_us_female_lead",
    "voice_name": "US Female Lead"
+  },
+  "S3EP06": {
+   "episode_key": "S3EP06",
+   "template": "mt17_storm",
+   "template_name": "Storm Cut",
+   "voice": "vp03_crisp_us",
+   "voice_name": "Crisp US"
   }
  },
- "last_template": "mt10_drama",
- "last_voice": "vp12_us_female_lead",
+ "last_template": "mt17_storm",
+ "last_voice": "vp03_crisp_us",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
   "mt18_comedy",
-  "mt04_slow",
-  "mt17_storm"
+  "mt04_slow"
  ],
  "voice_bag": [
   "vp04_gb_news",
   "vp20_us_calm",
   "vp02_warm_us",
-  "vp08_ie_lilt",
-  "vp03_crisp_us"
+  "vp08_ie_lilt"
  ]
 }

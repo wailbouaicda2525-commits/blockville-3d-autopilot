@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 6,
+    "short_ep_index": 7,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -86,7 +86,8 @@
     "s3ep02_glass_bridge",
     "s3ep03_invisible_maze",
     "s3ep04_food_auction",
-    "s3ep05_fake_ally"
+    "s3ep05_fake_ally",
+    "s3ep06_silent_zone"
   ],
   "episodes": [
     {
@@ -4440,6 +4441,85 @@
       },
       "created_at_utc": "2026-12-17T13:09:00.756606+00:00",
       "completed_at_utc": "2026-12-17T13:09:55.450741+00:00"
+    },
+    {
+      "content_key": "2026-12-17:stream-20261217T1735:s3ep06_silent_zone",
+      "date": "2026-12-17",
+      "social_slot": "stream-20261217T1735",
+      "season_num": 3,
+      "ep_num": 6,
+      "episode_id": "s3ep06_silent_zone",
+      "title": "S3 EP06: Silent Zone: $5M Penalty for ONE Sound!",
+      "miniature_sha256": "580f90ed534612d3bbe73c776a89cf0c3732ae28fcd8f37d49455fefd37fa9fb",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000f007f807f803ff87fffffffdfff1fff7ffe7ffbf87fc03c003c000000000",
+        "luminance_hash": "0000ffeff6278001ff03fffffffcc321ff67ff27ff07a7fd00007fe000000000",
+        "difference_hash": "2fefb2f3d170d7247d9061e6d1e6d99ad9992b99f790959eb27852b37dcdfbee",
+        "colour_grid": "5b711e8767118b650f8b66108a65118a64118a64118b64104ba3447b8a337f762f7e76327b74387870378c73399d79384ba4307382227d791f6d6a2364662b6b6d2b7a712cab7f32a7ab19c29b15c49914b4923079735f737162827961ae8c55a0b94a8e9d659ea35fc4b1639a937d8d877a898b7766826275a78b498197568689789672638f696993794780664a7c7b85a8847c9c8d7f9d8e789e9a508f624f92743e88757c98b69fad8897a58796a58b7d959c4b7a75547e7a537e827b92b06e7c71626f7e67748773819d707c9777829c6b79986274975c68575a675f5b6b765d749c63769c5d6680555d71536176545c465860455964525b69675d6a615a5f48525a4a4f584d23273023273023273023273024272c262725232730232730"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep06_silent_zone",
+        "layout": "portal_poster",
+        "motif": "split_light",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          232,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          113,
+          245
+        ],
+        "tint_rgb": [
+          31,
+          41,
+          11
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": 0.04,
+        "recipe": "portal_poster:split_light:open_cinema:h066:z129:x04:y24",
+        "id": "d217275b123aa8ab"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep04_food_auction",
+          "score": 0.770227,
+          "layout_similarity": 0.78125,
+          "luminance_similarity": 0.722656,
+          "difference_similarity": 0.578125,
+          "colour_similarity": 0.880433,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "gFkyglShZTQ",
+          "url": "https://www.youtube.com/shorts/gFkyglShZTQ",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-17T17:39:08.365184+00:00",
+      "completed_at_utc": "2026-12-17T17:40:06.667446+00:00"
     }
   ],
   "custom_seasons": {},

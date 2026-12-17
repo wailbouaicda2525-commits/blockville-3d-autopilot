@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-17:stream-20261217T1305:s3ep05_fake_ally",
-  "episode_id": "s3ep05_fake_ally",
+  "content_key": "2026-12-17:stream-20261217T1735:s3ep06_silent_zone",
+  "episode_id": "s3ep06_silent_zone",
   "season": 3,
-  "episode": 5,
+  "episode": 6,
   "date": "2026-12-17",
-  "slot": "stream-20261217T1305",
+  "slot": "stream-20261217T1735",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "gd_Or7KqvkI",
-      "url": "https://www.youtube.com/shorts/gd_Or7KqvkI",
+      "video_id": "gFkyglShZTQ",
+      "url": "https://www.youtube.com/shorts/gFkyglShZTQ",
       "playlist_id": "PLPlW5hXbG_IQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "183f0535034ec59bf6f9c5cece6e7352813b63e3f122f6dcdeb694faf7d60065",
+  "miniature_sha256": "580f90ed534612d3bbe73c776a89cf0c3732ae28fcd8f37d49455fefd37fa9fb",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "00000007000fff8ffffffffffffffffffffffffff01fe7ff81ff000000000000",
-    "luminance_hash": "00008007000fff4ffe7bffffffffffffffffffffc007e7ffc7ff000100000000",
-    "difference_hash": "ee1fe7108ee2a964653c7cc40c30c30e639c67987fc9729cf336f3187b1ee323",
-    "colour_grid": "8144203d182a2e0d2d280b27441b2c88442b924c24914a2a813b456531456d2c636a2b626f2e5f87385bb1583ebc6b2ba5604d8467638767708469697e5e6778534daa7334d58829d27d568f7a6d887c7780776d84726a967954997640d08b28e0805abd8676ac747cae7a7bc18673e6853df38b24f39521c77671ba795bbc876dbc866bbc7d5ccc8350b4934ba9a046b7809aac7547b7835fb4805f9c71489d7f88728f976ea48ea076b497588e97548798508e884d897b569f875bb59986ad966da582526f83545c90646e8e6c768e7395916aa28e8396735a843e33413e372f616a416c7850767a756b697a6f6f763e3450201b2c120e1b171120252230464553484556494a541d212b12121e0e0c190c0c17141420252532262733262633"
+    "layout_hash": "0000f007f807f803ff87fffffffdfff1fff7ffe7ffbf87fc03c003c000000000",
+    "luminance_hash": "0000ffeff6278001ff03fffffffcc321ff67ff27ff07a7fd00007fe000000000",
+    "difference_hash": "2fefb2f3d170d7247d9061e6d1e6d99ad9992b99f790959eb27852b37dcdfbee",
+    "colour_grid": "5b711e8767118b650f8b66108a65118a64118a64118b64104ba3447b8a337f762f7e76327b74387870378c73399d79384ba4307382227d791f6d6a2364662b6b6d2b7a712cab7f32a7ab19c29b15c49914b4923079735f737162827961ae8c55a0b94a8e9d659ea35fc4b1639a937d8d877a898b7766826275a78b498197568689789672638f696993794780664a7c7b85a8847c9c8d7f9d8e789e9a508f624f92743e88757c98b69fad8897a58796a58b7d959c4b7a75547e7a537e827b92b06e7c71626f7e67748773819d707c9777829c6b79986274975c68575a675f5b6b765d749c63769c5d6680555d71536176545c465860455964525b69675d6a615a5f48525a4a4f584d23273023273023273023273024272c262725232730232730"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s3ep05_fake_ally",
-    "layout": "split_reveal",
-    "motif": "diagonal_speed",
+    "episode_id": "s3ep06_silent_zone",
+    "layout": "portal_poster",
+    "motif": "split_light",
     "composition_phase": 0,
     "phase_treatment": "open_cinema",
     "primary_rgb": [
-      217,
-      46,
-      255
+      232,
+      255,
+      46
     ],
     "secondary_rgb": [
-      169,
-      245,
-      54
+      54,
+      113,
+      245
     ],
     "tint_rgb": [
+      31,
       41,
-      11,
-      39
+      11
     ],
-    "hero_zoom": 1.2,
-    "hero_x_shift": 0.18,
-    "hero_y_shift": -0.1,
-    "recipe": "split_reveal:diagonal_speed:open_cinema:h288:z120:x38:y10",
-    "id": "8159be46bd015b3b"
+    "hero_zoom": 1.29,
+    "hero_x_shift": -0.16,
+    "hero_y_shift": 0.04,
+    "recipe": "portal_poster:split_light:open_cinema:h066:z129:x04:y24",
+    "id": "d217275b123aa8ab"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep03_teleport_glitch",
-      "score": 0.817864,
-      "layout_similarity": 0.867188,
-      "luminance_similarity": 0.800781,
-      "difference_similarity": 0.535156,
-      "colour_similarity": 0.846351,
+      "episode_id": "s3ep04_food_auction",
+      "score": 0.770227,
+      "layout_similarity": 0.78125,
+      "luminance_similarity": 0.722656,
+      "difference_similarity": 0.578125,
+      "colour_similarity": 0.880433,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S03E05_s3ep05_fake_ally_20261217_130628/S03E05_s3ep05_fake_ally_social.mp4",
+        "video": "build/youtube_4h/S03E06_s3ep06_silent_zone_20261217_173629/S03E06_s3ep06_silent_zone_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 79.09,
-        "size_bytes": 34801459,
+        "duration_seconds": 68.76,
+        "size_bytes": 24169384,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 79.09,
+            "value": 68.76,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S03E05_s3ep05_fake_ally_20261217_130628/S03E05_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S03E06_s3ep06_silent_zone_20261217_173629/S03E06_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 116956,
+        "thumbnail_size_bytes": 160315,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 1898,
-  "duration_seconds": 79.085,
+  "frames": 1650,
+  "duration_seconds": 68.759,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 78.292,
-  "completed_at_utc": "2026-12-17T13:09:55.450741+00:00"
+  "renderer_duration_seconds": 67.958,
+  "completed_at_utc": "2026-12-17T17:40:06.667446+00:00"
 }
