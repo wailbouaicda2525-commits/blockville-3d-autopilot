@@ -370,18 +370,24 @@
    "template_name": "Chill",
    "voice": "vp05_gb_stage",
    "voice_name": "British Stage"
+  },
+  "S3EP04": {
+   "episode_key": "S3EP04",
+   "template": "mt19_epic",
+   "template_name": "Epic Finale",
+   "voice": "vp09_us_deep",
+   "voice_name": "Deep US"
   }
  },
- "last_template": "mt11_chill",
- "last_voice": "vp05_gb_stage",
+ "last_template": "mt19_epic",
+ "last_voice": "vp09_us_deep",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
   "mt18_comedy",
   "mt04_slow",
   "mt17_storm",
-  "mt10_drama",
-  "mt19_epic"
+  "mt10_drama"
  ],
  "voice_bag": [
   "vp04_gb_news",
@@ -389,7 +395,6 @@
   "vp02_warm_us",
   "vp08_ie_lilt",
   "vp03_crisp_us",
-  "vp12_us_female_lead",
-  "vp09_us_deep"
+  "vp12_us_female_lead"
  ]
 }

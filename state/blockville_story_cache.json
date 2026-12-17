@@ -20745,5 +20745,365 @@
   ],
   "hook": "In Blockville, everyone only gets 50 words a day — and I wasted 49 of them on a scam caller.",
   "title": "In Blockville, You Only Get 50 Words a Day..."
+ },
+ "S03EP04": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "$10K SIPS!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "Thirsty!",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "sad_pop",
+      1.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "One sip of water costs ten thousand dollars! I am literally dying of thirst in paradise!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "mayor",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold, that is the rule of the Island. Survival means suffering, my dear underdog!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "gavel",
+      1.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Captain Mara, step back! That coconut is contraband. Your prize money is now half gone!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.8
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Ha! You can't even afford a water break. I am drinking from my own sweat, genius!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait. If I sell free coconuts, my competitors get thirsty for the real water, right?",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "riser",
+      0.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "POW! Genius! Nana Pearl says the coconut water is legally 'free' if you just crack it!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "grandma",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      1.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Listen close, Leo. In 1970, I bankrupted a king with free peanuts. Use this trap!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "whoosh",
+      1.2
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Tessa is in. I'll spread the rumor. They'll all line up for 'free' hydration!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "siren",
+      0.5
+     ],
+     [
+      "sad_pop",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Stop the line! They are buying nothing! My water sales are at zero! This is a crisis!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ],
+     [
+      "cheer",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Warden Cruz, lock up the Baron. Fraudulent pricing! The coconuts won the island, Leo!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ],
+     [
+      "cheer",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "We did it! No more expensive water! Who should I buy the island with all this cash?",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Team Milo or Team Mayor? Comment below! Subscribe for more island chaos and treasure hunts!",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Would you survive in Blockville? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#survivalgame",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "One sip of water costs ten grand!",
+  "title": "Water Costs $10K! I Bankrupted The Billionaire!"
  }
 }
