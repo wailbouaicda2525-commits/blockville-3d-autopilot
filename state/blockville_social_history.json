@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 4,
+    "short_ep_index": 5,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -84,7 +84,8 @@
     "s2ep28_season2_finale",
     "s3ep01_golden_ticket",
     "s3ep02_glass_bridge",
-    "s3ep03_invisible_maze"
+    "s3ep03_invisible_maze",
+    "s3ep04_food_auction"
   ],
   "episodes": [
     {
@@ -4280,6 +4281,85 @@
       },
       "created_at_utc": "2026-12-16T17:38:56.364891+00:00",
       "completed_at_utc": "2026-12-16T17:39:54.026663+00:00"
+    },
+    {
+      "content_key": "2026-12-17:stream-20261217T0005:s3ep04_food_auction",
+      "date": "2026-12-17",
+      "social_slot": "stream-20261217T0005",
+      "season_num": 3,
+      "ep_num": 4,
+      "episode_id": "s3ep04_food_auction",
+      "title": "S3 EP04: Water Costs $10K! I Bankrupted The Billionaire!",
+      "miniature_sha256": "82af7c14717d37e648bdfb51d85f267e34fbe63b4d1d016fcde07e2ac6df2fb7",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000f00ff01fe01fffffffffffffffcfe71fffbffffff00fc01f000000000000",
+        "luminance_hash": "0000fd8fe01fe01fffffffffffe7cbc7c33ff33ffbf7e807f03903e000000000",
+        "difference_hash": "f75ddef3fec33846dd89c6863672c9b3f182b187799b6e92599c11b36d8df25f",
+        "colour_grid": "86621986621a84621b83621b83621b84621b83621c85621abf7b209979385e77545a76555a75556b784dab7b2ec07b20ee960e977d33304d452d4d44305246737636e3970cf09705f3845dcb7597ac6894ae6592af708dc9837aec8d5cf5922cdc8e51ba8387b37e8eb17495b7789da86f9ab66d97de7c53bc972b8688487e8c537ea465758b57576a3d888826ea9b1098a2266c88296186325daa612d833979872fa0a727c4a51946b07c37a7743f914e4ca9692d965440a26440bc6c54b06f55b293309f772c895f30845d30845d398969429d77679d8b5e7c76527469524d5076577177536d716f7d60777566757737545238565140484857525f58535f4e606343635d43605c20252e1f232c222128222128232229252930252a33252a33"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep04_food_auction",
+        "layout": "diagonal_cards",
+        "motif": "signal_bars",
+        "composition_phase": 0,
+        "phase_treatment": "open_cinema",
+        "primary_rgb": [
+          46,
+          255,
+          156
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          224
+        ],
+        "tint_rgb": [
+          11,
+          41,
+          34
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": -0.03,
+        "recipe": "diagonal_cards:signal_bars:open_cinema:h151:z110:x33:y17",
+        "id": "8c93e6ce9a31ebdf"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep25_reverse_prices",
+          "score": 0.793612,
+          "layout_similarity": 0.820312,
+          "luminance_similarity": 0.765625,
+          "difference_similarity": 0.625,
+          "colour_similarity": 0.833687,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "GxV7ODfUQvI",
+          "url": "https://www.youtube.com/shorts/GxV7ODfUQvI",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-17T00:09:36.129690+00:00",
+      "completed_at_utc": "2026-12-17T00:22:41.085031+00:00"
     }
   ],
   "custom_seasons": {},
