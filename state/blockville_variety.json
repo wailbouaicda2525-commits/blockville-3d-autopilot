@@ -377,24 +377,29 @@
    "template_name": "Epic Finale",
    "voice": "vp09_us_deep",
    "voice_name": "Deep US"
+  },
+  "S3EP05": {
+   "episode_key": "S3EP05",
+   "template": "mt10_drama",
+   "template_name": "Drama Build",
+   "voice": "vp12_us_female_lead",
+   "voice_name": "US Female Lead"
   }
  },
- "last_template": "mt19_epic",
- "last_voice": "vp09_us_deep",
+ "last_template": "mt10_drama",
+ "last_voice": "vp12_us_female_lead",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
   "mt18_comedy",
   "mt04_slow",
-  "mt17_storm",
-  "mt10_drama"
+  "mt17_storm"
  ],
  "voice_bag": [
   "vp04_gb_news",
   "vp20_us_calm",
   "vp02_warm_us",
   "vp08_ie_lilt",
-  "vp03_crisp_us",
-  "vp12_us_female_lead"
+  "vp03_crisp_us"
  ]
 }
