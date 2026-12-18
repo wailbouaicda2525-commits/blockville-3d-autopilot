@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 1,
+    "short_ep_index": 2,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -74,7 +74,8 @@
     "s2ep25_sgt_volt_awakens",
     "s2ep26_sky_tower_siege",
     "s2ep27_trial_of_2099",
-    "s2ep28_season2_finale"
+    "s2ep28_season2_finale",
+    "s3ep01_golden_ticket"
   ],
   "episodes": [
     {
@@ -5735,6 +5736,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7720629991473466657",
       "published_at_utc": "2026-12-18T13:09:10.626984+00:00",
       "planned_gap_hours": 12.875
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 1,
+      "episode_id": "s3ep01_golden_ticket",
+      "title": "S3 EP01: The $100M Island Trapdoor! 🏝️💸 #Shorts",
+      "season_episode_label": "S3 · EP 01",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:left:first:y73:h287:s60:z102:x33:y08:i74:t106:g47:n00",
+      "miniature_sha256": "9fb64014e94426ec58a3b3cd1b44a0f95e61683a10e4b47fca5a51fc74fad294",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000f00ff00ff00ffc1fffbff90ff80ffe1fff1fffffffff3ffc1ff8",
+        "luminance_hash": "000003800010f81ff00ff00ffc3fffffd99ff18ffc3fff3f7fbfffff7ffc1ff8",
+        "difference_hash": "06df00ff1ecd068d1e453aa136899ce1dcc57cc1f78336d916db042f01ff00ff",
+        "colour_grid": "3d2d4547395059424e6b42346b433356404a49395343314b6342446f4c4c7c51447d49337347346f51526f546268495b9a583da35d3b885034321b202a161e7d48349f5e429e5c4bab623da8613a794733482e334b31366f4335a3623dae6549b1663cae663a925a426746526747568c5848ae663db46948ac653cad663ba16249875c5f855c62976055af6845b56a488d6c4f856a517c6159855d4c825b4c7d5c4a92694f976e578c7b9a896e9b7c628f885461724b446f616f85758e8a79989276a1a97da7a477a48d678e5c41577f6584927895977ba67c678aa28ca1a48ea998839e8974909b849e9d859e92779f775e87876f96947ca39981a7987fa6937aa1876e967c608b6a4f7a795f89897099947ba3947ba3897099795f896b4f7a"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep01_golden_ticket",
+        "season_num": 3,
+        "ep_num": 1,
+        "label": "S3 · EP 01",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "left",
+        "accent_line": "first",
+        "anchor_y": 0.7331,
+        "hue": 287,
+        "accent_rgb": [
+          223,
+          103,
+          255
+        ],
+        "glow_rgb": [
+          213,
+          62,
+          220
+        ],
+        "tint_rgb": [
+          47,
+          19,
+          62
+        ],
+        "hero_zoom": 1.0183,
+        "hero_x_bias": 0.1338,
+        "hero_y_bias": -0.1175,
+        "frame_inset": 74,
+        "type_scale": 1.0592,
+        "grade_strength": 0.473,
+        "tilt": -4.43,
+        "decoration": [
+          "double_frame",
+          "brackets",
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:rail:left:first:y73:h287:s60:z102:x33:y08:i74:t106:g47:n00",
+        "id": "43c82dace2e44c00"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep09_hologram_food",
+          "score": 0.770382,
+          "layout_similarity": 0.769531,
+          "luminance_similarity": 0.742188,
+          "difference_similarity": 0.601562,
+          "colour_similarity": 0.88238,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.77,
+        "closest_prior_episode": "s2ep09_hologram_food",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S03E01_s3ep01_golden_ticket_20261218_173317/S03E01_s3ep01_golden_ticket_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E01_s3ep01_golden_ticket_20261218_173317/S03E01_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e01_s3ep01_golden_ticket.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b256f5d44cf8408dad5af5f",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7720699610276171047",
+      "published_at_utc": "2026-12-18T17:39:22.687328+00:00",
+      "planned_gap_hours": 4.39
     }
   ],
   "custom_seasons": {},
