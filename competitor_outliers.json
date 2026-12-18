@@ -1,26 +1,26 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-17T06:31:29Z",
+  "updated_utc": "2026-12-18T06:31:16Z",
   "outliers": [
     {
       "channel": "Nutshell Animations",
       "video_id": "7La9bRmhHKc",
       "title": "Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 5890626,
-      "median": 2245944,
-      "multiplier": 2.62
+      "views": 6173995,
+      "median": 2295053,
+      "multiplier": 2.69
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "R30eEFRoqMU",
       "title": "Too Old For The Kids Table",
-      "views": 2685194,
-      "median": 1102469,
-      "multiplier": 2.44
+      "views": 2997806,
+      "median": 1143213,
+      "multiplier": 2.62
     }
   ],
   "top_outlier_patterns": [
-    "(2.62x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
-    "(2.44x) Too Old For The Kids Table"
+    "(2.69x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
+    "(2.62x) Too Old For The Kids Table"
   ]
 }
