@@ -391,20 +391,25 @@
    "template_name": "Storm Cut",
    "voice": "vp03_crisp_us",
    "voice_name": "Crisp US"
+  },
+  "S3EP07": {
+   "episode_key": "S3EP07",
+   "template": "mt04_slow",
+   "template_name": "Slow Burn",
+   "voice": "vp08_ie_lilt",
+   "voice_name": "Irish Lilt"
   }
  },
- "last_template": "mt17_storm",
- "last_voice": "vp03_crisp_us",
+ "last_template": "mt04_slow",
+ "last_voice": "vp08_ie_lilt",
  "template_bag": [
   "mt07_pingpong",
   "mt08_wide",
-  "mt18_comedy",
-  "mt04_slow"
+  "mt18_comedy"
  ],
  "voice_bag": [
   "vp04_gb_news",
   "vp20_us_calm",
-  "vp02_warm_us",
-  "vp08_ie_lilt"
+  "vp02_warm_us"
  ]
 }

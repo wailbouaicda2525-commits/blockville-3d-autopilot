@@ -21808,5 +21808,402 @@
   ],
   "hook": "ANY NOISE = $5 MILLION LOST, WHOOPIE CUSHION CHAOS!",
   "title": "Silent Zone: $5M Penalty for ONE Sound!"
+ },
+ "S03EP07": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "EVICTED INSTANTLY!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "float_tag": "REF",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ],
+     [
+      "gavel",
+      1.2
+     ]
+    ],
+    "speaker": "karen",
+    "text": "One second outside the shrinking chalk circle, and you are immediately EVICTED from the island.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "cool_shades",
+      "float_tag": "BARON",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ],
+     [
+      "pop",
+      2.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "The circle shrinks every ten minutes. No exceptions, no refunds, and definitely no pity for the losers.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "sad_closed",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "milo",
+    "text": "My feet are literally touching the shrinking purple line. I am sweating through my humidity-proof survival gear.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "angry",
+      "float_tag": "MARA",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Your left toe is visually crossing the boundary. I am issuing a formal warning to your knees.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "smirk",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Move, Leo! The circle is shrinking faster than your pathetic island survival skills are deteriorating.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "stern",
+      "float_tag": "CRUZ",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Circle perimeter breach detected! Security drones are deploying to enforce the twenty-four-hour no-leave policy.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "LOOHOOLE FOUND!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "KAI",
+      "id": "gizmo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Wait, Leo! The rules say 'feet must remain inside the circle,' but they never mention legs!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "PEARL",
+      "id": "grandma",
+      "slot": "left"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "KAI",
+      "id": "gizmo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "In '74, I used a unicycle to beat the hazard. You need elevation, sweetie, not panic.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "happy",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Chief Kai! Deploy the emergency height-enhancing bamboo stilts immediately before I get evicted again!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "chad",
+    "text": "You can't stand on stilts! That's technically outside the vertical perimeter of the circle!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 3.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "LEGAL VICTORY!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "shocked",
+      "float_tag": "MARA",
+      "id": "karen",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Rule 14, section B: 'Vertical elevation is permitted if feet remain within horizontal bounds.' Leo wins.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "BARON",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Unbelievable! Leo uses the rules to stay inside while Rico trips over his own ego!",
+    "vfx": "cash_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Is standing on stilts cheating? Team Leo or Team Rico? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Stand outside the chalk circle and you’re EVICTED immediately!",
+  "title": "The $100M Chalk Circle Trap!"
  }
 }
