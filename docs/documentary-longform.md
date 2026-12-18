@@ -16,6 +16,15 @@ long-form).
 * Different risk: a wrong Short is a bad joke; a wrong history video is a
   defamation and a demonetisation problem. Hence the evidence gate below.
 
+## The house skill
+
+`skills/history-documentary/SKILL.md` is the working method: narration rules,
+montage rules, design tokens, QA gates and the six-day production rhythm. The code
+below is what enforces it.
+
+Design previews (1920×1080, downscaled for the repo): `docs/preview/01-title.jpg`,
+`02-lower-third.jpg`, `03-quote.jpg`, `04-stat.jpg`, `05-sources.jpg`.
+
 ## The five stages
 
 ```
@@ -100,6 +109,21 @@ Tier-1 domains (institutional archives / memorial museums): `ushmm.org`,
 `yadvashem.org`, `bundesarchiv.de`, `archives.gov`, `iwm.org.uk`, `loc.gov`,
 `nationalarchives.gov.uk`. Tier 2: academic (`.edu`, `.ac.uk`, JSTOR, CUP, OUP,
 Taylor & Francis). Anything else is tier 3 and cannot carry a claim alone.
+
+## Stage ③ — beat sheet and cut plan (`doc_script.py`)
+
+`python3 doc_script.py --build state/doc_topics/<slug>/dossier.json` turns the
+dossier into `timeline.json`: acts, beats, per-beat seconds at 150 wpm, and a shot
+plan (4.5 s target, 2 s floor, alternating Ken Burns push, a stamp accent on every
+document). It refuses a script that opens a loop it never closes, skips an act, or
+runs under half the target runtime.
+
+## Stage ④ — design system (`doc_visual_system.py`)
+
+Six colours, six type sizes, one 12-column grid, three easing curves, and the five
+frame components (title, archival lower-third, quotation, chart, sources). Grain is
+a deterministic multiply so paper stays warm; the letterpress stamp is rotated and
+never touches the frame edge. `--preview DIR` writes the five sample frames.
 
 ## Commands
 
