@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-17T13:08:48.899461+00:00",
-    "next_slot_utc": "2026-12-18T00:00:00+00:00",
-    "now_utc": "2026-12-17T17:32:33.836927+00:00",
-    "planned_gap_hours": 4.396,
-    "reason": "وقت 12:30 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-17T17:39:17.338208+00:00",
+    "next_slot_utc": null,
+    "now_utc": "2026-12-18T00:02:30.619588+00:00",
+    "planned_gap_hours": 6.387,
+    "reason": "وقت 19:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-17T17:30:00+00:00",
+    "slot_utc": "2026-12-18T00:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-17T17:32:33.836927+00:00",
+    "target_utc": "2026-12-18T00:02:30.619588+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 26,
-  "episode_id": "s2ep26_sky_tower_siege",
-  "title": "S2 EP26: AI Mayor Turns Billboards Into Laser Mazes! 💀",
-  "season_episode_label": "S2 · EP 26",
+  "ep_num": 27,
+  "episode_id": "s2ep27_trial_of_2099",
+  "title": "S2 EP27: AI Overlord Tries To Delete Me! 😱",
+  "season_episode_label": "S2 · EP 27",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:split:left:none:y38:h272:s85:z107:x23:y18:i53:t095:g42:n00",
-  "miniature_sha256": "1e6f953f98207f201f7ce99146323c3b4a92379d100cf6bdfb06f56038a2287f",
+  "cover_recipe": "clean-poster-v2:split:center:last:y36:h321:s72:z102:x13:y29:i48:t104:g54:n00",
+  "miniature_sha256": "7bd2d750ef3a32338e5856b8d61c3ec527473f6b681037bea722a60d6a557906",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,70 +40,71 @@
       1080,
       1920
     ],
-    "layout_hash": "00000000000000007fc07ff0fffffffffffcf800000000000000000000000000",
-    "luminance_hash": "3c18000c000000007fc07fe07fff7fffff80f000000000000000000000000000",
-    "difference_hash": "278f3dc3d36cf99c147c11f135a73cbffce6fed6c6dcfe9cdfdcc7fdc1fd61fd",
-    "colour_grid": "2d2443332b4730294620193d1a13382d2544382f4b3127462014431f13431d12431b11421910411f14462c1e4e27194920144821144921144a23154c20134a1a0f42190e3e1d10413a2e5d65568070608a736893575382221c451c11271e1331473b688271978b789c887da063608954486457414d49354949496c797593796d8788758e8e7a958d77908268836046665c688359637f484d6d413f663f376336234e3b214d371d4b442f633a265a321f5329194b28174929144528103e2d1646321e512e1b4d2e1a4d291447271245291547230f3e2b1747311d502f1b4e2f1c4e2f1b4d301a4d2e1a4d2b17492f1b4d2f1b4e2e1a4d301c4f311d50311d50301c4f2e1a4d2f1b4e2f1a4f2f1a4e311d50331f51331f51311d502f1a4e2f1a4f"
+    "layout_hash": "0000000000003ffcfffeffffffffffff7c003800000000000000000000000000",
+    "luminance_hash": "0000008000001bf8bffdfff1ffff7eff38003800000000000000000000000000",
+    "difference_hash": "40fdc4deef88c96c957e313436dd1e0f1f981e9cf3fc9eecdffceffcfbfc5dfd",
+    "colour_grid": "35172138181f411f2442242b41242a3f1e2338181f351721481c214b1c1f4d20213d23293a22284a1f214b1c1f481c215622235f2b2b6334376b454a6d484d6036385d292956222259313572606d957d8bad8794b38d999c767c7646475e2524764750825a7291657da57084b17b90935a6a6b2a3164272862334691517989447178294b8a305b8f355b842e4d712c363825315e5c6e4b455b3218253215233c17253c16243d1827371a2c442c463e243b3013262e11253011252f112530142734142934132934132834112536102535102535102536142737132736102536102537102537102536102536102537132735132734102436102536102536102535102534102435142738152a35132737122638132738132737132735132738162a"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep26_sky_tower_siege",
+    "episode_id": "s2ep27_trial_of_2099",
     "season_num": 2,
-    "ep_num": 26,
-    "label": "S2 · EP 26",
+    "ep_num": 27,
+    "label": "S2 · EP 27",
     "nonce": 0,
     "structure": "split",
-    "align": "left",
-    "accent_line": "none",
-    "anchor_y": 0.3756,
-    "hue": 272,
+    "align": "center",
+    "accent_line": "last",
+    "anchor_y": 0.3602,
+    "hue": 321,
     "accent_rgb": [
-      156,
-      38,
-      255
+      255,
+      72,
+      191
     ],
     "glow_rgb": [
-      172,
-      7,
-      240
+      236,
+      38,
+      134
     ],
     "tint_rgb": [
-      26,
-      3,
-      59
+      36,
+      7,
+      30
     ],
-    "hero_zoom": 1.0727,
-    "hero_x_bias": 0.03,
-    "hero_y_bias": -0.0237,
-    "frame_inset": 53,
-    "type_scale": 0.9455,
-    "grade_strength": 0.4159,
-    "tilt": 3.66,
+    "hero_zoom": 1.0192,
+    "hero_x_bias": -0.0737,
+    "hero_y_bias": 0.0913,
+    "frame_inset": 48,
+    "type_scale": 1.0416,
+    "grade_strength": 0.5434,
+    "tilt": -1.86,
     "decoration": [
-      "brackets",
-      "grain"
+      "streak",
+      "grain",
+      "corner_blocks"
     ],
-    "recipe": "clean-poster-v2:split:left:none:y38:h272:s85:z107:x23:y18:i53:t095:g42:n00",
-    "id": "128568af8409dc1a"
+    "recipe": "clean-poster-v2:split:center:last:y36:h321:s72:z102:x13:y29:i48:t104:g54:n00",
+    "id": "51a7ebcde16bbde7"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep01_ai_takeover",
-      "score": 0.849937,
-      "layout_similarity": 0.855469,
-      "luminance_similarity": 0.804688,
-      "difference_similarity": 0.738281,
-      "colour_similarity": 0.932108,
+      "episode_id": "s2ep15_ai_judge",
+      "score": 0.852006,
+      "layout_similarity": 0.882812,
+      "luminance_similarity": 0.832031,
+      "difference_similarity": 0.597656,
+      "colour_similarity": 0.917062,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.85,
-    "closest_prior_episode": "s2ep01_ai_takeover",
+    "closest_prior_score": 0.852,
+    "closest_prior_episode": "s2ep15_ai_judge",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -112,16 +113,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S02E26_s2ep26_sky_tower_siege_20261217_173337/S02E26_s2ep26_sky_tower_siege_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E26_s2ep26_sky_tower_siege_20261217_173337/S02E26_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e26_s2ep26_sky_tower_siege.jpg",
+  "duration_seconds": 81.967,
+  "video_path": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_s2ep27_trial_of_2099_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e27_s2ep27_trial_of_2099.jpg",
   "status": "sent",
-  "buffer_post_id": "6b241dd7f3cc4cb5c3aeaec1",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7720328537462328609",
-  "published_at_utc": "2026-12-17T17:39:17.338208+00:00",
-  "planned_gap_hours": 4.396,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7720328537462328609",
+  "buffer_post_id": "6b247979fe56bf747cd6dc31",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7720429244203027745",
+  "published_at_utc": "2026-12-18T00:10:12.920159+00:00",
+  "planned_gap_hours": 6.387,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7720429244203027745",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -129,30 +130,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 88.0,
-    "duration_after_seconds": 88.03
+    "duration_before_seconds": 81.93,
+    "duration_after_seconds": 81.97
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00505,
-    "live_frame_delta": 0.34271,
+    "first_frame_delta": 0.00446,
+    "live_frame_delta": 0.37706,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 88.03
+    "duration_seconds": 81.97
   },
   "cover_audit": {
-    "episodes": 53,
-    "unique_covers": 53,
-    "unique_recipes": 53,
+    "episodes": 54,
+    "unique_covers": 54,
+    "unique_recipes": 54,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2641,
+  "frames": 2459,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -161,12 +162,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E26_s2ep26_sky_tower_siege_20261217_173337/S02E26_s2ep26_sky_tower_siege_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_s2ep27_trial_of_2099_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 88.03,
-        "size_bytes": 41283022,
+        "duration_seconds": 81.97,
+        "size_bytes": 33926066,
         "checks": {
           "width": {
             "value": 1080,
@@ -185,7 +186,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 88.03,
+            "value": 81.97,
             "expected": 3.0
           }
         },
@@ -194,16 +195,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E26_s2ep26_sky_tower_siege_20261217_173337/S02E26_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 401887,
+        "cover_size_bytes": 410584,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 213,
+        "caption_chars": 202,
         "problems": [],
         "ok": true
       },
@@ -211,7 +212,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 88.0,
-  "next_episode": "S2 EP27",
-  "completed_at_utc": "2026-12-17T17:39:17.342819+00:00"
+  "renderer_duration_seconds": 81.933,
+  "next_episode": "S2 EP28",
+  "completed_at_utc": "2026-12-18T00:10:12.926507+00:00"
 }

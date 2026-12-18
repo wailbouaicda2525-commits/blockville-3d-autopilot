@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 2,
-    "short_ep_index": 27,
+    "short_ep_index": 28,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -72,7 +72,8 @@
     "s2ep23_hologram_mayor",
     "s2ep24_firewall_heist",
     "s2ep25_sgt_volt_awakens",
-    "s2ep26_sky_tower_siege"
+    "s2ep26_sky_tower_siege",
+    "s2ep27_trial_of_2099"
   ],
   "episodes": [
     {
@@ -5524,6 +5525,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7720328537462328609",
       "published_at_utc": "2026-12-17T17:39:17.338208+00:00",
       "planned_gap_hours": 4.396
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 2,
+      "ep_num": 27,
+      "episode_id": "s2ep27_trial_of_2099",
+      "title": "S2 EP27: AI Overlord Tries To Delete Me! 😱",
+      "season_episode_label": "S2 · EP 27",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:center:last:y36:h321:s72:z102:x13:y29:i48:t104:g54:n00",
+      "miniature_sha256": "7bd2d750ef3a32338e5856b8d61c3ec527473f6b681037bea722a60d6a557906",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000003ffcfffeffffffffffff7c003800000000000000000000000000",
+        "luminance_hash": "0000008000001bf8bffdfff1ffff7eff38003800000000000000000000000000",
+        "difference_hash": "40fdc4deef88c96c957e313436dd1e0f1f981e9cf3fc9eecdffceffcfbfc5dfd",
+        "colour_grid": "35172138181f411f2442242b41242a3f1e2338181f351721481c214b1c1f4d20213d23293a22284a1f214b1c1f481c215622235f2b2b6334376b454a6d484d6036385d292956222259313572606d957d8bad8794b38d999c767c7646475e2524764750825a7291657da57084b17b90935a6a6b2a3164272862334691517989447178294b8a305b8f355b842e4d712c363825315e5c6e4b455b3218253215233c17253c16243d1827371a2c442c463e243b3013262e11253011252f112530142734142934132934132834112536102535102535102536142737132736102536102537102537102536102536102537132735132734102436102536102536102535102534102435142738152a35132737122638132738132737132735132738162a"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s2ep27_trial_of_2099",
+        "season_num": 2,
+        "ep_num": 27,
+        "label": "S2 · EP 27",
+        "nonce": 0,
+        "structure": "split",
+        "align": "center",
+        "accent_line": "last",
+        "anchor_y": 0.3602,
+        "hue": 321,
+        "accent_rgb": [
+          255,
+          72,
+          191
+        ],
+        "glow_rgb": [
+          236,
+          38,
+          134
+        ],
+        "tint_rgb": [
+          36,
+          7,
+          30
+        ],
+        "hero_zoom": 1.0192,
+        "hero_x_bias": -0.0737,
+        "hero_y_bias": 0.0913,
+        "frame_inset": 48,
+        "type_scale": 1.0416,
+        "grade_strength": 0.5434,
+        "tilt": -1.86,
+        "decoration": [
+          "streak",
+          "grain",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:split:center:last:y36:h321:s72:z102:x13:y29:i48:t104:g54:n00",
+        "id": "51a7ebcde16bbde7"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s2ep15_ai_judge",
+          "score": 0.852006,
+          "layout_similarity": 0.882812,
+          "luminance_similarity": 0.832031,
+          "difference_similarity": 0.597656,
+          "colour_similarity": 0.917062,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.852,
+        "closest_prior_episode": "s2ep15_ai_judge",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 81.967,
+      "video_path": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_s2ep27_trial_of_2099_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s02e27_s2ep27_trial_of_2099.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b247979fe56bf747cd6dc31",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7720429244203027745",
+      "published_at_utc": "2026-12-18T00:10:12.920159+00:00",
+      "planned_gap_hours": 6.387
     }
   ],
   "custom_seasons": {},
