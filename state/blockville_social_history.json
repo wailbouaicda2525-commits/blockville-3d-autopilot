@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 9,
+    "short_ep_index": 10,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -89,7 +89,8 @@
     "s3ep05_fake_ally",
     "s3ep06_silent_zone",
     "s3ep07_shrinking_circle",
-    "s3ep08_pirate_bunker"
+    "s3ep08_pirate_bunker",
+    "s3ep09_million_button"
   ],
   "episodes": [
     {
@@ -4680,6 +4681,85 @@
       },
       "created_at_utc": "2026-12-18T13:09:54.675104+00:00",
       "completed_at_utc": "2026-12-18T13:10:42.495715+00:00"
+    },
+    {
+      "content_key": "2026-12-18:stream-20261218T1736:s3ep09_million_button",
+      "date": "2026-12-18",
+      "social_slot": "stream-20261218T1736",
+      "season_num": 3,
+      "ep_num": 9,
+      "episode_id": "s3ep09_million_button",
+      "title": "S3 EP09: Rico Tried To Steal My $1M Button 😱",
+      "miniature_sha256": "3490b68382d861340512787a596a81a6775191c92ab9196c2944d150bf926d94",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "ffff0fff0fff1fff07e7000707ff1fff7fff0fe70fe307c107c3038300000000",
+        "luminance_hash": "ffff0fff0fffbeff048300030fffefffef830fff0fc10fc10fc30dff00000000",
+        "difference_hash": "5befe77fe5fd966c96589084a27825fb74cce4ecc3748474c7ecc4cb7376ffff",
+        "colour_grid": "765b0a765b0a7c630b80640a80640a81620e8160138160133945113c3c13797912a97e0aa97d0ba6751e9c64499c5f5727431f54575084825a9778429c8154957c578f6a61b360701c3d242e4637465d3a545d324e5b3d495938565432a762521f461e1b3f1e406333656552646053535c3f585c2e9c7740386a3c36584045996662a49c74868698605b9b5e49a46d4e476b4e425a543e9c804da6b56d6a709e3b2ca33d2ca7544419391e1b2b265e906d8aa29f8d8b84883b2e7e2b1b8a595a1a321e21222f556f67777d8b7477863c303f2a1a2962566c183621192824396c434c7456476e523b604243534b5f5e6f26353126323133513c3a55433a54433b5544434f4e484b56252931252931252931252a32252a32252a32252a32252a32"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep09_million_button",
+        "layout": "headline_top",
+        "motif": "comic_arrows",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          49,
+          255,
+          46
+        ],
+        "secondary_rgb": [
+          162,
+          54,
+          245
+        ],
+        "tint_rgb": [
+          11,
+          41,
+          18
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.13,
+        "hero_y_shift": -0.1,
+        "recipe": "headline_top:comic_arrows:left_rail:h119:z120:x33:y10",
+        "id": "49b6d16a2cdd89cd"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep08_pirate_bunker",
+          "score": 0.772907,
+          "layout_similarity": 0.792969,
+          "luminance_similarity": 0.699219,
+          "difference_similarity": 0.574219,
+          "colour_similarity": 0.886411,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "jRaQrqwqHn8",
+          "url": "https://www.youtube.com/shorts/jRaQrqwqHn8",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-18T17:40:13.990766+00:00",
+      "completed_at_utc": "2026-12-18T17:41:21.177869+00:00"
     }
   ],
   "custom_seasons": {},

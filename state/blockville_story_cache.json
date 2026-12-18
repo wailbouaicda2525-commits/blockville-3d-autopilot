@@ -22518,5 +22518,366 @@
   ],
   "hook": "LIGHTNING‑STRIKE PENALTY: $10,000 FINE FOR EVERY SECOND YOU DROWN!",
   "title": "Storm‑Slammed Bunker! Leo Finds Nana’s Treasure Compass"
+ },
+ "S03EP09": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "$1M QUIT BUTTON"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "right"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "siren",
+      0.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Push that hand! One touch, you lose a million!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "BARON GOLD",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold here! This red button forces instant retirement for any contestant who touches it. Simple, right?",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "CAPTAIN MARA",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Captain Mara confirms: No refunds. If Leo presses it, his account is zero. Leo, hold still or I'll tase you.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "angry",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I just wanted to find the treasure! Why is everyone trying to bankrupt me? This is a survival game, not a bank robbery!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "sad_pop",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Come on, Leo. Just a little tap. Think of it as a donation to my charity. It's basically free money for me!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "WARDEN CRUZ",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ],
+     [
+      "comic_pow",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "WAIT! Warden Cruz detects unauthorized teleportation! Rico has activated the shock collar! Leo, your hand is already moving!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "float_tag": "CHIEF KAI",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "smirk",
+      "float_tag": "NANA PEARL",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Oh no! The button is magnetic! But wait... Nana Pearl says the 1970s rulebook has a loophole for 'involuntary reflexes'.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "float_tag": "NANA PEARL",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Back in '74, if you were forced, it was free! Just bite your own shoulder hard enough to trigger a flinch reflex!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ],
+     [
+      "cheer",
+      0.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Easy! Leo bites hard! Ouch! Flinch! The button detects 'voluntary action'! It's a glitch! I'm safe! Rico, you're disqualified!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "CAPTAIN MARA",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "sad_closed",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Rico manipulated a contestant. That's a ban! Throw him in the island jail until the heat death of the universe!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Nice save, Leo. Tessa here. That was close. Want to team up for the final $100M treasure hunt? I know where it is.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Deal! But if you try to quit on me, I'm telling Nana Pearl. Team Milo or Team Rico? Comment below!",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Rico? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Push that hand! One touch, you lose a million!",
+  "title": "Rico Tried To Steal My $1M Button 😱"
  }
 }

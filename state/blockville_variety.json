@@ -405,16 +405,21 @@
    "template_name": "Comedy Beat",
    "voice": "vp02_warm_us",
    "voice_name": "Warm US"
+  },
+  "S3EP09": {
+   "episode_key": "S3EP09",
+   "template": "mt08_wide",
+   "template_name": "Wide Epic",
+   "voice": "vp20_us_calm",
+   "voice_name": "Calm US"
   }
  },
- "last_template": "mt18_comedy",
- "last_voice": "vp02_warm_us",
+ "last_template": "mt08_wide",
+ "last_voice": "vp20_us_calm",
  "template_bag": [
-  "mt07_pingpong",
-  "mt08_wide"
+  "mt07_pingpong"
  ],
  "voice_bag": [
-  "vp04_gb_news",
-  "vp20_us_calm"
+  "vp04_gb_news"
  ]
 }
