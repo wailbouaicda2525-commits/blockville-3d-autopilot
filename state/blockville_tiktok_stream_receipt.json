@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-17T17:39:17.338208+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-18T00:02:30.619588+00:00",
-    "planned_gap_hours": 6.387,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-18T00:10:12.920159+00:00",
+    "next_slot_utc": "2026-12-18T17:30:00+00:00",
+    "now_utc": "2026-12-18T13:02:43.918571+00:00",
+    "planned_gap_hours": 12.875,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-18T00:00:00+00:00",
+    "slot_utc": "2026-12-18T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-18T00:02:30.619588+00:00",
+    "target_utc": "2026-12-18T13:02:43.918571+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 2,
-  "ep_num": 27,
-  "episode_id": "s2ep27_trial_of_2099",
-  "title": "S2 EP27: AI Overlord Tries To Delete Me! 😱",
-  "season_episode_label": "S2 · EP 27",
+  "ep_num": 28,
+  "episode_id": "s2ep28_season2_finale",
+  "title": "S2 EP28 FINALE: AI Overlord Glitches Out! Season 2 Finale",
+  "season_episode_label": "S2 · EP 28",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:split:center:last:y36:h321:s72:z102:x13:y29:i48:t104:g54:n00",
-  "miniature_sha256": "7bd2d750ef3a32338e5856b8d61c3ec527473f6b681037bea722a60d6a557906",
+  "cover_recipe": "clean-poster-v2:frame:center:first:y44:h202:s58:z109:x30:y06:i50:t107:g53:n01",
+  "miniature_sha256": "3b60c1aa2c958c9796733e21b9ac3595eb28b7e512949622e4ae80cc1ce54476",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,89 +40,94 @@
       1080,
       1920
     ],
-    "layout_hash": "0000000000003ffcfffeffffffffffff7c003800000000000000000000000000",
-    "luminance_hash": "0000008000001bf8bffdfff1ffff7eff38003800000000000000000000000000",
-    "difference_hash": "40fdc4deef88c96c957e313436dd1e0f1f981e9cf3fc9eecdffceffcfbfc5dfd",
-    "colour_grid": "35172138181f411f2442242b41242a3f1e2338181f351721481c214b1c1f4d20213d23293a22284a1f214b1c1f481c215622235f2b2b6334376b454a6d484d6036385d292956222259313572606d957d8bad8794b38d999c767c7646475e2524764750825a7291657da57084b17b90935a6a6b2a3164272862334691517989447178294b8a305b8f355b842e4d712c363825315e5c6e4b455b3218253215233c17253c16243d1827371a2c442c463e243b3013262e11253011252f112530142734142934132934132834112536102535102535102536142737132736102536102537102537102536102536102537132735132734102436102536102536102535102534102435142738152a35132737122638132738132737132735132738162a"
+    "layout_hash": "0000000000000000000003e007f0ffffffffffffff3fff3fffff1ffc00000000",
+    "luminance_hash": "000000800000000000001be813e87ffefffffffffe3ffe3fffff1ff800000000",
+    "difference_hash": "268fe07bd9ecdfb4e7e898b688f620fb3e43ff41fb4feb4cc6bcc1fec0fe41fd",
+    "colour_grid": "1e2934202b36222b3b21273d21263c242d3c243039212d37151f35141c35171e391f2744202744171e39151e36162036161f3b141c39151b3a151b3b151b3b151b3a141c39161f3b171e3c1721401923431a264719264618224217203f171e3c181f3d263e5f2d4a6c3f638246708d375a79263c5d181f3c2b444f354c593c525f6d7b8276838858656c3a4e5b2a434e637e84768b936a828c637c84677e8568808a7488905e787f5a6c7a566876526573415966324c58455c695568755668764c5c6a4655634453623b47562f374544515f4d5d6b4d5d6b3f4c593f4c59414e5c424e5c424e5b424f5c404d5a3f4c59303945323c4837414e39445139445137414e323c48303a46272f3b2a313d2e3643323a47323a472f36432a313d282f3b"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s2ep27_trial_of_2099",
+    "episode_id": "s2ep28_season2_finale",
     "season_num": 2,
-    "ep_num": 27,
-    "label": "S2 · EP 27",
-    "nonce": 0,
-    "structure": "split",
+    "ep_num": 28,
+    "label": "S2 · EP 28",
+    "nonce": 1,
+    "structure": "frame",
     "align": "center",
-    "accent_line": "last",
-    "anchor_y": 0.3602,
-    "hue": 321,
+    "accent_line": "first",
+    "anchor_y": 0.4444,
+    "hue": 202,
     "accent_rgb": [
-      255,
-      72,
-      191
+      107,
+      201,
+      255
     ],
     "glow_rgb": [
-      236,
-      38,
-      134
+      61,
+      129,
+      206
     ],
     "tint_rgb": [
-      36,
-      7,
-      30
+      12,
+      32,
+      38
     ],
-    "hero_zoom": 1.0192,
-    "hero_x_bias": -0.0737,
-    "hero_y_bias": 0.0913,
-    "frame_inset": 48,
-    "type_scale": 1.0416,
-    "grade_strength": 0.5434,
-    "tilt": -1.86,
+    "hero_zoom": 1.0872,
+    "hero_x_bias": 0.0975,
+    "hero_y_bias": -0.1363,
+    "frame_inset": 50,
+    "type_scale": 1.0686,
+    "grade_strength": 0.5262,
+    "tilt": -4.81,
     "decoration": [
-      "streak",
       "grain",
       "corner_blocks"
     ],
-    "recipe": "clean-poster-v2:split:center:last:y36:h321:s72:z102:x13:y29:i48:t104:g54:n00",
-    "id": "51a7ebcde16bbde7"
+    "recipe": "clean-poster-v2:frame:center:first:y44:h202:s58:z109:x30:y06:i50:t107:g53:n01",
+    "id": "8341714d5605489d"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep15_ai_judge",
-      "score": 0.852006,
-      "layout_similarity": 0.882812,
-      "luminance_similarity": 0.832031,
-      "difference_similarity": 0.597656,
-      "colour_similarity": 0.917062,
+      "episode_id": "s2ep20_glitch_market",
+      "score": 0.87774,
+      "layout_similarity": 0.941406,
+      "luminance_similarity": 0.863281,
+      "difference_similarity": 0.550781,
+      "colour_similarity": 0.888698,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
-    "nonce": 0,
-    "closest_prior_score": 0.852,
-    "closest_prior_episode": "s2ep15_ai_judge",
+    "nonce": 1,
+    "closest_prior_score": 0.878,
+    "closest_prior_episode": "s2ep20_glitch_market",
     "house_margin": 0.88,
-    "regenerated": []
+    "regenerated": [
+      {
+        "nonce": 0,
+        "score": 0.884,
+        "closest": "s2ep01_ai_takeover"
+      }
+    ]
   },
   "miniature_visual_unique": true,
   "single_frame_cover": true,
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 81.967,
-  "video_path": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_s2ep27_trial_of_2099_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s02e27_s2ep27_trial_of_2099.jpg",
+  "duration_seconds": 85.833,
+  "video_path": "build/tiktok_4h/S02E28_s2ep28_season2_finale_20261218_130354/S02E28_s2ep28_season2_finale_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S02E28_s2ep28_season2_finale_20261218_130354/S02E28_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s02e28_s2ep28_season2_finale.jpg",
   "status": "sent",
-  "buffer_post_id": "6b247979fe56bf747cd6dc31",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7720429244203027745",
-  "published_at_utc": "2026-12-18T00:10:12.920159+00:00",
-  "planned_gap_hours": 6.387,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7720429244203027745",
+  "buffer_post_id": "6b25300960466eaf3e73a95d",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7720629991473466657",
+  "published_at_utc": "2026-12-18T13:09:10.626984+00:00",
+  "planned_gap_hours": 12.875,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7720629991473466657",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +135,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 81.93,
-    "duration_after_seconds": 81.97
+    "duration_before_seconds": 85.8,
+    "duration_after_seconds": 85.83
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00446,
-    "live_frame_delta": 0.37706,
+    "first_frame_delta": 0.00416,
+    "live_frame_delta": 0.2659,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 81.97
+    "duration_seconds": 85.83
   },
   "cover_audit": {
-    "episodes": 54,
-    "unique_covers": 54,
-    "unique_recipes": 54,
+    "episodes": 55,
+    "unique_covers": 55,
+    "unique_recipes": 55,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2459,
+  "frames": 2575,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +167,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_s2ep27_trial_of_2099_tiktok.mp4",
+        "video": "build/tiktok_4h/S02E28_s2ep28_season2_finale_20261218_130354/S02E28_s2ep28_season2_finale_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 81.97,
-        "size_bytes": 33926066,
+        "duration_seconds": 85.83,
+        "size_bytes": 40319018,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +191,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 81.97,
+            "value": 85.83,
             "expected": 3.0
           }
         },
@@ -195,16 +200,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S02E27_s2ep27_trial_of_2099_20261218_000316/S02E27_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S02E28_s2ep28_season2_finale_20261218_130354/S02E28_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 410584,
+        "cover_size_bytes": 383776,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 202,
+        "caption_chars": 232,
         "problems": [],
         "ok": true
       },
@@ -212,7 +217,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 81.933,
-  "next_episode": "S2 EP28",
-  "completed_at_utc": "2026-12-18T00:10:12.926507+00:00"
+  "renderer_duration_seconds": 85.8,
+  "next_episode": "S3 EP01",
+  "completed_at_utc": "2026-12-18T13:09:10.631809+00:00"
 }
