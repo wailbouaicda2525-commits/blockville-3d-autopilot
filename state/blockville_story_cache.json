@@ -22205,5 +22205,318 @@
   ],
   "hook": "Stand outside the chalk circle and you’re EVICTED immediately!",
   "title": "The $100M Chalk Circle Trap!"
+ },
+ "S03EP08": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "LIGHTNING‑STRIKE PEN"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Lightning cracks, rain hammers, and the island law screams: drown a second, you owe ten grand!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "high_school",
+    "sfx": [
+     [
+      "chaching",
+      0.2
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold barks, \"Pay up or be tossed into the storm!\" He flings a golden ledger.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Leo scrambles, slipping on a banana peel, shouting, \"I can't pay, I'm just a kid!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Captain Mara snarls, \"No mercy! The law is law, and you’re about to drown in debt!\"",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Warden Cruz slams a gavel, \"Fine! You get a storm‑survival challenge or you’re bankrupt!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Suddenly a massive wave crashes, revealing a hidden hatch beneath the storm‑raged sand!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "gizmo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Chief Kai slides a map, whispering, \"That hatch leads to Nana Pearl’s 1970s bunker—treasure compass inside!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.1
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Nana Pearl chuckles, \"Only the clever can dodge the trap—use the compass to find the safe route!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "cool_shades",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Rico bursts in, boasting, \"I’ll claim the treasure and the $100M prize before you!\"",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "happy",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      0.2
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Tessa flips a switch, trapping Rico in a vortex of paperwork—instant karma, jail time!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Leo grabs the compass, spins it, and the bunker door bursts open, gold spilling everywhere!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold laughs, \"Congrats, Leo! You survived the storm, the law, and the greed—legend!\"",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "LIGHTNING‑STRIKE PENALTY: $10,000 FINE FOR EVERY SECOND YOU DROWN!",
+  "title": "Storm‑Slammed Bunker! Leo Finds Nana’s Treasure Compass"
  }
 }

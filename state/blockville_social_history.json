@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 8,
+    "short_ep_index": 9,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -88,7 +88,8 @@
     "s3ep04_food_auction",
     "s3ep05_fake_ally",
     "s3ep06_silent_zone",
-    "s3ep07_shrinking_circle"
+    "s3ep07_shrinking_circle",
+    "s3ep08_pirate_bunker"
   ],
   "episodes": [
     {
@@ -4600,6 +4601,85 @@
       },
       "created_at_utc": "2026-12-18T00:11:50.714319+00:00",
       "completed_at_utc": "2026-12-18T00:13:38.202076+00:00"
+    },
+    {
+      "content_key": "2026-12-18:stream-20261218T1305:s3ep08_pirate_bunker",
+      "date": "2026-12-18",
+      "social_slot": "stream-20261218T1305",
+      "season_num": 3,
+      "ep_num": 8,
+      "episode_id": "s3ep08_pirate_bunker",
+      "title": "S3 EP08: Storm‑Slammed Bunker! Leo Finds Nana’s Treasure Compass",
+      "miniature_sha256": "fce9b0bb02d82bc6bdfde56f3c0263aa44f346f9e6d961003a66d6e8e6f795df",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0fff0fff07ff003f00ff0fff0fff0fff07ff0fff071f000303c103e000000000",
+        "luminance_hash": "f0005fff07ff081f089f0fff0fff07ff639f0f9f3f3f0003038107e000000000",
+        "difference_hash": "fffe66c362c305272664e6d8232720e030c980c699d490c490b442b76dcff33f",
+        "colour_grid": "87520b88530c8e550d8f560d8f560d8e580e8c5b0e8d5c0d4d3c1d573f22874d358c56358b57338b5d358c8531879a2c23211946211f6e434d495957535a5866654fb7952aa8ad332c20194622208d4445785142845e4aa06e3eec9015d6a51e3c1f1f462127ab5d55b3805fae7f5ecc8e52f29323f39815432f465b34478f594d9a89569a855997844eb6915db19e704e41575b4a5d65514675854154814b496c4482807e849493252430514a556962606d7761556155606b667c7a848e84932e1c2a5f273f672d4572334b6930456d31496b374f7069771f142244172d5b38426a63586b645962464e5a34495e505f3c283945293b573e4961584f62584f5b4951563e504e384a2326302326302326302625262625262426302326301e222c"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep08_pirate_bunker",
+        "layout": "impact_bottom",
+        "motif": "checker_blocks",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          255,
+          46,
+          110
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          106
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          13
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": -0.03,
+        "recipe": "impact_bottom:checker_blocks:left_rail:h341:z110:x20:y17",
+        "id": "00539cd4d0784d84"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep08_time_bank",
+          "score": 0.82092,
+          "layout_similarity": 0.839844,
+          "luminance_similarity": 0.800781,
+          "difference_similarity": 0.609375,
+          "colour_similarity": 0.895615,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "sSCI08XEftE",
+          "url": "https://www.youtube.com/shorts/sSCI08XEftE",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-18T13:09:54.675104+00:00",
+      "completed_at_utc": "2026-12-18T13:10:42.495715+00:00"
     }
   ],
   "custom_seasons": {},

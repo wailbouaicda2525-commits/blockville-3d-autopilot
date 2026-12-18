@@ -398,18 +398,23 @@
    "template_name": "Slow Burn",
    "voice": "vp08_ie_lilt",
    "voice_name": "Irish Lilt"
+  },
+  "S3EP08": {
+   "episode_key": "S3EP08",
+   "template": "mt18_comedy",
+   "template_name": "Comedy Beat",
+   "voice": "vp02_warm_us",
+   "voice_name": "Warm US"
   }
  },
- "last_template": "mt04_slow",
- "last_voice": "vp08_ie_lilt",
+ "last_template": "mt18_comedy",
+ "last_voice": "vp02_warm_us",
  "template_bag": [
   "mt07_pingpong",
-  "mt08_wide",
-  "mt18_comedy"
+  "mt08_wide"
  ],
  "voice_bag": [
   "vp04_gb_news",
-  "vp20_us_calm",
-  "vp02_warm_us"
+  "vp20_us_calm"
  ]
 }

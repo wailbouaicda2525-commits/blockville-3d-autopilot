@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-18:stream-20261218T0005:s3ep07_shrinking_circle",
-  "episode_id": "s3ep07_shrinking_circle",
+  "content_key": "2026-12-18:stream-20261218T1305:s3ep08_pirate_bunker",
+  "episode_id": "s3ep08_pirate_bunker",
   "season": 3,
-  "episode": 7,
+  "episode": 8,
   "date": "2026-12-18",
-  "slot": "stream-20261218T0005",
+  "slot": "stream-20261218T1305",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "4VdWfrDftbM",
-      "url": "https://www.youtube.com/shorts/4VdWfrDftbM",
+      "video_id": "sSCI08XEftE",
+      "url": "https://www.youtube.com/shorts/sSCI08XEftE",
       "playlist_id": "PLPlW5hXbG_IQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "e273554d13a6a1feac286fe4f1990d4cc644078187a7beb8aedfd27e7f0b7537",
+  "miniature_sha256": "fce9b0bb02d82bc6bdfde56f3c0263aa44f346f9e6d961003a66d6e8e6f795df",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "0000800703ff1fffffffffffffffcfffc71fc001800ffc1f0fff000000000000",
-    "luminance_hash": "0000e002019f1fffffffff7fb67fcf7fe10795b1800fff5fcffb03e000000000",
-    "difference_hash": "b8def8e1e0c0c85c58b99bb39327e30ff590d4dcdec6c546c33cf27930f8fe5d",
-    "colour_grid": "796238715c2f5f57307358267b59227d571d7f581d81591c467e8d3a636f356270506a6d5c6d685f6e6780816c9c8d714a69786e60518b8164a19d81afb087aaaa74aea35eadafa382938aa79069a1875eaf9e66b5b141cbb11ab2a759aab2b074958c95935c8f9a6157934a769f1ed1c022bcbf8da0aba9669685467a285e9a3b52a15b489922beb918bbb44090987b798f6d6b712f477e3a5a8b643e7a486b7836716e287f77435779886060606363616055545950525d606165665f836a45797282af595aa16260934c4b874747866161a07e79a37d78666d7c7e585e8c6567a56463ad6564a16567965f648f66683b494e3741434d4346774f4f7b5152594a4c3f464849494a1d21221c22241b21241e23261f24281f24271d22261e2427"
+    "layout_hash": "0fff0fff07ff003f00ff0fff0fff0fff07ff0fff071f000303c103e000000000",
+    "luminance_hash": "f0005fff07ff081f089f0fff0fff07ff639f0f9f3f3f0003038107e000000000",
+    "difference_hash": "fffe66c362c305272664e6d8232720e030c980c699d490c490b442b76dcff33f",
+    "colour_grid": "87520b88530c8e550d8f560d8f560d8e580e8c5b0e8d5c0d4d3c1d573f22874d358c56358b57338b5d358c8531879a2c23211946211f6e434d495957535a5866654fb7952aa8ad332c20194622208d4445785142845e4aa06e3eec9015d6a51e3c1f1f462127ab5d55b3805fae7f5ecc8e52f29323f39815432f465b34478f594d9a89569a855997844eb6915db19e704e41575b4a5d65514675854154814b496c4482807e849493252430514a556962606d7761556155606b667c7a848e84932e1c2a5f273f672d4572334b6930456d31496b374f7069771f142244172d5b38426a63586b645962464e5a34495e505f3c283945293b573e4961584f62584f5b4951563e504e384a2326302326302326302625262625262426302326301e222c"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s3ep07_shrinking_circle",
-    "layout": "asymmetric_stack",
-    "motif": "portal_frame",
-    "composition_phase": 0,
-    "phase_treatment": "open_cinema",
+    "episode_id": "s3ep08_pirate_bunker",
+    "layout": "impact_bottom",
+    "motif": "checker_blocks",
+    "composition_phase": 1,
+    "phase_treatment": "left_rail",
     "primary_rgb": [
+      255,
       46,
-      171,
-      255
+      110
     ],
     "secondary_rgb": [
-      245,
       54,
-      57
+      245,
+      106
     ],
     "tint_rgb": [
+      41,
       11,
-      22,
-      41
+      13
     ],
-    "hero_zoom": 1.0,
-    "hero_x_shift": -0.06,
-    "hero_y_shift": 0.12,
-    "recipe": "asymmetric_stack:portal_frame:open_cinema:h204:z100:x14:y32",
-    "id": "6f9a73952fde3be7"
+    "hero_zoom": 1.1,
+    "hero_x_shift": 0.0,
+    "hero_y_shift": -0.03,
+    "recipe": "impact_bottom:checker_blocks:left_rail:h341:z110:x20:y17",
+    "id": "00539cd4d0784d84"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s3ep05_fake_ally",
-      "score": 0.786951,
-      "layout_similarity": 0.808594,
-      "luminance_similarity": 0.785156,
-      "difference_similarity": 0.53125,
-      "colour_similarity": 0.860144,
+      "episode_id": "ep08_time_bank",
+      "score": 0.82092,
+      "layout_similarity": 0.839844,
+      "luminance_similarity": 0.800781,
+      "difference_similarity": 0.609375,
+      "colour_similarity": 0.895615,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S03E07_s3ep07_shrinking_circle_20261218_000646/S03E07_s3ep07_shrinking_circle_social.mp4",
+        "video": "build/youtube_4h/S03E08_s3ep08_pirate_bunker_20261218_130632/S03E08_s3ep08_pirate_bunker_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 85.42,
-        "size_bytes": 66510741,
+        "duration_seconds": 72.22,
+        "size_bytes": 27568858,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 85.42,
+            "value": 72.22,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S03E07_s3ep07_shrinking_circle_20261218_000646/S03E07_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S03E08_s3ep08_pirate_bunker_20261218_130632/S03E08_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 145958,
+        "thumbnail_size_bytes": 159919,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 2050,
-  "duration_seconds": 85.421,
+  "frames": 1733,
+  "duration_seconds": 72.215,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 84.625,
-  "completed_at_utc": "2026-12-18T00:13:38.202076+00:00"
+  "renderer_duration_seconds": 71.417,
+  "completed_at_utc": "2026-12-18T13:10:42.495715+00:00"
 }
