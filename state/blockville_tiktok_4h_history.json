@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 3,
+    "short_ep_index": 4,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -76,7 +76,8 @@
     "s2ep27_trial_of_2099",
     "s2ep28_season2_finale",
     "s3ep01_golden_ticket",
-    "s3ep02_glass_bridge"
+    "s3ep02_glass_bridge",
+    "s3ep03_invisible_maze"
   ],
   "episodes": [
     {
@@ -5937,6 +5938,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7720799865252351265",
       "published_at_utc": "2026-12-19T00:08:27.619939+00:00",
       "planned_gap_hours": 6.386
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 3,
+      "episode_id": "s3ep03_invisible_maze",
+      "title": "S3 EP03: In Blockville, You Only Get 50 Words a Day...",
+      "season_episode_label": "S3 · EP 03",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:center:none:y51:h206:s61:z105:x36:y31:i37:t111:g43:n00",
+      "miniature_sha256": "471d1b70754d515a5b4a5023543aae145b5c0520faa59a8ef3a146b4ce78ce1b",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000003c01ff81ffc000000003ffe3ffe07f00ff01e18e80efc38fff87ffc3ffc",
+        "luminance_hash": "008003c03ffc3ffc0c0c00001f7e7ffe07e007e0fe12841ffc18fff83ffc7ffe",
+        "difference_hash": "007d007f07af01ff07a3c647470365bbe4f8e47b4349d34fdf4f01bf01bf00ff",
+        "colour_grid": "2e38353a3d324e4a3a505a5a4e5e653d4c4e323d392e38375650336455306a5e396066555d67595f5e466155335650333f5e3a685e3277612f796331796332776130705d305055321b5f423f5e3968582f5151374b4f385753356a572d3a4d2e1f503c405a4265604b464c4d39444a4e514a6c60475655384354515a687076808e818790777c837a81837178765c625534485222375654647b7b888f7d8a905a6c7035485233494f42586641546858687a5b6f755c717352676f465769435666496279445e75465f763e4c5c3b434e4758694e62754b5e714c64784d657a4d657a505c6a53585f536476495f723c52654861734f697b58728561767f6575715972844b64773b5466425f704d687b5a7688647e8e657e8a5b76884d697b415d6f"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep03_invisible_maze",
+        "season_num": 3,
+        "ep_num": 3,
+        "label": "S3 · EP 03",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "center",
+        "accent_line": "none",
+        "anchor_y": 0.5131,
+        "hue": 206,
+        "accent_rgb": [
+          99,
+          189,
+          255
+        ],
+        "glow_rgb": [
+          55,
+          116,
+          204
+        ],
+        "tint_rgb": [
+          19,
+          52,
+          66
+        ],
+        "hero_zoom": 1.052,
+        "hero_x_bias": 0.1588,
+        "hero_y_bias": 0.105,
+        "frame_inset": 37,
+        "type_scale": 1.112,
+        "grade_strength": 0.4305,
+        "tilt": 6.56,
+        "decoration": [
+          "double_frame",
+          "brackets"
+        ],
+        "recipe": "clean-poster-v2:ghost:center:none:y51:h206:s61:z105:x36:y31:i37:t111:g43:n00",
+        "id": "25462a0ef36f36dc"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep11_grocery_surge",
+          "score": 0.766179,
+          "layout_similarity": 0.746094,
+          "luminance_similarity": 0.71875,
+          "difference_similarity": 0.699219,
+          "colour_similarity": 0.894567,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.766,
+        "closest_prior_episode": "ep11_grocery_surge",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 81.433,
+      "video_path": "build/tiktok_4h/S03E03_s3ep03_invisible_maze_20261219_130318/S03E03_s3ep03_invisible_maze_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E03_s3ep03_invisible_maze_20261219_130318/S03E03_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e03_s3ep03_invisible_maze.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2681e4bd21f8f7dd1c1dd4",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7721001462620294433",
+      "published_at_utc": "2026-12-19T13:10:40.929608+00:00",
+      "planned_gap_hours": 12.902
     }
   ],
   "custom_seasons": {},
