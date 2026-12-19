@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 2,
+    "short_ep_index": 3,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -75,7 +75,8 @@
     "s2ep26_sky_tower_siege",
     "s2ep27_trial_of_2099",
     "s2ep28_season2_finale",
-    "s3ep01_golden_ticket"
+    "s3ep01_golden_ticket",
+    "s3ep02_glass_bridge"
   ],
   "episodes": [
     {
@@ -5838,6 +5839,104 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7720699610276171047",
       "published_at_utc": "2026-12-18T17:39:22.687328+00:00",
       "planned_gap_hours": 4.39
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 2,
+      "episode_id": "s3ep02_glass_bridge",
+      "title": "S3 EP02: Rico Broke The Bridge! $100M Loser",
+      "season_episode_label": "S3 · EP 02",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:right:none:y41:h296:s84:z102:x20:y08:i70:t115:g51:n00",
+      "miniature_sha256": "0fb81f62aa243f3f23c63f14538d7dc9c536437fda5b83b590ed93266d56fc94",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000000ff80fffffffffffffffffe1ef00f0c0f3fff03ff000000000000",
+        "luminance_hash": "000000000000ff03ffff5fffeffffffefffee0094e1f7ddf13ff000000000000",
+        "difference_hash": "00ff08ff4d7f5fd165cb45aa65a25f1759577bc447cf1ee15835487d07bd00ff",
+        "colour_grid": "4e222b5c2a2f68302e71362e7239326a34315c2c2f4e232b843c4691474b9949409f4a38a04c39974739893f377d38369c5c81a3658aab657cb25b58a854429752429751469b52539664929e6c96b88bb0c18dafb17d8daa7f90ab7f8a9c697095638b9c6474b88b97c495a9b889a0b487a3b188a39e708cae76b0ae7da7b38b9dac8390a5728aaa738ea97a92906677a36fa4a27596977072865d6687455e96506b9d708d895f6f8f618c895a6b8257667247635b2642713852a06683a85f6383567b8d618b8d639088608881577b8e5e7baa74a6ac6f948d4d647f567f7b577f875f899166918c618a8b5f8c8d5e89843c427c424e7e4a587c50667f536b7e4d6173445b773f50733036863b389b483ca24f41a24f4299483d843b3a733037"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep02_glass_bridge",
+        "season_num": 3,
+        "ep_num": 2,
+        "label": "S3 · EP 02",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.4083,
+        "hue": 296,
+        "accent_rgb": [
+          242,
+          41,
+          255
+        ],
+        "glow_rgb": [
+          253,
+          10,
+          227
+        ],
+        "tint_rgb": [
+          39,
+          3,
+          48
+        ],
+        "hero_zoom": 1.0211,
+        "hero_x_bias": -0.005,
+        "hero_y_bias": -0.1237,
+        "frame_inset": 70,
+        "type_scale": 1.1541,
+        "grade_strength": 0.5142,
+        "tilt": 1.86,
+        "decoration": [],
+        "recipe": "clean-poster-v2:rail:right:none:y41:h296:s84:z102:x20:y08:i70:t115:g51:n00",
+        "id": "51b0fe5cfb149b20"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep05_fake_ally",
+          "score": 0.810863,
+          "layout_similarity": 0.855469,
+          "luminance_similarity": 0.820312,
+          "difference_similarity": 0.453125,
+          "colour_similarity": 0.865251,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.811,
+        "closest_prior_episode": "s3ep05_fake_ally",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 68.967,
+      "video_path": "build/tiktok_4h/S03E02_s3ep02_glass_bridge_20261219_000312/S03E02_s3ep02_glass_bridge_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E02_s3ep02_glass_bridge_20261219_000312/S03E02_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e02_s3ep02_glass_bridge.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b25ca8f47b676a5063abf82",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7720799865252351265",
+      "published_at_utc": "2026-12-19T00:08:27.619939+00:00",
+      "planned_gap_hours": 6.386
     }
   ],
   "custom_seasons": {},

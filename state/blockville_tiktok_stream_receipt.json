@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-18T13:09:10.626984+00:00",
-    "next_slot_utc": "2026-12-19T00:00:00+00:00",
-    "now_utc": "2026-12-18T17:32:33.855325+00:00",
-    "planned_gap_hours": 4.39,
-    "reason": "وقت 12:30 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-18T17:39:22.687328+00:00",
+    "next_slot_utc": null,
+    "now_utc": "2026-12-19T00:02:32.019832+00:00",
+    "planned_gap_hours": 6.386,
+    "reason": "وقت 19:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-18T17:30:00+00:00",
+    "slot_utc": "2026-12-19T00:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-18T17:32:33.855325+00:00",
+    "target_utc": "2026-12-19T00:02:32.019832+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 3,
-  "ep_num": 1,
-  "episode_id": "s3ep01_golden_ticket",
-  "title": "S3 EP01: The $100M Island Trapdoor! 🏝️💸 #Shorts",
-  "season_episode_label": "S3 · EP 01",
+  "ep_num": 2,
+  "episode_id": "s3ep02_glass_bridge",
+  "title": "S3 EP02: Rico Broke The Bridge! $100M Loser",
+  "season_episode_label": "S3 · EP 02",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:rail:left:first:y73:h287:s60:z102:x33:y08:i74:t106:g47:n00",
-  "miniature_sha256": "9fb64014e94426ec58a3b3cd1b44a0f95e61683a10e4b47fca5a51fc74fad294",
+  "cover_recipe": "clean-poster-v2:rail:right:none:y41:h296:s84:z102:x20:y08:i70:t115:g51:n00",
+  "miniature_sha256": "0fb81f62aa243f3f23c63f14538d7dc9c536437fda5b83b590ed93266d56fc94",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,71 +40,67 @@
       1080,
       1920
     ],
-    "layout_hash": "000000000000f00ff00ff00ffc1fffbff90ff80ffe1fff1fffffffff3ffc1ff8",
-    "luminance_hash": "000003800010f81ff00ff00ffc3fffffd99ff18ffc3fff3f7fbfffff7ffc1ff8",
-    "difference_hash": "06df00ff1ecd068d1e453aa136899ce1dcc57cc1f78336d916db042f01ff00ff",
-    "colour_grid": "3d2d4547395059424e6b42346b433356404a49395343314b6342446f4c4c7c51447d49337347346f51526f546268495b9a583da35d3b885034321b202a161e7d48349f5e429e5c4bab623da8613a794733482e334b31366f4335a3623dae6549b1663cae663a925a426746526747568c5848ae663db46948ac653cad663ba16249875c5f855c62976055af6845b56a488d6c4f856a517c6159855d4c825b4c7d5c4a92694f976e578c7b9a896e9b7c628f885461724b446f616f85758e8a79989276a1a97da7a477a48d678e5c41577f6584927895977ba67c678aa28ca1a48ea998839e8974909b849e9d859e92779f775e87876f96947ca39981a7987fa6937aa1876e967c608b6a4f7a795f89897099947ba3947ba3897099795f896b4f7a"
+    "layout_hash": "000000000000ff80fffffffffffffffffe1ef00f0c0f3fff03ff000000000000",
+    "luminance_hash": "000000000000ff03ffff5fffeffffffefffee0094e1f7ddf13ff000000000000",
+    "difference_hash": "00ff08ff4d7f5fd165cb45aa65a25f1759577bc447cf1ee15835487d07bd00ff",
+    "colour_grid": "4e222b5c2a2f68302e71362e7239326a34315c2c2f4e232b843c4691474b9949409f4a38a04c39974739893f377d38369c5c81a3658aab657cb25b58a854429752429751469b52539664929e6c96b88bb0c18dafb17d8daa7f90ab7f8a9c697095638b9c6474b88b97c495a9b889a0b487a3b188a39e708cae76b0ae7da7b38b9dac8390a5728aaa738ea97a92906677a36fa4a27596977072865d6687455e96506b9d708d895f6f8f618c895a6b8257667247635b2642713852a06683a85f6383567b8d618b8d639088608881577b8e5e7baa74a6ac6f948d4d647f567f7b577f875f899166918c618a8b5f8c8d5e89843c427c424e7e4a587c50667f536b7e4d6173445b773f50733036863b389b483ca24f41a24f4299483d843b3a733037"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s3ep01_golden_ticket",
+    "episode_id": "s3ep02_glass_bridge",
     "season_num": 3,
-    "ep_num": 1,
-    "label": "S3 · EP 01",
+    "ep_num": 2,
+    "label": "S3 · EP 02",
     "nonce": 0,
     "structure": "rail",
-    "align": "left",
-    "accent_line": "first",
-    "anchor_y": 0.7331,
-    "hue": 287,
+    "align": "right",
+    "accent_line": "none",
+    "anchor_y": 0.4083,
+    "hue": 296,
     "accent_rgb": [
-      223,
-      103,
+      242,
+      41,
       255
     ],
     "glow_rgb": [
-      213,
-      62,
-      220
+      253,
+      10,
+      227
     ],
     "tint_rgb": [
-      47,
-      19,
-      62
+      39,
+      3,
+      48
     ],
-    "hero_zoom": 1.0183,
-    "hero_x_bias": 0.1338,
-    "hero_y_bias": -0.1175,
-    "frame_inset": 74,
-    "type_scale": 1.0592,
-    "grade_strength": 0.473,
-    "tilt": -4.43,
-    "decoration": [
-      "double_frame",
-      "brackets",
-      "streak"
-    ],
-    "recipe": "clean-poster-v2:rail:left:first:y73:h287:s60:z102:x33:y08:i74:t106:g47:n00",
-    "id": "43c82dace2e44c00"
+    "hero_zoom": 1.0211,
+    "hero_x_bias": -0.005,
+    "hero_y_bias": -0.1237,
+    "frame_inset": 70,
+    "type_scale": 1.1541,
+    "grade_strength": 0.5142,
+    "tilt": 1.86,
+    "decoration": [],
+    "recipe": "clean-poster-v2:rail:right:none:y41:h296:s84:z102:x20:y08:i70:t115:g51:n00",
+    "id": "51b0fe5cfb149b20"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s2ep09_hologram_food",
-      "score": 0.770382,
-      "layout_similarity": 0.769531,
-      "luminance_similarity": 0.742188,
-      "difference_similarity": 0.601562,
-      "colour_similarity": 0.88238,
+      "episode_id": "s3ep05_fake_ally",
+      "score": 0.810863,
+      "layout_similarity": 0.855469,
+      "luminance_similarity": 0.820312,
+      "difference_similarity": 0.453125,
+      "colour_similarity": 0.865251,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.77,
-    "closest_prior_episode": "s2ep09_hologram_food",
+    "closest_prior_score": 0.811,
+    "closest_prior_episode": "s3ep05_fake_ally",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,16 +109,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S03E01_s3ep01_golden_ticket_20261218_173317/S03E01_s3ep01_golden_ticket_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S03E01_s3ep01_golden_ticket_20261218_173317/S03E01_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s03e01_s3ep01_golden_ticket.jpg",
+  "duration_seconds": 68.967,
+  "video_path": "build/tiktok_4h/S03E02_s3ep02_glass_bridge_20261219_000312/S03E02_s3ep02_glass_bridge_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S03E02_s3ep02_glass_bridge_20261219_000312/S03E02_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s03e02_s3ep02_glass_bridge.jpg",
   "status": "sent",
-  "buffer_post_id": "6b256f5d44cf8408dad5af5f",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7720699610276171047",
-  "published_at_utc": "2026-12-18T17:39:22.687328+00:00",
-  "planned_gap_hours": 4.39,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7720699610276171047",
+  "buffer_post_id": "6b25ca8f47b676a5063abf82",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7720799865252351265",
+  "published_at_utc": "2026-12-19T00:08:27.619939+00:00",
+  "planned_gap_hours": 6.386,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7720799865252351265",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +126,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 88.0,
-    "duration_after_seconds": 88.03
+    "duration_before_seconds": 68.93,
+    "duration_after_seconds": 68.97
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00456,
-    "live_frame_delta": 0.25103,
+    "first_frame_delta": 0.00474,
+    "live_frame_delta": 0.28572,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 88.03
+    "duration_seconds": 68.97
   },
   "cover_audit": {
-    "episodes": 56,
-    "unique_covers": 56,
-    "unique_recipes": 56,
+    "episodes": 57,
+    "unique_covers": 57,
+    "unique_recipes": 57,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2641,
+  "frames": 2069,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +158,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S03E01_s3ep01_golden_ticket_20261218_173317/S03E01_s3ep01_golden_ticket_tiktok.mp4",
+        "video": "build/tiktok_4h/S03E02_s3ep02_glass_bridge_20261219_000312/S03E02_s3ep02_glass_bridge_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 88.03,
-        "size_bytes": 47112799,
+        "duration_seconds": 68.97,
+        "size_bytes": 62640557,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +182,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 88.03,
+            "value": 68.97,
             "expected": 3.0
           }
         },
@@ -195,16 +191,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S03E01_s3ep01_golden_ticket_20261218_173317/S03E01_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S03E02_s3ep02_glass_bridge_20261219_000312/S03E02_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 230923,
+        "cover_size_bytes": 265786,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 221,
+        "caption_chars": 232,
         "problems": [],
         "ok": true
       },
@@ -212,7 +208,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 88.0,
-  "next_episode": "S3 EP02",
-  "completed_at_utc": "2026-12-18T17:39:22.692620+00:00"
+  "renderer_duration_seconds": 68.933,
+  "next_episode": "S3 EP03",
+  "completed_at_utc": "2026-12-19T00:08:27.625494+00:00"
 }
