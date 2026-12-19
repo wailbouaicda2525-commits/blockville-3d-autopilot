@@ -22879,5 +22879,324 @@
   ],
   "hook": "Push that hand! One touch, you lose a million!",
   "title": "Rico Tried To Steal My $1M Button 😱"
+ },
+ "S03EP10": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "GOLD PLATE!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Touch sand, turn to gold—you're out now ever! The boardwalk just became a lethal gold runway.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "chaching",
+      0.2
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold laughs, announcing the rule: any foot on sand triggers instant elimination—no refunds, just glitter.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "high_school",
+    "sfx": [
+     [
+      "fail",
+      0.1
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo dashes, slips on a stray grain, flails wildly, and—whoosh!—his shoes melt into molten gold.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "high_school",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Captain Mara shouts, \"Stop! No sand, no mercy!\" She points a laser at Milo's trembling feet.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "officer",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "high_school",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Warden Cruz steps in, slaps a glowing badge on Milo: \"You’re now a walking gold statue!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Suddenly, a massive sky_pow erupts, cracking the gold tiles and revealing hidden sand beneath!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "whoosh",
+      0.2
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Chief Kai smirks, \"My anti‑gold coating works!\" He sprays Milo, turning his shoes into sand‑proof soles.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "grandma",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.1
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Nana Pearl adds, \"Back in the ’70s I hid a secret lever under the gold—now’s our chance!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo bursts into the vault, pulls the lever, and the gold floor collapses, trapping Mayor Gold inside.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "angry",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.2
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold lands in town_jail, shackled by his own glitter—justice served with a sparkle.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo does a victory_dance, cash_rain showers the crowd, and Tessa cheers, \"Team Milo all the way!\"",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      0.1
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Comment below: Team Milo or Team Mayor? Who deserves the treasure?",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Touch SAND, TURN TO GOLD—YOU'RE OUT NOW EVER!",
+  "title": "Gold Tiles Kill: Milo's Crazy Escape!"
  }
 }

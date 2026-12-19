@@ -412,14 +412,17 @@
    "template_name": "Wide Epic",
    "voice": "vp20_us_calm",
    "voice_name": "Calm US"
+  },
+  "S3EP10": {
+   "episode_key": "S3EP10",
+   "template": "mt07_pingpong",
+   "template_name": "Ping Pong",
+   "voice": "vp04_gb_news",
+   "voice_name": "British News"
   }
  },
- "last_template": "mt08_wide",
- "last_voice": "vp20_us_calm",
- "template_bag": [
-  "mt07_pingpong"
- ],
- "voice_bag": [
-  "vp04_gb_news"
- ]
+ "last_template": "mt07_pingpong",
+ "last_voice": "vp04_gb_news",
+ "template_bag": [],
+ "voice_bag": []
 }

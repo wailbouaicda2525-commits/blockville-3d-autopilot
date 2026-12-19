@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 10,
+    "short_ep_index": 11,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -90,7 +90,8 @@
     "s3ep06_silent_zone",
     "s3ep07_shrinking_circle",
     "s3ep08_pirate_bunker",
-    "s3ep09_million_button"
+    "s3ep09_million_button",
+    "s3ep10_floor_is_gold"
   ],
   "episodes": [
     {
@@ -4760,6 +4761,85 @@
       },
       "created_at_utc": "2026-12-18T17:40:13.990766+00:00",
       "completed_at_utc": "2026-12-18T17:41:21.177869+00:00"
+    },
+    {
+      "content_key": "2026-12-19:stream-20261219T0005:s3ep10_floor_is_gold",
+      "date": "2026-12-19",
+      "social_slot": "stream-20261219T0005",
+      "season_num": 3,
+      "ep_num": 10,
+      "episode_id": "s3ep10_floor_is_gold",
+      "title": "S3 EP10: Gold Tiles Kill: Milo's Crazy Escape!",
+      "miniature_sha256": "1dde96e44382b7c69ca4ae32ede83f8f57e6fea43981d092cb5eb7654adba46b",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000003f003f01ff0fff7fff7fff3fff0007007f07ff07ff007f000000000000",
+        "luminance_hash": "00003fff000f057f07ff7fff7fff041f4003047f06ff07ff007f000000000000",
+        "difference_hash": "ffbd03c36713c6112258603b33b346e47a480626e63d2237e62d663f993fff3d",
+        "colour_grid": "84511786531989551d8a571e8a571e8e581c905a197a581b483a1e4d3e2d5e44505e464f664b50845b44b2822bb28f2329241828212a5d405c6c4c438c6239d1871fe89f18e9b01d383421463f358e7470ae9869cfa04df3a61ff8a717f8af19837a36b7a857beaf77c5b97accbb77d3bc66e1c34dd7b43457505676667581758c6f78786b6f7371717492888b8e998240317e47308f4d3992423b824e3f93544298624bad7376a524282d252a365e63763c72436785729093a08e92a18e979f1a1e221e1f266a5e588c8d45a1a2699395857f868c7e868e131523151123402b3b4428215c565a6368746166766067762522422e2346392a503a2745423a5c4542664240643d3c5d1f222d23212a25212424212823252f2326311e222d1a1e2a"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep10_floor_is_gold",
+        "layout": "mid_billboards",
+        "motif": "target_rings",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          104,
+          46,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          218,
+          54
+        ],
+        "tint_rgb": [
+          27,
+          11,
+          41
+        ],
+        "hero_zoom": 1.29,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.04,
+        "recipe": "mid_billboards:target_rings:left_rail:h256:z129:x38:y24",
+        "id": "1cf4d148dfe2d8ea"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep10_parking_walk",
+          "score": 0.85661,
+          "layout_similarity": 0.898438,
+          "luminance_similarity": 0.859375,
+          "difference_similarity": 0.585938,
+          "colour_similarity": 0.880705,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "8V3dqI_FGPw",
+          "url": "https://www.youtube.com/shorts/8V3dqI_FGPw",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-19T00:09:05.530358+00:00",
+      "completed_at_utc": "2026-12-19T00:10:08.990800+00:00"
     }
   ],
   "custom_seasons": {},
