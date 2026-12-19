@@ -23198,5 +23198,375 @@
   ],
   "hook": "Touch SAND, TURN TO GOLD—YOU'RE OUT NOW EVER!",
   "title": "Gold Tiles Kill: Milo's Crazy Escape!"
+ },
+ "S03EP11": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "STARVE FOREVER!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "REFEREE",
+      "id": "karen",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "One wrong key choice means you starve in the dark forever. That is the island law, repeat it.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FFD700",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "1 IN 100"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "float_tag": "BARON GOLD",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Welcome, contestants! Only one of a hundred golden keys opens the Food Vault. Guess right or eat dirt. Simple.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "sad_pop",
+      1.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "One in a hundred? That is a terrible statistical guarantee for my very hungry stomach, you know what I mean?",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "I am the champion! I pick a key, I win money, I look cool. You are just here to be the underdog, Leo.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "WARDEN CRUZ",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "siren",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Stop wasting game time! Pick a key now or security will remove you from the island. Immediately.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FF00FF",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "GAME ON!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "MAR",
+      "id": "karen",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Game starts in ten seconds! No more talking, no more planning, just pure unfiltered survival instinct and luck.",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": {
+     "color": "#00FF00",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "THE GADGET"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "CHIEF KAI",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      1.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Wait! Gold is magnetic, so I built a detector from a broken radio. It will only beep for the real key.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "NANA",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ring",
+      0.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Or just check the scratches on the case. I have been finding these treasure keys since one nine seven zero.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "They are trying to steal your win! Rico picked a fake key. The detector only works if you are holding it.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "fail",
+      0.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "What? My key is gold and shiny! It must be the winner. Where is my food? Where is my glory?",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "WARDEN CRUZ",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      1.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Rico tampered with the locking mechanism. That is a one-way trip to the town jail until the next eclipse.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "WINNER!"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.5
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "The right key was in my pocket the whole time! Team Milo takes the food vault and the bragging rights.",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Would you survive in Blockville? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "One key. One vault. Zero food.",
+  "title": "1 Gold Key Makes You Starve! 😱 #Shorts"
  }
 }

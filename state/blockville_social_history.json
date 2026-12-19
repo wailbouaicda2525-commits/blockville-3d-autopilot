@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 11,
+    "short_ep_index": 12,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -91,7 +91,8 @@
     "s3ep07_shrinking_circle",
     "s3ep08_pirate_bunker",
     "s3ep09_million_button",
-    "s3ep10_floor_is_gold"
+    "s3ep10_floor_is_gold",
+    "s3ep11_cloned_keys"
   ],
   "episodes": [
     {
@@ -4840,6 +4841,85 @@
       },
       "created_at_utc": "2026-12-19T00:09:05.530358+00:00",
       "completed_at_utc": "2026-12-19T00:10:08.990800+00:00"
+    },
+    {
+      "content_key": "2026-12-19:stream-20261219T1306:s3ep11_cloned_keys",
+      "date": "2026-12-19",
+      "social_slot": "stream-20261219T1306",
+      "season_num": 3,
+      "ep_num": 11,
+      "episode_id": "s3ep11_cloned_keys",
+      "title": "S3 EP11: 1 Gold Key Makes You Starve! 😱 #Shorts",
+      "miniature_sha256": "994dfbbe90a465c3a78eb561e9d775c9d347ae7da75bf376b0feb7a0c4ac7187",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000001f07ff0fff3fff7fff0fff07ff001f043f0f3f23df07ff03c000000000",
+        "luminance_hash": "0000001f0fff0fff7fff7fff0fff0fff680f0c3f0fb7e19707ff07e000000000",
+        "difference_hash": "7fffc6c2c4c2e57827ff031ba73aa5a62da1e789a6d97ccaa374e1722f8bfbff",
+        "colour_grid": "875707875707905c08925e07925e08905f0b8e620f8e6210553a10503710946017a16815a067159b6e218f85438691564b391c41351fbc7c1be58f0de68f0ae6900acb9f329bb16f5c7f714aa1aa8eb497aeb782b5b475c0b368b8b465aab56d56604843736f769e8085a7977eaaa573b6aa51c1b57bb1796154304c503a7c7f46b37846aa7656778c626aab715fb27d6b593f4f534e7d604bae2d17a9241c8e5f59acaa99acbfbc5947304e473a968264af5434a74329a07e64b59c74adae9c9a70398c65328262388e683b89663c806642917249928e794f3f2a3f352a6565587292917193946b7a7c6a6d6d65757b313132282c32434a4d4b656f4b656f47555d464c53454f57242931242931252932252932252932252932252932252932"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep11_cloned_keys",
+        "layout": "diagonal_cards",
+        "motif": "signal_bars",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          255,
+          165,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          216,
+          245
+        ],
+        "tint_rgb": [
+          41,
+          35,
+          11
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": 0.12,
+        "recipe": "diagonal_cards:signal_bars:left_rail:h034:z100:x04:y32",
+        "id": "e30569db0283faf5"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep11_grocery_surge",
+          "score": 0.867734,
+          "layout_similarity": 0.898438,
+          "luminance_similarity": 0.882812,
+          "difference_similarity": 0.644531,
+          "colour_similarity": 0.885934,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "kaketG_KWhE",
+          "url": "https://www.youtube.com/shorts/kaketG_KWhE",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-19T13:10:14.238608+00:00",
+      "completed_at_utc": "2026-12-19T13:11:12.208059+00:00"
     }
   ],
   "custom_seasons": {},
