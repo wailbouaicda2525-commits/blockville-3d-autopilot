@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 12,
+    "short_ep_index": 13,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -92,7 +92,8 @@
     "s3ep08_pirate_bunker",
     "s3ep09_million_button",
     "s3ep10_floor_is_gold",
-    "s3ep11_cloned_keys"
+    "s3ep11_cloned_keys",
+    "s3ep12_night_hunter"
   ],
   "episodes": [
     {
@@ -4920,6 +4921,85 @@
       },
       "created_at_utc": "2026-12-19T13:10:14.238608+00:00",
       "completed_at_utc": "2026-12-19T13:11:12.208059+00:00"
+    },
+    {
+      "content_key": "2026-12-19:stream-20261219T1735:s3ep12_night_hunter",
+      "date": "2026-12-19",
+      "social_slot": "stream-20261219T1735",
+      "season_num": 3,
+      "ep_num": 12,
+      "episode_id": "s3ep12_night_hunter",
+      "title": "S3 EP12: Hiding In The Host's Statue 😱",
+      "miniature_sha256": "2f78b8720fb9dd88ebc3dfb21067f28913b335d4233b571a7f1d60699a90f9dc",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007ff07ff0fff0fff0fff0fff0fff1fff1fff3fff0fff07ff018000000000",
+        "luminance_hash": "00000fff0fff0fff3ffb0fff0fff2fe76f9f2fff3fff0ebf07ff07fe00000000",
+        "difference_hash": "bf7d67c704c304f416ec060925b3247326c02649299926cb827c65bd7bdffefb",
+        "colour_grid": "795b1f72612a73672f7b652876672d78652c7f62287a642e4b40304e52445f7c63717d59717b58757c5d9f7059b26853322c2347514f7683679b824e928556958252aa7255c5725d38342d5c5d5f858475897a70837e778e7e6d9a7552c77b472435262a4d3d7aa269989d6b8f956d919e67a3a33eafaf342a58512f73694fa07b6aa16170a46b48905b47a77656c1853d56594572723ca69848a86546a76436a48175b8b69fc5c32c51533b918a46a89d40b49b40b19646aa975cb1a888bdb9203e422d6c6a4c8d8d63898c637d7f658e8d67a29e7a9d9e14242b1835394c6871896d878b6c866f737f61797c5f797c27474b264f513360613d65673e65673e65673d65663e6264242a32222b32212c33232b33222b33222c33232b33222b33"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep12_night_hunter",
+        "layout": "split_reveal",
+        "motif": "diagonal_speed",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          46,
+          255,
+          226
+        ],
+        "secondary_rgb": [
+          245,
+          54,
+          161
+        ],
+        "tint_rgb": [
+          11,
+          38,
+          41
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": -0.06,
+        "hero_y_shift": -0.03,
+        "recipe": "split_reveal:diagonal_speed:left_rail:h171:z110:x14:y17",
+        "id": "56fea278b00ebd44"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep12_speed_walk",
+          "score": 0.857089,
+          "layout_similarity": 0.917969,
+          "luminance_similarity": 0.800781,
+          "difference_similarity": 0.617188,
+          "colour_similarity": 0.869431,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "HTfzfOA5vWo",
+          "url": "https://www.youtube.com/shorts/HTfzfOA5vWo",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-19T17:39:24.167690+00:00",
+      "completed_at_utc": "2026-12-19T17:40:44.378211+00:00"
     }
   ],
   "custom_seasons": {},

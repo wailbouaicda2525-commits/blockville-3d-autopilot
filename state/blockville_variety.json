@@ -426,10 +426,17 @@
    "template_name": "Slow Burn",
    "voice": "vp17_us_theatrical",
    "voice_name": "Theatrical US"
+  },
+  "S3EP12": {
+   "episode_key": "S3EP12",
+   "template": "mt02_steady",
+   "template_name": "Steady Doc",
+   "voice": "vp03_crisp_us",
+   "voice_name": "Crisp US"
   }
  },
- "last_template": "mt04_slow",
- "last_voice": "vp17_us_theatrical",
+ "last_template": "mt02_steady",
+ "last_voice": "vp03_crisp_us",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -448,8 +455,7 @@
   "mt13_giant",
   "mt20_minimal",
   "mt18_comedy",
-  "mt01_snap",
-  "mt02_steady"
+  "mt01_snap"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -469,7 +475,6 @@
   "vp18_us_anchor",
   "vp13_us_male_lead",
   "vp04_gb_news",
-  "vp14_us_mixed_a",
-  "vp03_crisp_us"
+  "vp14_us_mixed_a"
  ]
 }
