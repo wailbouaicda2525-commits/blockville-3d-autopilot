@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 4,
+    "short_ep_index": 5,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -77,7 +77,8 @@
     "s2ep28_season2_finale",
     "s3ep01_golden_ticket",
     "s3ep02_glass_bridge",
-    "s3ep03_invisible_maze"
+    "s3ep03_invisible_maze",
+    "s3ep04_food_auction"
   ],
   "episodes": [
     {
@@ -6039,6 +6040,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7721001462620294433",
       "published_at_utc": "2026-12-19T13:10:40.929608+00:00",
       "planned_gap_hours": 12.902
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 4,
+      "episode_id": "s3ep04_food_auction",
+      "title": "S3 EP04: Water Costs $10K! I Bankrupted The Billionaire!",
+      "season_episode_label": "S3 · EP 04",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:right:last:y44:h207:s64:z102:x23:y31:i53:t092:g45:n00",
+      "miniature_sha256": "2bc3d5f3d8202633f77cd9f248d0f899ac1e5dfc9051a7719b7978ba9e276a08",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000000000380dfe0f81ffc7ffffff3ffe01ff00ff81ff81ff83f7fff1ff80ff0",
+        "luminance_hash": "000000000780dffec81bfcbffffff1fff09fe01ffc3ffc3f003fffff1ff80ff0",
+        "difference_hash": "0cbf08ff41fe40bfcd4c2e8324d3d8e7dcc2fcc7fe83c69f469f493f00ff00ff",
+        "colour_grid": "2f3c433a474d4e4d41604d2e5952414650533d4950364045525b4f60614c75653d8368337268445661534c594e4b5347816e42876c358b6f368a7138897239856f39816b377f6837907a49927844736c4a45574f475a51716c4993784291743c9b8960a19478918d7e777e8182898e8c8e87a49b889c865a977e478d76436c705a71817c7c8f9777888b91958d95835c7e8354727947496841426b4f4175744b787360827a6e7e5e6e93965c85854377723d68523d69554b777364868966878a728c9d6d8595677a864844444944456c7f8a768e9d738b9a5e76875d73846172805e5d656160687184927087966b82905a707e6278866c8291738998748a996f86946379875a6f7c4b5f6a596e7b6a808e748c9b748c9b6a808f596e7b4c5f6b"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep04_food_auction",
+        "season_num": 3,
+        "ep_num": 4,
+        "label": "S3 · EP 04",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "right",
+        "accent_line": "last",
+        "anchor_y": 0.4409,
+        "hue": 207,
+        "accent_rgb": [
+          91,
+          182,
+          255
+        ],
+        "glow_rgb": [
+          52,
+          117,
+          219
+        ],
+        "tint_rgb": [
+          8,
+          24,
+          31
+        ],
+        "hero_zoom": 1.023,
+        "hero_x_bias": 0.0325,
+        "hero_y_bias": 0.105,
+        "frame_inset": 53,
+        "type_scale": 0.9198,
+        "grade_strength": 0.4478,
+        "tilt": 3.17,
+        "decoration": [
+          "streak",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:rail:right:last:y44:h207:s64:z102:x23:y31:i53:t092:g45:n00",
+        "id": "e7954f83c03b9cbb"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep01_golden_ticket",
+          "score": 0.814027,
+          "layout_similarity": 0.804688,
+          "luminance_similarity": 0.785156,
+          "difference_similarity": 0.738281,
+          "colour_similarity": 0.902165,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.814,
+        "closest_prior_episode": "s3ep01_golden_ticket",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 81.667,
+      "video_path": "build/tiktok_4h/S03E04_s3ep04_food_auction_20261219_173308/S03E04_s3ep04_food_auction_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E04_s3ep04_food_auction_20261219_173308/S03E04_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e04_s3ep04_food_auction.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b26c0bbba690c34a1eabfb8",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7721070560582585633",
+      "published_at_utc": "2026-12-19T17:38:47.898787+00:00",
+      "planned_gap_hours": 4.364
     }
   ],
   "custom_seasons": {},
