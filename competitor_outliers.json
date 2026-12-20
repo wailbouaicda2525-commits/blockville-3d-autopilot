@@ -1,35 +1,51 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-19T06:31:15Z",
+  "updated_utc": "2026-12-20T06:31:31Z",
   "outliers": [
-    {
-      "channel": "The Land Of Boggs",
-      "video_id": "R30eEFRoqMU",
-      "title": "Too Old For The Kids Table",
-      "views": 3164573,
-      "median": 1013717,
-      "multiplier": 3.12
-    },
     {
       "channel": "Nutshell Animations",
       "video_id": "7La9bRmhHKc",
       "title": "Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 6589629,
-      "median": 2357749,
-      "multiplier": 2.79
+      "views": 6903566,
+      "median": 1072468,
+      "multiplier": 6.44
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "Ath6iEFt9EI",
+      "title": "I Love You Dad ❤️ (Animation Meme) Anim: Mansurella #shorts",
+      "views": 4302688,
+      "median": 1072468,
+      "multiplier": 4.01
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "Cqbn3iwI1Jw",
+      "title": "For Best Friend 😂 (Animation Meme) Anim: @LazieLamb  #shorts",
+      "views": 3971831,
+      "median": 1072468,
+      "multiplier": 3.7
+    },
+    {
+      "channel": "The Land Of Boggs",
+      "video_id": "R30eEFRoqMU",
+      "title": "Too Old For The Kids Table",
+      "views": 3336956,
+      "median": 947543,
+      "multiplier": 3.52
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "Krwe97CO5ww",
       "title": "Sick boyfriend REDEEMED",
-      "views": 2339256,
-      "median": 1013717,
-      "multiplier": 2.31
+      "views": 2366058,
+      "median": 947543,
+      "multiplier": 2.5
     }
   ],
   "top_outlier_patterns": [
-    "(3.12x) Too Old For The Kids Table",
-    "(2.79x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
-    "(2.31x) Sick boyfriend REDEEMED"
+    "(6.44x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
+    "(4.01x) I Love You Dad ❤️ (Animation Meme) Anim: Mansurella #shorts",
+    "(3.7x) For Best Friend 😂 (Animation Meme) Anim: @LazieLamb  #shorts"
   ]
 }
