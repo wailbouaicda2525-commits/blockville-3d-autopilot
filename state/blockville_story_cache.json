@@ -24764,5 +24764,431 @@
   ],
   "hook": "LAW: Whoever opens a sky crate must survive the island’s deadliest surprise!",
   "title": "Gold Crate Drop Turns Rico Into Crabby Prisoner!"
+ },
+ "S03EP15": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "HANDCUFFED TO RICO?!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "float_tag": "MILLION DOLLAR",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "chaching",
+      1.2
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "If you breathe, you pay a million! Get handcuffed to your rival or be eliminated!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "gavel",
+      0.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Challenge fifteen! Leo and Rico are now physically linked. Any step out of sync loses you both.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "chad",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.2
+     ]
+    ],
+    "speaker": "chad",
+    "text": "You move like a rusty robot, Leo. Get some respect, or I trip you myself.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I can’t control your ego, Rico! We need to synchronize our breathing to stay alive here.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "fail",
+      1.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Desync detected! Penalty: One million dollars deducted from your collective account. Immediate deduction processed.",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ring",
+      1.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Wait! Rico’s ego is a trap! Listen to the wind, Leo. The handcuffs are actually a sonic receiver!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "grandma",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Back in seventy-two, we used wind chimes to find treasure. Rico is the chime, Leo is the wind.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "ceo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Rico’s arrogance creates a sonic boom when he sneezes. Time the sneeze, and you unlock the vault code.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Rico, inhale deeply! You need to sneeze now or we lose the final prize for good!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "chad",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "gavel",
+      0.5
+     ],
+     [
+      "siren",
+      1.5
+     ]
+    ],
+    "speaker": "chad",
+    "text": "ACHOO! My sneeze unlocked the door! I am the genius! The money is all mine, obviously!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "sad_pop",
+      0.5
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Rico, you broke the sync rule by sneezing too hard. Enjoy your twenty-four hours in the cell.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "ceo",
+      "slot": "left"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ],
+     [
+      "chaching",
+      1.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Team Leo wins the treasure! Who is your favorite island star? Comment below before the next challenge begins!",
+    "vfx": "gold_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Leo or Team Rico? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "If you breathe, you pay a million! Get handcuffed to your rival or be eliminated!",
+  "title": "STUCK TO RICO FOR 24 HOURS?! 😱"
  }
 }

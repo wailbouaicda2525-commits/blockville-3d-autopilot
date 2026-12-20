@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 15,
+    "short_ep_index": 16,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -95,7 +95,8 @@
     "s3ep11_cloned_keys",
     "s3ep12_night_hunter",
     "s3ep13_lie_detector",
-    "s3ep14_supply_drop"
+    "s3ep14_supply_drop",
+    "s3ep15_body_swap_game"
   ],
   "episodes": [
     {
@@ -5160,6 +5161,85 @@
       },
       "created_at_utc": "2026-12-20T13:09:26.084125+00:00",
       "completed_at_utc": "2026-12-20T13:10:22.717951+00:00"
+    },
+    {
+      "content_key": "2026-12-20:stream-20261220T1735:s3ep15_body_swap_game",
+      "date": "2026-12-20",
+      "social_slot": "stream-20261220T1735",
+      "season_num": 3,
+      "ep_num": 15,
+      "episode_id": "s3ep15_body_swap_game",
+      "title": "S3 EP15: STUCK TO RICO FOR 24 HOURS?! 😱",
+      "miniature_sha256": "eeb9b00d679b3fa55aec97089ea0dd490dcd42bdebe0f1d26dc1de8507f05047",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "ffff3ffc000000000000fffffffffffffffffffffff18001818107f000000000",
+        "luminance_hash": "ffffffff000000000000ffffffffffffefcaffffbf7d8001c2c177ec00000000",
+        "difference_hash": "bffb4bed4e8d9e18960c52b0fb9830dea4e5b7bc8736df1cf37c32f7efcdf3fe",
+        "colour_grid": "7e4f187f50187e501a7e501a7e501a7e501a7f50197e4f17593f305a3f3251414c4b3e4f4a3d4b50414d5941385b3c24392f2137312b2f2d3212172b121a33322c2e3e31253f32273835373934363c3230382d2d3b2e2d4a3529503727563a26a1836391755c8570559478679a786298704e7b5c459168416a914f67875d707548a28c619f89669e7659945c4b995e4c458d59568a5e7d7e529885458e76358847329a4035a63a3060645a6069676b706f716b566863546f5c5a735159674e6f494b6a303a5d2c3a6223325b23325d273763212f593244753f4f7a2c3c673d41636252616353654043642b3c663a4c7939476937466c434c6b5b576b5c576c454d6b37476b37466a252a33252a33252a33252a33252a33252a33252a33252a33"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep15_body_swap_game",
+        "layout": "impact_bottom",
+        "motif": "checker_blocks",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          46,
+          101,
+          255
+        ],
+        "secondary_rgb": [
+          245,
+          114,
+          54
+        ],
+        "tint_rgb": [
+          11,
+          12,
+          41
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_shift": 0.18,
+        "hero_y_shift": 0.12,
+        "recipe": "impact_bottom:checker_blocks:top_window:h224:z100:x38:y32",
+        "id": "c25c80b03d6663be"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep15_noise_fine",
+          "score": 0.835095,
+          "layout_similarity": 0.882812,
+          "luminance_similarity": 0.792969,
+          "difference_similarity": 0.597656,
+          "colour_similarity": 0.867661,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "9w7klHtSR4Y",
+          "url": "https://www.youtube.com/shorts/9w7klHtSR4Y",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-20T17:41:10.348263+00:00",
+      "completed_at_utc": "2026-12-20T17:42:06.385215+00:00"
     }
   ],
   "custom_seasons": {},

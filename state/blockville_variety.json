@@ -447,10 +447,17 @@
    "template_name": "Comedy Beat",
    "voice": "vp04_gb_news",
    "voice_name": "British News"
+  },
+  "S3EP15": {
+   "episode_key": "S3EP15",
+   "template": "mt20_minimal",
+   "template_name": "Minimal",
+   "voice": "vp13_us_male_lead",
+   "voice_name": "US Male Lead"
   }
  },
- "last_template": "mt18_comedy",
- "last_voice": "vp04_gb_news",
+ "last_template": "mt20_minimal",
+ "last_voice": "vp13_us_male_lead",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -466,8 +473,7 @@
   "mt08_wide",
   "mt16_street",
   "mt17_storm",
-  "mt13_giant",
-  "mt20_minimal"
+  "mt13_giant"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -484,7 +490,6 @@
   "vp20_us_calm",
   "vp08_ie_lilt",
   "vp10_us_rapid",
-  "vp18_us_anchor",
-  "vp13_us_male_lead"
+  "vp18_us_anchor"
  ]
 }

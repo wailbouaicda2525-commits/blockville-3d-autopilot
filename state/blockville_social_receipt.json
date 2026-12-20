@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-20:stream-20261220T1305:s3ep14_supply_drop",
-  "episode_id": "s3ep14_supply_drop",
+  "content_key": "2026-12-20:stream-20261220T1735:s3ep15_body_swap_game",
+  "episode_id": "s3ep15_body_swap_game",
   "season": 3,
-  "episode": 14,
+  "episode": 15,
   "date": "2026-12-20",
-  "slot": "stream-20261220T1305",
+  "slot": "stream-20261220T1735",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "cdkf_yOQdRU",
-      "url": "https://www.youtube.com/shorts/cdkf_yOQdRU",
+      "video_id": "9w7klHtSR4Y",
+      "url": "https://www.youtube.com/shorts/9w7klHtSR4Y",
       "playlist_id": "PLPlW5hXbG_IQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "fcb6e4716c120ede3ab23d28e112d6082ff3e40014f6ea2fac1e63e2010661e0",
+  "miniature_sha256": "eeb9b00d679b3fa55aec97089ea0dd490dcd42bdebe0f1d26dc1de8507f05047",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "0000003f07ff0fff0fff0fff0fff0fff0f3f000303ff0fff07ff00fc00000000",
-    "luminance_hash": "c000001f09ff0fff0fff0def4fc74e3f6e3f0001027f1fff023903ff00000000",
-    "difference_hash": "fd4e46c16cc9650d643364b163726311631c5b2c63044536291c6231c03fdc7e",
-    "colour_grid": "785c11645c1e62612362622462622473611b8261158360154a47333c54404b71434e72484f7248697740817452876e623d431f333d25717f388f844c97884db9963fba8d469f84633c4420323824838c439f8956b09a5e9b8d49c39226c2973f3a4a28323f25829341a0975794984e4b7228968c25c7af2c3c583738533063993b66a35a2b882f578d607ca37b8cb8773d52464a594c60823e538353286b355b716b5469656591682b3b2e353c414c5751535d5a4d5b555d6468515a5e708673313c5846489a666a9d6c6da46a6c9f797dac787daa7382932933403e466456596f5e588f5a569b6166a05b639c5e6787303e3037452c49503b555859585c5e4f5f554b5e4946574820252e20232c22232723242723262e23273020252e1b202a"
+    "layout_hash": "ffff3ffc000000000000fffffffffffffffffffffff18001818107f000000000",
+    "luminance_hash": "ffffffff000000000000ffffffffffffefcaffffbf7d8001c2c177ec00000000",
+    "difference_hash": "bffb4bed4e8d9e18960c52b0fb9830dea4e5b7bc8736df1cf37c32f7efcdf3fe",
+    "colour_grid": "7e4f187f50187e501a7e501a7e501a7e501a7f50197e4f17593f305a3f3251414c4b3e4f4a3d4b50414d5941385b3c24392f2137312b2f2d3212172b121a33322c2e3e31253f32273835373934363c3230382d2d3b2e2d4a3529503727563a26a1836391755c8570559478679a786298704e7b5c459168416a914f67875d707548a28c619f89669e7659945c4b995e4c458d59568a5e7d7e529885458e76358847329a4035a63a3060645a6069676b706f716b566863546f5c5a735159674e6f494b6a303a5d2c3a6223325b23325d273763212f593244753f4f7a2c3c673d41636252616353654043642b3c663a4c7939476937466c434c6b5b576b5c576c454d6b37476b37466a252a33252a33252a33252a33252a33252a33252a33252a33"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s3ep14_supply_drop",
-    "layout": "asymmetric_stack",
-    "motif": "portal_frame",
-    "composition_phase": 1,
-    "phase_treatment": "left_rail",
+    "episode_id": "s3ep15_body_swap_game",
+    "layout": "impact_bottom",
+    "motif": "checker_blocks",
+    "composition_phase": 2,
+    "phase_treatment": "top_window",
     "primary_rgb": [
-      162,
-      255,
-      46
+      46,
+      101,
+      255
     ],
     "secondary_rgb": [
-      59,
-      54,
-      245
+      245,
+      114,
+      54
     ],
     "tint_rgb": [
-      21,
-      41,
-      11
+      11,
+      12,
+      41
     ],
-    "hero_zoom": 1.29,
-    "hero_x_shift": 0.13,
-    "hero_y_shift": 0.04,
-    "recipe": "asymmetric_stack:portal_frame:left_rail:h086:z129:x33:y24",
-    "id": "3e657af330382520"
+    "hero_zoom": 1.0,
+    "hero_x_shift": 0.18,
+    "hero_y_shift": 0.12,
+    "recipe": "impact_bottom:checker_blocks:top_window:h224:z100:x38:y32",
+    "id": "c25c80b03d6663be"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep14_grade_stocks",
-      "score": 0.839463,
-      "layout_similarity": 0.890625,
-      "luminance_similarity": 0.804688,
-      "difference_similarity": 0.542969,
-      "colour_similarity": 0.885989,
+      "episode_id": "ep15_noise_fine",
+      "score": 0.835095,
+      "layout_similarity": 0.882812,
+      "luminance_similarity": 0.792969,
+      "difference_similarity": 0.597656,
+      "colour_similarity": 0.867661,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S03E14_s3ep14_supply_drop_20261220_130649/S03E14_s3ep14_supply_drop_social.mp4",
+        "video": "build/youtube_4h/S03E15_s3ep15_body_swap_game_20261220_173629/S03E15_s3ep15_body_swap_game_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 76.1,
-        "size_bytes": 32560982,
+        "duration_seconds": 81.01,
+        "size_bytes": 34212248,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 76.1,
+            "value": 81.01,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S03E14_s3ep14_supply_drop_20261220_130649/S03E14_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S03E15_s3ep15_body_swap_game_20261220_173629/S03E15_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 166122,
+        "thumbnail_size_bytes": 123819,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 1826,
-  "duration_seconds": 76.098,
+  "frames": 1944,
+  "duration_seconds": 81.005,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 75.292,
-  "completed_at_utc": "2026-12-20T13:10:22.717951+00:00"
+  "renderer_duration_seconds": 80.208,
+  "completed_at_utc": "2026-12-20T17:42:06.385215+00:00"
 }
