@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 6,
+    "short_ep_index": 7,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -79,7 +79,8 @@
     "s3ep02_glass_bridge",
     "s3ep03_invisible_maze",
     "s3ep04_food_auction",
-    "s3ep05_fake_ally"
+    "s3ep05_fake_ally",
+    "s3ep06_silent_zone"
   ],
   "episodes": [
     {
@@ -6243,6 +6244,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7721171251053563175",
       "published_at_utc": "2026-12-20T00:09:30.569102+00:00",
       "planned_gap_hours": 6.395
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 6,
+      "episode_id": "s3ep06_silent_zone",
+      "title": "S3 EP06: Silent Zone: $5M Penalty for ONE Sound!",
+      "season_episode_label": "S3 · EP 06",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:right:first:y38:h246:s72:z100:x27:y35:i75:t112:g42:n00",
+      "miniature_sha256": "b3e07fa8aed4da289395960c54bf96cbb11bcdd6769c46398a57c3583ffcc40d",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000000000000001fc07fe3ffe7ffce01cf83efff8fffeffff7ffe1ff8",
+        "luminance_hash": "0000000000000000000001fc01fc2ffe40bcfc3cc03ffff0fffeffff7ffe1ff8",
+        "difference_hash": "40ff0cdf0d5f10ff495f4cab24ab351f728f6a97739d4d3d437f41ff00ff01ff",
+        "colour_grid": "2d2834372f3742373a423f4e4141513b38413530393129324f3a345e443d5c453d5145435648445d4437573e3148383136433655423164433065443965443b634339503f39273c361a4339344237573e37523f745241865943824a406a1f373f2335303a3b33523c39665e7277738e84798a7f77813a444440444b5b5e6f68657d807a8b827f908b889882828f474b534b546a4b51714b50734852614954615b5e7c5a5d794d43595558864e51794d4f78453e63463d60555584545583524c775c5e86585b82595b825c57775e5977585b824a4d74474b705a5d825d618662668b67698a67698961658a565b7f4d5175505479595d8264688d6a6e946a6e9364688d595d8250547945486f52567c62668b6e6e8a706e8162668b52567c45486f"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep06_silent_zone",
+        "season_num": 3,
+        "ep_num": 6,
+        "label": "S3 · EP 06",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "right",
+        "accent_line": "first",
+        "anchor_y": 0.3808,
+        "hue": 246,
+        "accent_rgb": [
+          90,
+          72,
+          255
+        ],
+        "glow_rgb": [
+          89,
+          38,
+          231
+        ],
+        "tint_rgb": [
+          8,
+          9,
+          45
+        ],
+        "hero_zoom": 1.0,
+        "hero_x_bias": 0.0675,
+        "hero_y_bias": 0.1475,
+        "frame_inset": 75,
+        "type_scale": 1.1225,
+        "grade_strength": 0.4186,
+        "tilt": -5.47,
+        "decoration": [
+          "grain",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:ghost:right:first:y38:h246:s72:z100:x27:y35:i75:t112:g42:n00",
+        "id": "98c5ffbfa6b2ee33"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep13_subscription_house",
+          "score": 0.81668,
+          "layout_similarity": 0.824219,
+          "luminance_similarity": 0.78125,
+          "difference_similarity": 0.667969,
+          "colour_similarity": 0.903322,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.817,
+        "closest_prior_episode": "ep13_subscription_house",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 67.967,
+      "video_path": "build/tiktok_4h/S03E06_s3ep06_silent_zone_20261220_130350/S03E06_s3ep06_silent_zone_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E06_s3ep06_silent_zone_20261220_130350/S03E06_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e06_s3ep06_silent_zone.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b27d2dc544619e1600c17a4",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7721371966430596385",
+      "published_at_utc": "2026-12-20T13:08:25.402689+00:00",
+      "planned_gap_hours": 12.887
     }
   ],
   "custom_seasons": {},
