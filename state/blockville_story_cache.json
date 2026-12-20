@@ -23944,5 +23944,536 @@
   ],
   "hook": "SUNSET MEANS DEATH! WARDEN CRUZ IS HUNTING US!",
   "title": "Hiding In The Host's Statue 😱"
+ },
+ "S03EP13": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#22C55E",
+     "end_rel": 4.0,
+     "start_rel": 1.6,
+     "style": "pill",
+     "text": "SCORE: 850"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "walk",
+      "expr": "cool_shades",
+      "float_tag": "850",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.12,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "ding",
+      1.7
+     ]
+    ],
+    "speaker": "milo",
+    "text": "In Blockville, your exact credit score floats above your head in giant glowing numbers.",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.8,
+     "start_rel": 1.4,
+     "style": "shout",
+     "text": "VIP FREE!"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "850",
+      "id": "chad",
+      "slot": "left"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "999",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.12,
+    "id": "b02",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "chaching",
+      1.5
+     ],
+     [
+      "pop",
+      2.4
+     ]
+    ],
+    "speaker": "milo",
+    "text": "If your score is over eight hundred, Mega-Mart hands you groceries for free. Everyone treats you like royalty.",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": {
+     "color": "#FF2E54",
+     "end_rel": 5.8,
+     "start_rel": 3.3,
+     "style": "shout",
+     "text": "-1,000,000!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "shocked",
+      "float_tag": "-1,000,000",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b03",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      3.3
+     ],
+     [
+      "fail",
+      4.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Then there is me. Yesterday I returned a library book two minutes late, and my score crashed to NEGATIVE ONE MILLION!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FF5252",
+     "end_rel": 5.2,
+     "start_rel": 2.4,
+     "style": "shout",
+     "text": "$50,000 WATER!"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "820",
+      "id": "karen",
+      "slot": "right"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "-1,000,000",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b04",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ],
+     [
+      "sad_pop",
+      3.1
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Excuse me, Milo! With a negative score, one bottle of water costs you fifty thousand dollars. Out of my aisle!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FF3B5C",
+     "end_rel": 4.8,
+     "start_rel": 2.0,
+     "style": "shout",
+     "text": "BANNED!"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "smirk",
+      "float_tag": "950",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "float_tag": "790",
+      "id": "officer",
+      "slot": "right"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "-1,000,000",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b05",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "gavel",
+      0.3
+     ],
+     [
+      "gavel",
+      2.1
+     ],
+     [
+      "vine_boom",
+      2.3
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Order in Blockville! Mayor Sterling declares Milo officially banned from buying snacks, sneakers, or even air!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE600",
+     "end_rel": 3.4,
+     "start_rel": 1.2,
+     "style": "shout",
+     "text": "EMERGENCY!"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.1,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "comic_pow",
+      0.5
+     ],
+     [
+      "ring",
+      1.8
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I was one second from moving into a cardboard box, until I ran straight to Professor Gizmo's garage!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": {
+     "color": "#00F5D4",
+     "end_rel": 5.4,
+     "start_rel": 2.5,
+     "style": "pill",
+     "text": "GLITCH FOUND!"
+    },
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "-1,000,000",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.12,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.3
+     ],
+     [
+      "ding",
+      2.6
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Aha! Milo, you absolute genius by accident! Look at Blockville's ancient town computer — it cannot read negative numbers!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#22C55E",
+     "end_rel": 5.2,
+     "start_rel": 2.0,
+     "style": "shout",
+     "text": "INFINITE SCORE!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "riser",
+      1.5
+     ],
+     [
+      "chaching",
+      3.2
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Lose just ONE more point and the system glitches backwards into INFINITE BILLIONAIRE STATUS! Go buy a single gumball right now!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 5.4,
+     "start_rel": 3.4,
+     "style": "shout",
+     "text": "OVERFLOW!!"
+    },
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "walk",
+      "expr": "smirk",
+      "float_tag": "-1,000,001",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "siren",
+      3.3
+     ],
+     [
+      "vine_boom",
+      4.1
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Next morning, I walked straight into Blockville Central Bank and asked for a one-dollar loan. My score dropped one single point!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 5.4,
+     "start_rel": 1.6,
+     "style": "pill",
+     "text": "SCORE: 9,999,999"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "cool_shades",
+      "float_tag": "9,999,999",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "throw_cash",
+      "expr": "happy_wink",
+      "id": "grandma",
+      "slot": "left"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "shocked",
+      "id": "chad",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b10",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "comic_pow",
+      0.1
+     ],
+     [
+      "chaching",
+      1.8
+     ],
+     [
+      "cheer",
+      2.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "BOOM! The entire town server exploded! My floating number flipped to NINE BILLION — and the gold vault swung wide open!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": {
+     "color": "#FF6B35",
+     "end_rel": 4.8,
+     "start_rel": 2.4,
+     "style": "shout",
+     "text": "KARMA!"
+    },
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "angry",
+      "float_tag": "000",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "happy",
+      "id": "officer",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.14,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      2.5
+     ],
+     [
+      "pop",
+      3.8
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Wait, how did Milo just buy City Hall?! Officer Brick, why am I the one locked inside county jail right now?!",
+    "vfx": "none"
+   },
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 6.4,
+     "start_rel": 0.5,
+     "style": "pill",
+     "text": "$9,999,999"
+    },
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "cool_shades",
+      "float_tag": "$9,999,999",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "gizmo",
+      "slot": "left"
+     },
+     {
+      "anim": "throw_cash",
+      "expr": "happy",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.6
+     ],
+     [
+      "cheer",
+      1.1
+     ],
+     [
+      "ding",
+      4.6
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Now I own Mega-Mart, free snacks for the whole town, and zero late fees forever! Who won — Team Milo or Team Mayor? Comment below!",
+    "vfx": "cash_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Would you survive in Blockville with Milo's loophole? Comment TEAM MILO or TEAM MAYOR!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#funny",
+   "#fyp",
+   "#usa",
+   "#comedy"
+  ],
+  "hook": "In Blockville, your credit score floats above your head — and mine just hit NEGATIVE ONE MILLION.",
+  "title": "In Blockville, Your Credit Score Floats Over Your Head..."
  }
 }

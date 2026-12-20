@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 13,
+    "short_ep_index": 14,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -93,7 +93,8 @@
     "s3ep09_million_button",
     "s3ep10_floor_is_gold",
     "s3ep11_cloned_keys",
-    "s3ep12_night_hunter"
+    "s3ep12_night_hunter",
+    "s3ep13_lie_detector"
   ],
   "episodes": [
     {
@@ -5000,6 +5001,85 @@
       },
       "created_at_utc": "2026-12-19T17:39:24.167690+00:00",
       "completed_at_utc": "2026-12-19T17:40:44.378211+00:00"
+    },
+    {
+      "content_key": "2026-12-20:stream-20261220T0005:s3ep13_lie_detector",
+      "date": "2026-12-20",
+      "social_slot": "stream-20261220T0005",
+      "season_num": 3,
+      "ep_num": 13,
+      "episode_id": "s3ep13_lie_detector",
+      "title": "S3 EP13: In Blockville, Your Credit Score Floats Over Your Head...",
+      "miniature_sha256": "19615da2b766c1493e31d57ebd57fe131d557eb35f400f80bc331f36150893c2",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007ff000f0007001f07ff0fff0fff07ff07ff0fff3fff0fff03c000000000",
+        "luminance_hash": "00007fff000f0003011f0dbf0fff2fff63130ff30fff3dff05cf03e800000000",
+        "difference_hash": "ff8c65c32550935ce4c024c7212325c12548e15824d82456026160e73ccdf37f",
+        "colour_grid": "8853148b54149055179055168c54168e58158f5c138f5d125a3f36683f3b7e444c83484b7f4b487d554284832c8d9f21462349661e5f7b226c7c2868772c647c2f647d4c4f90a6274922475b1f4e7f2d6a76465a5e5840776939ac8823b8b41a61224c702459ae4480a8746a8d8a48a1973dd3ac1cdab1136d2d6b7f2e76bf4282c27667aa8546ae8943c3973db8b24561306a7c326fbb2775bb4a4ea84e31a751359f4f38929979491f4c5a264c9f4a5f9e7637947c2590732a835c377f8e714a3a496a7563848c75697a5789a07188a0727a936b70906f3a233e4b3d4c5f59585a804e648d565875545b705e5c6f613d224643224b482b494b44464a4446493b4c56435d53445b1c202b1c1f2a1b1e27191c24191b241d2029232631232631"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep13_lie_detector",
+        "layout": "portal_poster",
+        "motif": "split_light",
+        "composition_phase": 1,
+        "phase_treatment": "left_rail",
+        "primary_rgb": [
+          255,
+          46,
+          223
+        ],
+        "secondary_rgb": [
+          105,
+          245,
+          54
+        ],
+        "tint_rgb": [
+          41,
+          11,
+          29
+        ],
+        "hero_zoom": 1.2,
+        "hero_x_shift": 0.0,
+        "hero_y_shift": -0.1,
+        "recipe": "portal_poster:split_light:left_rail:h308:z120:x20:y10",
+        "id": "c0c716813c1d49e1"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep13_subscription_house",
+          "score": 0.883103,
+          "layout_similarity": 0.945312,
+          "luminance_similarity": 0.859375,
+          "difference_similarity": 0.621094,
+          "colour_similarity": 0.87372,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "KNQ0PmGcoY0",
+          "url": "https://www.youtube.com/shorts/KNQ0PmGcoY0",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-20T00:09:08.351364+00:00",
+      "completed_at_utc": "2026-12-20T00:10:04.030154+00:00"
     }
   ],
   "custom_seasons": {},

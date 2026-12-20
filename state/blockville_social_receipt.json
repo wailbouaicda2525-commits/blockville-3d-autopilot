@@ -1,22 +1,22 @@
 {
   "brand": "Watch Block Ville",
-  "content_key": "2026-12-19:stream-20261219T1735:s3ep12_night_hunter",
-  "episode_id": "s3ep12_night_hunter",
+  "content_key": "2026-12-20:stream-20261220T0005:s3ep13_lie_detector",
+  "episode_id": "s3ep13_lie_detector",
   "season": 3,
-  "episode": 12,
-  "date": "2026-12-19",
-  "slot": "stream-20261219T1735",
+  "episode": 13,
+  "date": "2026-12-20",
+  "slot": "stream-20261220T0005",
   "status": "sent",
   "platforms": {
     "youtube": {
       "status": "sent",
-      "video_id": "HTfzfOA5vWo",
-      "url": "https://www.youtube.com/shorts/HTfzfOA5vWo",
+      "video_id": "KNQ0PmGcoY0",
+      "url": "https://www.youtube.com/shorts/KNQ0PmGcoY0",
       "playlist_id": "PLPlW5hXbG_IQ",
       "thumbnail_set": true
     }
   },
-  "miniature_sha256": "2f78b8720fb9dd88ebc3dfb21067f28913b335d4233b571a7f1d60699a90f9dc",
+  "miniature_sha256": "19615da2b766c1493e31d57ebd57fe131d557eb35f400f80bc331f36150893c2",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -24,50 +24,50 @@
       1080,
       1920
     ],
-    "layout_hash": "000007ff07ff0fff0fff0fff0fff0fff1fff1fff3fff0fff07ff018000000000",
-    "luminance_hash": "00000fff0fff0fff3ffb0fff0fff2fe76f9f2fff3fff0ebf07ff07fe00000000",
-    "difference_hash": "bf7d67c704c304f416ec060925b3247326c02649299926cb827c65bd7bdffefb",
-    "colour_grid": "795b1f72612a73672f7b652876672d78652c7f62287a642e4b40304e52445f7c63717d59717b58757c5d9f7059b26853322c2347514f7683679b824e928556958252aa7255c5725d38342d5c5d5f858475897a70837e778e7e6d9a7552c77b472435262a4d3d7aa269989d6b8f956d919e67a3a33eafaf342a58512f73694fa07b6aa16170a46b48905b47a77656c1853d56594572723ca69848a86546a76436a48175b8b69fc5c32c51533b918a46a89d40b49b40b19646aa975cb1a888bdb9203e422d6c6a4c8d8d63898c637d7f658e8d67a29e7a9d9e14242b1835394c6871896d878b6c866f737f61797c5f797c27474b264f513360613d65673e65673e65673d65663e6264242a32222b32212c33232b33222b33222c33232b33222b33"
+    "layout_hash": "000007ff000f0007001f07ff0fff0fff07ff07ff0fff3fff0fff03c000000000",
+    "luminance_hash": "00007fff000f0003011f0dbf0fff2fff63130ff30fff3dff05cf03e800000000",
+    "difference_hash": "ff8c65c32550935ce4c024c7212325c12548e15824d82456026160e73ccdf37f",
+    "colour_grid": "8853148b54149055179055168c54168e58158f5c138f5d125a3f36683f3b7e444c83484b7f4b487d554284832c8d9f21462349661e5f7b226c7c2868772c647c2f647d4c4f90a6274922475b1f4e7f2d6a76465a5e5840776939ac8823b8b41a61224c702459ae4480a8746a8d8a48a1973dd3ac1cdab1136d2d6b7f2e76bf4282c27667aa8546ae8943c3973db8b24561306a7c326fbb2775bb4a4ea84e31a751359f4f38929979491f4c5a264c9f4a5f9e7637947c2590732a835c377f8e714a3a496a7563848c75697a5789a07188a0727a936b70906f3a233e4b3d4c5f59585a804e648d565875545b705e5c6f613d224643224b482b494b44464a4446493b4c56435d53445b1c202b1c1f2a1b1e27191c24191b241d2029232631232631"
   },
   "miniature_art_direction": {
     "version": "episode-art-v1",
-    "episode_id": "s3ep12_night_hunter",
-    "layout": "split_reveal",
-    "motif": "diagonal_speed",
+    "episode_id": "s3ep13_lie_detector",
+    "layout": "portal_poster",
+    "motif": "split_light",
     "composition_phase": 1,
     "phase_treatment": "left_rail",
     "primary_rgb": [
-      46,
       255,
-      226
+      46,
+      223
     ],
     "secondary_rgb": [
+      105,
       245,
-      54,
-      161
+      54
     ],
     "tint_rgb": [
+      41,
       11,
-      38,
-      41
+      29
     ],
-    "hero_zoom": 1.1,
-    "hero_x_shift": -0.06,
-    "hero_y_shift": -0.03,
-    "recipe": "split_reveal:diagonal_speed:left_rail:h171:z110:x14:y17",
-    "id": "56fea278b00ebd44"
+    "hero_zoom": 1.2,
+    "hero_x_shift": 0.0,
+    "hero_y_shift": -0.1,
+    "recipe": "portal_poster:split_light:left_rail:h308:z120:x20:y10",
+    "id": "c0c716813c1d49e1"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep12_speed_walk",
-      "score": 0.857089,
-      "layout_similarity": 0.917969,
-      "luminance_similarity": 0.800781,
-      "difference_similarity": 0.617188,
-      "colour_similarity": 0.869431,
+      "episode_id": "ep13_subscription_house",
+      "score": 0.883103,
+      "layout_similarity": 0.945312,
+      "luminance_similarity": 0.859375,
+      "difference_similarity": 0.621094,
+      "colour_similarity": 0.87372,
       "near_duplicate": false
     }
   },
@@ -80,12 +80,12 @@
       "video": {
         "platform": "youtube_shorts",
         "label": "YouTube Shorts",
-        "video": "build/youtube_4h/S03E12_s3ep12_night_hunter_20261219_173630/S03E12_s3ep12_night_hunter_social.mp4",
+        "video": "build/youtube_4h/S03E13_s3ep13_lie_detector_20261220_000621/S03E13_s3ep13_lie_detector_social.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 24.0,
-        "duration_seconds": 72.51,
-        "size_bytes": 24517071,
+        "duration_seconds": 81.69,
+        "size_bytes": 43349954,
         "checks": {
           "width": {
             "value": 1080,
@@ -104,7 +104,7 @@
             "expected": 1920
           },
           "min_duration": {
-            "value": 72.51,
+            "value": 81.69,
             "expected": 60.0
           }
         },
@@ -113,10 +113,10 @@
       },
       "thumbnail": {
         "platform": "youtube_shorts",
-        "thumbnail": "build/youtube_4h/S03E12_s3ep12_night_hunter_20261219_173630/S03E12_miniature_youtube.jpg",
+        "thumbnail": "build/youtube_4h/S03E13_s3ep13_lie_detector_20261220_000621/S03E13_miniature_youtube.jpg",
         "thumbnail_width": 1280,
         "thumbnail_height": 720,
-        "thumbnail_size_bytes": 121750,
+        "thumbnail_size_bytes": 155110,
         "problems": [],
         "ok": true
       },
@@ -129,11 +129,11 @@
   "width": 1080,
   "height": 1920,
   "fps": 24.0,
-  "frames": 1740,
-  "duration_seconds": 72.514,
+  "frames": 1960,
+  "duration_seconds": 81.687,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "thumbnail_offset_ms": 0,
-  "renderer_duration_seconds": 71.708,
-  "completed_at_utc": "2026-12-19T17:40:44.378211+00:00"
+  "renderer_duration_seconds": 80.875,
+  "completed_at_utc": "2026-12-20T00:10:04.030154+00:00"
 }
