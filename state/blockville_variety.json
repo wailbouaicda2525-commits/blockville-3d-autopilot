@@ -440,10 +440,17 @@
    "template_name": "Snap Cuts",
    "voice": "vp14_us_mixed_a",
    "voice_name": "Mixed Cast A"
+  },
+  "S3EP14": {
+   "episode_key": "S3EP14",
+   "template": "mt18_comedy",
+   "template_name": "Comedy Beat",
+   "voice": "vp04_gb_news",
+   "voice_name": "British News"
   }
  },
- "last_template": "mt01_snap",
- "last_voice": "vp14_us_mixed_a",
+ "last_template": "mt18_comedy",
+ "last_voice": "vp04_gb_news",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -460,8 +467,7 @@
   "mt16_street",
   "mt17_storm",
   "mt13_giant",
-  "mt20_minimal",
-  "mt18_comedy"
+  "mt20_minimal"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -479,7 +485,6 @@
   "vp08_ie_lilt",
   "vp10_us_rapid",
   "vp18_us_anchor",
-  "vp13_us_male_lead",
-  "vp04_gb_news"
+  "vp13_us_male_lead"
  ]
 }

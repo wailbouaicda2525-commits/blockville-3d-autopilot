@@ -24475,5 +24475,294 @@
   ],
   "hook": "In Blockville, your credit score floats above your head — and mine just hit NEGATIVE ONE MILLION.",
   "title": "In Blockville, Your Credit Score Floats Over Your Head..."
+ },
+ "S03EP14": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "DEADLY DROP!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I just heard the island law: open a sky crate, face instant death or insane loot!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "high_school",
+    "sfx": [
+     [
+      "whoosh",
+      0.2
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Welcome, contestants! The golden crate will descend any second—grab it, earn immunity, win the $100M treasure.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Milo, you’re too slow! The law says if you touch the crate after Rico, you get the crab penalty.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Officer Cruz here—any unauthorized touching triggers the island’s security drones. Stay back, Milo!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Rico lunges, snatches the crate, but it’s a decoy—filled with angry crabs that swarm his hands!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "bounce",
+      0.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Chief Kai! I built a crab‑repellent field—just need a power source from the treasure vault.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Nana Pearl remembers the vault’s secret panel—press it, and the field activates, sending crabs back to the sky.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "happy_wink",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Rico gets locked up as the crabs bite his shoes—instant karma, courtesy of Blockville law!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo grabs the real golden crate, immunity pass glows, and the $100M treasure map lights up.",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "ring",
+      0.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Tessa: Strategic alliance? I’ll help you decode the map if you share half the loot.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Victory dance! The island erupts in celebration—who’s ready for the next insane drop?",
+    "vfx": "cash_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "LAW: Whoever opens a sky crate must survive the island’s deadliest surprise!",
+  "title": "Gold Crate Drop Turns Rico Into Crabby Prisoner!"
  }
 }
