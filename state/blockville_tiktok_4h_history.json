@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 5,
+    "short_ep_index": 6,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -78,7 +78,8 @@
     "s3ep01_golden_ticket",
     "s3ep02_glass_bridge",
     "s3ep03_invisible_maze",
-    "s3ep04_food_auction"
+    "s3ep04_food_auction",
+    "s3ep05_fake_ally"
   ],
   "episodes": [
     {
@@ -6141,6 +6142,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7721070560582585633",
       "published_at_utc": "2026-12-19T17:38:47.898787+00:00",
       "planned_gap_hours": 4.364
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 5,
+      "episode_id": "s3ep05_fake_ally",
+      "title": "S3 EP05: Rico's Fake Alliance Exposed! $100M Twist",
+      "season_episode_label": "S3 · EP 05",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:right:none:y36:h231:s61:z110:x31:y09:i58:t107:g50:n00",
+      "miniature_sha256": "0502d724779e303a409c00f31bcfa4885a745a72ff10a96129acfa783e801ce1",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00003e38fc0ff81ff8fffffffffffffffffff801f80300000000000000000000",
+        "luminance_hash": "00007ffcfc1ffc1ff8fff8ffffffffff4088fc81f809041f0000000000000000",
+        "difference_hash": "007f18ff07c5464b5e435933121f16974e653e6c5ec4c64dd64d964d41fd01ff",
+        "colour_grid": "312a2a393434423a33503f305b432e553f2d42362d2f2b2c5c47336e543b6d5032493522413121543e27694c2e5c442e6e53357c58316d4e2e201c1e23242e4f433b83664a775a3c7157387a56315942303f393e6866737c7881928480866b536e563b7f6143735d505f58667c78898b858f91827b81664d63574385786c887c7c7c7680827d8b8b848b8c807b75624d3b54554554544e4a4e4a423a504a444a4440444c4f3a504d4a526b4a526a44495b413b313f392d35373a3543593d49603e435b3e435b3d415629262a201c1c2e2f3a3f455c40455c2a2e43292e43292d421214210c0d1821233435394f34384d24263a26293d282b3f2021331d1e2f242638282b3f26293c1c1e3020223525283b292b3e282b3e26283b2022351d1e30"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep05_fake_ally",
+        "season_num": 3,
+        "ep_num": 5,
+        "label": "S3 · EP 05",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.355,
+        "hue": 231,
+        "accent_rgb": [
+          100,
+          123,
+          255
+        ],
+        "glow_rgb": [
+          63,
+          60,
+          220
+        ],
+        "tint_rgb": [
+          9,
+          15,
+          31
+        ],
+        "hero_zoom": 1.098,
+        "hero_x_bias": 0.1075,
+        "hero_y_bias": -0.1125,
+        "frame_inset": 58,
+        "type_scale": 1.0745,
+        "grade_strength": 0.5036,
+        "tilt": 1.31,
+        "decoration": [
+          "double_frame",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:frame:right:none:y36:h231:s61:z110:x31:y09:i58:t107:g50:n00",
+        "id": "1c98bbaf3d04df20"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep22_smile_permit",
+          "score": 0.833495,
+          "layout_similarity": 0.878906,
+          "luminance_similarity": 0.753906,
+          "difference_similarity": 0.636719,
+          "colour_similarity": 0.885444,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.833,
+        "closest_prior_episode": "ep22_smile_permit",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 78.333,
+      "video_path": "build/tiktok_4h/S03E05_s3ep05_fake_ally_20261220_000314/S03E05_s3ep05_fake_ally_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E05_s3ep05_fake_ally_20261220_000314/S03E05_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e05_s3ep05_fake_ally.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b271c4f544619e160cee7e3",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7721171251053563175",
+      "published_at_utc": "2026-12-20T00:09:30.569102+00:00",
+      "planned_gap_hours": 6.395
     }
   ],
   "custom_seasons": {},
