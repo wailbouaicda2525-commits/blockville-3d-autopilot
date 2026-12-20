@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 7,
+    "short_ep_index": 8,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -80,7 +80,8 @@
     "s3ep03_invisible_maze",
     "s3ep04_food_auction",
     "s3ep05_fake_ally",
-    "s3ep06_silent_zone"
+    "s3ep06_silent_zone",
+    "s3ep07_shrinking_circle"
   ],
   "episodes": [
     {
@@ -6345,6 +6346,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7721371966430596385",
       "published_at_utc": "2026-12-20T13:08:25.402689+00:00",
       "planned_gap_hours": 12.887
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 7,
+      "episode_id": "s3ep07_shrinking_circle",
+      "title": "S3 EP07: The $100M Chalk Circle Trap!",
+      "season_episode_label": "S3 · EP 07",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:left:none:y39:h321:s65:z109:x05:y09:i34:t097:g46:n00",
+      "miniature_sha256": "2484af86eb5b961000738cf38d6d201c68c7d54bfc6b49f73d87d9842ec6265d",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000000e0c0ff81ffffffffffffffe01ff000f80f3c0f3fff07ff00000000",
+        "luminance_hash": "000000000fe0f0ff80ff7fffffffea7fe119f881fc0f1e1f3fff13ff00000000",
+        "difference_hash": "01ff01e705fc3c64f04c655e4e536b0f7986cccc1fc71341199c983c407f03ff",
+        "colour_grid": "58332d643b2f70422f76462e7442296d3e2a653b305a322f8047308d4e309856309e5a30a15a2e9b562f935336894c3b90635d8563616f564f7d5544ad6846ae6337a66242a36350796b775e56666c525f8f676eb08180ae8077a8807ba97f8c968088a98c92b29199b18e95b69797ba9b91b4989aa98799a98c9b978386887973877975847d6bb18f72ab8f8b987c88a27f878a6b595c543562644d55604882683a926b418a675b90707091706c7962605a534a5b4144684d4894674c9f64437b646e866c798a6f7d75525e6235407153609b777eb07a7c7b5a5c886b7b896e7e917281956e7a9b78899575879c758b7c4b4174565e775e687e6671876c77846875785c6a7858697940347e493a875543825c527d5d597f574e7149466b4143"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep07_shrinking_circle",
+        "season_num": 3,
+        "ep_num": 7,
+        "label": "S3 · EP 07",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "left",
+        "accent_line": "none",
+        "anchor_y": 0.3877,
+        "hue": 321,
+        "accent_rgb": [
+          255,
+          89,
+          197
+        ],
+        "glow_rgb": [
+          251,
+          58,
+          152
+        ],
+        "tint_rgb": [
+          48,
+          12,
+          40
+        ],
+        "hero_zoom": 1.0891,
+        "hero_x_bias": -0.1487,
+        "hero_y_bias": -0.1113,
+        "frame_inset": 34,
+        "type_scale": 0.9678,
+        "grade_strength": 0.4558,
+        "tilt": 0.77,
+        "decoration": [
+          "double_frame",
+          "grain",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:rail:left:none:y39:h321:s65:z109:x05:y09:i34:t097:g46:n00",
+        "id": "bbc8909bd58c3d2b"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep02_glass_bridge",
+          "score": 0.787218,
+          "layout_similarity": 0.777344,
+          "luminance_similarity": 0.726562,
+          "difference_similarity": 0.65625,
+          "colour_similarity": 0.932966,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.787,
+        "closest_prior_episode": "s3ep02_glass_bridge",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 84.633,
+      "video_path": "build/tiktok_4h/S03E07_s3ep07_shrinking_circle_20261220_173316/S03E07_s3ep07_shrinking_circle_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E07_s3ep07_shrinking_circle_20261220_173316/S03E07_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e07_s3ep07_shrinking_circle.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2812bec7a6e541bd517080",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7721442247606095137",
+      "published_at_utc": "2026-12-20T17:40:58.960398+00:00",
+      "planned_gap_hours": 4.402
     }
   ],
   "custom_seasons": {},
