@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-20T17:40:58.960398+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-21T00:02:55.165404+00:00",
-    "planned_gap_hours": 6.366,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-21T00:08:54.615952+00:00",
+    "next_slot_utc": "2026-12-21T17:30:00+00:00",
+    "now_utc": "2026-12-21T13:02:34.422690+00:00",
+    "planned_gap_hours": 12.894,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-21T00:00:00+00:00",
+    "slot_utc": "2026-12-21T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-21T00:02:55.165404+00:00",
+    "target_utc": "2026-12-21T13:02:34.422690+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 3,
-  "ep_num": 8,
-  "episode_id": "s3ep08_pirate_bunker",
-  "title": "S3 EP08: Storm‑Slammed Bunker! Leo Finds Nana’s Treasure Compass",
-  "season_episode_label": "S3 · EP 08",
+  "ep_num": 9,
+  "episode_id": "s3ep09_million_button",
+  "title": "S3 EP09: Rico Tried To Steal My $1M Button 😱",
+  "season_episode_label": "S3 · EP 09",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:band:center:none:y51:h237:s78:z111:x32:y22:i65:t093:g48:n00",
-  "miniature_sha256": "c7d76e6050d8fbe5abc101a3868f2f5ac731e57b300807f777de65a535d0b789",
+  "cover_recipe": "clean-poster-v2:band:center:last:y73:h330:s63:z111:x07:y22:i40:t091:g56:n00",
+  "miniature_sha256": "0abd6946942a560126a0610a301e985144db6ea55c0965def6b733e05247717e",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,70 +40,70 @@
       1080,
       1920
     ],
-    "layout_hash": "000007e07fff7fff7fff000007e007e007e00ff00000fc1ffe1ffffe7ffc3ffc",
-    "luminance_hash": "00000ff0ffff7fff7fff00000ef00fe003c01ff80000fe1ffe1ffffc7ffc1ff8",
-    "difference_hash": "007f057f03ef01ff076f47a5467c6379493d488d7771c34fdb4f0fcf01bf01ff",
-    "colour_grid": "282536342d354839394c4654484b65393e562c2d3f262538563f3865463670503e645b605c5b685751585e463e563f3946564274583c875b3a895e3d865e3e845b3c7f563a72513b18635547634d7c5a3f6e58476957496d57467e583e69533d0f31491c344a474358353f60313f64333d5d383145322e41131d3f1f254755587770718f7475934e4f6f2224441c1f3e151f46232d56464c707073906f718f4e5272272e531620461b26502f37614a5077495272495271484f712e365f1c25514954834752824b56854145673b364c4245684f5a8b4e58884d58874b56864b578648436647334c504a705964954d58874650804f598b58639560658f6861755b608e4c568736416f394273465081555f905f689465677e555f8e464f80353f6f"
+    "layout_hash": "000007e0fffffffffffffffff3fffff3e00000000ff00ff007e000000ff03ffc",
+    "luminance_hash": "000007e0ffffffffffffffffe1f3fef3ecc100001ef00ff0076000000ff07ffe",
+    "difference_hash": "40ff80fe01ffc1fec3fef4fcf0bcda78e478edecca7ccf5cc33cf170827f00ff",
+    "colour_grid": "45262b4a2c2d5d3933764533794531603930482c2f42262d8040298a45289a4f2aa75a32a85a33994f2a8945297e3f2aa3532ca95629b25b2ab75e2bb75e2bb25b2aa95629a3532cb25d2eb15c2cb35e2db75f2cba602bb85e2bb45c2ab25c2db7612f8a53396e4a40945638b8602cad592b9d502aad5a2da06639905a4580534f8257449a62368f55377f473b93573b72605f684d4a614b44524b4d59565963393f6f2b35753a404f28405c3a4c725561664a5c7154676f4b5c52273a491e33431e355b394d9072808969799374838c6e7d4e2e41421d33441e35482339713b578a4065894065723b58482239441e35522b43552e466339526e405a6f415b643952562e46522b437147607d536c8e657c996f87996f878e657c7e546c714760"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s3ep08_pirate_bunker",
+    "episode_id": "s3ep09_million_button",
     "season_num": 3,
-    "ep_num": 8,
-    "label": "S3 · EP 08",
+    "ep_num": 9,
+    "label": "S3 · EP 09",
     "nonce": 0,
     "structure": "band",
     "align": "center",
-    "accent_line": "none",
-    "anchor_y": 0.5097,
-    "hue": 237,
+    "accent_line": "last",
+    "anchor_y": 0.728,
+    "hue": 330,
     "accent_rgb": [
-      56,
-      65,
-      255
+      255,
+      94,
+      173
     ],
     "glow_rgb": [
-      45,
-      22,
-      214
+      231,
+      57,
+      114
     ],
     "tint_rgb": [
-      7,
-      16,
-      59
+      51,
+      14,
+      37
     ],
-    "hero_zoom": 1.1078,
-    "hero_x_bias": 0.1225,
-    "hero_y_bias": 0.0187,
-    "frame_inset": 65,
-    "type_scale": 0.9315,
-    "grade_strength": 0.4784,
-    "tilt": 0.93,
+    "hero_zoom": 1.1125,
+    "hero_x_bias": -0.1325,
+    "hero_y_bias": 0.0237,
+    "frame_inset": 40,
+    "type_scale": 0.9092,
+    "grade_strength": 0.5554,
+    "tilt": -2.19,
     "decoration": [
-      "double_frame",
-      "brackets"
+      "brackets",
+      "tick_rail"
     ],
-    "recipe": "clean-poster-v2:band:center:none:y51:h237:s78:z111:x32:y22:i65:t093:g48:n00",
-    "id": "10217e2c6b50d716"
+    "recipe": "clean-poster-v2:band:center:last:y73:h330:s63:z111:x07:y22:i40:t091:g56:n00",
+    "id": "bdc79b1bc7f6613f"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s3ep03_invisible_maze",
-      "score": 0.799289,
-      "layout_similarity": 0.773438,
-      "luminance_similarity": 0.742188,
-      "difference_similarity": 0.757812,
-      "colour_similarity": 0.93863,
+      "episode_id": "ep18_vip_ropes",
+      "score": 0.751482,
+      "layout_similarity": 0.769531,
+      "luminance_similarity": 0.734375,
+      "difference_similarity": 0.585938,
+      "colour_similarity": 0.802723,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.799,
-    "closest_prior_episode": "s3ep03_invisible_maze",
+    "closest_prior_score": 0.751,
+    "closest_prior_episode": "ep18_vip_ropes",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -112,16 +112,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 71.433,
-  "video_path": "build/tiktok_4h/S03E08_s3ep08_pirate_bunker_20261221_000342/S03E08_s3ep08_pirate_bunker_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S03E08_s3ep08_pirate_bunker_20261221_000342/S03E08_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s03e08_s3ep08_pirate_bunker.jpg",
+  "duration_seconds": 88.033,
+  "video_path": "build/tiktok_4h/S03E09_s3ep09_million_button_20261221_130317/S03E09_s3ep09_million_button_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S03E09_s3ep09_million_button_20261221_130317/S03E09_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s03e09_s3ep09_million_button.jpg",
   "status": "sent",
-  "buffer_post_id": "6b286daa69ca630ae25e1d33",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7721542222369410337",
-  "published_at_utc": "2026-12-21T00:08:54.615952+00:00",
-  "planned_gap_hours": 6.366,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7721542222369410337",
+  "buffer_post_id": "6b2924e3a4e740bf158a5fb9",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7721743670407351591",
+  "published_at_utc": "2026-12-21T13:10:16.684371+00:00",
+  "planned_gap_hours": 12.894,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7721743670407351591",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -129,30 +129,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 71.4,
-    "duration_after_seconds": 71.43
+    "duration_before_seconds": 88.0,
+    "duration_after_seconds": 88.03
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.0047,
-    "live_frame_delta": 0.38426,
+    "first_frame_delta": 0.00436,
+    "live_frame_delta": 0.32995,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 71.43
+    "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 63,
-    "unique_covers": 63,
-    "unique_recipes": 63,
+    "episodes": 64,
+    "unique_covers": 64,
+    "unique_recipes": 64,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2143,
+  "frames": 2641,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -161,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S03E08_s3ep08_pirate_bunker_20261221_000342/S03E08_s3ep08_pirate_bunker_tiktok.mp4",
+        "video": "build/tiktok_4h/S03E09_s3ep09_million_button_20261221_130317/S03E09_s3ep09_million_button_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 71.43,
-        "size_bytes": 32403125,
+        "duration_seconds": 88.03,
+        "size_bytes": 50753527,
         "checks": {
           "width": {
             "value": 1080,
@@ -185,7 +185,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 71.43,
+            "value": 88.03,
             "expected": 3.0
           }
         },
@@ -194,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S03E08_s3ep08_pirate_bunker_20261221_000342/S03E08_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S03E09_s3ep09_million_button_20261221_130317/S03E09_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 184151,
+        "cover_size_bytes": 184408,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 247,
+        "caption_chars": 206,
         "problems": [],
         "ok": true
       },
@@ -211,7 +211,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 71.4,
-  "next_episode": "S3 EP09",
-  "completed_at_utc": "2026-12-21T00:08:54.621988+00:00"
+  "renderer_duration_seconds": 88.0,
+  "next_episode": "S3 EP10",
+  "completed_at_utc": "2026-12-21T13:10:16.691459+00:00"
 }
