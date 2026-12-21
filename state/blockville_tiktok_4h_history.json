@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 10,
+    "short_ep_index": 11,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -83,7 +83,8 @@
     "s3ep06_silent_zone",
     "s3ep07_shrinking_circle",
     "s3ep08_pirate_bunker",
-    "s3ep09_million_button"
+    "s3ep09_million_button",
+    "s3ep10_floor_is_gold"
   ],
   "episodes": [
     {
@@ -6652,6 +6653,104 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7721743670407351591",
       "published_at_utc": "2026-12-21T13:10:16.684371+00:00",
       "planned_gap_hours": 12.894
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 10,
+      "episode_id": "s3ep10_floor_is_gold",
+      "title": "S3 EP10: Gold Tiles Kill: Milo's Crazy Escape!",
+      "season_episode_label": "S3 · EP 10",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:band:right:none:y54:h239:s73:z102:x32:y09:i71:t116:g58:n00",
+      "miniature_sha256": "077d37e6697ce676536a6736bddcec2fc882648dd26aa681c90ac8b4b5a72744",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000001e07ffc7ffc7e3c000001e81ffc1ffc07fc01fc0000fff8fffc3ffc1ff8",
+        "luminance_hash": "000018f07ffe7ffcfffc000033e43fec1ffc03fc03fc0000fff8fff83ffc1ff8",
+        "difference_hash": "00ff0c5f0f5f00ff0fcf4e4f9ab30ab34e8b496779375e4d5d1d417f01ff00ff",
+        "colour_grid": "28232d362c3241343a3f3f5440435d373848302d3829242e533d36654941644b45564c52584f55614b455f42374f3b333d52416b513c7d543c7e563f7e563f7d543c704e393844351a5c51485948674f414041463e4046644d426e503b254233142d39303a453a3342292c442b2d463a3342463a43262c361f233654556b6161786e6e8672728962627769687d343648141a3230344e6a6b8271728965677d6f708776768d34394f151a34161a352629435e5f766e6e856767806d6d8632364f2227461e24431f2342302e493a37523c3e5e383c5b252a484d53814f55865257895a567c5d587a565a8c434a77373e664549754d5181565c8f60628b616186565c8f494e7c393f68373c634449755358895c61945c6194535889444975373c63"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep10_floor_is_gold",
+        "season_num": 3,
+        "ep_num": 10,
+        "label": "S3 · EP 10",
+        "nonce": 0,
+        "structure": "band",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.5406,
+        "hue": 239,
+        "accent_rgb": [
+          68,
+          71,
+          255
+        ],
+        "glow_rgb": [
+          64,
+          34,
+          233
+        ],
+        "tint_rgb": [
+          5,
+          9,
+          31
+        ],
+        "hero_zoom": 1.0197,
+        "hero_x_bias": 0.1162,
+        "hero_y_bias": -0.1138,
+        "frame_inset": 71,
+        "type_scale": 1.1588,
+        "grade_strength": 0.5846,
+        "tilt": -2.35,
+        "decoration": [],
+        "recipe": "clean-poster-v2:band:right:none:y54:h239:s73:z102:x32:y09:i71:t116:g58:n00",
+        "id": "d08205a764d3d51e"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep08_pirate_bunker",
+          "score": 0.799459,
+          "layout_similarity": 0.78125,
+          "luminance_similarity": 0.757812,
+          "difference_similarity": 0.6875,
+          "colour_similarity": 0.940264,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.799,
+        "closest_prior_episode": "s3ep08_pirate_bunker",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 81.767,
+      "video_path": "build/tiktok_4h/S03E10_s3ep10_floor_is_gold_20261221_173331/S03E10_s3ep10_floor_is_gold_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E10_s3ep10_floor_is_gold_20261221_173331/S03E10_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e10_s3ep10_floor_is_gold.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2963b4d9439389ce73fd0a",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7721812722475650337",
+      "published_at_utc": "2026-12-21T17:38:45.086153+00:00",
+      "planned_gap_hours": 4.373
     }
   ],
   "custom_seasons": {},
