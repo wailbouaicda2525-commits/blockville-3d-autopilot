@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 8,
+    "short_ep_index": 9,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -81,7 +81,8 @@
     "s3ep04_food_auction",
     "s3ep05_fake_ally",
     "s3ep06_silent_zone",
-    "s3ep07_shrinking_circle"
+    "s3ep07_shrinking_circle",
+    "s3ep08_pirate_bunker"
   ],
   "episodes": [
     {
@@ -6448,6 +6449,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7721442247606095137",
       "published_at_utc": "2026-12-20T17:40:58.960398+00:00",
       "planned_gap_hours": 4.402
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 8,
+      "episode_id": "s3ep08_pirate_bunker",
+      "title": "S3 EP08: Storm‑Slammed Bunker! Leo Finds Nana’s Treasure Compass",
+      "season_episode_label": "S3 · EP 08",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:band:center:none:y51:h237:s78:z111:x32:y22:i65:t093:g48:n00",
+      "miniature_sha256": "c7d76e6050d8fbe5abc101a3868f2f5ac731e57b300807f777de65a535d0b789",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007e07fff7fff7fff000007e007e007e00ff00000fc1ffe1ffffe7ffc3ffc",
+        "luminance_hash": "00000ff0ffff7fff7fff00000ef00fe003c01ff80000fe1ffe1ffffc7ffc1ff8",
+        "difference_hash": "007f057f03ef01ff076f47a5467c6379493d488d7771c34fdb4f0fcf01bf01ff",
+        "colour_grid": "282536342d354839394c4654484b65393e562c2d3f262538563f3865463670503e645b605c5b685751585e463e563f3946564274583c875b3a895e3d865e3e845b3c7f563a72513b18635547634d7c5a3f6e58476957496d57467e583e69533d0f31491c344a474358353f60313f64333d5d383145322e41131d3f1f254755587770718f7475934e4f6f2224441c1f3e151f46232d56464c707073906f718f4e5272272e531620461b26502f37614a5077495272495271484f712e365f1c25514954834752824b56854145673b364c4245684f5a8b4e58884d58874b56864b578648436647334c504a705964954d58874650804f598b58639560658f6861755b608e4c568736416f394273465081555f905f689465677e555f8e464f80353f6f"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep08_pirate_bunker",
+        "season_num": 3,
+        "ep_num": 8,
+        "label": "S3 · EP 08",
+        "nonce": 0,
+        "structure": "band",
+        "align": "center",
+        "accent_line": "none",
+        "anchor_y": 0.5097,
+        "hue": 237,
+        "accent_rgb": [
+          56,
+          65,
+          255
+        ],
+        "glow_rgb": [
+          45,
+          22,
+          214
+        ],
+        "tint_rgb": [
+          7,
+          16,
+          59
+        ],
+        "hero_zoom": 1.1078,
+        "hero_x_bias": 0.1225,
+        "hero_y_bias": 0.0187,
+        "frame_inset": 65,
+        "type_scale": 0.9315,
+        "grade_strength": 0.4784,
+        "tilt": 0.93,
+        "decoration": [
+          "double_frame",
+          "brackets"
+        ],
+        "recipe": "clean-poster-v2:band:center:none:y51:h237:s78:z111:x32:y22:i65:t093:g48:n00",
+        "id": "10217e2c6b50d716"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep03_invisible_maze",
+          "score": 0.799289,
+          "layout_similarity": 0.773438,
+          "luminance_similarity": 0.742188,
+          "difference_similarity": 0.757812,
+          "colour_similarity": 0.93863,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.799,
+        "closest_prior_episode": "s3ep03_invisible_maze",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 71.433,
+      "video_path": "build/tiktok_4h/S03E08_s3ep08_pirate_bunker_20261221_000342/S03E08_s3ep08_pirate_bunker_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E08_s3ep08_pirate_bunker_20261221_000342/S03E08_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e08_s3ep08_pirate_bunker.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b286daa69ca630ae25e1d33",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7721542222369410337",
+      "published_at_utc": "2026-12-21T00:08:54.615952+00:00",
+      "planned_gap_hours": 6.366
     }
   ],
   "custom_seasons": {},
