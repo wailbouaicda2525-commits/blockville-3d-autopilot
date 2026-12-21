@@ -25190,5 +25190,330 @@
   ],
   "hook": "If you breathe, you pay a million! Get handcuffed to your rival or be eliminated!",
   "title": "STUCK TO RICO FOR 24 HOURS?! 😱"
+ },
+ "S03EP16": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "TREASURE BAN!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo darts past the giant billboard, shouting, “If you read the fine print, you’re arrested for treasure hoarding!”",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "high_school",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold laughs, “By law, any clue read without a license earns a $1M fine!”",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "right"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Captain Mara snaps, “Milo, you’re under arrest for illegal clue consumption! Hands up!”",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Warden Cruz bangs the gavel, “Fine, Milo pays $1M… unless you crack the vault PIN!”",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "smirk",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.1
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Rico struts, “I already have the full PIN, Milo. Watch me win the $100M!”",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo spots a hidden code etched on the billboard’s shadow—sky_pow! The game just flipped!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "whoosh",
+      0.2
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Chief Kai grins, “I built a mirror trap that reveals the missing PIN half when sunlight hits!”",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Nana Pearl chuckles, “Back in the ’70s I cracked vaults with a compass and a joke!”",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo slides the half‑code into the vault, and the lock bursts open—cash rain everywhere!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "shocked",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold slips on spilled cash, lands in jail, and shouts, “I’m bankrupt!”",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "ceo",
+      "slot": "left"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Tessa high‑fives Milo, “Strategic alliance secured. We keep the treasure, you keep the fame!”",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo grins, “Team Milo or Team Mayor? Drop your pick in the comments now!”",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "BREAKING: $100M TREASURE CAN BE STOLEN IF YOU BREAK THIS ONE RULE!",
+  "title": "Treasure PIN Shock: Baron’s Billboard Breaks the Law!"
  }
 }

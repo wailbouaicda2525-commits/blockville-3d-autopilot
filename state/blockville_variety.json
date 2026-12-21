@@ -454,10 +454,17 @@
    "template_name": "Minimal",
    "voice": "vp13_us_male_lead",
    "voice_name": "US Male Lead"
+  },
+  "S3EP16": {
+   "episode_key": "S3EP16",
+   "template": "mt13_giant",
+   "template_name": "Giant Gag",
+   "voice": "vp18_us_anchor",
+   "voice_name": "News Anchor US"
   }
  },
- "last_template": "mt20_minimal",
- "last_voice": "vp13_us_male_lead",
+ "last_template": "mt13_giant",
+ "last_voice": "vp18_us_anchor",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -472,8 +479,7 @@
   "mt11_chill",
   "mt08_wide",
   "mt16_street",
-  "mt17_storm",
-  "mt13_giant"
+  "mt17_storm"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -489,7 +495,6 @@
   "vp19_us_hype",
   "vp20_us_calm",
   "vp08_ie_lilt",
-  "vp10_us_rapid",
-  "vp18_us_anchor"
+  "vp10_us_rapid"
  ]
 }
