@@ -21,7 +21,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 16,
+    "short_ep_index": 17,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -96,7 +96,8 @@
     "s3ep12_night_hunter",
     "s3ep13_lie_detector",
     "s3ep14_supply_drop",
-    "s3ep15_body_swap_game"
+    "s3ep15_body_swap_game",
+    "s3ep16_sunken_code"
   ],
   "episodes": [
     {
@@ -5240,6 +5241,85 @@
       },
       "created_at_utc": "2026-12-20T17:41:10.348263+00:00",
       "completed_at_utc": "2026-12-20T17:42:06.385215+00:00"
+    },
+    {
+      "content_key": "2026-12-21:stream-20261221T0020:s3ep16_sunken_code",
+      "date": "2026-12-21",
+      "social_slot": "stream-20261221T0020",
+      "season_num": 3,
+      "ep_num": 16,
+      "episode_id": "s3ep16_sunken_code",
+      "title": "S3 EP16: Treasure PIN Shock: Baron’s Billboard Breaks the Law!",
+      "miniature_sha256": "af93d7489b6285ec104bac94821448e39ca4a983046dcc873a673dc169a780e9",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "f003000000001f980000c007cfffefff8fffcffffffffffff80f000000000000",
+        "luminance_hash": "ff1f800100003ffc0000c003cfffcfffa7cf87c7fddffffff807000100000000",
+        "difference_hash": "3dc8fa90da9499c69ac6c26ce278e26eb163e0607e627e62bc62ce62ee73f773",
+        "colour_grid": "895007744f12414c313b4c35384b37394c36434c307750116835134e31162924232421232522242523242c2723503a1a483a2859544d5551525653564b484a4d4a4c56514e45402645452d423a35483737473838453333453433493a35455232977120393f185f553b616b53676d576e5d44785b3d9295606c655e1f5e3c35824445a75c73bc8744964b53834070894a314aa10f51a7276f566c972777a46d1d782b478559719b865b588c3d5f98316c544a7d2e798a6342632f6e6d56988282966a6e7e7373696753635c3d7c614d665237785b4d8b696783444972464a773938722c2775302a722c287240416e5354442e373f2e37452429401616441c1c411717452e34463e44191e29191e291a1b241b161b1d191f1b161b202129222730"
+      },
+      "miniature_art_direction": {
+        "version": "episode-art-v1",
+        "episode_id": "s3ep16_sunken_code",
+        "layout": "headline_top",
+        "motif": "comic_arrows",
+        "composition_phase": 2,
+        "phase_treatment": "top_window",
+        "primary_rgb": [
+          255,
+          52,
+          46
+        ],
+        "secondary_rgb": [
+          54,
+          245,
+          170
+        ],
+        "tint_rgb": [
+          41,
+          19,
+          11
+        ],
+        "hero_zoom": 1.1,
+        "hero_x_shift": -0.16,
+        "hero_y_shift": -0.03,
+        "recipe": "headline_top:comic_arrows:top_window:h002:z110:x04:y17",
+        "id": "d51f20ffe5bb7531"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep16_luck_meter",
+          "score": 0.828363,
+          "layout_similarity": 0.875,
+          "luminance_similarity": 0.777344,
+          "difference_similarity": 0.585938,
+          "colour_similarity": 0.874237,
+          "near_duplicate": false
+        }
+      },
+      "miniature_unique": true,
+      "miniature_visual_unique": true,
+      "same_episode_crossposted": true,
+      "status": "sent",
+      "platforms": {
+        "youtube": {
+          "status": "sent",
+          "video_id": "ko3cpfD3LcQ",
+          "url": "https://www.youtube.com/shorts/ko3cpfD3LcQ",
+          "playlist_id": "PLPlW5hXbG_IQ",
+          "thumbnail_set": true
+        }
+      },
+      "created_at_utc": "2026-12-21T00:25:47.299242+00:00",
+      "completed_at_utc": "2026-12-21T00:26:37.863727+00:00"
     }
   ],
   "custom_seasons": {},
