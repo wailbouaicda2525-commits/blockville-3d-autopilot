@@ -25515,5 +25515,378 @@
   ],
   "hook": "BREAKING: $100M TREASURE CAN BE STOLEN IF YOU BREAK THIS ONE RULE!",
   "title": "Treasure PIN Shock: Baron’s Billboard Breaks the Law!"
+ },
+ "S03EP17": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "RIGGED WHEEL!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "float_tag": "BARRON GOLD",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Spin the wheel, losers! One winner gets a hundred million dollars, the rest get exiled to the swamp of despair!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Easy money, losers. I’m taking the hundred million for my new gold-plated toothbrush. You guys can fight over mud.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "CAPT. MARA",
+      "id": "karen",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "siren",
+      0.5
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Rules are rules! No peeking, no touching the mechanism, and absolutely no questioning my perfect, fair, unbiased game design.",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Wait, this wheel spins way too fast. There’s no friction. It’s not a wheel, it’s a cheat code in disguise!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ring",
+      0.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Leo, look at the axle. It’s not balanced. Baron is definitely forcing the outcome to keep the money in his pocket.",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": {
+     "color": "#00FFFF",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "HE CHEATED!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "BARRON GOLD",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ],
+     [
+      "cheer",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Silence! The wheel has spoken! I win! The money is mine! Behold my new private jet made of pure gold!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy",
+      "float_tag": "CHIEF KAI",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Hold on! I found it! There’s a hidden brake pedal under his podium. He’s been stopping the wheel on his favorite number!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "smirk",
+      "float_tag": "NANA PEARL",
+      "id": "grandma",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Back in seventy-five, I used a paperclip to jam a slot machine. But this? This is just lazy engineering, baby.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "angry",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Tessa, hit the pedal! Now! Show this greedy old crook that the people have finally had enough of his nonsense!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": {
+     "color": "#FFFF00",
+     "end_rel": 2.0,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "JUSTICE SERVED!"
+    },
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Got you! The brake is jammed! The wheel spins freely! And guess who lands on the 'You Win' space this time?",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "stern",
+      "float_tag": "WARDEN CRUZ",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "BARRON GOLD",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Baron Gold, you are under arrest for fraud, wiretapping, and being incredibly annoying. Take him to the cell, Warden Cruz!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ],
+     [
+      "chaching",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "We did it! The money is safe! Remember, always check the brakes before you trust a billionaire’s game show. Team Milo or Team Mayor? Comment below!",
+    "vfx": "cash_rain"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Million dollars? Please. This wheel is a direct robbery, and I caught him.",
+  "title": "He Rigged The Wheel For $100M! 😱"
  }
 }

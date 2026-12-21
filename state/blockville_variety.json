@@ -461,10 +461,17 @@
    "template_name": "Giant Gag",
    "voice": "vp18_us_anchor",
    "voice_name": "News Anchor US"
+  },
+  "S3EP17": {
+   "episode_key": "S3EP17",
+   "template": "mt17_storm",
+   "template_name": "Storm Cut",
+   "voice": "vp10_us_rapid",
+   "voice_name": "Rapid US"
   }
  },
- "last_template": "mt13_giant",
- "last_voice": "vp18_us_anchor",
+ "last_template": "mt17_storm",
+ "last_voice": "vp10_us_rapid",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -478,8 +485,7 @@
   "mt03_zoom",
   "mt11_chill",
   "mt08_wide",
-  "mt16_street",
-  "mt17_storm"
+  "mt16_street"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -494,7 +500,6 @@
   "vp15_us_mixed_b",
   "vp19_us_hype",
   "vp20_us_calm",
-  "vp08_ie_lilt",
-  "vp10_us_rapid"
+  "vp08_ie_lilt"
  ]
 }
