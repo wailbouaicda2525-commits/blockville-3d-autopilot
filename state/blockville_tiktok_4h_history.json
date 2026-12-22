@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 12,
+    "short_ep_index": 13,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -85,7 +85,8 @@
     "s3ep08_pirate_bunker",
     "s3ep09_million_button",
     "s3ep10_floor_is_gold",
-    "s3ep11_cloned_keys"
+    "s3ep11_cloned_keys",
+    "s3ep12_night_hunter"
   ],
   "episodes": [
     {
@@ -6860,6 +6861,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7721913331295980839",
       "published_at_utc": "2026-12-22T00:09:08.504711+00:00",
       "planned_gap_hours": 6.396
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 12,
+      "episode_id": "s3ep12_night_hunter",
+      "title": "S3 EP12: Hiding In The Host's Statue 😱",
+      "season_episode_label": "S3 · EP 12",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:center:first:y39:h212:s64:z103:x16:y35:i59:t098:g70:n00",
+      "miniature_sha256": "acde0d5708df60b7be0eb2087468f60c3b336e70934f4e5900058ba655e577bc",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000000000000000fe00ff00ff00ff00c00f81efc3fffffffffffff7ffe3ffc",
+        "luminance_hash": "00000180000000001fd80ff007e00ff0c000fe3ee23fffffffffffff7ffe3ffc",
+        "difference_hash": "00ff00ff00ff637d8dc692fee379e5387ec7da9f6b9f6e9f00ff01ff00ff00ff",
+        "colour_grid": "292d313032343e3c3a4b453f4a45403a3b3c2d3236292d32433f38494339534a3e5d55495e5549534a3d494339423f384d463c50483d544b40574d41574d41554b3f51493d4d473c4c47414d58684f627e4e63814d627f4e60784d56634d463f48423c484749646a76707e946f7f965d647048454448423b384b4b3a4d4d66717977808b7a849064707838494a354747495f77475d74475d743e57613d5760425a6e44586e43556a526a874d65824b627f3f51663a495b4d647f5267804e6179556b8451668050667f4d5d744e5b70576c86576e87566b84546b835770895c76905f79935f79935d7690577089546b834b6379546d855e7993647f9b647f9b5e7993546d854c637941586c4d667c5b758e637f99647f9a5b768e4d667c42586c"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep12_night_hunter",
+        "season_num": 3,
+        "ep_num": 12,
+        "label": "S3 · EP 12",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "center",
+        "accent_line": "first",
+        "anchor_y": 0.3877,
+        "hue": 212,
+        "accent_rgb": [
+          91,
+          166,
+          255
+        ],
+        "glow_rgb": [
+          60,
+          116,
+          253
+        ],
+        "tint_rgb": [
+          10,
+          27,
+          38
+        ],
+        "hero_zoom": 1.0323,
+        "hero_x_bias": -0.0375,
+        "hero_y_bias": 0.1525,
+        "frame_inset": 59,
+        "type_scale": 0.9784,
+        "grade_strength": 0.7028,
+        "tilt": 1.09,
+        "decoration": [
+          "double_frame",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:ghost:center:first:y39:h212:s64:z103:x16:y35:i59:t098:g70:n00",
+        "id": "b8ac761380e1379b"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep09_sunlight_paywall",
+          "score": 0.868281,
+          "layout_similarity": 0.886719,
+          "luminance_similarity": 0.835938,
+          "difference_similarity": 0.722656,
+          "colour_similarity": 0.922263,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.868,
+        "closest_prior_episode": "ep09_sunlight_paywall",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 71.733,
+      "video_path": "build/tiktok_4h/S03E12_s3ep12_night_hunter_20261222_130306/S03E12_s3ep12_night_hunter_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E12_s3ep12_night_hunter_20261222_130306/S03E12_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e12_s3ep12_night_hunter.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2a75ac8c14d634a868499b",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7722113934240615713",
+      "published_at_utc": "2026-12-22T13:07:50.815034+00:00",
+      "planned_gap_hours": 12.889
     }
   ],
   "custom_seasons": {},
