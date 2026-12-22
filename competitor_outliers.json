@@ -1,43 +1,35 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-21T06:31:20Z",
+  "updated_utc": "2026-12-22T06:31:19Z",
   "outliers": [
-    {
-      "channel": "Nutshell Animations",
-      "video_id": "Ath6iEFt9EI",
-      "title": "I Love You Dad ❤️ (Animation Meme) Anim: Mansurella #shorts",
-      "views": 4636730,
-      "median": 1036224,
-      "multiplier": 4.47
-    },
     {
       "channel": "The Land Of Boggs",
       "video_id": "R30eEFRoqMU",
       "title": "Too Old For The Kids Table",
-      "views": 3562203,
-      "median": 1040070,
-      "multiplier": 3.42
+      "views": 3714761,
+      "median": 985802,
+      "multiplier": 3.77
     },
     {
       "channel": "Nutshell Animations",
-      "video_id": "KcIQAlMaZB4",
-      "title": "Better Food 🤔 (Animation Meme) Anim: Don_Wakamole #shorts",
-      "views": 2823391,
-      "median": 1036224,
-      "multiplier": 2.72
+      "video_id": "Ath6iEFt9EI",
+      "title": "I Love You Dad ❤️ (Animation Meme) Anim: Mansurella #shorts",
+      "views": 4854052,
+      "median": 1644750,
+      "multiplier": 2.95
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "Krwe97CO5ww",
       "title": "Sick boyfriend REDEEMED",
-      "views": 2398819,
-      "median": 1040070,
-      "multiplier": 2.31
+      "views": 2418639,
+      "median": 985802,
+      "multiplier": 2.45
     }
   ],
   "top_outlier_patterns": [
-    "(4.47x) I Love You Dad ❤️ (Animation Meme) Anim: Mansurella #shorts",
-    "(3.42x) Too Old For The Kids Table",
-    "(2.72x) Better Food 🤔 (Animation Meme) Anim: Don_Wakamole #shorts"
+    "(3.77x) Too Old For The Kids Table",
+    "(2.95x) I Love You Dad ❤️ (Animation Meme) Anim: Mansurella #shorts",
+    "(2.45x) Sick boyfriend REDEEMED"
   ]
 }
