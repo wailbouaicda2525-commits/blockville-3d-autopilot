@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 11,
+    "short_ep_index": 12,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -84,7 +84,8 @@
     "s3ep07_shrinking_circle",
     "s3ep08_pirate_bunker",
     "s3ep09_million_button",
-    "s3ep10_floor_is_gold"
+    "s3ep10_floor_is_gold",
+    "s3ep11_cloned_keys"
   ],
   "episodes": [
     {
@@ -6751,6 +6752,114 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7721812722475650337",
       "published_at_utc": "2026-12-21T17:38:45.086153+00:00",
       "planned_gap_hours": 4.373
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 11,
+      "episode_id": "s3ep11_cloned_keys",
+      "title": "S3 EP11: 1 Gold Key Makes You Starve! 😱 #Shorts",
+      "season_episode_label": "S3 · EP 11",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:right:last:y54:h237:s65:z105:x29:y15:i59:t095:g49:n01",
+      "miniature_sha256": "4a6835c52fc1d169ba4d15ebe47024707e5b8f872ce929a847d7d8f8c29fc75f",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000007e0fffffffffffffffffffffffff9fff87fe01f00000000000000000000",
+        "luminance_hash": "00003ff0fffffffffffffffffffffffef8fffc7fc21f00180000000000000000",
+        "difference_hash": "40ff18ff01ff41fd45fdffdcf28f6a6bfe2bfe07eb13ff1d41fd43fd41fd40fd",
+        "colour_grid": "322d393c353d4b3a355c40305d43354a3e3e39363f312d3b6449417253467b553c825839845a3b7b553b6d4d3c62473c815a3f875c3c8f603c93633c93633c8f603c875c3c81593f8f623f91613c93633c94643c93643c93633c91613c8f623f8d613e8c5f3b89603f7e61497a624c8562458e62408e623f57665455625357645e726d79847b8d7d787f8e87896c706658698553648243557653415e7c66857a76977b80a25f6b89575d8051587b4c52754135573f336f4f4f965458a05056884a4f6e444969404665373b58353855474b6d4c50734b4f703a3d5b3a3e5b3d415e3e425f3e425f3d415e3a3e5c3a3e5b292c472b2e492f334d3236503235502f334d2b2e48292c471f213a22243c2729402a2c432a2c4327293f22243c1f213a"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep11_cloned_keys",
+        "season_num": 3,
+        "ep_num": 11,
+        "label": "S3 · EP 11",
+        "nonce": 1,
+        "structure": "frame",
+        "align": "right",
+        "accent_line": "last",
+        "anchor_y": 0.5423,
+        "hue": 237,
+        "accent_rgb": [
+          89,
+          97,
+          255
+        ],
+        "glow_rgb": [
+          80,
+          57,
+          246
+        ],
+        "tint_rgb": [
+          16,
+          25,
+          65
+        ],
+        "hero_zoom": 1.0488,
+        "hero_x_bias": 0.0913,
+        "hero_y_bias": -0.0513,
+        "frame_inset": 59,
+        "type_scale": 0.9526,
+        "grade_strength": 0.493,
+        "tilt": -3.17,
+        "decoration": [
+          "brackets",
+          "streak",
+          "tick_rail"
+        ],
+        "recipe": "clean-poster-v2:frame:right:last:y54:h237:s65:z105:x29:y15:i59:t095:g49:n01",
+        "id": "131a21f566d007ee"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep22_smile_permit",
+          "score": 0.877302,
+          "layout_similarity": 0.925781,
+          "luminance_similarity": 0.863281,
+          "difference_similarity": 0.65625,
+          "colour_similarity": 0.874401,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 1,
+        "closest_prior_score": 0.877,
+        "closest_prior_episode": "ep22_smile_permit",
+        "house_margin": 0.88,
+        "regenerated": [
+          {
+            "nonce": 0,
+            "score": 0.886,
+            "closest": "ep22_smile_permit"
+          }
+        ]
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 83.0,
+      "video_path": "build/tiktok_4h/S03E11_s3ep11_cloned_keys_20261222_000314/S03E11_s3ep11_cloned_keys_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E11_s3ep11_cloned_keys_20261222_000314/S03E11_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e11_s3ep11_cloned_keys.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b29bf388ce2727aa1088613",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7721913331295980839",
+      "published_at_utc": "2026-12-22T00:09:08.504711+00:00",
+      "planned_gap_hours": 6.396
     }
   ],
   "custom_seasons": {},
