@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 13,
+    "short_ep_index": 14,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -86,7 +86,8 @@
     "s3ep09_million_button",
     "s3ep10_floor_is_gold",
     "s3ep11_cloned_keys",
-    "s3ep12_night_hunter"
+    "s3ep12_night_hunter",
+    "s3ep13_lie_detector"
   ],
   "episodes": [
     {
@@ -6962,6 +6963,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7722113934240615713",
       "published_at_utc": "2026-12-22T13:07:50.815034+00:00",
       "planned_gap_hours": 12.889
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 13,
+      "episode_id": "s3ep13_lie_detector",
+      "title": "S3 EP13: In Blockville, Your Credit Score Floats Over Your Head...",
+      "season_episode_label": "S3 · EP 13",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:ghost:right:first:y52:h279:s72:z102:x05:y29:i53:t094:g53:n00",
+      "miniature_sha256": "068ac84812a994079691ed9fd678604c3f26a342866fcf66d0f28d3e038ce8df",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000003e03ffc1ffe001e000400001c7e1ffe3ffff81fc01ffc3efff83ff83ffc",
+        "luminance_hash": "00203ff07fff1fff081e001f00003f5c16fe9efee00f9c3fde3cfff83ff83ffc",
+        "difference_hash": "403f1aff03ff869d0e8d468d06883d4f4223cb2fbe84d696d79f037f037f007f",
+        "colour_grid": "402b3b48334054383a5d3f4159475b51435b4436483e2c3c643f3e7448447c493c744b46654c56634953674243663c3a3d4a415f4b3e7e4b3a7f4a397c493a7e4a3b7b483974453a284943364e465f443b633a37633a37714237784637704639253838353d3c543a3f492e40492e3f633c3b6f41376f433841294b6d387b74367c6d337a6e347b79397c7c3e7a663f574b3a585d44727e58837a5177835b828b658f8569935e516e5349685a4b6c694d695b314b5f37516a516d6a597c5f50745c4776594373583e703620403720415f4475684d83664d7f5f4a785c47755e497758456559466665507d5f4a7954416d59476f5f4d7668568073596f715a7968568157476f47385e55406b5e4b766c5884795f7a7660876c59855e4a754e3b65"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep13_lie_detector",
+        "season_num": 3,
+        "ep_num": 13,
+        "label": "S3 · EP 13",
+        "nonce": 0,
+        "structure": "ghost",
+        "align": "right",
+        "accent_line": "first",
+        "anchor_y": 0.52,
+        "hue": 279,
+        "accent_rgb": [
+          192,
+          70,
+          255
+        ],
+        "glow_rgb": [
+          180,
+          33,
+          212
+        ],
+        "tint_rgb": [
+          30,
+          9,
+          49
+        ],
+        "hero_zoom": 1.0197,
+        "hero_x_bias": -0.1462,
+        "hero_y_bias": 0.0862,
+        "frame_inset": 53,
+        "type_scale": 0.9409,
+        "grade_strength": 0.5288,
+        "tilt": -6.89,
+        "decoration": [
+          "grain",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:ghost:right:first:y52:h279:s72:z102:x05:y29:i53:t094:g53:n00",
+        "id": "2a7808c035ec570f"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep03_invisible_maze",
+          "score": 0.794418,
+          "layout_similarity": 0.792969,
+          "luminance_similarity": 0.730469,
+          "difference_similarity": 0.648438,
+          "colour_similarity": 0.928731,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.794,
+        "closest_prior_episode": "s3ep03_invisible_maze",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 80.933,
+      "video_path": "build/tiktok_4h/S03E13_s3ep13_lie_detector_20261222_173307/S03E13_s3ep13_lie_detector_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E13_s3ep13_lie_detector_20261222_173307/S03E13_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e13_s3ep13_lie_detector.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2ab533325413f17a65640c",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7722183782937267489",
+      "published_at_utc": "2026-12-22T17:38:39.822431+00:00",
+      "planned_gap_hours": 4.411
     }
   ],
   "custom_seasons": {},
