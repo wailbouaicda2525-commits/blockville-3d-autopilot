@@ -1,35 +1,43 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-22T06:31:19Z",
+  "updated_utc": "2026-12-23T06:31:27Z",
   "outliers": [
     {
       "channel": "The Land Of Boggs",
       "video_id": "R30eEFRoqMU",
       "title": "Too Old For The Kids Table",
-      "views": 3714761,
-      "median": 985802,
-      "multiplier": 3.77
+      "views": 3834218,
+      "median": 1010089,
+      "multiplier": 3.8
     },
     {
       "channel": "Nutshell Animations",
-      "video_id": "Ath6iEFt9EI",
-      "title": "I Love You Dad ❤️ (Animation Meme) Anim: Mansurella #shorts",
-      "views": 4854052,
-      "median": 1644750,
-      "multiplier": 2.95
+      "video_id": "zSMeg4OXuyw",
+      "title": "Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
+      "views": 3898228,
+      "median": 1554267,
+      "multiplier": 2.51
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "Krwe97CO5ww",
       "title": "Sick boyfriend REDEEMED",
-      "views": 2418639,
-      "median": 985802,
-      "multiplier": 2.45
+      "views": 2433195,
+      "median": 1010089,
+      "multiplier": 2.41
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "RV6kiOxprIo",
+      "title": "Commas Matter 😩 (Animation Meme) Anim: Mansurella #shorts",
+      "views": 3570607,
+      "median": 1554267,
+      "multiplier": 2.3
     }
   ],
   "top_outlier_patterns": [
-    "(3.77x) Too Old For The Kids Table",
-    "(2.95x) I Love You Dad ❤️ (Animation Meme) Anim: Mansurella #shorts",
-    "(2.45x) Sick boyfriend REDEEMED"
+    "(3.8x) Too Old For The Kids Table",
+    "(2.51x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
+    "(2.41x) Sick boyfriend REDEEMED"
   ]
 }
