@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 15,
+    "short_ep_index": 16,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -88,7 +88,8 @@
     "s3ep11_cloned_keys",
     "s3ep12_night_hunter",
     "s3ep13_lie_detector",
-    "s3ep14_supply_drop"
+    "s3ep14_supply_drop",
+    "s3ep15_body_swap_game"
   ],
   "episodes": [
     {
@@ -7172,6 +7173,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7722284286669245729",
       "published_at_utc": "2026-12-23T00:08:38.119848+00:00",
       "planned_gap_hours": 6.397
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 15,
+      "episode_id": "s3ep15_body_swap_game",
+      "title": "S3 EP15: STUCK TO RICO FOR 24 HOURS?! 😱",
+      "season_episode_label": "S3 · EP 15",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:center:none:y63:h280:s62:z104:x07:y34:i72:t116:g59:n00",
+      "miniature_sha256": "0c6ad0c750509456dd19a7301a2a33abbee3409eb6747a0239302debb250d2d7",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000007e03e3ff81f8007c0038001c380fffffffffe7fffffffff3ffc1ff8",
+        "luminance_hash": "000003800ff23ffefc3fc003c00391e3c080fffff6fffe3fffffffff1ff80ff0",
+        "difference_hash": "01ff40fd00fd03fd179deb897db898b9eaec23b6333de71900fd01fd00ff00ff",
+        "colour_grid": "3b2c42413347523e4c6a46456945444f3d4e4133493d2e466d4446774a47885449985f52985f5284534c744a4b6f464f9055499959489f5e499b5c47985a479e5d48995a4a945953995d4b8e5b4e8d5a4c5d3a384d2f329256459f5e4aa06055965e506a4f5a5d475660434f61434e784b48814f4a9c5f56856157745b64664f5d7553657f586b744c5a6f46528d5d5c76728768687072637189657185606a7c4d5f80485d7a536d8d779f927d96937c95947c93937c8f957c938d728a8a6e94816b96866c948a6f97725d816e5c7c877296846f938f74a3826a97896f9e8f75a58f75a48f75a49076a58b70a0876c9d725a867e64928a709f9177a69177a68a709f7e6593745b89644c78725a878269968c72a18c72a1826997725a87644c78"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep15_body_swap_game",
+        "season_num": 3,
+        "ep_num": 15,
+        "label": "S3 · EP 15",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "center",
+        "accent_line": "none",
+        "anchor_y": 0.6266,
+        "hue": 280,
+        "accent_rgb": [
+          202,
+          97,
+          255
+        ],
+        "glow_rgb": [
+          217,
+          65,
+          248
+        ],
+        "tint_rgb": [
+          38,
+          16,
+          57
+        ],
+        "hero_zoom": 1.037,
+        "hero_x_bias": -0.13,
+        "hero_y_bias": 0.1375,
+        "frame_inset": 72,
+        "type_scale": 1.1565,
+        "grade_strength": 0.5899,
+        "tilt": -5.2,
+        "decoration": [
+          "double_frame",
+          "brackets",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:rail:center:none:y63:h280:s62:z104:x07:y34:i72:t116:g59:n00",
+        "id": "199d78314660e3b4"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep01_golden_ticket",
+          "score": 0.781226,
+          "layout_similarity": 0.757812,
+          "luminance_similarity": 0.738281,
+          "difference_similarity": 0.660156,
+          "colour_similarity": 0.941285,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.781,
+        "closest_prior_episode": "s3ep01_golden_ticket",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 80.233,
+      "video_path": "build/tiktok_4h/S03E15_s3ep15_body_swap_game_20261223_130306/S03E15_s3ep15_body_swap_game_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E15_s3ep15_body_swap_game_20261223_130306/S03E15_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e15_s3ep15_body_swap_game.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2bc7382ab7af1bfcca7413",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7722485091833777447",
+      "published_at_utc": "2026-12-23T13:07:49.796614+00:00",
+      "planned_gap_hours": 12.898
     }
   ],
   "custom_seasons": {},
