@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 14,
+    "short_ep_index": 15,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -87,7 +87,8 @@
     "s3ep10_floor_is_gold",
     "s3ep11_cloned_keys",
     "s3ep12_night_hunter",
-    "s3ep13_lie_detector"
+    "s3ep13_lie_detector",
+    "s3ep14_supply_drop"
   ],
   "episodes": [
     {
@@ -7064,6 +7065,113 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7722183782937267489",
       "published_at_utc": "2026-12-22T17:38:39.822431+00:00",
       "planned_gap_hours": 4.411
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 14,
+      "episode_id": "s3ep14_supply_drop",
+      "title": "S3 EP14: Gold Crate Drop Turns Rico Into Crabby Prisoner!",
+      "season_episode_label": "S3 · EP 14",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:right:none:y66:h265:s65:z110:x36:y17:i47:t108:g47:n01",
+      "miniature_sha256": "6e30a90bb7990c5251c324e35d9ff5d51c516f28ae6b04cad29cab1015bbca2f",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "000001c07ffe7fff7f3e3e1f3fff3fe703ffc7ffffffffff3e7c000000000000",
+        "luminance_hash": "008038f0ffff7ffffe1e1c0e1fff7f67c0dfc7fefdff7efe127c000000000000",
+        "difference_hash": "007f1a7f07ae01ff06e7c7650b9977b26043f247be2b132b1b07c4fec1bf01ff",
+        "colour_grid": "3c2f394a383c573f3a5649535751644b46564339423b303a6f493c7e52417f55416c5956695a5c6f5751754d3b6d47385f5d418a5c3a9a603a99623d97623f96603c925b397f573a326f54666b4994623d625348534d4b63534995603c735b3a2d624957654496643e6c524f5a4a546b54569362458e623b5c5b4870594b7c5c53725c5c69585e5f54546d5643906644595e6d32406f3a426d5f636e696d74626a707776836d6e76595d754e4e7557547c6e6c828884948b8899988fa878758d645f7a7a728e7c739073667d7f70838c81978f869f726c8648435c544f6756516953495f574a5d5f566d5c567049455d3430473632493a364e3d384d4138443c374d3531482d293f2825392b283d302d4234304335303d312d412b283c272437"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep14_supply_drop",
+        "season_num": 3,
+        "ep_num": 14,
+        "label": "S3 · EP 14",
+        "nonce": 1,
+        "structure": "frame",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.6575,
+        "hue": 265,
+        "accent_rgb": [
+          157,
+          89,
+          255
+        ],
+        "glow_rgb": [
+          162,
+          56,
+          241
+        ],
+        "tint_rgb": [
+          20,
+          11,
+          45
+        ],
+        "hero_zoom": 1.0952,
+        "hero_x_bias": 0.1588,
+        "hero_y_bias": -0.0312,
+        "frame_inset": 47,
+        "type_scale": 1.0756,
+        "grade_strength": 0.4651,
+        "tilt": 2.95,
+        "decoration": [
+          "streak",
+          "grain"
+        ],
+        "recipe": "clean-poster-v2:frame:right:none:y66:h265:s65:z110:x36:y17:i47:t108:g47:n01",
+        "id": "70a75508ae9e2797"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep27_mayor_bankrupt",
+          "score": 0.844163,
+          "layout_similarity": 0.84375,
+          "luminance_similarity": 0.851562,
+          "difference_similarity": 0.800781,
+          "colour_similarity": 0.860267,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 1,
+        "closest_prior_score": 0.844,
+        "closest_prior_episode": "ep27_mayor_bankrupt",
+        "house_margin": 0.88,
+        "regenerated": [
+          {
+            "nonce": 0,
+            "score": 0.888,
+            "closest": "ep22_smile_permit"
+          }
+        ]
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 75.333,
+      "video_path": "build/tiktok_4h/S03E14_s3ep14_supply_drop_20261223_000309/S03E14_s3ep14_supply_drop_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E14_s3ep14_supply_drop_20261223_000309/S03E14_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e14_s3ep14_supply_drop.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2b10990e2d6912ecb9c920",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7722284286669245729",
+      "published_at_utc": "2026-12-23T00:08:38.119848+00:00",
+      "planned_gap_hours": 6.397
     }
   ],
   "custom_seasons": {},
