@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 16,
+    "short_ep_index": 17,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -89,7 +89,8 @@
     "s3ep12_night_hunter",
     "s3ep13_lie_detector",
     "s3ep14_supply_drop",
-    "s3ep15_body_swap_game"
+    "s3ep15_body_swap_game",
+    "s3ep16_sunken_code"
   ],
   "episodes": [
     {
@@ -7275,6 +7276,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7722485091833777447",
       "published_at_utc": "2026-12-23T13:07:49.796614+00:00",
       "planned_gap_hours": 12.898
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 16,
+      "episode_id": "s3ep16_sunken_code",
+      "title": "S3 EP16: Treasure PIN Shock: Baron’s Billboard Breaks the Law!",
+      "season_episode_label": "S3 · EP 16",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:frame:center:last:y34:h287:s76:z102:x04:y30:i66:t096:g52:n00",
+      "miniature_sha256": "f7671a2485643c4af570b6ae2ad1b23eb854bcf4c21e82ad58fc0570caaa8355",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "03c03ff8ffffffffffffffff7fffe3ff8007800fe00f00000000000000000000",
+        "luminance_hash": "01c03ff8ffffffdffffe1fff7fffe5c78087809ef89f00100000000000000000",
+        "difference_hash": "007f007f47a7194719c74061312e72f1f0c9cccf2ecdc6cd46cd59cf493f417f",
+        "colour_grid": "3e22374a29365f373a6543536248634d395340293f3b223a733a3a814039854a4676556b715671714c5c7b413f73393b66504895595278566261556f58506b665262955951824a40415e5a83737c906a83987a978a6e88886474a5706d774f443a4550653f6d7b3f739556959358938b44779744638647455e42575d3065523060693c706a3d7165376a743a687c45494a40622224592127473e3c3d3537403031404b3d585243584b3e6242356137335030343c32313e373348513f65503f6348365a48365b433151331f31341e303f2d494c3a5e4c3a5e32244430244331223f2b142a2c15293723403e2f503d2d4e2e203e2c1f3d2e203c33213a34213a3424403022402b1d3b271936291c382c203b3123373123362c203b291c38231632"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep16_sunken_code",
+        "season_num": 3,
+        "ep_num": 16,
+        "label": "S3 · EP 16",
+        "nonce": 0,
+        "structure": "frame",
+        "align": "center",
+        "accent_line": "last",
+        "anchor_y": 0.343,
+        "hue": 287,
+        "accent_rgb": [
+          212,
+          61,
+          255
+        ],
+        "glow_rgb": [
+          224,
+          28,
+          235
+        ],
+        "tint_rgb": [
+          41,
+          8,
+          59
+        ],
+        "hero_zoom": 1.022,
+        "hero_x_bias": -0.16,
+        "hero_y_bias": 0.1,
+        "frame_inset": 66,
+        "type_scale": 0.9643,
+        "grade_strength": 0.5195,
+        "tilt": 5.96,
+        "decoration": [
+          "double_frame",
+          "brackets",
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:frame:center:last:y34:h287:s76:z102:x04:y30:i66:t096:g52:n00",
+        "id": "3af3dc86966f9c32"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep16_luck_meter",
+          "score": 0.86666,
+          "layout_similarity": 0.90625,
+          "luminance_similarity": 0.820312,
+          "difference_similarity": 0.652344,
+          "colour_similarity": 0.912595,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.867,
+        "closest_prior_episode": "ep16_luck_meter",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 66.367,
+      "video_path": "build/tiktok_4h/S03E16_s3ep16_sunken_code_20261223_173616/S03E16_s3ep16_sunken_code_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E16_s3ep16_sunken_code_20261223_173616/S03E16_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e16_s3ep16_sunken_code.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2c07630dc2c75ea70d95ed",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7722555631961427233",
+      "published_at_utc": "2026-12-23T17:41:34.820587+00:00",
+      "planned_gap_hours": 4.411
     }
   ],
   "custom_seasons": {},
