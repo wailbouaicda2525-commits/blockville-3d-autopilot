@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 19,
+    "short_ep_index": 20,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -92,7 +92,8 @@
     "s3ep15_body_swap_game",
     "s3ep16_sunken_code",
     "s3ep17_rigged_wheel",
-    "s3ep18_luxury_vs_hut"
+    "s3ep18_luxury_vs_hut",
+    "s3ep19_sabotage_chef"
   ],
   "episodes": [
     {
@@ -7583,6 +7584,106 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7722858457577032993",
       "published_at_utc": "2026-12-24T13:16:34.125285+00:00",
       "planned_gap_hours": 12.885
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 19,
+      "episode_id": "s3ep19_sabotage_chef",
+      "title": "S3 EP19: Rico Salted Leo's Sugar! The Ultimate Island Fumble",
+      "season_episode_label": "S3 · EP 19",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:rail:left:last:y32:h283:s68:z104:x17:y08:i72:t099:g53:n00",
+      "miniature_sha256": "4962f4bb5036b44b899a73a108e339a1e06eee77384c159ae623a956fde97ed4",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "0000000003c07fffffffffffffffc007c00fc01fc03fffffffff7fff1ff80ff0",
+        "luminance_hash": "0000000000007ffe7fffffc3c03f4102c00fe23fe23fffffffff7ffe1ff80ff0",
+        "difference_hash": "01fd00ef40fd252f35ef30d5e70d7dbd6e457b07b31d479d40fd00fd00ff00ff",
+        "colour_grid": "3a2530442f37553736693d30653a2e4d33373f2d39382432703d327c45348b4d379451389350358b4d39824c4276423f945742a06758aa6e60ad6d61ab6c5da86d5ca2695c98584ba56853b38788b5878bb98b91b37e7aae7060ad705da8614ea55e52a05b849f59929f628597635ba05d41a85d3cac614879675b7a4f5e7a455f794a5f794d5b745e567565547c685e847193773b506e2835652335681c2f684d697c6f94807099876f9c6744644822385a304d51203984668f9278a78f74a6836b9877618a715c81715c826c587c8c72a09076a59376a8816793866c998d73a29177a69177a68d73a2876d9b866a9a6c557e775f8a856c998e74a28e74a2856c99785f8a6e56815c456d6c547e7f66928b719f8b719f7f66926c557e5c466d"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep19_sabotage_chef",
+        "season_num": 3,
+        "ep_num": 19,
+        "label": "S3 · EP 19",
+        "nonce": 0,
+        "structure": "rail",
+        "align": "left",
+        "accent_line": "last",
+        "anchor_y": 0.3206,
+        "hue": 283,
+        "accent_rgb": [
+          204,
+          81,
+          255
+        ],
+        "glow_rgb": [
+          198,
+          43,
+          219
+        ],
+        "tint_rgb": [
+          24,
+          8,
+          36
+        ],
+        "hero_zoom": 1.0431,
+        "hero_x_bias": -0.0262,
+        "hero_y_bias": -0.1225,
+        "frame_inset": 72,
+        "type_scale": 0.9889,
+        "grade_strength": 0.5262,
+        "tilt": -5.36,
+        "decoration": [
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:rail:left:last:y32:h283:s68:z104:x17:y08:i72:t099:g53:n00",
+        "id": "caad6f00a479ce12"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep20_battery_life",
+          "score": 0.805386,
+          "layout_similarity": 0.808594,
+          "luminance_similarity": 0.789062,
+          "difference_similarity": 0.710938,
+          "colour_similarity": 0.85896,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.805,
+        "closest_prior_episode": "ep20_battery_life",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 73.833,
+      "video_path": "build/tiktok_4h/S03E19_s3ep19_sabotage_chef_20261224_173319/S03E19_s3ep19_sabotage_chef_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E19_s3ep19_sabotage_chef_20261224_173319/S03E19_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e19_s3ep19_sabotage_chef.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2d588b9b795f9a8db47c56",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7722926361228184871",
+      "published_at_utc": "2026-12-24T17:40:08.175056+00:00",
+      "planned_gap_hours": 4.266
     }
   ],
   "custom_seasons": {},
