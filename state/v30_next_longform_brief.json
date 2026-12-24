@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-12-24T09:37:45Z",
+  "updated_utc": "2026-12-24T21:37:44Z",
   "source_short_id": "qkJ6j_YuLkk",
   "source_short_title": "S3 EP03: In Blockville, You Only Get 50 Words a Day #Shorts",
   "source_short_views": 606,
-  "source_short_vpd": 79.1,
+  "source_short_vpd": 74.2,
   "consumed": false,
-  "wiki_or_topic_keyword": "Limited Vocabulary Dystopia",
-  "expanded_angle": "Explore how enforced word limits shape social interaction, mental health, and economic power in Blockville, revealing the hidden economies of silence and the psychological toll of scarcity. We’ll interview residents, economists, and linguists to uncover the systemic manipulation behind the 50‑word rule and its broader commentary on modern communication overload.",
-  "cold_open_12s_script": "Imagine a world where every sunrise steals your voice—only fifty words remain, and one careless call drains them all. Today we uncover Blockville's silent tyranny and the shocking cost of a single wasted whisper.",
+  "wiki_or_topic_keyword": "Word limit dystopia",
+  "expanded_angle": "Explore how enforced daily word caps shape social interaction, economy, and mental health in Blockville, comparing it to real-world communication constraints and digital token economies. Interview residents, creators, and linguists to reveal the hidden power dynamics behind the 50‑word rule.",
+  "cold_open_12s_script": "Imagine a world where every sunrise steals 49 of your words—today I lost them all to a scam call. In Blockville, silence isn’t golden, it’s mandatory. Stay tuned as we uncover the cost of a single spoken word.",
   "titles_abc": [
-    "50 Words, 1 Life: Inside Blockville's Silent Crisis",
-    "The Word Tax: How Blockville's 50‑Word Rule Controls Everything",
-    "Silenced by Numbers: The Dark Economy of Blockville's Vocabulary"
+    "50 Words a Day: The Silent Economy of Blockville",
+    "When Words Cost Money: Blockville’s 50‑Word Rule Explained",
+    "The Word Tax: Inside Blockville’s Daily 50‑Word Limit"
   ],
-  "bridge_comment_for_short": "Loved the 49‑word disaster? Dive deeper into Blockville's word‑war in the full episode here: {LONG_URL}"
+  "bridge_comment_for_short": "Loved the 49‑word disaster? Dive deeper into Blockville’s word economy and the shocking twist in Episode 4 here: {LONG_URL}"
 }
