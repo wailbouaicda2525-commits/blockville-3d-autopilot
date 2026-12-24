@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 18,
+    "short_ep_index": 19,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -91,7 +91,8 @@
     "s3ep14_supply_drop",
     "s3ep15_body_swap_game",
     "s3ep16_sunken_code",
-    "s3ep17_rigged_wheel"
+    "s3ep17_rigged_wheel",
+    "s3ep18_luxury_vs_hut"
   ],
   "episodes": [
     {
@@ -7481,6 +7482,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7722655583941283105",
       "published_at_utc": "2026-12-24T00:09:25.920014+00:00",
       "planned_gap_hours": 6.354
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 18,
+      "episode_id": "s3ep18_luxury_vs_hut",
+      "title": "S3 EP18: Choose Villa or Hut? $100M Treasure Twist!",
+      "season_episode_label": "S3 · EP 18",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:right:none:y53:h297:s72:z108:x11:y36:i38:t087:g43:n00",
+      "miniature_sha256": "568f44f1eb9e44bfdb2b9fb0229df80b87e40ecd1c063865ff54de369c9a4c20",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00001ff0ffff7fff7c1f3c3f1fff3fff7fffffffffdce0000000000000000000",
+        "luminance_hash": "00007ff0ffff3fff3c0f3c1f0fff3fff7ffff7fffe98f0000000000000000000",
+        "difference_hash": "405f1adf01fe80fe0e642644418e1931315b524fae4fffccf34cddeec3fe43fd",
+        "colour_grid": "4c2a3d5132415d37386d3e356748535f47604e3850492b4184443d944e409e51359c553c7f565975525c78494f81423c555c43825d3dac5d39a55e3e9f5e429d5b41a95838a755382f664b476f53745e494e3c4a493b4c644649af5d38b75f372a563f3c604b795e5a7f4e5d7a4d5d925959b76341be6438423a3c826e6b8d6c759a708194687a9a717ba67067b86f51795a6c9d89a583769d9585959c8a99978a989e879d957e908d7b968d789d7e6895696572736c7871677b8767937857857b5a8a754f836a4376532f594a254e45204e492156481f54461e5240184d3e164a3d13443d12423f154841194d421a4d40184c3f174b40184c42194a42184941184c3e164a3e164945195040184c421a4d441b4a441b4b421a4d40174c43174f"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep18_luxury_vs_hut",
+        "season_num": 3,
+        "ep_num": 18,
+        "label": "S3 · EP 18",
+        "nonce": 0,
+        "structure": "split",
+        "align": "right",
+        "accent_line": "none",
+        "anchor_y": 0.5337,
+        "hue": 297,
+        "accent_rgb": [
+          246,
+          71,
+          255
+        ],
+        "glow_rgb": [
+          222,
+          35,
+          200
+        ],
+        "tint_rgb": [
+          53,
+          11,
+          63
+        ],
+        "hero_zoom": 1.0773,
+        "hero_x_bias": -0.09,
+        "hero_y_bias": 0.1588,
+        "frame_inset": 38,
+        "type_scale": 0.8682,
+        "grade_strength": 0.4279,
+        "tilt": 1.64,
+        "decoration": [
+          "brackets",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:split:right:none:y53:h297:s72:z108:x11:y36:i38:t087:g43:n00",
+        "id": "cd14e8171c1be09d"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep12_speed_walk",
+          "score": 0.875488,
+          "layout_similarity": 0.914062,
+          "luminance_similarity": 0.867188,
+          "difference_similarity": 0.738281,
+          "colour_similarity": 0.851266,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.875,
+        "closest_prior_episode": "ep12_speed_walk",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 71.833,
+      "video_path": "build/tiktok_4h/S03E18_s3ep18_luxury_vs_hut_20261224_130954/S03E18_s3ep18_luxury_vs_hut_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E18_s3ep18_luxury_vs_hut_20261224_130954/S03E18_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e18_s3ep18_luxury_vs_hut.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2d1ac5f4651c6202fcc740",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7722858457577032993",
+      "published_at_utc": "2026-12-24T13:16:34.125285+00:00",
+      "planned_gap_hours": 12.885
     }
   ],
   "custom_seasons": {},

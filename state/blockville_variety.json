@@ -468,10 +468,17 @@
    "template_name": "Storm Cut",
    "voice": "vp10_us_rapid",
    "voice_name": "Rapid US"
+  },
+  "S3EP18": {
+   "episode_key": "S3EP18",
+   "template": "mt16_street",
+   "template_name": "Street Level",
+   "voice": "vp08_ie_lilt",
+   "voice_name": "Irish Lilt"
   }
  },
- "last_template": "mt17_storm",
- "last_voice": "vp10_us_rapid",
+ "last_template": "mt16_street",
+ "last_voice": "vp08_ie_lilt",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -484,8 +491,7 @@
   "mt09_rapid",
   "mt03_zoom",
   "mt11_chill",
-  "mt08_wide",
-  "mt16_street"
+  "mt08_wide"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -499,7 +505,6 @@
   "vp07_ca_friendly",
   "vp15_us_mixed_b",
   "vp19_us_hype",
-  "vp20_us_calm",
-  "vp08_ie_lilt"
+  "vp20_us_calm"
  ]
 }

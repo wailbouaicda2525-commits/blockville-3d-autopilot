@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-23T17:41:34.820587+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-24T00:02:50.508672+00:00",
-    "planned_gap_hours": 6.354,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-24T00:09:25.920014+00:00",
+    "next_slot_utc": "2026-12-24T17:30:00+00:00",
+    "now_utc": "2026-12-24T13:02:33.493567+00:00",
+    "planned_gap_hours": 12.885,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-24T00:00:00+00:00",
+    "slot_utc": "2026-12-24T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-24T00:02:50.508672+00:00",
+    "target_utc": "2026-12-24T13:02:33.493567+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 3,
-  "ep_num": 17,
-  "episode_id": "s3ep17_rigged_wheel",
-  "title": "S3 EP17: He Rigged The Wheel For $100M! 😱",
-  "season_episode_label": "S3 · EP 17",
+  "ep_num": 18,
+  "episode_id": "s3ep18_luxury_vs_hut",
+  "title": "S3 EP18: Choose Villa or Hut? $100M Treasure Twist!",
+  "season_episode_label": "S3 · EP 18",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:band:right:last:y40:h242:s79:z100:x30:y12:i69:t088:g57:n00",
-  "miniature_sha256": "ad923510e931a46aa9b406ba7852fc298738e7160821de94d6d63efafa5d0da0",
+  "cover_recipe": "clean-poster-v2:split:right:none:y53:h297:s72:z108:x11:y36:i38:t087:g43:n00",
+  "miniature_sha256": "568f44f1eb9e44bfdb2b9fb0229df80b87e40ecd1c063865ff54de369c9a4c20",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,71 +40,70 @@
       1080,
       1920
     ],
-    "layout_hash": "000001807ffc0800000000fc00fc00000000fc3ffc7fffffffffffff7ffe3ffc",
-    "luminance_hash": "000011c07fd8fe7b000001fc00fc00000000fe7ffc3fffffffffffff7ffe1ff8",
-    "difference_hash": "00ff18ff026f469c76837ce7724f0ec37ea7d717ce06eb9d40fd00ff00ff00ff",
-    "colour_grid": "3029373a313d48373a563c38553e3d433a4238323f302935584042654a4b6c4c44714e41724f42664a41624540583e3e6848466c4a45704c456648436948436f4c4468484361464432294031273e2f263e2e2a46443f5950475d51475d3c334924213d221e3d201d3e3231536c698775728d706d8938365120244d25256825246e2927713735733b3a7b3c3b82262a553e426e3c3f6f393b6834304b35334e3e406a40426f383b646769955d608d5a5d8d393953403d4f6868956a6c9f66679067699a636698626593555885585a886a6da26a6da3696ca15f629663669b696ba26c6fa66c6fa6696ca263669c5f62964f5383585b8e62659b696ca3696ca363669b585b8e5053844246744f52835e6195676aa0676aa05e61954f5283424674"
+    "layout_hash": "00001ff0ffff7fff7c1f3c3f1fff3fff7fffffffffdce0000000000000000000",
+    "luminance_hash": "00007ff0ffff3fff3c0f3c1f0fff3fff7ffff7fffe98f0000000000000000000",
+    "difference_hash": "405f1adf01fe80fe0e642644418e1931315b524fae4fffccf34cddeec3fe43fd",
+    "colour_grid": "4c2a3d5132415d37386d3e356748535f47604e3850492b4184443d944e409e51359c553c7f565975525c78494f81423c555c43825d3dac5d39a55e3e9f5e429d5b41a95838a755382f664b476f53745e494e3c4a493b4c644649af5d38b75f372a563f3c604b795e5a7f4e5d7a4d5d925959b76341be6438423a3c826e6b8d6c759a708194687a9a717ba67067b86f51795a6c9d89a583769d9585959c8a99978a989e879d957e908d7b968d789d7e6895696572736c7871677b8767937857857b5a8a754f836a4376532f594a254e45204e492156481f54461e5240184d3e164a3d13443d12423f154841194d421a4d40184c3f174b40184c42194a42184941184c3e164a3e164945195040184c421a4d441b4a441b4b421a4d40174c43174f"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s3ep17_rigged_wheel",
+    "episode_id": "s3ep18_luxury_vs_hut",
     "season_num": 3,
-    "ep_num": 17,
-    "label": "S3 · EP 17",
+    "ep_num": 18,
+    "label": "S3 · EP 18",
     "nonce": 0,
-    "structure": "band",
+    "structure": "split",
     "align": "right",
-    "accent_line": "last",
-    "anchor_y": 0.3997,
-    "hue": 242,
+    "accent_line": "none",
+    "anchor_y": 0.5337,
+    "hue": 297,
     "accent_rgb": [
-      62,
-      55,
+      246,
+      71,
       255
     ],
     "glow_rgb": [
-      59,
-      20,
-      213
+      222,
+      35,
+      200
     ],
     "tint_rgb": [
-      6,
-      10,
-      48
+      53,
+      11,
+      63
     ],
-    "hero_zoom": 1.0,
-    "hero_x_bias": 0.1037,
-    "hero_y_bias": -0.0788,
-    "frame_inset": 69,
-    "type_scale": 0.8823,
-    "grade_strength": 0.5687,
-    "tilt": 0.11,
+    "hero_zoom": 1.0773,
+    "hero_x_bias": -0.09,
+    "hero_y_bias": 0.1588,
+    "frame_inset": 38,
+    "type_scale": 0.8682,
+    "grade_strength": 0.4279,
+    "tilt": 1.64,
     "decoration": [
-      "streak",
-      "grain",
-      "tick_rail"
+      "brackets",
+      "corner_blocks"
     ],
-    "recipe": "clean-poster-v2:band:right:last:y40:h242:s79:z100:x30:y12:i69:t088:g57:n00",
-    "id": "cf9bcfbbd2c75372"
+    "recipe": "clean-poster-v2:split:right:none:y53:h297:s72:z108:x11:y36:i38:t087:g43:n00",
+    "id": "cd14e8171c1be09d"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s3ep12_night_hunter",
-      "score": 0.813293,
-      "layout_similarity": 0.808594,
-      "luminance_similarity": 0.75,
-      "difference_similarity": 0.714844,
-      "colour_similarity": 0.931699,
+      "episode_id": "ep12_speed_walk",
+      "score": 0.875488,
+      "layout_similarity": 0.914062,
+      "luminance_similarity": 0.867188,
+      "difference_similarity": 0.738281,
+      "colour_similarity": 0.851266,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.813,
-    "closest_prior_episode": "s3ep12_night_hunter",
+    "closest_prior_score": 0.875,
+    "closest_prior_episode": "ep12_speed_walk",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,16 +112,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 88.033,
-  "video_path": "build/tiktok_4h/S03E17_s3ep17_rigged_wheel_20261224_000359/S03E17_s3ep17_rigged_wheel_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S03E17_s3ep17_rigged_wheel_20261224_000359/S03E17_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s03e17_s3ep17_rigged_wheel.jpg",
+  "duration_seconds": 71.833,
+  "video_path": "build/tiktok_4h/S03E18_s3ep18_luxury_vs_hut_20261224_130954/S03E18_s3ep18_luxury_vs_hut_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S03E18_s3ep18_luxury_vs_hut_20261224_130954/S03E18_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s03e18_s3ep18_luxury_vs_hut.jpg",
   "status": "sent",
-  "buffer_post_id": "6b2c6249b187c1e57c885fcb",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7722655583941283105",
-  "published_at_utc": "2026-12-24T00:09:25.920014+00:00",
-  "planned_gap_hours": 6.354,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7722655583941283105",
+  "buffer_post_id": "6b2d1ac5f4651c6202fcc740",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7722858457577032993",
+  "published_at_utc": "2026-12-24T13:16:34.125285+00:00",
+  "planned_gap_hours": 12.885,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7722858457577032993",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +129,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 88.0,
-    "duration_after_seconds": 88.03
+    "duration_before_seconds": 71.8,
+    "duration_after_seconds": 71.83
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00388,
-    "live_frame_delta": 0.33494,
+    "first_frame_delta": 0.00437,
+    "live_frame_delta": 0.3618,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 88.03
+    "duration_seconds": 71.83
   },
   "cover_audit": {
-    "episodes": 72,
-    "unique_covers": 72,
-    "unique_recipes": 72,
+    "episodes": 73,
+    "unique_covers": 73,
+    "unique_recipes": 73,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 2641,
+  "frames": 2155,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S03E17_s3ep17_rigged_wheel_20261224_000359/S03E17_s3ep17_rigged_wheel_tiktok.mp4",
+        "video": "build/tiktok_4h/S03E18_s3ep18_luxury_vs_hut_20261224_130954/S03E18_s3ep18_luxury_vs_hut_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 88.03,
-        "size_bytes": 39937121,
+        "duration_seconds": 71.83,
+        "size_bytes": 35418308,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +185,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 88.03,
+            "value": 71.83,
             "expected": 3.0
           }
         },
@@ -195,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S03E17_s3ep17_rigged_wheel_20261224_000359/S03E17_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S03E18_s3ep18_luxury_vs_hut_20261224_130954/S03E18_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 395648,
+        "cover_size_bytes": 210288,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 232,
+        "caption_chars": 222,
         "problems": [],
         "ok": true
       },
@@ -212,7 +211,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 88.0,
-  "next_episode": "S3 EP18",
-  "completed_at_utc": "2026-12-24T00:09:25.926056+00:00"
+  "renderer_duration_seconds": 71.8,
+  "next_episode": "S3 EP19",
+  "completed_at_utc": "2026-12-24T13:16:34.133277+00:00"
 }
