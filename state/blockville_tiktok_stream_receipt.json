@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-23T13:07:49.796614+00:00",
-    "next_slot_utc": "2026-12-24T00:00:00+00:00",
-    "now_utc": "2026-12-23T17:32:29.086542+00:00",
-    "planned_gap_hours": 4.411,
-    "reason": "وقت 12:30 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-23T17:41:34.820587+00:00",
+    "next_slot_utc": null,
+    "now_utc": "2026-12-24T00:02:50.508672+00:00",
+    "planned_gap_hours": 6.354,
+    "reason": "وقت 19:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-23T17:30:00+00:00",
+    "slot_utc": "2026-12-24T00:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-23T17:32:29.086542+00:00",
+    "target_utc": "2026-12-24T00:02:50.508672+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 3,
-  "ep_num": 16,
-  "episode_id": "s3ep16_sunken_code",
-  "title": "S3 EP16: Treasure PIN Shock: Baron’s Billboard Breaks the Law!",
-  "season_episode_label": "S3 · EP 16",
+  "ep_num": 17,
+  "episode_id": "s3ep17_rigged_wheel",
+  "title": "S3 EP17: He Rigged The Wheel For $100M! 😱",
+  "season_episode_label": "S3 · EP 17",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:frame:center:last:y34:h287:s76:z102:x04:y30:i66:t096:g52:n00",
-  "miniature_sha256": "f7671a2485643c4af570b6ae2ad1b23eb854bcf4c21e82ad58fc0570caaa8355",
+  "cover_recipe": "clean-poster-v2:band:right:last:y40:h242:s79:z100:x30:y12:i69:t088:g57:n00",
+  "miniature_sha256": "ad923510e931a46aa9b406ba7852fc298738e7160821de94d6d63efafa5d0da0",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,71 +40,71 @@
       1080,
       1920
     ],
-    "layout_hash": "03c03ff8ffffffffffffffff7fffe3ff8007800fe00f00000000000000000000",
-    "luminance_hash": "01c03ff8ffffffdffffe1fff7fffe5c78087809ef89f00100000000000000000",
-    "difference_hash": "007f007f47a7194719c74061312e72f1f0c9cccf2ecdc6cd46cd59cf493f417f",
-    "colour_grid": "3e22374a29365f373a6543536248634d395340293f3b223a733a3a814039854a4676556b715671714c5c7b413f73393b66504895595278566261556f58506b665262955951824a40415e5a83737c906a83987a978a6e88886474a5706d774f443a4550653f6d7b3f739556959358938b44779744638647455e42575d3065523060693c706a3d7165376a743a687c45494a40622224592127473e3c3d3537403031404b3d585243584b3e6242356137335030343c32313e373348513f65503f6348365a48365b433151331f31341e303f2d494c3a5e4c3a5e32244430244331223f2b142a2c15293723403e2f503d2d4e2e203e2c1f3d2e203c33213a34213a3424403022402b1d3b271936291c382c203b3123373123362c203b291c38231632"
+    "layout_hash": "000001807ffc0800000000fc00fc00000000fc3ffc7fffffffffffff7ffe3ffc",
+    "luminance_hash": "000011c07fd8fe7b000001fc00fc00000000fe7ffc3fffffffffffff7ffe1ff8",
+    "difference_hash": "00ff18ff026f469c76837ce7724f0ec37ea7d717ce06eb9d40fd00ff00ff00ff",
+    "colour_grid": "3029373a313d48373a563c38553e3d433a4238323f302935584042654a4b6c4c44714e41724f42664a41624540583e3e6848466c4a45704c456648436948436f4c4468484361464432294031273e2f263e2e2a46443f5950475d51475d3c334924213d221e3d201d3e3231536c698775728d706d8938365120244d25256825246e2927713735733b3a7b3c3b82262a553e426e3c3f6f393b6834304b35334e3e406a40426f383b646769955d608d5a5d8d393953403d4f6868956a6c9f66679067699a636698626593555885585a886a6da26a6da3696ca15f629663669b696ba26c6fa66c6fa6696ca263669c5f62964f5383585b8e62659b696ca3696ca363669b585b8e5053844246744f52835e6195676aa0676aa05e61954f5283424674"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s3ep16_sunken_code",
+    "episode_id": "s3ep17_rigged_wheel",
     "season_num": 3,
-    "ep_num": 16,
-    "label": "S3 · EP 16",
+    "ep_num": 17,
+    "label": "S3 · EP 17",
     "nonce": 0,
-    "structure": "frame",
-    "align": "center",
+    "structure": "band",
+    "align": "right",
     "accent_line": "last",
-    "anchor_y": 0.343,
-    "hue": 287,
+    "anchor_y": 0.3997,
+    "hue": 242,
     "accent_rgb": [
-      212,
-      61,
+      62,
+      55,
       255
     ],
     "glow_rgb": [
-      224,
-      28,
-      235
+      59,
+      20,
+      213
     ],
     "tint_rgb": [
-      41,
-      8,
-      59
+      6,
+      10,
+      48
     ],
-    "hero_zoom": 1.022,
-    "hero_x_bias": -0.16,
-    "hero_y_bias": 0.1,
-    "frame_inset": 66,
-    "type_scale": 0.9643,
-    "grade_strength": 0.5195,
-    "tilt": 5.96,
+    "hero_zoom": 1.0,
+    "hero_x_bias": 0.1037,
+    "hero_y_bias": -0.0788,
+    "frame_inset": 69,
+    "type_scale": 0.8823,
+    "grade_strength": 0.5687,
+    "tilt": 0.11,
     "decoration": [
-      "double_frame",
-      "brackets",
-      "streak"
+      "streak",
+      "grain",
+      "tick_rail"
     ],
-    "recipe": "clean-poster-v2:frame:center:last:y34:h287:s76:z102:x04:y30:i66:t096:g52:n00",
-    "id": "3af3dc86966f9c32"
+    "recipe": "clean-poster-v2:band:right:last:y40:h242:s79:z100:x30:y12:i69:t088:g57:n00",
+    "id": "cf9bcfbbd2c75372"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "ep16_luck_meter",
-      "score": 0.86666,
-      "layout_similarity": 0.90625,
-      "luminance_similarity": 0.820312,
-      "difference_similarity": 0.652344,
-      "colour_similarity": 0.912595,
+      "episode_id": "s3ep12_night_hunter",
+      "score": 0.813293,
+      "layout_similarity": 0.808594,
+      "luminance_similarity": 0.75,
+      "difference_similarity": 0.714844,
+      "colour_similarity": 0.931699,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.867,
-    "closest_prior_episode": "ep16_luck_meter",
+    "closest_prior_score": 0.813,
+    "closest_prior_episode": "s3ep12_night_hunter",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,16 +113,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 66.367,
-  "video_path": "build/tiktok_4h/S03E16_s3ep16_sunken_code_20261223_173616/S03E16_s3ep16_sunken_code_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S03E16_s3ep16_sunken_code_20261223_173616/S03E16_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s03e16_s3ep16_sunken_code.jpg",
+  "duration_seconds": 88.033,
+  "video_path": "build/tiktok_4h/S03E17_s3ep17_rigged_wheel_20261224_000359/S03E17_s3ep17_rigged_wheel_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S03E17_s3ep17_rigged_wheel_20261224_000359/S03E17_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s03e17_s3ep17_rigged_wheel.jpg",
   "status": "sent",
-  "buffer_post_id": "6b2c07630dc2c75ea70d95ed",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7722555631961427233",
-  "published_at_utc": "2026-12-23T17:41:34.820587+00:00",
-  "planned_gap_hours": 4.411,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7722555631961427233",
+  "buffer_post_id": "6b2c6249b187c1e57c885fcb",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7722655583941283105",
+  "published_at_utc": "2026-12-24T00:09:25.920014+00:00",
+  "planned_gap_hours": 6.354,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7722655583941283105",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +130,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 66.33,
-    "duration_after_seconds": 66.37
+    "duration_before_seconds": 88.0,
+    "duration_after_seconds": 88.03
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.004,
-    "live_frame_delta": 0.38121,
+    "first_frame_delta": 0.00388,
+    "live_frame_delta": 0.33494,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 66.37
+    "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 71,
-    "unique_covers": 71,
-    "unique_recipes": 71,
+    "episodes": 72,
+    "unique_covers": 72,
+    "unique_recipes": 72,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 1991,
+  "frames": 2641,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +162,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S03E16_s3ep16_sunken_code_20261223_173616/S03E16_s3ep16_sunken_code_tiktok.mp4",
+        "video": "build/tiktok_4h/S03E17_s3ep17_rigged_wheel_20261224_000359/S03E17_s3ep17_rigged_wheel_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 66.37,
-        "size_bytes": 32158982,
+        "duration_seconds": 88.03,
+        "size_bytes": 39937121,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +186,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 66.37,
+            "value": 88.03,
             "expected": 3.0
           }
         },
@@ -195,16 +195,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S03E16_s3ep16_sunken_code_20261223_173616/S03E16_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S03E17_s3ep17_rigged_wheel_20261224_000359/S03E17_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 211380,
+        "cover_size_bytes": 395648,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 245,
+        "caption_chars": 232,
         "problems": [],
         "ok": true
       },
@@ -212,7 +212,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 66.333,
-  "next_episode": "S3 EP17",
-  "completed_at_utc": "2026-12-23T17:41:34.826958+00:00"
+  "renderer_duration_seconds": 88.0,
+  "next_episode": "S3 EP18",
+  "completed_at_utc": "2026-12-24T00:09:25.926056+00:00"
 }
