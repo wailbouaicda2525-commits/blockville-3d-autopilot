@@ -489,10 +489,17 @@
    "template_name": "Chill",
    "voice": "vp19_us_hype",
    "voice_name": "Hype US"
+  },
+  "S3EP21": {
+   "episode_key": "S3EP21",
+   "template": "mt03_zoom",
+   "template_name": "Zoom Punch",
+   "voice": "vp15_us_mixed_b",
+   "voice_name": "Mixed Cast B"
   }
  },
- "last_template": "mt11_chill",
- "last_voice": "vp19_us_hype",
+ "last_template": "mt03_zoom",
+ "last_voice": "vp15_us_mixed_b",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -502,8 +509,7 @@
   "mt07_pingpong",
   "mt15_vault",
   "mt10_drama",
-  "mt09_rapid",
-  "mt03_zoom"
+  "mt09_rapid"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -514,7 +520,6 @@
   "vp02_warm_us",
   "vp09_us_deep",
   "vp06_au_lift",
-  "vp07_ca_friendly",
-  "vp15_us_mixed_b"
+  "vp07_ca_friendly"
  ]
 }

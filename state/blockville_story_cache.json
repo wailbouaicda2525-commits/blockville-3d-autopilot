@@ -26864,5 +26864,450 @@
   ],
   "hook": "TIDE RISES, TREASURE LOST, EVERYONE'S DOOMED IN 60 SECONDS!",
   "title": "Tide Traps Contestants! 60‑Sec Puzzle Panic 🌊💎"
+ },
+ "S03EP21": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FF0000",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "ILLEGAL BROADCAST!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "float_tag": "BARON",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ],
+     [
+      "fail",
+      1.2
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Guys, look! The signal tower is glowing red. This broadcast is totally illegal, and Baron Gold just deleted my account balance to zero!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "float_tag": "MARA",
+      "id": "karen",
+      "slot": "left"
+     },
+     {
+      "anim": "sad_facepalm",
+      "expr": "sad_closed",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "gavel",
+      0.5
+     ],
+     [
+      "sad_pop",
+      2.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Object! Leo, you’re violating the No-Crying Rule. Captain Mara has confiscated your golden shovel and replaced it with a rubber chicken.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "float_tag": "KAI",
+      "id": "gizmo",
+      "slot": "right"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ],
+     [
+      "ring",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Gizmo, help! The trap inventory is empty! Rico is using my banned cheat codes! I need a miracle or I’m sleeping in the town jail!",
+    "vfx": "laser_glow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "cool_shades",
+      "float_tag": "KAI",
+      "id": "gizmo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      1.0
+     ],
+     [
+      "pop",
+      2.5
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Relax, Leo. Chief Kai has activated the 'Legal Loophole' protocol. Watch this. The rubber chicken is actually a high-frequency signal jammer.",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "cool_shades",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "center"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "throw_cash",
+      "expr": "smirk",
+      "float_tag": "BARON",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "riser",
+      1.5
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Leo! I hacked the mainframe. Baron Gold never wired the funds! He’s printing fake bills! Tessa is on your side now!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "NANA",
+      "id": "grandma",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "BARON",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "gavel",
+      1.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Wait! Nana Pearl found the 1970s blueprint! The vault door only opens with a genuine 1974 penny! Leo, use your lucky coin!",
+    "vfx": "giant_head"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy_wink",
+      "float_tag": "NANA",
+      "id": "grandma",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "pop",
+      0.5
+     ],
+     [
+      "cheer",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "You’re right, Nana! Leo slams the penny into the slot! CLICK! The vault door bursts open, revealing the real million-dollar gold bars!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "float_tag": "CRUZ",
+      "id": "officer",
+      "slot": "left"
+     },
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "float_tag": "BARON",
+      "id": "mayor",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ],
+     [
+      "gavel",
+      1.2
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Freeze! Warden Cruz is here! Baron Gold, you’re under arrest for fraud! The rubber chicken evidence confirms your illegal broadcast scheme!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "sad_closed",
+      "float_tag": "BARON",
+      "id": "mayor",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "stern",
+      "float_tag": "CRUZ",
+      "id": "officer",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ],
+     [
+      "sad_pop",
+      1.5
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "No! My billions! I’ll pay double! Wait, where’s my money? Leo, you sneaky underdog, you used my own rules against me!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "cool_shades",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "left"
+     },
+     {
+      "anim": "jump_cheer",
+      "expr": "happy",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "right"
+     },
+     {
+      "anim": "sit_box",
+      "expr": "sad_closed",
+      "float_tag": "RICO",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.0
+     ],
+     [
+      "cheer",
+      1.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Victory! Tessa and Leo split the winnings! Rico is crying in the corner because his cheat codes were actually fake plastic forks!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy_wink",
+      "float_tag": "LEO",
+      "id": "milo",
+      "slot": "center"
+     },
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "float_tag": "TESSA",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ],
+     [
+      "pop",
+      2.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Thanks, Tessa! This proves the underdog always wins when you hack the system. Who was your favorite player today? Team Milo or Team Mayor?",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "Illegal broadcast! Your prize money is GONE!",
+  "title": "Baron Gold STOLE Your $100M Prize!"
  }
 }

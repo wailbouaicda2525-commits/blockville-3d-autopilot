@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 21,
+    "short_ep_index": 22,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -94,7 +94,8 @@
     "s3ep17_rigged_wheel",
     "s3ep18_luxury_vs_hut",
     "s3ep19_sabotage_chef",
-    "s3ep20_tide_countdown"
+    "s3ep20_tide_countdown",
+    "s3ep21_secret_camera"
   ],
   "episodes": [
     {
@@ -7787,6 +7788,107 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7723026336624725287",
       "published_at_utc": "2026-12-25T00:08:08.295362+00:00",
       "planned_gap_hours": 6.374
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 21,
+      "episode_id": "s3ep21_secret_camera",
+      "title": "S3 EP21: Baron Gold STOLE Your $100M Prize!",
+      "season_episode_label": "S3 · EP 21",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:center:none:y44:h293:s73:z110:x17:y27:i40:t089:g71:n00",
+      "miniature_sha256": "10e6dbb10bb7caddebd36638cd9defd5986c6e2a5c4ec8c340647bc5b960ecb1",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000ff0ffffffffffe0fff0ffffffffffffff80fc0000000000000000000000",
+        "luminance_hash": "00000ff0ffffffffffe0fe00fffffffffecffec4fc0000000000000000000000",
+        "difference_hash": "40ff80fe81ff81fec7fa1f7a3b4b6aab6e62bf62ff5cff58dfdcd6fec1fc40fd",
+        "colour_grid": "3f1f3c44253e5731466e3c49713c475931444225413c1f3e7535457e3a468e434b9c4d549c4c548e434b7d394773354697464e9d484ea44c50a84f51a94f519f4a4e8b3f48863d49a54e52a74d52a84e55944a5b88475a6d384a38172c441d31af6368b87481b269799568878363878365837e5f756d455bac717ab58899b5869ba87d9ba781a1a684a0a37f9c956482836a8c836c907a678d6555706d5971614c5a7f4f66814a649b66aa925ea278508e563e684c34564626464f22464a1f475e316b51265d461e533b1545340f3c340f3d2d0a3633103c3b17473914453a1445391444391343381342330f3d3612413915443814443b15463c16473c16473b15463814443915443b15463915443b16473d18493d18493b16473915443b1546"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep21_secret_camera",
+        "season_num": 3,
+        "ep_num": 21,
+        "label": "S3 · EP 21",
+        "nonce": 0,
+        "structure": "split",
+        "align": "center",
+        "accent_line": "none",
+        "anchor_y": 0.4392,
+        "hue": 293,
+        "accent_rgb": [
+          232,
+          68,
+          255
+        ],
+        "glow_rgb": [
+          253,
+          37,
+          243
+        ],
+        "tint_rgb": [
+          43,
+          9,
+          54
+        ],
+        "hero_zoom": 1.0956,
+        "hero_x_bias": -0.0287,
+        "hero_y_bias": 0.07,
+        "frame_inset": 40,
+        "type_scale": 0.8928,
+        "grade_strength": 0.7134,
+        "tilt": -3.12,
+        "decoration": [
+          "brackets",
+          "streak"
+        ],
+        "recipe": "clean-poster-v2:split:center:none:y44:h293:s73:z110:x17:y27:i40:t089:g71:n00",
+        "id": "9617ed7a16aa716b"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "ep22_smile_permit",
+          "score": 0.874516,
+          "layout_similarity": 0.917969,
+          "luminance_similarity": 0.855469,
+          "difference_similarity": 0.65625,
+          "colour_similarity": 0.887813,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.875,
+        "closest_prior_episode": "ep22_smile_permit",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 88.033,
+      "video_path": "build/tiktok_4h/S03E21_s3ep21_secret_camera_20261225_130428/S03E21_s3ep21_secret_camera_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E21_s3ep21_secret_camera_20261225_130428/S03E21_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e21_s3ep21_secret_camera.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2e6afd1190b2fe84975af0",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7723228114125344039",
+      "published_at_utc": "2026-12-25T13:11:05.474100+00:00",
+      "planned_gap_hours": 12.926
     }
   ],
   "custom_seasons": {},

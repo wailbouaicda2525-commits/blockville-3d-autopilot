@@ -2,19 +2,19 @@
   "mode": "live",
   "cadence_plan": {
     "due": true,
-    "last_publish_utc": "2026-12-24T17:40:08.175056+00:00",
-    "next_slot_utc": null,
-    "now_utc": "2026-12-25T00:02:35.320711+00:00",
-    "planned_gap_hours": 6.374,
-    "reason": "وقت 19:00 ET وصل — كننشر دابا",
+    "last_publish_utc": "2026-12-25T00:08:08.295362+00:00",
+    "next_slot_utc": "2026-12-25T17:30:00+00:00",
+    "now_utc": "2026-12-25T13:03:43.306450+00:00",
+    "planned_gap_hours": 12.926,
+    "reason": "وقت 08:00 ET وصل — كننشر دابا",
     "sleep_seconds": 0.0,
-    "slot_utc": "2026-12-25T00:00:00+00:00",
+    "slot_utc": "2026-12-25T13:00:00+00:00",
     "slots_et": [
       "08:00",
       "12:30",
       "19:00"
     ],
-    "target_utc": "2026-12-25T00:02:35.320711+00:00",
+    "target_utc": "2026-12-25T13:03:43.306450+00:00",
     "timezone": "America/New_York",
     "window_hours": [
       3.0,
@@ -25,14 +25,14 @@
   "platform": "tiktok",
   "series": "tiktok_4h_stream",
   "season_num": 3,
-  "ep_num": 20,
-  "episode_id": "s3ep20_tide_countdown",
-  "title": "S3 EP20: Tide Traps Contestants! 60‑Sec Puzzle Panic 🌊💎",
-  "season_episode_label": "S3 · EP 20",
+  "ep_num": 21,
+  "episode_id": "s3ep21_secret_camera",
+  "title": "S3 EP21: Baron Gold STOLE Your $100M Prize!",
+  "season_episode_label": "S3 · EP 21",
   "fps": 30.0,
   "cover_style": "clean-poster-v2",
-  "cover_recipe": "clean-poster-v2:split:left:first:y31:h211:s61:z101:x12:y29:i56:t105:g68:n00",
-  "miniature_sha256": "48d909217dd1d3feb4360f7d90d7af0656f36c49b57e13b1b35da98251f0efb4",
+  "cover_recipe": "clean-poster-v2:split:center:none:y44:h293:s73:z110:x17:y27:i40:t089:g71:n00",
+  "miniature_sha256": "10e6dbb10bb7caddebd36638cd9defd5986c6e2a5c4ec8c340647bc5b960ecb1",
   "miniature_fingerprint": {
     "version": "blockville-visual-v1",
     "normalized": "center-9x16",
@@ -40,71 +40,70 @@
       1080,
       1920
     ],
-    "layout_hash": "00000ff8ffff7fffffff7fff3fff3fdfe1fffffffc3ec0000000000000000000",
-    "luminance_hash": "00001f9cffff3fff7fff7fff3fef718fe1bffdbffc3ec0000000000000000000",
-    "difference_hash": "40bd07a703d703ff370b048f0f3238e5788fec8fc69ff69cf98cc77c477d66f9",
-    "colour_grid": "303b3f3841434749424c504c43525d3b4d5a34434b2d3a40535846605e476c654a6468595465625766616266585a5b4b336c575a705e6f73626d74696b74676f736370715d676a512f766f5689976382945676965b7b9a6d879e76899568756430655767867c828c8b74808a7a868f7984848c8a78867e5d3d5353536e6c4b64644e6b664969633c5c55637563707d665a7a883e658628536a39695b2e665a49737f587b91537b8960879c5e829d54788d3e62633c626354788c58799452738c4a698342607a3b576d293a48243847294457254154243f51223e501e394b1c37481c35441c35451d37481b36471c36471d37481b36471c37481e38451d38471c37481a34451a34451e3a4c1d38491e38492039481f3a4a1e38491d37491d394b"
+    "layout_hash": "00000ff0ffffffffffe0fff0ffffffffffffff80fc0000000000000000000000",
+    "luminance_hash": "00000ff0ffffffffffe0fe00fffffffffecffec4fc0000000000000000000000",
+    "difference_hash": "40ff80fe81ff81fec7fa1f7a3b4b6aab6e62bf62ff5cff58dfdcd6fec1fc40fd",
+    "colour_grid": "3f1f3c44253e5731466e3c49713c475931444225413c1f3e7535457e3a468e434b9c4d549c4c548e434b7d394773354697464e9d484ea44c50a84f51a94f519f4a4e8b3f48863d49a54e52a74d52a84e55944a5b88475a6d384a38172c441d31af6368b87481b269799568878363878365837e5f756d455bac717ab58899b5869ba87d9ba781a1a684a0a37f9c956482836a8c836c907a678d6555706d5971614c5a7f4f66814a649b66aa925ea278508e563e684c34564626464f22464a1f475e316b51265d461e533b1545340f3c340f3d2d0a3633103c3b17473914453a1445391444391343381342330f3d3612413915443814443b15463c16473c16473b15463814443915443b15463915443b16473d18493d18493b16473915443b1546"
   },
   "miniature_art_direction": {
     "version": "clean-poster-v2",
-    "episode_id": "s3ep20_tide_countdown",
+    "episode_id": "s3ep21_secret_camera",
     "season_num": 3,
-    "ep_num": 20,
-    "label": "S3 · EP 20",
+    "ep_num": 21,
+    "label": "S3 · EP 21",
     "nonce": 0,
     "structure": "split",
-    "align": "left",
-    "accent_line": "first",
-    "anchor_y": 0.3086,
-    "hue": 211,
+    "align": "center",
+    "accent_line": "none",
+    "anchor_y": 0.4392,
+    "hue": 293,
     "accent_rgb": [
-      100,
-      175,
+      232,
+      68,
       255
     ],
     "glow_rgb": [
-      64,
-      118,
-      233
+      253,
+      37,
+      243
     ],
     "tint_rgb": [
-      17,
       43,
-      58
+      9,
+      54
     ],
-    "hero_zoom": 1.0084,
-    "hero_x_bias": -0.0788,
-    "hero_y_bias": 0.0938,
-    "frame_inset": 56,
-    "type_scale": 1.0463,
-    "grade_strength": 0.6776,
-    "tilt": -3.06,
+    "hero_zoom": 1.0956,
+    "hero_x_bias": -0.0287,
+    "hero_y_bias": 0.07,
+    "frame_inset": 40,
+    "type_scale": 0.8928,
+    "grade_strength": 0.7134,
+    "tilt": -3.12,
     "decoration": [
       "brackets",
-      "streak",
-      "corner_blocks"
+      "streak"
     ],
-    "recipe": "clean-poster-v2:split:left:first:y31:h211:s61:z101:x12:y29:i56:t105:g68:n00",
-    "id": "d78e9c599b04d53b"
+    "recipe": "clean-poster-v2:split:center:none:y44:h293:s73:z110:x17:y27:i40:t089:g71:n00",
+    "id": "9617ed7a16aa716b"
   },
   "miniature_visual_check": {
     "visual_unique": true,
     "fingerprint_version": "blockville-visual-v1",
     "maximum_similarity": 0.9,
     "closest_prior": {
-      "episode_id": "s3ep11_cloned_keys",
-      "score": 0.870752,
-      "layout_similarity": 0.910156,
-      "luminance_similarity": 0.851562,
-      "difference_similarity": 0.621094,
-      "colour_similarity": 0.910403,
+      "episode_id": "ep22_smile_permit",
+      "score": 0.874516,
+      "layout_similarity": 0.917969,
+      "luminance_similarity": 0.855469,
+      "difference_similarity": 0.65625,
+      "colour_similarity": 0.887813,
       "near_duplicate": false
     }
   },
   "cover_uniqueness": {
     "nonce": 0,
-    "closest_prior_score": 0.871,
-    "closest_prior_episode": "s3ep11_cloned_keys",
+    "closest_prior_score": 0.875,
+    "closest_prior_episode": "ep22_smile_permit",
     "house_margin": 0.88,
     "regenerated": []
   },
@@ -113,16 +112,16 @@
   "cover_frames": 1,
   "cover_frame_seconds": 0.033333,
   "thumbnail_offset_ms": 0,
-  "duration_seconds": 64.967,
-  "video_path": "build/tiktok_4h/S03E20_s3ep20_tide_countdown_20261225_000330/S03E20_s3ep20_tide_countdown_tiktok.mp4",
-  "cover_path": "build/tiktok_4h/S03E20_s3ep20_tide_countdown_20261225_000330/S03E20_cover_1080x1920.jpg",
-  "cover_preview_path": "state/tiktok_covers/s03e20_s3ep20_tide_countdown.jpg",
+  "duration_seconds": 88.033,
+  "video_path": "build/tiktok_4h/S03E21_s3ep21_secret_camera_20261225_130428/S03E21_s3ep21_secret_camera_tiktok.mp4",
+  "cover_path": "build/tiktok_4h/S03E21_s3ep21_secret_camera_20261225_130428/S03E21_cover_1080x1920.jpg",
+  "cover_preview_path": "state/tiktok_covers/s03e21_s3ep21_secret_camera.jpg",
   "status": "sent",
-  "buffer_post_id": "6b2db37c20526577bb21303c",
-  "external_link": "https://tiktok.com/@watch.block.ville/video/7723026336624725287",
-  "published_at_utc": "2026-12-25T00:08:08.295362+00:00",
-  "planned_gap_hours": 6.374,
-  "video_url": "https://tiktok.com/@watch.block.ville/video/7723026336624725287",
+  "buffer_post_id": "6b2e6afd1190b2fe84975af0",
+  "external_link": "https://tiktok.com/@watch.block.ville/video/7723228114125344039",
+  "published_at_utc": "2026-12-25T13:11:05.474100+00:00",
+  "planned_gap_hours": 12.926,
+  "video_url": "https://tiktok.com/@watch.block.ville/video/7723228114125344039",
   "bake": {
     "single_frame_cover": true,
     "cover_frames": 1,
@@ -130,30 +129,30 @@
     "cover_fps": 30.0,
     "thumbnail_offset_ms": 0,
     "audio_delay_ms": 33,
-    "duration_before_seconds": 64.93,
-    "duration_after_seconds": 64.97
+    "duration_before_seconds": 88.0,
+    "duration_after_seconds": 88.03
   },
   "verify": {
     "single_frame_cover": true,
     "cover_frames": 1,
     "cover_frame_seconds": 0.033333,
     "first_frame_matches_cover": true,
-    "first_frame_delta": 0.00408,
-    "live_frame_delta": 0.35242,
+    "first_frame_delta": 0.00438,
+    "live_frame_delta": 0.38109,
     "thumbnail_offset_ms": 0,
     "fps": 30.0,
-    "duration_seconds": 64.97
+    "duration_seconds": 88.03
   },
   "cover_audit": {
-    "episodes": 75,
-    "unique_covers": 75,
-    "unique_recipes": 75,
+    "episodes": 76,
+    "unique_covers": 76,
+    "unique_recipes": 76,
     "duplicates": [],
     "verdict": "every video has its own miniature"
   },
   "width": 1080,
   "height": 1920,
-  "frames": 1949,
+  "frames": 2641,
   "miniature_dimensions": "1080x1920",
   "frame_zero_miniature": true,
   "platform_specs": {
@@ -162,12 +161,12 @@
       "video": {
         "platform": "tiktok",
         "label": "TikTok",
-        "video": "build/tiktok_4h/S03E20_s3ep20_tide_countdown_20261225_000330/S03E20_s3ep20_tide_countdown_tiktok.mp4",
+        "video": "build/tiktok_4h/S03E21_s3ep21_secret_camera_20261225_130428/S03E21_s3ep21_secret_camera_tiktok.mp4",
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
-        "duration_seconds": 64.97,
-        "size_bytes": 28321827,
+        "duration_seconds": 88.03,
+        "size_bytes": 60181430,
         "checks": {
           "width": {
             "value": 1080,
@@ -186,7 +185,7 @@
             "expected": 960
           },
           "min_duration": {
-            "value": 64.97,
+            "value": 88.03,
             "expected": 3.0
           }
         },
@@ -195,16 +194,16 @@
       },
       "cover": {
         "platform": "tiktok",
-        "cover": "build/tiktok_4h/S03E20_s3ep20_tide_countdown_20261225_000330/S03E20_cover_1080x1920.jpg",
+        "cover": "build/tiktok_4h/S03E21_s3ep21_secret_camera_20261225_130428/S03E21_cover_1080x1920.jpg",
         "cover_width": 1080,
         "cover_height": 1920,
-        "cover_size_bytes": 207267,
+        "cover_size_bytes": 191377,
         "problems": [],
         "ok": true
       },
       "caption": {
         "platform": "tiktok",
-        "caption_chars": 231,
+        "caption_chars": 204,
         "problems": [],
         "ok": true
       },
@@ -212,7 +211,7 @@
       "ok": true
     }
   },
-  "renderer_duration_seconds": 64.933,
-  "next_episode": "S3 EP21",
-  "completed_at_utc": "2026-12-25T00:08:08.301705+00:00"
+  "renderer_duration_seconds": 88.0,
+  "next_episode": "S3 EP22",
+  "completed_at_utc": "2026-12-25T13:11:05.481017+00:00"
 }
