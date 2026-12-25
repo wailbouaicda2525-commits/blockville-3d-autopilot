@@ -496,10 +496,17 @@
    "template_name": "Zoom Punch",
    "voice": "vp15_us_mixed_b",
    "voice_name": "Mixed Cast B"
+  },
+  "S3EP22": {
+   "episode_key": "S3EP22",
+   "template": "mt09_rapid",
+   "template_name": "Rapid Fire",
+   "voice": "vp07_ca_friendly",
+   "voice_name": "Canadian Friendly"
   }
  },
- "last_template": "mt03_zoom",
- "last_voice": "vp15_us_mixed_b",
+ "last_template": "mt09_rapid",
+ "last_voice": "vp07_ca_friendly",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -508,8 +515,7 @@
   "mt14_lab",
   "mt07_pingpong",
   "mt15_vault",
-  "mt10_drama",
-  "mt09_rapid"
+  "mt10_drama"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -519,7 +525,6 @@
   "vp12_us_female_lead",
   "vp02_warm_us",
   "vp09_us_deep",
-  "vp06_au_lift",
-  "vp07_ca_friendly"
+  "vp06_au_lift"
  ]
 }

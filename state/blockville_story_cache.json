@@ -27309,5 +27309,318 @@
   ],
   "hook": "Illegal broadcast! Your prize money is GONE!",
   "title": "Baron Gold STOLE Your $100M Prize!"
+ },
+ "S03EP22": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "PAY OR BAN!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "I just got the law notice, and my wallet's screaming louder than the jungle drums!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "cool_shades",
+      "id": "mayor",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "high_school",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold laughs, \"Pay up, peasants, or I’ll turn the treasure into sand!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "angry",
+      "id": "karen",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "whoosh",
+      0.0
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Captain Mara slams the rulebook: \"No refunds, no mercy, and definitely no cheat codes!\"",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "smirk",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "chaching",
+      0.1
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Warden Cruz whispers, \"I cut my own paycheck, but here's a secret blueprint for the vault.\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "run",
+      "expr": "happy_wink",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "bounce",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo snatches the paper, mutters, \"If I can hack the security, I can dodge the fee!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Suddenly a thunderous sky_pow! The island's satellite spots a hidden $100M treasure map!",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Chief Kai grins, \"Use this trap key, Milo—turn the blueprint into a free‑pass tunnel!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "sit_box",
+      "expr": "smirk",
+      "id": "grandma",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Nana Pearl adds, \"Back in ’79 I slipped a map under a coconut. Same trick works!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "shocked",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "fail",
+      0.0
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold storms in, \"You think you can steal my treasure?\" He trips on the secret tunnel.",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Warden Cruz cuffs the billionaire, shouting, \"Payday's over, Gold! Your gold goes straight to the jail fund!\"",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Milo dances, \"We got the treasure, the law's busted, and the island's free!\"",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "ceo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b12",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "pop",
+      0.1
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Tessa winks, \"Allies make the best loot partners. Who's in for round two?\"",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "LAW: EVERY CONTESTANT MUST PAY $1,000 DAILY OR FACE ISLAND BAN! NO EXCEPTIONS, EVEN MILLIONAIRE BARON! NOW!",
+  "title": "PAY OR BAN! Warden's Shocking Blueprint Drop"
  }
 }
