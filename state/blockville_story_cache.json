@@ -26569,5 +26569,300 @@
   ],
   "hook": "RICO SALT! LEO'S DISH IS NOW THE WORLD'S SALTIER BUBBLE WRAP!",
   "title": "Rico Salted Leo's Sugar! The Ultimate Island Fumble"
+ },
+ "S03EP20": {
+  "beats": [
+   {
+    "badge": {
+     "color": "#FFE01B",
+     "end_rel": 3.5,
+     "start_rel": 0.0,
+     "style": "shout",
+     "text": "TIDE ALERT!"
+    },
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b01",
+    "location": "suburb_street",
+    "sfx": [
+     [
+      "vine_boom",
+      0.0
+     ],
+     [
+      "ding",
+      1.5
+     ]
+    ],
+    "speaker": "milo",
+    "text": "The water's climbing fast, the law says any contestant still inside loses $1 M instantly!",
+    "vfx": "red_alert"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "angry_shake",
+      "expr": "stern",
+      "id": "karen",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b02",
+    "location": "high_school",
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "speaker": "karen",
+    "text": "Captain Mara blows her whistle, shouting the Blockville Rule: no one may leave the cave before the tide stops!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "panic_flail",
+      "expr": "shocked",
+      "id": "milo",
+      "slot": "right"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b03",
+    "location": "mega_mart",
+    "sfx": [
+     [
+      "siren",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Leo trips over a neon sign, drops his map, and the tide splashes his shoes—totally soaked and panicked.",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "throw_cash",
+      "expr": "cool_shades",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b04",
+    "location": "courtroom",
+    "sfx": [
+     [
+      "chaching",
+      0.1
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold laughs, tossing a golden coin: \"Break the puzzle or watch $100 M vanish with the tide!\"",
+    "vfx": "gold_rain"
+   },
+   {
+    "badge": null,
+    "camera": "low_hero",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "stern",
+      "id": "officer",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b05",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "gavel",
+      0.0
+     ]
+    ],
+    "speaker": "officer",
+    "text": "Warden Cruz slams the gate, yelling, \"No rescue until the final symbol is solved!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "dramatic_zoom",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "cool_shades",
+      "id": "chad",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b06",
+    "location": "sky_pow",
+    "sfx": [
+     [
+      "riser",
+      0.0
+     ]
+    ],
+    "speaker": "chad",
+    "text": "Rico smirks, the tide surges, and a massive wave crashes—dramatic sky_pow moment!",
+    "vfx": "comic_pow"
+   },
+   {
+    "badge": null,
+    "camera": "closeup",
+    "chars": [
+     {
+      "anim": "idle",
+      "expr": "happy",
+      "id": "gizmo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b07",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "speaker": "gizmo",
+    "text": "Chief Kai flips a switch, revealing a hidden lever that rewires the cave’s timer—loophole discovered!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "point_smirk",
+      "expr": "happy_wink",
+      "id": "grandma",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b08",
+    "location": "gizmo_lab",
+    "sfx": [
+     [
+      "ding",
+      0.0
+     ]
+    ],
+    "speaker": "grandma",
+    "text": "Nana Pearl whispers, \"Back in ’79 I used a tide chart to cheat any puzzle—let's do it!\"",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "medium",
+    "chars": [
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b09",
+    "location": "bank_vault",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "milo",
+    "text": "Leo slams the final symbol, the cave erupts, and the $100 M treasure chest bursts open!",
+    "vfx": "cash_rain"
+   },
+   {
+    "badge": null,
+    "camera": "wide",
+    "chars": [
+     {
+      "anim": "court_slam",
+      "expr": "shocked",
+      "id": "mayor",
+      "slot": "center"
+     }
+    ],
+    "gap_after": 0.13,
+    "id": "b10",
+    "location": "town_jail",
+    "sfx": [
+     [
+      "fail",
+      0.2
+     ]
+    ],
+    "speaker": "mayor",
+    "text": "Baron Gold tries to claim the loot, but the tide drags him into town_jail—instant karma!",
+    "vfx": "none"
+   },
+   {
+    "badge": null,
+    "camera": "two_shot",
+    "chars": [
+     {
+      "anim": "jump_cheer",
+      "expr": "happy_wink",
+      "id": "ceo",
+      "slot": "right"
+     },
+     {
+      "anim": "victory_dance",
+      "expr": "happy",
+      "id": "milo",
+      "slot": "left"
+     }
+    ],
+    "gap_after": 0.45,
+    "id": "b11",
+    "location": "downtown_square",
+    "sfx": [
+     [
+      "cheer",
+      0.0
+     ]
+    ],
+    "speaker": "ceo",
+    "text": "Tessa high‑fives Leo, shouting, \"Team Milo saved the island! Who's next?\"",
+    "vfx": "none"
+   }
+  ],
+  "bgm_style": "pizzicato",
+  "debate_question": "Team Milo or Team Mayor? Comment below!",
+  "hashtags": [
+   "#blockville",
+   "#3danimation",
+   "#storytime",
+   "#comedy",
+   "#shorts"
+  ],
+  "hook": "TIDE RISES, TREASURE LOST, EVERYONE'S DOOMED IN 60 SECONDS!",
+  "title": "Tide Traps Contestants! 60‑Sec Puzzle Panic 🌊💎"
  }
 }

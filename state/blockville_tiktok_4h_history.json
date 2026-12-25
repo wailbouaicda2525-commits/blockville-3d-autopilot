@@ -14,7 +14,7 @@
   },
   "season_progress": {
     "short_season": 3,
-    "short_ep_index": 20,
+    "short_ep_index": 21,
     "movie_season": 1,
     "movie_ep_index": 1
   },
@@ -93,7 +93,8 @@
     "s3ep16_sunken_code",
     "s3ep17_rigged_wheel",
     "s3ep18_luxury_vs_hut",
-    "s3ep19_sabotage_chef"
+    "s3ep19_sabotage_chef",
+    "s3ep20_tide_countdown"
   ],
   "episodes": [
     {
@@ -7684,6 +7685,108 @@
       "external_link": "https://tiktok.com/@watch.block.ville/video/7722926361228184871",
       "published_at_utc": "2026-12-24T17:40:08.175056+00:00",
       "planned_gap_hours": 4.266
+    },
+    {
+      "platform": "tiktok",
+      "series": "tiktok_4h_stream",
+      "season_num": 3,
+      "ep_num": 20,
+      "episode_id": "s3ep20_tide_countdown",
+      "title": "S3 EP20: Tide Traps Contestants! 60‑Sec Puzzle Panic 🌊💎",
+      "season_episode_label": "S3 · EP 20",
+      "fps": 30,
+      "cover_style": "clean-poster-v2",
+      "cover_recipe": "clean-poster-v2:split:left:first:y31:h211:s61:z101:x12:y29:i56:t105:g68:n00",
+      "miniature_sha256": "48d909217dd1d3feb4360f7d90d7af0656f36c49b57e13b1b35da98251f0efb4",
+      "miniature_fingerprint": {
+        "version": "blockville-visual-v1",
+        "normalized": "center-9x16",
+        "source_size": [
+          1080,
+          1920
+        ],
+        "layout_hash": "00000ff8ffff7fffffff7fff3fff3fdfe1fffffffc3ec0000000000000000000",
+        "luminance_hash": "00001f9cffff3fff7fff7fff3fef718fe1bffdbffc3ec0000000000000000000",
+        "difference_hash": "40bd07a703d703ff370b048f0f3238e5788fec8fc69ff69cf98cc77c477d66f9",
+        "colour_grid": "303b3f3841434749424c504c43525d3b4d5a34434b2d3a40535846605e476c654a6468595465625766616266585a5b4b336c575a705e6f73626d74696b74676f736370715d676a512f766f5689976382945676965b7b9a6d879e76899568756430655767867c828c8b74808a7a868f7984848c8a78867e5d3d5353536e6c4b64644e6b664969633c5c55637563707d665a7a883e658628536a39695b2e665a49737f587b91537b8960879c5e829d54788d3e62633c626354788c58799452738c4a698342607a3b576d293a48243847294457254154243f51223e501e394b1c37481c35441c35451d37481b36471c36471d37481b36471c37481e38451d38471c37481a34451a34451e3a4c1d38491e38492039481f3a4a1e38491d37491d394b"
+      },
+      "miniature_art_direction": {
+        "version": "clean-poster-v2",
+        "episode_id": "s3ep20_tide_countdown",
+        "season_num": 3,
+        "ep_num": 20,
+        "label": "S3 · EP 20",
+        "nonce": 0,
+        "structure": "split",
+        "align": "left",
+        "accent_line": "first",
+        "anchor_y": 0.3086,
+        "hue": 211,
+        "accent_rgb": [
+          100,
+          175,
+          255
+        ],
+        "glow_rgb": [
+          64,
+          118,
+          233
+        ],
+        "tint_rgb": [
+          17,
+          43,
+          58
+        ],
+        "hero_zoom": 1.0084,
+        "hero_x_bias": -0.0788,
+        "hero_y_bias": 0.0938,
+        "frame_inset": 56,
+        "type_scale": 1.0463,
+        "grade_strength": 0.6776,
+        "tilt": -3.06,
+        "decoration": [
+          "brackets",
+          "streak",
+          "corner_blocks"
+        ],
+        "recipe": "clean-poster-v2:split:left:first:y31:h211:s61:z101:x12:y29:i56:t105:g68:n00",
+        "id": "d78e9c599b04d53b"
+      },
+      "miniature_visual_check": {
+        "visual_unique": true,
+        "fingerprint_version": "blockville-visual-v1",
+        "maximum_similarity": 0.9,
+        "closest_prior": {
+          "episode_id": "s3ep11_cloned_keys",
+          "score": 0.870752,
+          "layout_similarity": 0.910156,
+          "luminance_similarity": 0.851562,
+          "difference_similarity": 0.621094,
+          "colour_similarity": 0.910403,
+          "near_duplicate": false
+        }
+      },
+      "cover_uniqueness": {
+        "nonce": 0,
+        "closest_prior_score": 0.871,
+        "closest_prior_episode": "s3ep11_cloned_keys",
+        "house_margin": 0.88,
+        "regenerated": []
+      },
+      "miniature_visual_unique": true,
+      "single_frame_cover": true,
+      "cover_frames": 1,
+      "cover_frame_seconds": 0.033333,
+      "thumbnail_offset_ms": 0,
+      "duration_seconds": 64.967,
+      "video_path": "build/tiktok_4h/S03E20_s3ep20_tide_countdown_20261225_000330/S03E20_s3ep20_tide_countdown_tiktok.mp4",
+      "cover_path": "build/tiktok_4h/S03E20_s3ep20_tide_countdown_20261225_000330/S03E20_cover_1080x1920.jpg",
+      "cover_preview_path": "state/tiktok_covers/s03e20_s3ep20_tide_countdown.jpg",
+      "status": "sent",
+      "buffer_post_id": "6b2db37c20526577bb21303c",
+      "external_link": "https://tiktok.com/@watch.block.ville/video/7723026336624725287",
+      "published_at_utc": "2026-12-25T00:08:08.295362+00:00",
+      "planned_gap_hours": 6.374
     }
   ],
   "custom_seasons": {},

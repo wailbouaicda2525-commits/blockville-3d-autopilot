@@ -482,10 +482,17 @@
    "template_name": "Wide Epic",
    "voice": "vp20_us_calm",
    "voice_name": "Calm US"
+  },
+  "S3EP20": {
+   "episode_key": "S3EP20",
+   "template": "mt11_chill",
+   "template_name": "Chill",
+   "voice": "vp19_us_hype",
+   "voice_name": "Hype US"
   }
  },
- "last_template": "mt08_wide",
- "last_voice": "vp20_us_calm",
+ "last_template": "mt11_chill",
+ "last_voice": "vp19_us_hype",
  "template_bag": [
   "mt19_epic",
   "mt06_low",
@@ -496,8 +503,7 @@
   "mt15_vault",
   "mt10_drama",
   "mt09_rapid",
-  "mt03_zoom",
-  "mt11_chill"
+  "mt03_zoom"
  ],
  "voice_bag": [
   "vp05_gb_stage",
@@ -509,7 +515,6 @@
   "vp09_us_deep",
   "vp06_au_lift",
   "vp07_ca_friendly",
-  "vp15_us_mixed_b",
-  "vp19_us_hype"
+  "vp15_us_mixed_b"
  ]
 }
