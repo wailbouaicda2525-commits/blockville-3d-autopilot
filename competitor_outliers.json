@@ -1,51 +1,51 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-25T06:31:19Z",
+  "updated_utc": "2026-12-26T06:31:16Z",
   "outliers": [
     {
       "channel": "The Land Of Boggs",
       "video_id": "R30eEFRoqMU",
       "title": "Too Old For The Kids Table",
-      "views": 3992141,
-      "median": 1080623,
-      "multiplier": 3.69
+      "views": 4074299,
+      "median": 1089365,
+      "multiplier": 3.74
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "zSMeg4OXuyw",
       "title": "Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 4635980,
-      "median": 1364061,
-      "multiplier": 3.4
+      "views": 4874196,
+      "median": 1451077,
+      "multiplier": 3.36
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "UFOG0Fzlzsc",
       "title": "For Sister 🥰 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 4425742,
-      "median": 1364061,
-      "multiplier": 3.24
+      "views": 4855161,
+      "median": 1451077,
+      "multiplier": 3.35
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "RV6kiOxprIo",
       "title": "Commas Matter 😩 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 4013175,
-      "median": 1364061,
-      "multiplier": 2.94
+      "views": 4170585,
+      "median": 1451077,
+      "multiplier": 2.87
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "Krwe97CO5ww",
       "title": "Sick boyfriend REDEEMED",
-      "views": 2462941,
-      "median": 1080623,
-      "multiplier": 2.28
+      "views": 2476513,
+      "median": 1089365,
+      "multiplier": 2.27
     }
   ],
   "top_outlier_patterns": [
-    "(3.69x) Too Old For The Kids Table",
-    "(3.4x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
-    "(3.24x) For Sister 🥰 (Animation Meme) Anim: RedFlowerCrown #shorts"
+    "(3.74x) Too Old For The Kids Table",
+    "(3.36x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
+    "(3.35x) For Sister 🥰 (Animation Meme) Anim: RedFlowerCrown #shorts"
   ]
 }
