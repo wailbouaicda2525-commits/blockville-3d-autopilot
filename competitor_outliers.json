@@ -1,51 +1,51 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-26T06:31:16Z",
+  "updated_utc": "2026-12-27T06:31:27Z",
   "outliers": [
     {
       "channel": "The Land Of Boggs",
       "video_id": "R30eEFRoqMU",
       "title": "Too Old For The Kids Table",
-      "views": 4074299,
-      "median": 1089365,
-      "multiplier": 3.74
-    },
-    {
-      "channel": "Nutshell Animations",
-      "video_id": "zSMeg4OXuyw",
-      "title": "Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 4874196,
-      "median": 1451077,
-      "multiplier": 3.36
+      "views": 4163714,
+      "median": 1055317,
+      "multiplier": 3.95
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "UFOG0Fzlzsc",
       "title": "For Sister 🥰 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 4855161,
-      "median": 1451077,
-      "multiplier": 3.35
+      "views": 5204451,
+      "median": 1488215,
+      "multiplier": 3.5
+    },
+    {
+      "channel": "Nutshell Animations",
+      "video_id": "zSMeg4OXuyw",
+      "title": "Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
+      "views": 5053813,
+      "median": 1488215,
+      "multiplier": 3.4
     },
     {
       "channel": "Nutshell Animations",
       "video_id": "RV6kiOxprIo",
       "title": "Commas Matter 😩 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 4170585,
-      "median": 1451077,
-      "multiplier": 2.87
+      "views": 4308607,
+      "median": 1488215,
+      "multiplier": 2.9
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "Krwe97CO5ww",
       "title": "Sick boyfriend REDEEMED",
-      "views": 2476513,
-      "median": 1089365,
-      "multiplier": 2.27
+      "views": 2493639,
+      "median": 1055317,
+      "multiplier": 2.36
     }
   ],
   "top_outlier_patterns": [
-    "(3.74x) Too Old For The Kids Table",
-    "(3.36x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts",
-    "(3.35x) For Sister 🥰 (Animation Meme) Anim: RedFlowerCrown #shorts"
+    "(3.95x) Too Old For The Kids Table",
+    "(3.5x) For Sister 🥰 (Animation Meme) Anim: RedFlowerCrown #shorts",
+    "(3.4x) Commas Matter 😭 (Animation Meme) Anim: Mansurella #shorts"
   ]
 }
