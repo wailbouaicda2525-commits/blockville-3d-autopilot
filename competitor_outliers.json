@@ -1,43 +1,35 @@
 {
   "brand_key": "watch_block_ville",
-  "updated_utc": "2026-12-28T06:31:23Z",
+  "updated_utc": "2026-12-29T06:31:25Z",
   "outliers": [
-    {
-      "channel": "Nutshell Animations",
-      "video_id": "RV6kiOxprIo",
-      "title": "Commas Matter 😩 (Animation Meme) Anim: Mansurella #shorts",
-      "views": 4448902,
-      "median": 1083745,
-      "multiplier": 4.11
-    },
     {
       "channel": "The Land Of Boggs",
       "video_id": "R30eEFRoqMU",
       "title": "Too Old For The Kids Table",
-      "views": 4213578,
-      "median": 1107240,
-      "multiplier": 3.81
+      "views": 4292550,
+      "median": 1075066,
+      "multiplier": 3.99
     },
     {
       "channel": "Nutshell Animations",
-      "video_id": "uAYqXewSQAw",
-      "title": "I Will Find Her 😏 (Animation Meme) Anim: RedFlowerCrown #shorts",
-      "views": 3002256,
-      "median": 1083745,
-      "multiplier": 2.77
+      "video_id": "RV6kiOxprIo",
+      "title": "Commas Matter 😩 (Animation Meme) Anim: Mansurella #shorts",
+      "views": 4557879,
+      "median": 1312404,
+      "multiplier": 3.47
     },
     {
       "channel": "The Land Of Boggs",
       "video_id": "Krwe97CO5ww",
       "title": "Sick boyfriend REDEEMED",
-      "views": 2509976,
-      "median": 1107240,
-      "multiplier": 2.27
+      "views": 2529161,
+      "median": 1075066,
+      "multiplier": 2.35
     }
   ],
   "top_outlier_patterns": [
-    "(4.11x) Commas Matter 😩 (Animation Meme) Anim: Mansurella #shorts",
-    "(3.81x) Too Old For The Kids Table",
-    "(2.77x) I Will Find Her 😏 (Animation Meme) Anim: RedFlowerCrown #shorts"
+    "(3.99x) Too Old For The Kids Table",
+    "(3.47x) Commas Matter 😩 (Animation Meme) Anim: Mansurella #shorts",
+    "(2.35x) Sick boyfriend REDEEMED"
   ]
 }
