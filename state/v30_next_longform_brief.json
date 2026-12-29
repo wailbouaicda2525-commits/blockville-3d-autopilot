@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-12-29T09:37:50Z",
+  "updated_utc": "2026-12-29T21:37:49Z",
   "source_short_id": "qkJ6j_YuLkk",
   "source_short_title": "S3 EP03: In Blockville, You Only Get 50 Words a Day #Shorts",
-  "source_short_views": 607,
-  "source_short_vpd": 47.9,
+  "source_short_views": 610,
+  "source_short_vpd": 46.3,
   "consumed": false,
-  "wiki_or_topic_keyword": "Limited Vocabulary Dystopia",
-  "expanded_angle": "Explore how enforced word limits shape social interaction, economics, and mental health in Blockville, revealing the hidden power structures and survival strategies that emerge when every citizen can speak only fifty words per day. The documentary will juxtapose real-world linguistic constraints with the show's satire, featuring expert commentary on language economics and personal stories of word hoarding and abuse.",
-  "cold_open_12s_script": "Imagine a world where each sunrise steals 49 of your words—today, a scam call ate them all. In Blockville, language is currency, and every silent breath costs you more than you think.",
+  "wiki_or_topic_keyword": "Word quota dystopia",
+  "expanded_angle": "Explore how a society that limits daily speech to 50 words reshapes personal relationships, power dynamics, and the black market of verbal currency, revealing the psychological toll and underground resistance movements. The episode will juxtapose Blockville's quirky animation with real-world parallels in digital communication limits and social media echo chambers.",
+  "cold_open_12s_script": "Imagine a world where every sunrise steals your voice—only 50 words left to live, love, and fight. Today, one careless call costs a whole day of expression. Welcome to Blockville.",
   "titles_abc": [
-    "50 Words, 1 Day: The Silent Economy of Blockville",
-    "When Words Are Money: Inside Blockville's 50‑Word Rule",
-    "The Word‑Limit Dystopia: How 50 Words Shape a Society"
+    "50 Words, 1 Day: The Silent Crisis of Blockville",
+    "Speech Limits & Survival: Inside Blockville's Word Quota",
+    "When Words Cost Everything: Blockville's Daily 50"
   ],
-  "bridge_comment_for_short": "Loved the scam call twist? Dive deeper into Blockville's word economy and survival hacks in the full episode here: {LONG_URL}"
+  "bridge_comment_for_short": "Loved the 49‑word disaster? Dive deeper into Blockville's word economy and the hidden rebellion in the full episode here: {LONG_URL}"
 }
