@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-12-30T09:37:52Z",
+  "updated_utc": "2026-12-30T21:38:03Z",
   "source_short_id": "qkJ6j_YuLkk",
   "source_short_title": "S3 EP03: In Blockville, You Only Get 50 Words a Day #Shorts",
   "source_short_views": 610,
-  "source_short_vpd": 44.6,
+  "source_short_vpd": 43.1,
   "consumed": false,
-  "wiki_or_topic_keyword": "Limited Speech Dystopia",
-  "expanded_angle": "Explore how the absurd constraint of 50 words per day in Blockville mirrors real-world limits on free expression, from social media character caps to authoritarian censorship, and examine the psychological toll of rationed communication. Interview creators, linguists, and psychologists while showcasing behind‑the‑scenes animation to reveal the hidden costs of a world where every word is a commodity.",
-  "cold_open_12s_script": "Imagine a world where you can speak only fifty words a day—then watch as a single scam call steals 49, leaving you mute at the crucial moment. This is Blockville, and the price of silence is terrifying.",
+  "wiki_or_topic_keyword": "Word limit dystopia",
+  "expanded_angle": "Explore how a society that enforces a strict daily word quota reshapes communication, power dynamics, and personal freedom, revealing hidden economies of silence and the psychological toll of scarcity. We’ll interview linguists, psychologists, and the creators of Blockville to uncover the real-world parallels in social media algorithms and censorship.",
+  "cold_open_12s_script": "Imagine waking up with only fifty words to speak—then a scam call steals forty‑nine. In Blockville, language is currency, and every silent second could cost you everything. This is the story behind the word‑limit dystopia.",
   "titles_abc": [
-    "50 Words, 1 Day: The Silent Crisis of Blockville",
-    "When Words Are Currency: Blockville’s 50‑Word Rule",
-    "The Word‑Limit Nightmare: Inside Blockville’s Dystopia"
+    "50 Words a Day: The Silent Economy of Blockville",
+    "When Words Are Currency: Inside Blockville’s Word Ban",
+    "The Cost of Silence: Blockville’s 50‑Word Rule"
   ],
-  "bridge_comment_for_short": "Can't wait to hear your last word of the day—watch the full deep dive on the cost of speech in Blockville here: {LONG_URL}"
+  "bridge_comment_for_short": "Loved the 49‑word scam twist? Dive deeper into the word‑limit world and its shocking consequences here: {LONG_URL}"
 }
