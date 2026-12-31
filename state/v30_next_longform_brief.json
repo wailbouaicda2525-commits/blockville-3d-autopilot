@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2026-12-30T21:38:03Z",
+  "updated_utc": "2026-12-31T09:37:46Z",
   "source_short_id": "qkJ6j_YuLkk",
   "source_short_title": "S3 EP03: In Blockville, You Only Get 50 Words a Day #Shorts",
   "source_short_views": 610,
-  "source_short_vpd": 43.1,
+  "source_short_vpd": 41.6,
   "consumed": false,
-  "wiki_or_topic_keyword": "Word limit dystopia",
-  "expanded_angle": "Explore how a society that enforces a strict daily word quota reshapes communication, power dynamics, and personal freedom, revealing hidden economies of silence and the psychological toll of scarcity. We’ll interview linguists, psychologists, and the creators of Blockville to uncover the real-world parallels in social media algorithms and censorship.",
-  "cold_open_12s_script": "Imagine waking up with only fifty words to speak—then a scam call steals forty‑nine. In Blockville, language is currency, and every silent second could cost you everything. This is the story behind the word‑limit dystopia.",
+  "wiki_or_topic_keyword": "Word quota dystopia",
+  "expanded_angle": "Explore how a society that limits daily speech to 50 words reshapes economics, power dynamics, and personal relationships, revealing the hidden cost of language scarcity in a hyper‑controlled digital world. We’ll interview linguists, psychologists, and the creators of Blockville to uncover why every wasted word can become a life‑changing gamble.",
+  "cold_open_12s_script": "Imagine waking up with only fifty words to live, work, and survive—then a scam call steals forty‑nine. In Blockville, every syllable is a currency, and today we expose the deadly price of silence.",
   "titles_abc": [
-    "50 Words a Day: The Silent Economy of Blockville",
-    "When Words Are Currency: Inside Blockville’s Word Ban",
-    "The Cost of Silence: Blockville’s 50‑Word Rule"
+    "50 Words, 1 Life: The Blockville Language Prison",
+    "When Words Are Currency: Inside Blockville's 50‑Word Rule",
+    "The Silent Gamble: How One Word Can Save or Ruin You"
   ],
-  "bridge_comment_for_short": "Loved the 49‑word scam twist? Dive deeper into the word‑limit world and its shocking consequences here: {LONG_URL}"
+  "bridge_comment_for_short": "Loved the 49‑word scam twist? Dive deeper into the word‑war economy of Blockville in the full episode here: {LONG_URL}"
 }
