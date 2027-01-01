@@ -1,18 +1,18 @@
 {
   "brand": "watch_block_ville",
-  "updated_utc": "2027-01-01T09:37:42Z",
+  "updated_utc": "2027-01-01T21:38:04Z",
   "source_short_id": "qkJ6j_YuLkk",
   "source_short_title": "S3 EP03: In Blockville, You Only Get 50 Words a Day #Shorts",
   "source_short_views": 610,
-  "source_short_vpd": 38.9,
+  "source_short_vpd": 37.7,
   "consumed": false,
-  "wiki_or_topic_keyword": "Dystopian word limit satire",
-  "expanded_angle": "Explore how the absurd restriction of 50 words a day in Blockville mirrors real-world digital communication limits, examining psychological effects, social dynamics, and the satire's commentary on modern attention economies. Dive into the production process, from scriptwriting constraints to animation techniques that visually enforce the word scarcity, revealing hidden layers of humor and critique.",
-  "cold_open_12s_script": "Imagine a world where every spoken word costs you a precious daily quota—today, I blew mine on a scam call. What happens when language itself becomes a currency? Welcome to Blockville.",
+  "wiki_or_topic_keyword": "Limited Speech Dystopia",
+  "expanded_angle": "Explore how the absurd rule of 50 words a day in Blockville mirrors real-world constraints on communication, from social media character limits to authoritarian language control, and examine the psychological and societal fallout when every word becomes a commodity. Interviews with linguists, psychologists, and satirical animators reveal how scarcity of speech reshapes identity, relationships, and rebellion in a hyper‑controlled digital micro‑society.",
+  "cold_open_12s_script": "Imagine a world where each sunrise steals 49 of your words—leaving you with just one chance to speak truth. In Blockville, a single scam call wipes out a day’s worth of voice. What happens when language itself becomes a currency?",
   "titles_abc": [
-    "When Words Cost Money: Blockville's 50-Word Dystopia",
-    "The 50-Word Curse: Inside Blockville's Dark Satire",
-    "Lost Words, Lost Lives: Blockville's Daily Word Limit"
+    "When Words Are Currency: Blockville’s 50‑Word Rule",
+    "The 50‑Word Dystopia: How Blockville Silences Us",
+    "Speech Scarcity: Inside Blockville’s Word Limit"
   ],
-  "bridge_comment_for_short": "Loved the chaos of wasting 49 words on a scam? Dive deeper into Blockville's word‑budget nightmare in the full episode here: {LONG_URL}"
+  "bridge_comment_for_short": "Loved the 49‑word scam twist? Dive deeper into the word‑war in Blockville—watch the full episode here: {LONG_URL}"
 }
